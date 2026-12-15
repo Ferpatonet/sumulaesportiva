@@ -166,7 +166,7 @@ footer a{color:#fff}
 <script>
 {
 const D = window.PORTAL || {noticias:[],ticker:[],agenda:[]};
-const CATS = [["tudo","Tudo"],["futebol","Futebol"],["selecao","Seleção"],["automobilismo","Automobilismo"],["futsal","Futsal"],["basquete","Basquete"],["nfl","NFL"],["volei","Vôlei"]];
+const CATS = [["tudo","Tudo"],["futebol","Futebol"],["mundial","Futebol mundial"],["selecao","Seleção"],["automobilismo","Automobilismo"],["futsal","Futsal"],["nfl","Futebol americano"],["basquete","Basquete"],["volei","Vôlei"]];
 const NOME = Object.fromEntries(CATS);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fd = s => { const [y,m,d] = String(s).slice(0,10).split("-"); return d && m ? `${d}/${m}` : ""; };

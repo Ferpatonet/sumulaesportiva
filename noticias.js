@@ -445,6 +445,656 @@ window.PORTAL = {
   ],
   "tabelas": [
     {
+      "id": "brasileirao-a-2026",
+      "cat": "futebol",
+      "nome": "Série A 2026",
+      "atualizado": "2026-12-07",
+      "nota": "Classificação final · Flamengo campeão · os 4 últimos foram rebaixados",
+      "fonte": {
+        "n": "ESPN",
+        "u": "https://www.espn.com/soccer/standings/_/league/bra.1/season/2026"
+      },
+      "final": true,
+      "grupos": [
+        {
+          "nome": "",
+          "cols": [
+            "#",
+            "Time",
+            "P",
+            "J",
+            "V",
+            "E",
+            "D",
+            "SG"
+          ],
+          "destaque": 5,
+          "linhas": [
+            [
+              "1",
+              "Flamengo",
+              "82",
+              "38",
+              "24",
+              "10",
+              "4",
+              "+43"
+            ],
+            [
+              "2",
+              "Palmeiras",
+              "75",
+              "38",
+              "21",
+              "12",
+              "5",
+              "+35"
+            ],
+            [
+              "3",
+              "Cruzeiro",
+              "72",
+              "38",
+              "22",
+              "6",
+              "10",
+              "+11"
+            ],
+            [
+              "4",
+              "Fluminense",
+              "63",
+              "38",
+              "18",
+              "9",
+              "11",
+              "+13"
+            ],
+            [
+              "5",
+              "Bahia",
+              "60",
+              "38",
+              "16",
+              "12",
+              "10",
+              "+6"
+            ],
+            [
+              "6",
+              "Athletico-PR",
+              "58",
+              "38",
+              "16",
+              "10",
+              "12",
+              "+6"
+            ],
+            [
+              "7",
+              "Santos",
+              "56",
+              "38",
+              "15",
+              "11",
+              "12",
+              "+5"
+            ],
+            [
+              "8",
+              "RB Bragantino",
+              "53",
+              "38",
+              "15",
+              "8",
+              "15",
+              "+5"
+            ],
+            [
+              "9",
+              "Vasco",
+              "53",
+              "38",
+              "15",
+              "8",
+              "15",
+              "0"
+            ],
+            [
+              "10",
+              "Atlético-MG",
+              "52",
+              "38",
+              "14",
+              "10",
+              "14",
+              "+1"
+            ],
+            [
+              "11",
+              "São Paulo",
+              "49",
+              "38",
+              "13",
+              "10",
+              "15",
+              "+1"
+            ],
+            [
+              "12",
+              "Corinthians",
+              "47",
+              "38",
+              "12",
+              "11",
+              "15",
+              "+3"
+            ],
+            [
+              "13",
+              "Coritiba",
+              "47",
+              "38",
+              "12",
+              "11",
+              "15",
+              "-11"
+            ],
+            [
+              "14",
+              "Vitória",
+              "44",
+              "38",
+              "12",
+              "8",
+              "18",
+              "-16"
+            ],
+            [
+              "15",
+              "Mirassol",
+              "44",
+              "38",
+              "11",
+              "11",
+              "16",
+              "-8"
+            ],
+            [
+              "16",
+              "Grêmio",
+              "44",
+              "38",
+              "11",
+              "11",
+              "16",
+              "-8"
+            ],
+            [
+              "17",
+              "Botafogo",
+              "43",
+              "38",
+              "11",
+              "10",
+              "17",
+              "-16"
+            ],
+            [
+              "18",
+              "Internacional",
+              "41",
+              "38",
+              "10",
+              "11",
+              "17",
+              "-8"
+            ],
+            [
+              "19",
+              "Remo",
+              "32",
+              "38",
+              "7",
+              "11",
+              "20",
+              "-25"
+            ],
+            [
+              "20",
+              "Chapecoense",
+              "25",
+              "38",
+              "5",
+              "10",
+              "23",
+              "-37"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brasileirao-b-2026",
+      "cat": "futebol",
+      "nome": "Série B 2026",
+      "atualizado": "2026-11-14",
+      "nota": "Fase de pontos corridos · Novorizontino e Juventude subiram direto; Vila Nova e Fortaleza subiram nos playoffs",
+      "fonte": {
+        "n": "Revista Oeste",
+        "u": "https://revistaoeste.com/esporte/classificacao-final-serie-b-2026-tabela-38-rodada/"
+      },
+      "final": true,
+      "grupos": [
+        {
+          "nome": "",
+          "cols": [
+            "#",
+            "Time",
+            "P",
+            "J",
+            "V",
+            "E",
+            "D",
+            "SG"
+          ],
+          "destaque": 2,
+          "linhas": [
+            [
+              "1",
+              "Novorizontino",
+              "73",
+              "38",
+              "21",
+              "10",
+              "7",
+              "+35"
+            ],
+            [
+              "2",
+              "Juventude",
+              "71",
+              "38",
+              "20",
+              "11",
+              "7",
+              "+25"
+            ],
+            [
+              "3",
+              "Vila Nova",
+              "66",
+              "38",
+              "19",
+              "9",
+              "10",
+              "+14"
+            ],
+            [
+              "4",
+              "Fortaleza",
+              "65",
+              "38",
+              "17",
+              "14",
+              "7",
+              "+12"
+            ],
+            [
+              "5",
+              "Criciúma",
+              "62",
+              "38",
+              "18",
+              "8",
+              "12",
+              "+6"
+            ],
+            [
+              "6",
+              "Atlético-GO",
+              "61",
+              "38",
+              "16",
+              "13",
+              "9",
+              "+11"
+            ],
+            [
+              "7",
+              "CRB",
+              "59",
+              "38",
+              "17",
+              "8",
+              "13",
+              "+6"
+            ],
+            [
+              "8",
+              "Goiás",
+              "58",
+              "38",
+              "17",
+              "7",
+              "14",
+              "-5"
+            ],
+            [
+              "9",
+              "Sport",
+              "58",
+              "38",
+              "15",
+              "13",
+              "10",
+              "+11"
+            ],
+            [
+              "10",
+              "Operário-PR",
+              "57",
+              "38",
+              "16",
+              "9",
+              "13",
+              "+1"
+            ],
+            [
+              "11",
+              "São Bernardo",
+              "53",
+              "38",
+              "14",
+              "11",
+              "13",
+              "+10"
+            ],
+            [
+              "12",
+              "Botafogo-SP",
+              "51",
+              "38",
+              "14",
+              "9",
+              "15",
+              "+4"
+            ],
+            [
+              "13",
+              "Athletic",
+              "48",
+              "38",
+              "11",
+              "15",
+              "12",
+              "0"
+            ],
+            [
+              "14",
+              "Cuiabá",
+              "47",
+              "38",
+              "11",
+              "14",
+              "13",
+              "+1"
+            ],
+            [
+              "15",
+              "Náutico",
+              "46",
+              "38",
+              "12",
+              "10",
+              "16",
+              "-10"
+            ],
+            [
+              "16",
+              "Ceará",
+              "44",
+              "38",
+              "11",
+              "11",
+              "16",
+              "-9"
+            ],
+            [
+              "17",
+              "Avaí",
+              "43",
+              "38",
+              "12",
+              "7",
+              "19",
+              "-10"
+            ],
+            [
+              "18",
+              "Londrina",
+              "35",
+              "38",
+              "9",
+              "8",
+              "21",
+              "-12"
+            ],
+            [
+              "19",
+              "América-MG",
+              "29",
+              "38",
+              "8",
+              "5",
+              "25",
+              "-30"
+            ],
+            [
+              "20",
+              "Ponte Preta",
+              "15",
+              "38",
+              "3",
+              "6",
+              "29",
+              "-60"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paranaense-2026",
+      "cat": "futebol",
+      "nome": "Paranaense 2026",
+      "atualizado": "2026-03-07",
+      "nota": "Resultado final",
+      "fonte": {
+        "n": "Wikipédia",
+        "u": "https://en.wikipedia.org/wiki/2026_Campeonato_Paranaense"
+      },
+      "final": true,
+      "grupos": [
+        {
+          "nome": "",
+          "cols": [
+            "Posição",
+            "Clube"
+          ],
+          "destaque": 1,
+          "linhas": [
+            [
+              "Campeão",
+              "Operário (bicampeão)"
+            ],
+            [
+              "Vice",
+              "Londrina"
+            ],
+            [
+              "Rebaixados",
+              "Andraus e Galo Maringá"
+            ],
+            [
+              "Copa do Brasil 2027",
+              "Athletico, Coritiba, Londrina e Operário"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f1-2026",
+      "cat": "automobilismo",
+      "nome": "F1 2026",
+      "atualizado": "2026-12-06",
+      "nota": "Mundial de Pilotos · classificação final",
+      "fonte": {
+        "n": "ESPN",
+        "u": "https://www.espn.com/f1/standings"
+      },
+      "final": true,
+      "grupos": [
+        {
+          "nome": "",
+          "cols": [
+            "#",
+            "Piloto",
+            "Pts"
+          ],
+          "destaque": 3,
+          "linhas": [
+            [
+              "1",
+              "Kimi Antonelli",
+              "442"
+            ],
+            [
+              "2",
+              "Max Verstappen",
+              "341"
+            ],
+            [
+              "3",
+              "George Russell",
+              "294"
+            ],
+            [
+              "4",
+              "Lando Norris",
+              "284"
+            ],
+            [
+              "5",
+              "Lewis Hamilton",
+              "283"
+            ],
+            [
+              "6",
+              "Charles Leclerc",
+              "262"
+            ],
+            [
+              "7",
+              "Oscar Piastri",
+              "200"
+            ],
+            [
+              "8",
+              "Isack Hadjar",
+              "130"
+            ],
+            [
+              "9",
+              "Liam Lawson",
+              "91"
+            ],
+            [
+              "10",
+              "Pierre Gasly",
+              "54"
+            ],
+            [
+              "11",
+              "Arvid Lindblad",
+              "38"
+            ],
+            [
+              "12",
+              "Franco Colapinto",
+              "35"
+            ],
+            [
+              "13",
+              "Oliver Bearman",
+              "24"
+            ],
+            [
+              "14",
+              "Gabriel Bortoleto",
+              "15"
+            ],
+            [
+              "15",
+              "Nico Hülkenberg",
+              "14"
+            ],
+            [
+              "16",
+              "Carlos Sainz",
+              "11"
+            ],
+            [
+              "17",
+              "Esteban Ocon",
+              "7"
+            ],
+            [
+              "18",
+              "Fernando Alonso",
+              "7"
+            ],
+            [
+              "19",
+              "Alexander Albon",
+              "5"
+            ],
+            [
+              "20",
+              "Yuki Tsunoda",
+              "1"
+            ],
+            [
+              "21",
+              "Ryo Hirakawa",
+              "1"
+            ],
+            [
+              "22",
+              "Lance Stroll",
+              "0"
+            ],
+            [
+              "23",
+              "Valtteri Bottas",
+              "0"
+            ],
+            [
+              "24",
+              "Sergio Pérez",
+              "0"
+            ],
+            [
+              "25",
+              "Rafael Câmara",
+              "0"
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "nfl-2026",
       "cat": "nfl",
       "nome": "NFL 2026",
