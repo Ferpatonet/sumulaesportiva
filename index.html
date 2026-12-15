@@ -30,6 +30,11 @@ header{border-bottom:1px solid var(--line)}
 nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:12px;scrollbar-width:none}
 nav button{flex:none;min-height:44px;padding:0 16px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;font-weight:600;font-size:15px}
 nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sub{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 0 12px;margin-top:-4px}
+.sub[hidden]{display:none}
+.sub button{flex:none;min-height:40px;padding:0 12px;border:0;border-bottom:3px solid transparent;background:transparent;color:var(--mut);font-weight:600;font-size:14px}
+.sub button:hover{color:var(--ink)}
+.sub button[aria-pressed=true]{color:var(--ink);border-bottom-color:#e1061b}
 </style>
 <header>
   <div class="wrap">
@@ -38,6 +43,7 @@ nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color
       <span class="upd" id="upd"></span>
     </div>
     <nav id="nav" aria-label="Modalidades"></nav>
+    <div class="sub" id="sub" role="group" aria-label="Competições" hidden></div>
   </div>
 </header>
 
@@ -166,13 +172,36 @@ footer a{color:#fff}
 <script>
 {
 const D = window.PORTAL || {noticias:[],ticker:[],agenda:[]};
-const CATS = [["tudo","Tudo"],["futebol","Futebol"],["mundial","Futebol mundial"],["selecao","Seleção"],["automobilismo","Automobilismo"],["futsal","Futsal"],["nfl","Futebol americano"],["basquete","Basquete"],["volei","Vôlei"]];
-const NOME = Object.fromEntries(CATS);
+const CATS = [["tudo","Tudo"],["futebol","Futebol"],["automobilismo","Automobilismo"],["nfl","Futebol americano"],["futsal","Futsal"],["basquete","Basquete"],["volei","Vôlei"]];
+const NOME = Object.assign(Object.fromEntries(CATS), {selecao:"Seleção", mundial:"Futebol mundial"});
+const GRUPO = {selecao:"futebol", mundial:"futebol"};
+const catOf = n => GRUPO[n.cat] || n.cat;
+// Subseções: [nome, teste no texto "comp" da matéria / "nome" da tabela]
+const SUBS = {
+  futebol: [["Série A",/s[ée]rie a\b|brasileir[ãa]o$/i,"br"],["Série B",/s[ée]rie b\b/i,"br"],["Série C",/s[ée]rie c\b/i,"br"],["Copa do Brasil",/copa do brasil/i,"br"],
+    ["Libertadores e Mundial",/libertadores|sul-americana|intercontinental|mundial de clubes|recopa/i,"br"],["Paranaense",/paran|oper[áa]rio|athletico|coritiba|londrina|maring|cianorte|cascavel/i,"br"],["Seleção",/sele[çc][ãa]o/i,"br"],
+    ["Champions League",/champions/i,"mundial"],["Premier League",/premier/i,"mundial"],["LaLiga",/la ?liga|espanh/i,"mundial"],["Serie A italiana",/serie a|ital/i,"mundial"],["Bundesliga",/bundesliga|alem/i,"mundial"],["Ligue 1",/ligue 1|fran/i,"mundial"],["Liga Portugal",/portug/i,"mundial"]],
+  automobilismo: [["Fórmula 1",/f[óo]rmula 1|^f1\b/i],["Stock Car",/stock/i],["F2, F3 e F4",/f[óo]rmula [234]|^f[234]\b|f1 academy/i],["WEC e Endurance",/wec|endurance|le mans|imsa|daytona/i],
+    ["Rally e Dakar",/rall?y|dakar|sert[õo]es|wrc/i],["Kart",/kart/i],["Outras",null]],
+  nfl: [["NFL",/nfl|super bowl/i],["Brasil",/bfa|brasil|paran/i]],
+  futsal: [["Paranaense",/paran|s[ée]rie ouro|s[ée]rie prata/i],["Liga Nacional",/lnf|liga nacional/i],["Copa do Brasil",/copa do brasil/i],["Seleção",/sele[çc][ãa]o|mundial/i]],
+  basquete: [["NBA",/nba/i],["Seleção e FIBA",/fiba|sele[çc][ãa]o|ol[íi]mp|copa do mundo/i]]
+};
+let sub = null;
+// grupo "br" = futebol brasileiro/seleção; "mundial" = ligas internacionais (cat mundial)
+const grp = k => k === "mundial" ? "mundial" : "br";
+const inSub = (texto, c, s, k) => {
+  const l = SUBS[c] || []; const it = l.find(x => x[0] === s); if (!it) return true;
+  if (it[2] && it[2] !== grp(k)) return false;
+  if (it[1]) return it[1].test(texto || "");
+  return !l.some(x => x[1] && x[1].test(texto || ""));
+};
+const subText = n => n.cat === "selecao" ? "Seleção" : n.comp;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fd = s => { const [y,m,d] = String(s).slice(0,10).split("-"); return d && m ? `${d}/${m}` : ""; };
 const news = [...D.noticias].sort((a,b) => (b.data||"").localeCompare(a.data||""));
 let cat = "tudo";
-try { const s = localStorage.getItem("arq-cat"); if (NOME[s]) cat = s; } catch(e) {}
+try { const s = localStorage.getItem("arq-cat"); if (CATS.some(c => c[0] === s)) cat = s; } catch(e) {}
 
 const upd = new Date(D.atualizado);
 document.getElementById("upd").textContent = isNaN(upd) ? "" :
@@ -194,11 +223,28 @@ const mini = n => n.placar ? `${esc(n.placar.pa)}–${esc(n.placar.pb)}<small>${
 
 const nav = document.getElementById("nav");
 nav.innerHTML = CATS.map(([k,v]) => `<button data-c="${k}">${v}</button>`).join("");
-nav.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; cat = b.dataset.c; try{localStorage.setItem("arq-cat",cat)}catch(e){} render(); });
+nav.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; cat = b.dataset.c; sub = null; try{localStorage.setItem("arq-cat",cat)}catch(e){} render(); });
+const subEl = document.getElementById("sub");
+let subShown = null;
+function drawSub(c){
+  subShown = c;
+  const l = SUBS[c];
+  subEl.hidden = !l;
+  if (!l) { subEl.innerHTML = ""; return; }
+  subEl.innerHTML = [["Todas",null]].concat(l).map(([nm]) => `<button data-cat="${c}" data-s="${nm === "Todas" ? "" : esc(nm)}" aria-pressed="${c === cat && (sub || "") === (nm === "Todas" ? "" : nm)}">${esc(nm)}</button>`).join("");
+}
+subEl.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; cat = b.dataset.cat; sub = b.dataset.s || null; try{localStorage.setItem("arq-cat",cat)}catch(e){} render(); });
+// No computador, passar o mouse sobre uma modalidade já mostra as competições dela
+if (matchMedia("(hover:hover)").matches) {
+  nav.addEventListener("mouseover", e => { const b = e.target.closest("button"); if (b && b.dataset.c !== subShown && SUBS[b.dataset.c]) drawSub(b.dataset.c); });
+  document.querySelector("header").addEventListener("mouseleave", () => { if (subShown !== cat) drawSub(cat); });
+}
 
 function render(){
   nav.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.c === cat));
-  const f = cat === "tudo" ? news : news.filter(n => n.cat === cat);
+  drawSub(cat);
+  let f = cat === "tudo" ? news : news.filter(n => catOf(n) === cat && (!sub || inSub(subText(n), cat, sub, n.cat)));
+  if (cat === "futebol") f = f.filter(n => n.cat !== "mundial").concat(f.filter(n => n.cat === "mundial"));
   const lead = f.find(n => n.destaque) || f[0];
   const heroIn = document.getElementById("heroIn");
   heroIn.innerHTML = lead ? `<div>
@@ -212,7 +258,7 @@ function render(){
       <div class="mini">${mini(n)}</div><div><span class="tag">${esc(n.comp)}</span><h3>${esc(n.titulo)}</h3></div></button>`).join("");
   document.getElementById("dest").style.display = top.length ? "" : "none";
   const others = rest.filter(n => !top.includes(n));
-  document.getElementById("lt").textContent = cat === "tudo" ? "Todas as notícias" : "Mais de " + NOME[cat].toLowerCase();
+  document.getElementById("lt").textContent = cat === "tudo" ? "Todas as notícias" : "Mais de " + (sub || NOME[cat].toLowerCase());
   document.getElementById("list").innerHTML = others.length ? others.map(n => `<article data-id="${esc(n.id)}" tabindex="0">
       <div><span class="tag">${esc(n.comp)}</span><h3>${esc(n.titulo)}</h3><p>${esc(n.linha)}</p>
       <div class="meta">${esc(NOME[n.cat]||"")} · ${esc(fd(n.data))}</div></div>
@@ -242,7 +288,7 @@ document.getElementById("list").addEventListener("keydown", e => { if (e.key ===
 const TB = D.tabelas || [];
 let tbSel = null;
 function renderCls(){
-  const vis = TB.filter(x => cat === "tudo" || x.cat === cat);
+  const vis = TB.filter(x => cat === "tudo" || ((GRUPO[x.cat] || x.cat) === cat && (!sub || inSub(x.nome, cat, sub, x.cat))));
   const box = document.getElementById("cls");
   box.hidden = !vis.length; if (!vis.length) return;
   if (!vis.find(x => x.id === tbSel)) tbSel = vis[0].id;
