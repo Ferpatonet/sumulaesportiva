@@ -1,25 +1,43 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  atualizado: "2026-12-15T16:38:00-03:00",
+  atualizado: "2026-12-15T18:05:00-03:00",
   ticker: [
+    "Mundial de vôlei: Campinas 1 x 3 Ziraat; Bruninho sai lesionado",
+    "Mundial de vôlei: Cruzeiro 0 x 3 Perugia na estreia em Katowice",
     "Intercontinental: PSG x Mamelodi Sundowns decidem o título nesta quarta (16), às 13h",
     "Copa do Brasil: Palmeiras 2 x 1 Grêmio — Verdão pentacampeão",
     "Stock Car: Felipe Fraga é tricampeão em Interlagos",
     "Futsal PR: Pato 4 x 0 Umuarama — tetra seguido na Série Ouro",
     "F1: Kimi Antonelli é o campeão mundial de 2026",
-    "Série C: Maringá campeão nacional pela primeira vez",
-    "LNF Silver: Vasco campeão; Chopinzinho também sobe",
     "Operário anuncia quatro reforços e estreia no Paranaense em 6/1"
   ],
   agenda: [
     { d: "15–20/12", t: "Mundial de Clubes de vôlei masculino (Polônia) com Campinas e Cruzeiro" },
     { d: "16/12 · 13h", t: "Final da Copa Intercontinental: PSG x Mamelodi Sundowns (Catar)" },
+    { d: "16/12 · 13h", t: "Mundial de vôlei: Cruzeiro x Jakarta Bhayangkara; Campinas pega o Foolad Sirjan" },
     { d: "29/12", t: "Fim do 1º turno do NBB 2026/27" },
     { d: "06/01/2027", t: "Paranaense 2027: Operário x Maringá, no Germano Krüger" },
     { d: "Mar/2027", t: "Stock Car abre sua 49ª temporada" },
     { d: "14/03/2027", t: "F1 abre 2027 no Bahrein" }
   ],
   noticias: [
+    {
+      id: "mundial-volei", cores: ["#1b4fa3","#ffffff"],
+      cat: "volei", comp: "Mundial de Clubes", data: "2026-12-15", destaque: true,
+      titulo: "Campinas e Cruzeiro estreiam com derrota no Mundial de Clubes de vôlei",
+      linha: "O Vôlei Renata caiu por 3 a 1 para o Ziraat e perdeu Bruninho com lesão; o Cruzeiro levou 3 a 0 do Perugia.",
+      placar: { a: "Campinas", pa: "1", b: "Ziraat", pb: "3", nota: "1ª rodada · Grupo A · Arena Sosnowiec" },
+      corpo: [
+        "O primeiro dia do Mundial de Clubes masculino de vôlei, nesta terça-feira (15), na Polônia, foi amargo para os brasileiros. Em Sosnowiec, o Vôlei Renata/Campinas, campeão sul-americano, perdeu para o Ziraat Bankkart, da Turquia, por 3 sets a 1, em jogo equilibrado. O levantador Bruninho torceu o tornozelo direito numa tentativa de bloqueio no terceiro set e deixou a quadra; a gravidade da lesão ainda não foi informada.",
+        "Em Katowice, o Sada Cruzeiro, pentacampeão mundial, foi superado pelo italiano Perugia, um dos favoritos, por 3 a 0 (25/16, 25/18 e 25/19). Depois do primeiro set, o técnico Filipe Ferraz poupou titulares. O time mineiro chegou à Polônia só no domingo, após cerca de 60 horas de viagem, com voos perdidos e conexões por três países.",
+        "As duas equipes voltam à quadra nesta quarta-feira (16): o Campinas encara o Foolad Sirjan, do Irã, e o Cruzeiro pega o Jakarta Bhayangkara, da Indonésia, às 13h (de Brasília). Na quinta, o Campinas enfrenta o Aluron Zawiercie e o Cruzeiro, o Al Ahly. O torneio termina no domingo (20)."
+      ],
+      fontes: [
+        { n: "No Ataque", u: "https://noataque.com.br/volei/mundial-de-clubes-de-volei/noticia/2026/12/15/volei-bruninho-se-machuca-e-campinas-perde-para-ziraat-na-estreia-do-mundial/" },
+        { n: "No Ataque", u: "https://noataque.com.br/volei/mundial-de-clubes-de-volei/noticia/2026/12/15/cruzeiro-roda-elenco-e-perde-por-3-a-0-para-o-favorito-perugia-no-mundial-de-volei/" },
+        { n: "O Tempo", u: "https://otempo.com.br/sports/volei/2026/12/15/campinas-perde-para-o-ziraat-na-estreia-do-mundial-de-volei" }
+      ]
+    },
     {
       id: "operario-reforcos-2027", cores: ["#111111","#ffffff"],
       cat: "futebol", comp: "Operário-PR", data: "2026-12-09",
@@ -72,7 +90,7 @@ window.PORTAL = {
     },
     {
       id: "pato-futsal",
-      cat: "futsal", comp: "Paranaense Série Ouro", data: "2026-12-05", destaque: true,
+      cat: "futsal", comp: "Paranaense Série Ouro", data: "2026-12-05",
       titulo: "Pato goleia o Umuarama e é o primeiro tetracampeão seguido da Série Ouro",
       linha: "Com 4 a 0 diante de cerca de 4,5 mil torcedores em Pato Branco, o clube chega ao quinto título estadual.",
       placar: { a: "Pato", pa: "4", b: "Umuarama", pb: "0", nota: "Final (volta) · Arena Cláudio Petrycoski" },
@@ -185,22 +203,6 @@ window.PORTAL = {
         { n: "Flashscore", u: "https://www.flashscore.com.br/noticias/selecao-de-ancelotti-muda-17-nomes-da-copa-e-ainda-busca-uma-identidade/IPz1uX2L/" },
         { n: "Bem Paraná", u: "https://www.bemparana.com.br/esportes/periodo-de-testes-na-selecao-acaba-nos-jogos-contra-japao-e-singapura-diz-ancelotti/" },
         { n: "Band", u: "https://www.band.com.br/esportes/futebol/selecao-brasileira/mapa-dos-convocados-de-onde-vem-as-novidades-de-ancelotti-pos-copa" }
-      ]
-    },
-    {
-      id: "mundial-volei", cores: ["#1b4fa3","#ffffff"],
-      cat: "volei", comp: "Mundial de Clubes", data: "2026-12-15",
-      titulo: "Campinas e Cruzeiro abrem a caça ao Mundial de Clubes de vôlei na Polônia",
-      linha: "O torneio vai até domingo (20), com oito clubes; o Cruzeiro busca o sexto título para virar o maior campeão isolado.",
-      numero: { v: "5", l: "títulos mundiais do Cruzeiro" },
-      corpo: [
-        "Começa nesta terça (15) o Mundial de Clubes masculino de vôlei, com jogos em Katowice, Sosnowiec e Częstochowa, na Polônia. O Brasil tem dois representantes: Vôlei Renata/Campinas e Sada Cruzeiro.",
-        "O time mineiro está no Grupo B e divide com o Trentino, da Itália, o recorde de cinco títulos — um sexto o deixaria sozinho no topo da história. O Cruzeiro embarcou como líder da Superliga, após vencer o Caramuru, de Castro (PR).",
-        "Enquanto isso, a Superliga 2026/27 segue como a edição com a maior premiação da história do torneio nacional."
-      ],
-      fontes: [
-        { n: "Lance!", u: "https://www.lance.com.br/volei/com-duas-equipes-brasileiras-esta-definida-a-tabela-do.html" },
-        { n: "Lance!", u: "https://www.lance.com.br/volei/cruzeiro-bate-caramuru-conquista-quinta-vitoria-superliga.html" }
       ]
     },
     {
