@@ -108,7 +108,7 @@ aside h2{font-size:26px}
   <aside>
     <h2>Agenda</h2>
     <ul class="ag" id="agenda"></ul>
-    <div class="note">As matérias são escritas por IA a partir das reportagens linkadas em cada texto. Antes de compartilhar, confira a fonte original.</div>
+    <div class="note">Notas da redação com informações dos veículos citados em cada matéria. Conheça o nosso <a href="expediente.html">expediente</a>.</div>
   </aside>
 </div>
 
@@ -121,6 +121,8 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:rgba(0,0,0,.25);color:#fff;border-radius:50%;font-size:22px}
 .db{padding:22px 24px 28px}
 .db p{margin:0 0 14px;max-width:68ch}
+.by{font-size:14px;color:var(--mut);margin-bottom:18px}
+.note a{color:var(--red);font-weight:600}
 .db .board{margin-bottom:20px;box-shadow:none}
 .src{border-top:1px solid var(--line);padding-top:14px;margin-top:8px;font-size:14px}
 .src a{display:inline-block;margin:4px 14px 4px 0;color:var(--red);font-weight:600}
@@ -192,13 +194,16 @@ function render(){
       <div class="chip">${mini(n)}</div></article>`).join("") : `<p class="empty">As principais notícias desta seção estão em destaque acima.</p>`;
 }
 
+const byline = n => n.autor
+  ? `Por <b>${esc(n.autor)}</b>${n.fotos ? ` · Fotos: ${esc(n.fotos)}` : ""}`
+  : `Da redação, com informações de ${esc([...new Set((n.fontes||[]).map(s => s.n))].join(", ").replace(/, ([^,]*)$/, " e $1")) || "agências"}`;
 const dlg = document.getElementById("dlg");
 function open(id){
   const n = news.find(x => x.id === id); if (!n) return;
   document.getElementById("dIn").innerHTML = `<div class="dh"><button class="x" aria-label="Fechar">×</button>
     <div class="kick">${esc(NOME[n.cat]||"")} · ${esc(n.comp)} · ${esc(fd(n.data))}</div>
     <h2 id="dt">${esc(n.titulo)}</h2><p>${esc(n.linha)}</p></div>
-    <div class="db">${board(n)}${n.corpo.map(p => `<p>${esc(p)}</p>`).join("")}
+    <div class="db"><div class="by">${byline(n)}</div>${board(n)}${n.corpo.map(p => `<p>${esc(p)}</p>`).join("")}
     <div class="src"><b>Fontes:</b><br>${(n.fontes||[]).map(s => `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.n)}</a>`).join("")}</div></div>`;
   try { dlg.showModal(); } catch(e) { dlg.setAttribute("open",""); }
   dlg.scrollTop = 0;
