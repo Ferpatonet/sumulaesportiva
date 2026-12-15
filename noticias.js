@@ -1,6 +1,6 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  atualizado: "2026-12-15T15:40:00-03:00",
+  atualizado: "2026-12-15T16:38:00-03:00",
   ticker: [
     "Intercontinental: PSG x Mamelodi Sundowns decidem o título nesta quarta (16), às 13h",
     "Copa do Brasil: Palmeiras 2 x 1 Grêmio — Verdão pentacampeão",
@@ -8,17 +8,34 @@ window.PORTAL = {
     "Futsal PR: Pato 4 x 0 Umuarama — tetra seguido na Série Ouro",
     "F1: Kimi Antonelli é o campeão mundial de 2026",
     "Série C: Maringá campeão nacional pela primeira vez",
-    "LNF Silver: Vasco campeão; Chopinzinho também sobe"
+    "LNF Silver: Vasco campeão; Chopinzinho também sobe",
+    "Operário anuncia quatro reforços e estreia no Paranaense em 6/1"
   ],
   agenda: [
     { d: "15–20/12", t: "Mundial de Clubes de vôlei masculino (Polônia) com Campinas e Cruzeiro" },
     { d: "16/12 · 13h", t: "Final da Copa Intercontinental: PSG x Mamelodi Sundowns (Catar)" },
     { d: "29/12", t: "Fim do 1º turno do NBB 2026/27" },
-    { d: "Jan/2027", t: "Começa o Campeonato Paranaense 2027" },
+    { d: "06/01/2027", t: "Paranaense 2027: Operário x Maringá, no Germano Krüger" },
     { d: "Mar/2027", t: "Stock Car abre sua 49ª temporada" },
     { d: "14/03/2027", t: "F1 abre 2027 no Bahrein" }
   ],
   noticias: [
+    {
+      id: "operario-reforcos-2027", cores: ["#111111","#ffffff"],
+      cat: "futebol", comp: "Operário-PR", data: "2026-12-09",
+      titulo: "Operário fecha quatro reforços e volta aos treinos de olho na estreia do Paranaense",
+      linha: "Rodrigo Rodrigues retorna ao Fantasma; o meia Marlon, campeão da Série B pelo Novorizontino, também chega para 2027.",
+      numero: { v: "4", l: "reforços anunciados" },
+      corpo: [
+        "O Operário Ferroviário acertou, por pré-contrato, a chegada de quatro jogadores para a temporada 2027: os meio-campistas Raynan Martins, de 25 anos, ex-Figueirense, e Marlon, de 36, e os pontas Rodrigo Rodrigues, de 26, e o nigeriano Clinton, de 24, que estava no Brusque e já passou por Cianorte e Londrina.",
+        "Rodrigo Rodrigues é velho conhecido em Ponta Grossa: defendeu o clube em 2024 e 2025 e foi campeão paranaense antes de passar por Mirassol e Cuiabá. Curitibano, Marlon vem do Novorizontino, campeão da Série B de 2026, e tem passagens por Fortaleza, Ceará e Juventude.",
+        "O elenco se reapresentou nesta segunda-feira (14) para os testes físicos. Atual bicampeão estadual e 10º colocado na Série B, com 57 pontos, o Fantasma estreia no Paranaense em 6 de janeiro, contra o Maringá, no Germano Krüger, e em 2027 disputa ainda a Série B e a Copa do Brasil."
+      ],
+      fontes: [
+        { n: "Bem Paraná", u: "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/" },
+        { n: "Bem Paraná", u: "https://www.bemparana.com.br/esportes/paranaense-2027-vai-repetir-formula-de-2026-decidem-clubes/" }
+      ]
+    },
     {
       id: "palmeiras-mamelodi", cores: ["#006437","#f6c400"],
       cat: "futebol", comp: "Copa Intercontinental", data: "2026-12-12", destaque: true,
