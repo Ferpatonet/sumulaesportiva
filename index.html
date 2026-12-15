@@ -113,6 +113,31 @@ aside h2{font-size:26px}
 </div>
 
 <style>
+.cls{border-top:1px solid var(--line);padding-block:32px 48px}
+.cls h2{font-size:32px;margin-bottom:6px}
+.cls .sub{color:var(--mut);font-size:14px;margin:0 0 14px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:12px;scrollbar-width:none}
+.tabs button{flex:none;min-height:40px;padding:0 14px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:6px;font-weight:600;font-size:14px}
+.tabs button[aria-pressed=true]{background:var(--red);color:#fff;border-color:var(--red)}
+.grp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
+.grp h3{font-size:22px;margin-bottom:8px}
+.tb{width:100%;border-collapse:collapse;font-size:14px}
+.tb th{text-align:left;color:var(--mut);font-weight:600;border-bottom:2px solid var(--ink);padding:6px 6px}
+.tb td{border-bottom:1px solid var(--line);padding:7px 6px;font-variant-numeric:tabular-nums}
+.tb td:first-child{color:var(--mut);width:28px}
+.tb td:nth-child(2){font-weight:600}
+.tb tr.z td:first-child{color:var(--red);font-weight:700}
+.cls .fonte{font-size:13px;color:var(--mut);margin-top:12px}
+.cls .fonte a{color:var(--red)}
+</style>
+<section class="wrap cls" id="cls" hidden>
+  <h2>Classificação</h2>
+  <p class="sub">Atualizada junto com as notícias, quatro vezes por dia.</p>
+  <div class="tabs" id="clsTabs"></div>
+  <div id="clsBody"></div>
+</section>
+
+<style>
 dialog{border:0;padding:0;max-width:760px;width:calc(100% - 24px);background:var(--bg);color:var(--ink);border-radius:8px;max-height:90vh}
 dialog::backdrop{background:rgba(0,0,0,.6)}
 .dh{background:var(--red);color:#fff;padding:26px 24px 22px;position:relative}
@@ -141,7 +166,7 @@ footer a{color:#fff}
 <script>
 {
 const D = window.PORTAL || {noticias:[],ticker:[],agenda:[]};
-const CATS = [["tudo","Tudo"],["futebol","Futebol"],["selecao","Seleção"],["automobilismo","Automobilismo"],["volei","Vôlei"],["basquete","Basquete"],["futsal","Futsal"]];
+const CATS = [["tudo","Tudo"],["futebol","Futebol"],["selecao","Seleção"],["automobilismo","Automobilismo"],["futsal","Futsal"],["basquete","Basquete"],["nfl","NFL"],["volei","Vôlei"]];
 const NOME = Object.fromEntries(CATS);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fd = s => { const [y,m,d] = String(s).slice(0,10).split("-"); return d && m ? `${d}/${m}` : ""; };
@@ -214,6 +239,23 @@ document.body.addEventListener("click", e => {
   const el = e.target.closest("[data-id]"); if (el && !el.closest("dialog")) open(el.dataset.id);
 });
 document.getElementById("list").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.dataset.id) open(e.target.dataset.id); });
+const TB = D.tabelas || [];
+let tbSel = null;
+function renderCls(){
+  const vis = TB.filter(x => cat === "tudo" || x.cat === cat);
+  const box = document.getElementById("cls");
+  box.hidden = !vis.length; if (!vis.length) return;
+  if (!vis.find(x => x.id === tbSel)) tbSel = vis[0].id;
+  document.getElementById("clsTabs").innerHTML = vis.map(x => `<button data-tb="${esc(x.id)}" aria-pressed="${x.id === tbSel}">${esc(x.nome)}</button>`).join("");
+  const tb = vis.find(x => x.id === tbSel);
+  document.getElementById("clsBody").innerHTML = `<div class="grp">${(tb.grupos||[]).map(g => `<div>${g.nome ? `<h3>${esc(g.nome)}</h3>` : ""}
+    <table class="tb"><thead><tr>${g.cols.map(c => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+    <tbody>${g.linhas.map((r,i) => `<tr class="${i < (g.destaque||0) ? "z" : ""}">${r.map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`).join("")}</div>
+    <p class="fonte">${tb.nota ? esc(tb.nota) + " · " : ""}Atualizado em ${esc(fd(tb.atualizado))}${tb.fonte ? ` · Fonte: <a href="${esc(tb.fonte.u)}" target="_blank" rel="noopener">${esc(tb.fonte.n)}</a>` : ""}</p>`;
+}
+document.getElementById("clsTabs").addEventListener("click", e => { const b = e.target.closest("[data-tb]"); if (!b) return; tbSel = b.dataset.tb; renderCls(); });
+const _render = render;
+render = function(){ _render(); renderCls(); };
 render();
 }
 </script>
