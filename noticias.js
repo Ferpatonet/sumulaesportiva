@@ -1474,5 +1474,8 @@ window.PORTAL = {
         }
       ]
     }
+  ],
+  "postados": [
+    "pato-futsal"
   ]
 };
