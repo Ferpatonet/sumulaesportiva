@@ -1,6 +1,6 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-16T16:20:00-03:00",
+  "atualizado": "2026-12-16T16:10:00-03:00",
   "ticker": [
     "Intercontinental: PSG 2 x 0 Mamelodi Sundowns — franceses bicampeões",
     "Mundial de vôlei: Cruzeiro 3 x 0 Jakarta; Campinas perde de novo, para o Foolad",
