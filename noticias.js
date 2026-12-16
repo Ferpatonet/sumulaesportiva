@@ -1,9 +1,10 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-16T16:10:00-03:00",
+  "atualizado": "2026-12-16T18:05:00-03:00",
   "ticker": [
+    "Copa Feminina 2027: Brasil estreia contra a Nova Zelândia em 24/6, no Maracanã",
+    "Flamengo anuncia o uruguaio Joaquín Papa como técnico para 2027",
     "Intercontinental: PSG 2 x 0 Mamelodi Sundowns — franceses bicampeões",
-    "Mundial de vôlei: Cruzeiro 3 x 0 Jakarta; Campinas perde de novo, para o Foolad",
     "Mundial de vôlei: quinta tem Cruzeiro x Al Ahly (13h) e Campinas x Zawiercie (15h30)",
     "NBA: Celtics batem os Spurs e levam a Copa NBA; Tatum é o MVP",
     "Stock Car: Fraga tri com 1.005 pontos; Salas é vice por dois pontos",
@@ -36,11 +37,63 @@ window.PORTAL = {
       "t": "Stock Car abre sua 49ª temporada"
     },
     {
-      "d": "14/03/2027",
-      "t": "F1 abre 2027 no Bahrein"
+      "d": "24/06/2027",
+      "t": "Copa do Mundo Feminina: Brasil x Nova Zelândia, no Maracanã"
     }
   ],
   "noticias": [
+    {
+      "id": "copa-feminina-2027-sorteio",
+      "cat": "selecao",
+      "comp": "Seleção Brasileira",
+      "data": "2026-12-11",
+      "destaque": true,
+      "titulo": "Brasil abre a Copa do Mundo Feminina contra a Nova Zelândia no Maracanã",
+      "linha": "Sorteio no Rio colocou a Seleção de Arthur Elias no Grupo A, com Coreia do Norte e o vencedor de Áustria x El Salvador.",
+      "numero": {
+        "v": "24/6",
+        "l": "estreia do Brasil, no Maracanã"
+      },
+      "corpo": [
+        "A Seleção Brasileira feminina já sabe o caminho da primeira fase da Copa do Mundo de 2027, a primeira disputada na América do Sul. O sorteio, realizado na sexta-feira (11), no Museu de Arte Moderna do Rio de Janeiro, colocou o Brasil, cabeça de chave do Grupo A como país-sede, ao lado de Nova Zelândia, Coreia do Norte e do vencedor da repescagem entre Áustria e El Salvador.",
+        "A estreia será justamente na abertura do torneio, contra as neozelandesas, em 24 de junho, no Maracanã. Depois, o time de Arthur Elias enfrenta a Coreia do Norte em 29 de junho, em São Paulo, e fecha a fase de grupos em 4 de julho, no Mané Garrincha, em Brasília. A repescagem que define o último adversário será disputada entre fevereiro e março.",
+        "O Mundial terá 32 seleções divididas em oito grupos, com jogos em oito cidades brasileiras entre 24 de junho e 25 de julho de 2027. A final também está marcada para o Maracanã. Se terminar em primeiro no grupo, o Brasil joga as oitavas em Fortaleza, as quartas em Belo Horizonte e a semifinal em São Paulo."
+      ],
+      "fontes": [
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://www.gazetaesportiva.com/campeonatos/copa-do-mundo-feminina/grupos-copa-mundo-feminina-2027/"
+        },
+        {
+          "n": "Diário do Rio",
+          "u": "https://diariodorio.com/esporte/2026/12/11/brasil-conhece-grupo-da-copa-do-mundo-feminina-de-2027.html"
+        }
+      ]
+    },
+    {
+      "id": "flamengo-joaquin-papa",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-11",
+      "destaque": false,
+      "titulo": "Flamengo aposta no uruguaio Joaquín Papa para substituir Leonardo Jardim",
+      "linha": "Técnico de 40 anos chega do Independiente del Valle com contrato de dois anos; Eduardo Barroca vira coordenador técnico.",
+      "corpo": [
+        "O Flamengo já tem comandante para 2027. Na sexta-feira (11), o clube anunciou o uruguaio Joaquín Papa, de 40 anos, como novo técnico, com contrato de duas temporadas. Ele assume o lugar de Leonardo Jardim, que deixou o bicampeão brasileiro ao fim da temporada usando uma cláusula do contrato.",
+        "Papa chega depois de um 2026 vitorioso no Independiente del Valle, do Equador, onde conquistou o campeonato nacional, a Copa do Equador e a Supercopa do país. O treinador começa a trabalhar no Rio em janeiro.",
+        "No mesmo anúncio, o Flamengo apresentou Eduardo Barroca como coordenador técnico, cargo fixo que fará a ponte entre a comissão do time profissional e setores como análise de desempenho, scouting, departamento médico, preparação física e categorias de base."
+      ],
+      "fontes": [
+        {
+          "n": "SBT News",
+          "u": "https://sbtnews.sbt.com.br/noticia/brasil/flamengo-anuncia-joaquin-papa-como-novo-tecnico"
+        },
+        {
+          "n": "O Liberal",
+          "u": "https://www.oliberal.com/esportes/flamengo-anuncia-uruguaio-joaquin-papa-como-novo-treinador-e-eduardo-barroca-como-coordenador-1.1203612"
+        }
+      ]
+    },
     {
       "id": "psg-bi-intercontinental",
       "cat": "futebol",
@@ -112,7 +165,8 @@ window.PORTAL = {
           "n": "O Tempo",
           "u": "https://www.otempo.com.br/sports/volei/2026/12/16/sada-cruzeiro-domina-jakarta-e-segue-vivo-no-mundial-de-clubes-de-volei"
         }
-      ]
+      ],
+      "destaque": false
     },
     {
       "id": "nfl-49ers-playoffs",
@@ -146,7 +200,8 @@ window.PORTAL = {
           "n": "Standings Today",
           "u": "https://standingstoday.com/nfl/"
         }
-      ]
+      ],
+      "destaque": false
     },
     {
       "id": "fraga-tri",
@@ -216,7 +271,8 @@ window.PORTAL = {
           "n": "O Liberal / Estadão",
           "u": "https://www.oliberal.com/esportes/palmeiras-perde-muitos-gols-cai-para-o-mamelodi-e-da-adeus-ao-sonho-do-titulo-intercontinental-1.1203847"
         }
-      ]
+      ],
+      "destaque": false
     },
     {
       "id": "celtics-copa-nba",
@@ -246,7 +302,8 @@ window.PORTAL = {
           "n": "Yahoo Sports",
           "u": "https://sports.yahoo.com/nba/articles/celtics-beat-spurs-94-84-163221181.html"
         }
-      ]
+      ],
+      "destaque": false
     },
     {
       "id": "operario-reforcos-2027",
@@ -278,7 +335,7 @@ window.PORTAL = {
           "u": "https://www.bemparana.com.br/esportes/paranaense-2027-vai-repetir-formula-de-2026-decidem-clubes/"
         }
       ],
-      "destaque": true
+      "destaque": false
     },
     {
       "id": "flamengo-brasileirao",
@@ -309,7 +366,8 @@ window.PORTAL = {
           "n": "O Povo",
           "u": "https://mais.opovo.com.br/jornal/esportes/2026/11/22/flamengo-busca-empate-e-conquista-brasileirao-serie-a-na-casa-do-palmeiras.html"
         }
-      ]
+      ],
+      "destaque": false
     },
     {
       "id": "palmeiras-copa-brasil",
@@ -347,7 +405,8 @@ window.PORTAL = {
           "n": "ICL Notícias",
           "u": "https://iclnoticias.com.br/palmeiras-vence-o-gremio-e-conquista-o-penta"
         }
-      ]
+      ],
+      "destaque": false
     },
     {
       "id": "antonelli-campeao",
@@ -378,7 +437,8 @@ window.PORTAL = {
           "n": "ABC do ABC",
           "u": "https://abcdoabc.com.br/gp-de-abu-dhabi-verstappen-e-renova-ate-2040/"
         }
-      ]
+      ],
+      "destaque": false
     },
     {
       "id": "vasco-lnf-silver",
@@ -411,7 +471,8 @@ window.PORTAL = {
           "n": "NetVasco",
           "u": "https://netvasco.com.br/n/397846/futsal-vasco-decide-a-lnf-silver-contra-o-chopinzinho-neste-domingo-as-14h-em-cabo-frio-com-xsports-e-youtube"
         }
-      ]
+      ],
+      "destaque": false
     },
     {
       "id": "pato-futsal",
@@ -445,7 +506,8 @@ window.PORTAL = {
           "n": "O Bem Dito",
           "u": "https://obemdito.com.br/noticia/479647/umuarama-futsal-vice-campeao-paranaense"
         }
-      ]
+      ],
+      "destaque": false
     },
     {
       "id": "serie-b-acessos",
@@ -480,7 +542,8 @@ window.PORTAL = {
           "n": "Correio da Manhã",
           "u": "https://www.correiodamanha.com.br/esporte/esportes/2026/12/amp/340111-serie-a-2027-conhece-seus-novos-participantes.html"
         }
-      ]
+      ],
+      "destaque": false
     },
     {
       "id": "selecao-renovacao",
@@ -507,7 +570,8 @@ window.PORTAL = {
           "n": "Band",
           "u": "https://www.band.com.br/esportes/futebol/selecao-brasileira/mapa-dos-convocados-de-onde-vem-as-novidades-de-ancelotti-pos-copa"
         }
-      ]
+      ],
+      "destaque": false
     },
     {
       "id": "maringa-serie-c",
@@ -541,7 +605,8 @@ window.PORTAL = {
           "n": "CBF",
           "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-c/a/titulo-do-maringa-encerra-ultima-serie-c-com-20-clubes"
         }
-      ]
+      ],
+      "destaque": false
     }
   ],
   "tabelas": [
@@ -1040,6 +1105,960 @@ window.PORTAL = {
             [
               "Copa do Brasil 2027",
               "Athletico, Coritiba, Londrina e Operário"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "premier-league-2026-27",
+      "cat": "mundial",
+      "nome": "Premier League 2026/27",
+      "atualizado": "2026-12-14",
+      "nota": "Após 15 rodadas",
+      "fonte": {
+        "n": "VAVEL",
+        "u": "https://www.vavel.com/en/data/premier-league/standings/"
+      },
+      "grupos": [
+        {
+          "nome": "",
+          "cols": [
+            "#",
+            "Time",
+            "P",
+            "J",
+            "SG"
+          ],
+          "destaque": 4,
+          "linhas": [
+            [
+              "1",
+              "Arsenal",
+              "34",
+              "15",
+              "+13"
+            ],
+            [
+              "2",
+              "Manchester City",
+              "28",
+              "15",
+              "+10"
+            ],
+            [
+              "3",
+              "Brighton",
+              "27",
+              "15",
+              "+17"
+            ],
+            [
+              "4",
+              "Liverpool",
+              "26",
+              "15",
+              "+6"
+            ],
+            [
+              "5",
+              "Brentford",
+              "25",
+              "15",
+              "+15"
+            ],
+            [
+              "6",
+              "Hull City",
+              "24",
+              "15",
+              "+7"
+            ],
+            [
+              "7",
+              "Leeds United",
+              "24",
+              "15",
+              "+7"
+            ],
+            [
+              "8",
+              "Chelsea",
+              "23",
+              "15",
+              "+3"
+            ],
+            [
+              "9",
+              "Aston Villa",
+              "22",
+              "15",
+              "+4"
+            ],
+            [
+              "10",
+              "Newcastle",
+              "22",
+              "15",
+              "+1"
+            ],
+            [
+              "11",
+              "Bournemouth",
+              "22",
+              "15",
+              "0"
+            ],
+            [
+              "12",
+              "Tottenham",
+              "20",
+              "15",
+              "+1"
+            ],
+            [
+              "13",
+              "Everton",
+              "18",
+              "15",
+              "-4"
+            ],
+            [
+              "14",
+              "Nottingham Forest",
+              "15",
+              "15",
+              "-5"
+            ],
+            [
+              "15",
+              "Coventry City",
+              "15",
+              "15",
+              "-17"
+            ],
+            [
+              "16",
+              "Fulham",
+              "13",
+              "15",
+              "-5"
+            ],
+            [
+              "17",
+              "Sunderland",
+              "13",
+              "15",
+              "-11"
+            ],
+            [
+              "18",
+              "Ipswich Town",
+              "12",
+              "15",
+              "-13"
+            ],
+            [
+              "19",
+              "Manchester United",
+              "11",
+              "15",
+              "-13"
+            ],
+            [
+              "20",
+              "Crystal Palace",
+              "11",
+              "15",
+              "-16"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laliga-2026-27",
+      "cat": "mundial",
+      "nome": "LaLiga 2026/27",
+      "atualizado": "2026-12-14",
+      "nota": "Após a 17ª rodada (alguns times com um jogo a menos)",
+      "fonte": {
+        "n": "VAVEL",
+        "u": "https://www.vavel.com/en-us/data/laliga/standings/"
+      },
+      "grupos": [
+        {
+          "nome": "",
+          "cols": [
+            "#",
+            "Time",
+            "P",
+            "J",
+            "SG"
+          ],
+          "destaque": 4,
+          "linhas": [
+            [
+              "1",
+              "Barcelona",
+              "48",
+              "17",
+              "+50"
+            ],
+            [
+              "2",
+              "Real Madrid",
+              "40",
+              "17",
+              "+30"
+            ],
+            [
+              "3",
+              "Atlético de Madrid",
+              "35",
+              "17",
+              "+15"
+            ],
+            [
+              "4",
+              "Real Betis",
+              "31",
+              "16",
+              "+5"
+            ],
+            [
+              "5",
+              "Sevilla",
+              "26",
+              "16",
+              "+5"
+            ],
+            [
+              "6",
+              "Real Sociedad",
+              "25",
+              "17",
+              "-6"
+            ],
+            [
+              "7",
+              "Athletic Club",
+              "24",
+              "16",
+              "+9"
+            ],
+            [
+              "8",
+              "Villarreal",
+              "24",
+              "16",
+              "+6"
+            ],
+            [
+              "9",
+              "Alavés",
+              "21",
+              "16",
+              "+1"
+            ],
+            [
+              "10",
+              "Racing Santander",
+              "21",
+              "16",
+              "-11"
+            ],
+            [
+              "11",
+              "Deportivo La Coruña",
+              "19",
+              "16",
+              "-4"
+            ],
+            [
+              "12",
+              "Osasuna",
+              "19",
+              "16",
+              "-13"
+            ],
+            [
+              "13",
+              "Espanyol",
+              "18",
+              "16",
+              "0"
+            ],
+            [
+              "14",
+              "Rayo Vallecano",
+              "18",
+              "16",
+              "-12"
+            ],
+            [
+              "15",
+              "Valencia",
+              "17",
+              "16",
+              "-8"
+            ],
+            [
+              "16",
+              "Celta de Vigo",
+              "14",
+              "16",
+              "-5"
+            ],
+            [
+              "17",
+              "Levante",
+              "13",
+              "16",
+              "-8"
+            ],
+            [
+              "18",
+              "Getafe",
+              "13",
+              "16",
+              "-18"
+            ],
+            [
+              "19",
+              "Elche",
+              "12",
+              "16",
+              "-9"
+            ],
+            [
+              "20",
+              "Málaga",
+              "5",
+              "16",
+              "-27"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "serie-a-italiana-2026-27",
+      "cat": "mundial",
+      "nome": "Serie A italiana 2026/27",
+      "atualizado": "2026-12-14",
+      "nota": "Após 15 rodadas",
+      "fonte": {
+        "n": "VAVEL",
+        "u": "https://www.vavel.com/en/data/serie-a-calcio/standings/"
+      },
+      "grupos": [
+        {
+          "nome": "",
+          "cols": [
+            "#",
+            "Time",
+            "P",
+            "J",
+            "SG"
+          ],
+          "destaque": 4,
+          "linhas": [
+            [
+              "1",
+              "Lazio",
+              "39",
+              "15",
+              "+21"
+            ],
+            [
+              "2",
+              "Inter",
+              "34",
+              "15",
+              "+19"
+            ],
+            [
+              "3",
+              "Milan",
+              "34",
+              "15",
+              "+16"
+            ],
+            [
+              "4",
+              "Roma",
+              "33",
+              "15",
+              "+27"
+            ],
+            [
+              "5",
+              "Como",
+              "32",
+              "15",
+              "+12"
+            ],
+            [
+              "6",
+              "Frosinone",
+              "27",
+              "15",
+              "+9"
+            ],
+            [
+              "7",
+              "Juventus",
+              "24",
+              "15",
+              "+7"
+            ],
+            [
+              "8",
+              "Bologna",
+              "22",
+              "15",
+              "+2"
+            ],
+            [
+              "9",
+              "Atalanta",
+              "22",
+              "15",
+              "+1"
+            ],
+            [
+              "10",
+              "Napoli",
+              "20",
+              "15",
+              "+4"
+            ],
+            [
+              "11",
+              "Genoa",
+              "17",
+              "15",
+              "-10"
+            ],
+            [
+              "12",
+              "Cagliari",
+              "17",
+              "15",
+              "-10"
+            ],
+            [
+              "13",
+              "Torino",
+              "16",
+              "15",
+              "-4"
+            ],
+            [
+              "14",
+              "Monza",
+              "16",
+              "15",
+              "-6"
+            ],
+            [
+              "15",
+              "Lecce",
+              "13",
+              "15",
+              "-14"
+            ],
+            [
+              "16",
+              "Fiorentina",
+              "12",
+              "15",
+              "-11"
+            ],
+            [
+              "17",
+              "Sassuolo",
+              "12",
+              "15",
+              "-15"
+            ],
+            [
+              "18",
+              "Parma",
+              "11",
+              "15",
+              "-15"
+            ],
+            [
+              "19",
+              "Venezia",
+              "11",
+              "15",
+              "-16"
+            ],
+            [
+              "20",
+              "Udinese",
+              "9",
+              "15",
+              "-17"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bundesliga-2026-27",
+      "cat": "mundial",
+      "nome": "Bundesliga 2026/27",
+      "atualizado": "2026-12-13",
+      "nota": "Após 13 rodadas",
+      "fonte": {
+        "n": "VAVEL",
+        "u": "https://www.vavel.com/en-us/data/bundesliga/standings/"
+      },
+      "grupos": [
+        {
+          "nome": "",
+          "cols": [
+            "#",
+            "Time",
+            "P",
+            "J",
+            "SG"
+          ],
+          "destaque": 4,
+          "linhas": [
+            [
+              "1",
+              "Borussia Dortmund",
+              "30",
+              "13",
+              "+12"
+            ],
+            [
+              "2",
+              "Bayer Leverkusen",
+              "28",
+              "13",
+              "+13"
+            ],
+            [
+              "3",
+              "Freiburg",
+              "27",
+              "13",
+              "+14"
+            ],
+            [
+              "4",
+              "Bayern de Munique",
+              "26",
+              "13",
+              "+19"
+            ],
+            [
+              "5",
+              "RB Leipzig",
+              "22",
+              "13",
+              "+13"
+            ],
+            [
+              "6",
+              "Eintracht Frankfurt",
+              "20",
+              "13",
+              "-3"
+            ],
+            [
+              "7",
+              "Werder Bremen",
+              "19",
+              "13",
+              "+2"
+            ],
+            [
+              "8",
+              "Elversberg",
+              "19",
+              "13",
+              "-1"
+            ],
+            [
+              "9",
+              "Augsburg",
+              "18",
+              "13",
+              "+6"
+            ],
+            [
+              "10",
+              "Stuttgart",
+              "17",
+              "13",
+              "-2"
+            ],
+            [
+              "11",
+              "Colônia",
+              "16",
+              "13",
+              "+2"
+            ],
+            [
+              "12",
+              "Mainz 05",
+              "16",
+              "13",
+              "-3"
+            ],
+            [
+              "13",
+              "Hoffenheim",
+              "16",
+              "13",
+              "-4"
+            ],
+            [
+              "14",
+              "Hamburgo",
+              "16",
+              "13",
+              "-15"
+            ],
+            [
+              "15",
+              "Paderborn",
+              "13",
+              "13",
+              "-4"
+            ],
+            [
+              "16",
+              "Schalke 04",
+              "10",
+              "13",
+              "-12"
+            ],
+            [
+              "17",
+              "Union Berlin",
+              "7",
+              "13",
+              "-21"
+            ],
+            [
+              "18",
+              "Borussia M'gladbach",
+              "6",
+              "13",
+              "-16"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ligue-1-2026-27",
+      "cat": "mundial",
+      "nome": "Ligue 1 2026/27",
+      "atualizado": "2026-12-13",
+      "nota": "Após 14 rodadas",
+      "fonte": {
+        "n": "VAVEL",
+        "u": "https://www.vavel.com/en/data/ligue-1/standings/"
+      },
+      "grupos": [
+        {
+          "nome": "",
+          "cols": [
+            "#",
+            "Time",
+            "P",
+            "J",
+            "SG"
+          ],
+          "destaque": 4,
+          "linhas": [
+            [
+              "1",
+              "PSG",
+              "35",
+              "14",
+              "+19"
+            ],
+            [
+              "2",
+              "Olympique de Marseille",
+              "27",
+              "14",
+              "+11"
+            ],
+            [
+              "3",
+              "Paris FC",
+              "24",
+              "14",
+              "+8"
+            ],
+            [
+              "4",
+              "Lyon",
+              "23",
+              "14",
+              "+5"
+            ],
+            [
+              "5",
+              "Monaco",
+              "23",
+              "14",
+              "+3"
+            ],
+            [
+              "6",
+              "Rennes",
+              "23",
+              "14",
+              "+2"
+            ],
+            [
+              "7",
+              "Lille",
+              "22",
+              "14",
+              "+3"
+            ],
+            [
+              "8",
+              "Lorient",
+              "22",
+              "14",
+              "+3"
+            ],
+            [
+              "9",
+              "Brest",
+              "21",
+              "14",
+              "+6"
+            ],
+            [
+              "10",
+              "Lens",
+              "20",
+              "14",
+              "+5"
+            ],
+            [
+              "11",
+              "Nice",
+              "20",
+              "14",
+              "+2"
+            ],
+            [
+              "12",
+              "Toulouse",
+              "18",
+              "14",
+              "0"
+            ],
+            [
+              "13",
+              "Le Mans",
+              "15",
+              "14",
+              "-7"
+            ],
+            [
+              "14",
+              "Troyes",
+              "14",
+              "14",
+              "-11"
+            ],
+            [
+              "15",
+              "Strasbourg",
+              "13",
+              "14",
+              "-6"
+            ],
+            [
+              "16",
+              "Auxerre",
+              "13",
+              "14",
+              "-13"
+            ],
+            [
+              "17",
+              "Angers",
+              "11",
+              "14",
+              "-17"
+            ],
+            [
+              "18",
+              "Le Havre",
+              "8",
+              "14",
+              "-6"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liga-portugal-2026-27",
+      "cat": "mundial",
+      "nome": "Liga Portugal 2026/27",
+      "atualizado": "2026-12-14",
+      "nota": "Após 14 rodadas (Marítimo e Estoril com um jogo a menos)",
+      "fonte": {
+        "n": "VAVEL",
+        "u": "https://www.vavel.com/en/data/primeira-liga/standings/"
+      },
+      "grupos": [
+        {
+          "nome": "",
+          "cols": [
+            "#",
+            "Time",
+            "P",
+            "J",
+            "SG"
+          ],
+          "destaque": 4,
+          "linhas": [
+            [
+              "1",
+              "Porto",
+              "40",
+              "14",
+              "+25"
+            ],
+            [
+              "2",
+              "Benfica",
+              "37",
+              "14",
+              "+29"
+            ],
+            [
+              "3",
+              "Sporting",
+              "30",
+              "14",
+              "+16"
+            ],
+            [
+              "4",
+              "Santa Clara",
+              "25",
+              "14",
+              "+8"
+            ],
+            [
+              "5",
+              "Arouca",
+              "22",
+              "14",
+              "+4"
+            ],
+            [
+              "6",
+              "Braga",
+              "21",
+              "14",
+              "+2"
+            ],
+            [
+              "7",
+              "Gil Vicente",
+              "21",
+              "14",
+              "0"
+            ],
+            [
+              "8",
+              "Académico de Viseu",
+              "21",
+              "14",
+              "-1"
+            ],
+            [
+              "9",
+              "Alverca",
+              "18",
+              "14",
+              "+1"
+            ],
+            [
+              "10",
+              "Famalicão",
+              "17",
+              "14",
+              "0"
+            ],
+            [
+              "11",
+              "Nacional",
+              "16",
+              "14",
+              "-10"
+            ],
+            [
+              "12",
+              "Moreirense",
+              "15",
+              "14",
+              "-9"
+            ],
+            [
+              "13",
+              "Vitória de Guimarães",
+              "14",
+              "14",
+              "0"
+            ],
+            [
+              "14",
+              "Estrela da Amadora",
+              "14",
+              "14",
+              "-5"
+            ],
+            [
+              "15",
+              "Rio Ave",
+              "12",
+              "14",
+              "-14"
+            ],
+            [
+              "16",
+              "Casa Pia",
+              "10",
+              "14",
+              "-15"
+            ],
+            [
+              "17",
+              "Marítimo",
+              "8",
+              "13",
+              "-15"
+            ],
+            [
+              "18",
+              "Estoril",
+              "6",
+              "13",
+              "-15"
             ]
           ]
         }
@@ -1654,6 +2673,8 @@ window.PORTAL = {
   "postados": [
     "pato-futsal",
     "operario-reforcos-2027",
-    "psg-bi-intercontinental"
+    "psg-bi-intercontinental",
+    "copa-feminina-2027-sorteio",
+    "flamengo-joaquin-papa"
   ]
 };
