@@ -1,28 +1,31 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-15T18:05:00-03:00",
+  "atualizado": "2026-12-16T16:20:00-03:00",
   "ticker": [
-    "Mundial de vôlei: Campinas 1 x 3 Ziraat; Bruninho sai lesionado",
-    "Mundial de vôlei: Cruzeiro 0 x 3 Perugia na estreia em Katowice",
-    "Intercontinental: PSG x Mamelodi Sundowns decidem o título nesta quarta (16), às 13h",
-    "Copa do Brasil: Palmeiras 2 x 1 Grêmio — Verdão pentacampeão",
-    "Stock Car: Felipe Fraga é tricampeão em Interlagos",
-    "Futsal PR: Pato 4 x 0 Umuarama — tetra seguido na Série Ouro",
-    "F1: Kimi Antonelli é o campeão mundial de 2026",
-    "Operário anuncia quatro reforços e estreia no Paranaense em 6/1"
+    "Intercontinental: PSG 2 x 0 Mamelodi Sundowns — franceses bicampeões",
+    "Mundial de vôlei: Cruzeiro 3 x 0 Jakarta; Campinas perde de novo, para o Foolad",
+    "Mundial de vôlei: quinta tem Cruzeiro x Al Ahly (13h) e Campinas x Zawiercie (15h30)",
+    "NBA: Celtics batem os Spurs e levam a Copa NBA; Tatum é o MVP",
+    "Stock Car: Fraga tri com 1.005 pontos; Salas é vice por dois pontos",
+    "NFL: 49ers são os primeiros garantidos nos playoffs",
+    "Operário estreia no Paranaense em 6/1, contra o Maringá"
   ],
   "agenda": [
     {
-      "d": "15–20/12",
-      "t": "Mundial de Clubes de vôlei masculino (Polônia) com Campinas e Cruzeiro"
+      "d": "17/12 · 13h",
+      "t": "Mundial de Clubes de vôlei: Cruzeiro x Al Ahly (Katowice)"
     },
     {
-      "d": "16/12 · 13h",
-      "t": "Final da Copa Intercontinental: PSG x Mamelodi Sundowns (Catar)"
+      "d": "17/12 · 15h30",
+      "t": "Mundial de Clubes de vôlei: Campinas x Aluron Zawiercie"
     },
     {
-      "d": "16/12 · 13h",
-      "t": "Mundial de vôlei: Cruzeiro x Jakarta Bhayangkara; Campinas pega o Foolad Sirjan"
+      "d": "17–21/12",
+      "t": "NFL: semana 15 da temporada regular"
+    },
+    {
+      "d": "20/12",
+      "t": "Final do Mundial de Clubes de vôlei masculino (Polônia)"
     },
     {
       "d": "06/01/2027",
@@ -39,41 +42,209 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "psg-bi-intercontinental",
+      "cat": "futebol",
+      "comp": "Copa Intercontinental",
+      "data": "2026-12-16",
+      "titulo": "PSG vence o algoz do Palmeiras e é bicampeão da Copa Intercontinental",
+      "linha": "Ferran Torres e Quentin Ndjantou marcaram no 2 a 0 sobre o Mamelodi Sundowns, no Catar.",
+      "placar": {
+        "a": "PSG",
+        "pa": "2",
+        "b": "Mamelodi",
+        "pb": "0",
+        "nota": "Final · Estádio Ahmad bin Ali, Al Rayyan"
+      },
+      "corpo": [
+        "O Paris Saint-Germain manteve a coroa de melhor clube do mundo. Nesta quarta-feira (16), no Estádio Ahmad bin Ali, em Al Rayyan, o time de Luis Enrique derrotou o Mamelodi Sundowns, da África do Sul, por 2 a 0 e conquistou pela segunda vez seguida a Copa Intercontinental da Fifa.",
+        "Ferran Torres abriu o placar aos 44 minutos do primeiro tempo, e Quentin Ndjantou definiu a vitória aos 42 da etapa final, depois de jogada de Mika Godts pela esquerda. O zagueiro Marquinhos foi titular no time francês. Do lado sul-africano, o brasileiro Arthur Sales entrou ainda no primeiro tempo, no lugar de Percy Tau, que se machucou.",
+        "O Mamelodi chegou à decisão depois de eliminar o Palmeiras, campeão da Libertadores, nos pênaltis, na semifinal. Em 2025, o PSG havia levado o título contra o Flamengo, também nas cobranças de pênalti."
+      ],
+      "fontes": [
+        {
+          "n": "Super Rádio Tupi",
+          "u": "https://www.tupi.fm/esportes/psg-vence-mamelodi-sundowns-por-2-a-0-e-conquista-o-bicampeonato-da-copa-intercontinental/"
+        },
+        {
+          "n": "Imirante",
+          "u": "https://imirante.com/esporte/mundo/2026/12/16/psg-vence-mamelodi-leva-copa-intercontinental-2026"
+        },
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/soccer/match/_/gameId/401931554/mamelodi-sundowns-paris-saint-germain"
+        }
+      ],
+      "destaque": true
+    },
+    {
       "id": "mundial-volei",
       "cores": [
         "#1b4fa3",
         "#ffffff"
       ],
       "cat": "volei",
-      "comp": "Mundial de Clubes",
-      "data": "2026-12-15",
-      "destaque": true,
-      "titulo": "Campinas e Cruzeiro estreiam com derrota no Mundial de Clubes de vôlei",
-      "linha": "O Vôlei Renata caiu por 3 a 1 para o Ziraat e perdeu Bruninho com lesão; o Cruzeiro levou 3 a 0 do Perugia.",
+      "comp": "Mundial de Vôlei",
+      "data": "2026-12-16",
+      "titulo": "Mundial de vôlei: Cruzeiro reage com Leal de volta; Campinas perde de novo e se complica",
+      "linha": "O Sada Cruzeiro fez 3 a 0 no Jakarta Bhayangkara; o Vôlei Renata caiu por 3 a 1 diante do Foolad Sirjan.",
       "placar": {
-        "a": "Campinas",
-        "pa": "1",
-        "b": "Ziraat",
-        "pb": "3",
-        "nota": "1ª rodada · Grupo A · Arena Sosnowiec"
+        "a": "Cruzeiro",
+        "pa": "3",
+        "b": "Jakarta",
+        "pb": "0",
+        "nota": "2ª rodada · Grupo B · Katowice"
       },
       "corpo": [
-        "O primeiro dia do Mundial de Clubes masculino de vôlei, nesta terça-feira (15), na Polônia, foi amargo para os brasileiros. Em Sosnowiec, o Vôlei Renata/Campinas, campeão sul-americano, perdeu para o Ziraat Bankkart, da Turquia, por 3 sets a 1, em jogo equilibrado. O levantador Bruninho torceu o tornozelo direito numa tentativa de bloqueio no terceiro set e deixou a quadra; a gravidade da lesão ainda não foi informada.",
-        "Em Katowice, o Sada Cruzeiro, pentacampeão mundial, foi superado pelo italiano Perugia, um dos favoritos, por 3 a 0 (25/16, 25/18 e 25/19). Depois do primeiro set, o técnico Filipe Ferraz poupou titulares. O time mineiro chegou à Polônia só no domingo, após cerca de 60 horas de viagem, com voos perdidos e conexões por três países.",
-        "As duas equipes voltam à quadra nesta quarta-feira (16): o Campinas encara o Foolad Sirjan, do Irã, e o Cruzeiro pega o Jakarta Bhayangkara, da Indonésia, às 13h (de Brasília). Na quinta, o Campinas enfrenta o Aluron Zawiercie e o Cruzeiro, o Al Ahly. O torneio termina no domingo (20)."
+        "Depois da estreia com derrota, o Sada Cruzeiro se recuperou no Mundial de Clubes masculino de vôlei nesta quarta-feira (16), em Katowice, na Polônia. Com parciais de 25/17, 25/17 e 25/19, o time mineiro passou pelo Jakarta Bhayangkara, da Indonésia, por 3 sets a 0. O ponteiro Leal voltou a jogar depois de uma lesão na coxa direita sofrida em 27 de novembro e marcou 14 pontos; o maior pontuador foi o oposto Oppenkoski, com 21.",
+        "Em Sosnowiec, o Vôlei Renata/Campinas sofreu a segunda derrota seguida: perdeu por 3 sets a 1 para o Foolad Sirjan, do Irã. Na estreia, na terça (15), o time paulista já tinha sido batido pelo turco Ziraat Bankkart, jogo em que o levantador Bruninho saiu lesionado. O central Yan Santos, de 20 anos, lidera o torneio em aces, com oito.",
+        "A fase de grupos termina nesta quinta-feira (17). O Cruzeiro enfrenta o Al Ahly, do Egito, às 13h (de Brasília), e uma vitória pode garantir a vaga na semifinal. Às 15h30, o Campinas encara o Aluron Zawiercie, da casa, e precisa vencer para manter chance matemática. A final está marcada para domingo (20)."
       ],
       "fontes": [
         {
           "n": "No Ataque",
-          "u": "https://noataque.com.br/volei/mundial-de-clubes-de-volei/noticia/2026/12/15/volei-bruninho-se-machuca-e-campinas-perde-para-ziraat-na-estreia-do-mundial/"
+          "u": "https://noataque.com.br/volei/mundial-de-clubes-de-volei/noticia/2026/12/16/leal-volta-cruzeiro-atropela-bhayangkara-e-respira-no-mundial-de-volei/"
         },
         {
           "n": "No Ataque",
-          "u": "https://noataque.com.br/volei/mundial-de-clubes-de-volei/noticia/2026/12/15/cruzeiro-roda-elenco-e-perde-por-3-a-0-para-o-favorito-perugia-no-mundial-de-volei/"
+          "u": "https://noataque.com.br/volei/noticia/2026/12/16/volei-campinas-sofre-diante-do-foolad-sirjan-e-amarga-segunda-derrota-no-mundial/"
         },
         {
           "n": "O Tempo",
-          "u": "https://otempo.com.br/sports/volei/2026/12/15/campinas-perde-para-o-ziraat-na-estreia-do-mundial-de-volei"
+          "u": "https://www.otempo.com.br/sports/volei/2026/12/16/sada-cruzeiro-domina-jakarta-e-segue-vivo-no-mundial-de-clubes-de-volei"
+        }
+      ]
+    },
+    {
+      "id": "nfl-49ers-playoffs",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-13",
+      "titulo": "49ers batem os Rams, fecham a NFC Oeste e são os primeiros nos playoffs",
+      "linha": "San Francisco tem a melhor campanha da liga, 12-1; Bills lideram a AFC com 11-2 antes da semana 15.",
+      "placar": {
+        "a": "49ers",
+        "pa": "27",
+        "b": "Rams",
+        "pb": "12",
+        "nota": "Semana 14 · temporada regular"
+      },
+      "corpo": [
+        "O San Francisco 49ers foi o primeiro time da NFL a carimbar vaga nos playoffs da temporada 2026. A vitória por 27 a 12 sobre o Los Angeles Rams, no domingo (13), garantiu o título da divisão Oeste da NFC para a equipe, dona da melhor campanha da liga, com 12 vitórias e uma derrota.",
+        "Na mesma rodada, o Cincinnati Bengals venceu o Kansas City Chiefs por 30 a 20, o Carolina Panthers fez 52 a 35 no New Orleans Saints e o Jacksonville Jaguars bateu o Pittsburgh Steelers por 27 a 9 na segunda-feira. O quarterback Trevor Lawrence, dos Jaguars, entrou no protocolo de concussão depois do jogo.",
+        "A semana 15 começa nesta quinta-feira (17). Na AFC, o Buffalo Bills (11-2) lidera, seguido pelo Denver Broncos (10-3); na NFC, o Chicago Bears (11-2) é o segundo melhor time."
+      ],
+      "fontes": [
+        {
+          "n": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/nfl-week-15-standings-2026-103939265.html"
+        },
+        {
+          "n": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/scoreboard/"
+        },
+        {
+          "n": "Standings Today",
+          "u": "https://standingstoday.com/nfl/"
+        }
+      ]
+    },
+    {
+      "id": "fraga-tri",
+      "cat": "automobilismo",
+      "comp": "Stock Car",
+      "data": "2026-12-13",
+      "titulo": "Felipe Fraga é tricampeão da Stock Car dez anos depois do primeiro título",
+      "linha": "O título saiu no sábado, em Interlagos; no domingo, Guilherme Salas venceu a corrida final e garantiu o vice.",
+      "numero": {
+        "v": "3",
+        "l": "títulos de Fraga na Stock Car"
+      },
+      "corpo": [
+        "Felipe Fraga confirmou matematicamente o tricampeonato da Stock Car no sábado (12), na Super Final em Interlagos, e recebeu o troféu no domingo. A conquista chega exatamente uma década depois do primeiro título, em 2016, quando ele se tornou o campeão mais jovem da história da categoria, aos 21 anos.",
+        "A corrida principal de domingo (13) ficou com Guilherme Salas, que cruzou a linha apenas 46 milésimos à frente do segundo colocado e fechou o ano como vice-campeão. Felipe Massa venceu a prova sprint — sua quarta vitória na categoria e a primeira do Time Lubrax TMG no ano — e ainda subiu ao pódio na principal.",
+        "A temporada 2027 da Stock Car, a 49ª da história, está prevista para começar em março."
+      ],
+      "fontes": [
+        {
+          "n": "ABC do ABC",
+          "u": "https://abcdoabc.com.br/felipe-fraga-e-tricampeao-stock-car-interlagos/"
+        },
+        {
+          "n": "ABC do ABC",
+          "u": "https://abcdoabc.com.br/salas-vence-em-interlagos-e-fica-vice-stock-car/"
+        },
+        {
+          "n": "ABC do ABC",
+          "u": "https://abcdoabc.com.br/felipe-massa-vence-sprint-stock-car-interlagos"
+        }
+      ],
+      "destaque": true
+    },
+    {
+      "id": "palmeiras-mamelodi",
+      "cores": [
+        "#006437",
+        "#f6c400"
+      ],
+      "cat": "futebol",
+      "comp": "Copa Intercontinental",
+      "data": "2026-12-12",
+      "titulo": "Palmeiras para no goleiro, cai nos pênaltis e fica fora da final do Intercontinental",
+      "linha": "Depois de 120 minutos sem gols em Doha, o Mamelodi Sundowns venceu por 5 a 4 nas cobranças e vai enfrentar o PSG.",
+      "placar": {
+        "a": "Palmeiras",
+        "pa": "0 (4)",
+        "b": "Mamelodi",
+        "pb": "(5) 0",
+        "nota": "Semifinal · Doha, Catar"
+      },
+      "corpo": [
+        "O ano mágico do Palmeiras não terminou com o título mundial. No sábado (12), o time de Abel Ferreira empatou por 0 a 0 com o Mamelodi Sundowns, da África do Sul, na semifinal da Copa Intercontinental, disputada no Estádio Jassim Bin Hamad, e foi eliminado nos pênaltis por 5 a 4.",
+        "O Verdão dominou a partida e finalizou 26 vezes, mas esbarrou no goleiro Ronwen Williams, que fez sete defesas entre tempo normal e prorrogação. Foi a primeira eliminação do Palmeiras em mata-mata na temporada.",
+        "Com a vitória, os sul-africanos ficaram com a taça da Copa Challenger e decidem o título contra o Paris Saint-Germain, campeão europeu, nesta quarta-feira (16), em Al Rayyan. Na estreia, o Palmeiras tinha batido o Toluca por 2 a 1, com gols de Flaco López e Ramón Sosa."
+      ],
+      "fontes": [
+        {
+          "n": "SpaceMoney",
+          "u": "https://www.spacemoney.com.br/esportes/palmeiras-mamelodi-sundowns-penaltis-semifinal-copa-intercontinental/"
+        },
+        {
+          "n": "A Crítica",
+          "u": "https://acritica.net/esportes/palmeiras-perde-penaltis-mamelodi-sundowns-eliminado-intercontinental/"
+        },
+        {
+          "n": "O Liberal / Estadão",
+          "u": "https://www.oliberal.com/esportes/palmeiras-perde-muitos-gols-cai-para-o-mamelodi-e-da-adeus-ao-sonho-do-titulo-intercontinental-1.1203847"
+        }
+      ]
+    },
+    {
+      "id": "celtics-copa-nba",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-11",
+      "titulo": "Celtics seguram Wembanyama e conquistam a Copa NBA pela primeira vez",
+      "linha": "Boston venceu o San Antonio por 94 a 84 em Indianápolis; Jayson Tatum foi eleito o MVP do torneio.",
+      "placar": {
+        "a": "Celtics",
+        "pa": "94",
+        "b": "Spurs",
+        "pb": "84",
+        "nota": "Final da Copa NBA · Hinkle Fieldhouse"
+      },
+      "corpo": [
+        "O Boston Celtics é o novo dono da Copa NBA. Na sexta-feira (11), no Hinkle Fieldhouse, em Indianápolis, o time venceu o San Antonio Spurs por 94 a 84 e levantou pela primeira vez o troféu do torneio disputado durante a temporada regular. É o quarto clube diferente a ganhar a competição.",
+        "Paul George foi o cestinha de Boston, com 22 pontos, e Jayson Tatum somou 14 pontos, 18 rebotes e 7 assistências. Tatum, que teve média de 27,9 pontos no torneio, foi escolhido o MVP. Pelo lado texano, Victor Wembanyama fez 30 pontos e terminou a campanha com 216, recorde da competição; o armador De'Aaron Fox deixou a quadra com lesão na coxa direita.",
+        "A final não entra nas estatísticas nem no retrospecto da temporada regular. Nas semifinais, os Spurs tinham batido o Memphis e os Celtics, o Atlanta."
+      ],
+      "fontes": [
+        {
+          "n": "NBA.com",
+          "u": "https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates"
+        },
+        {
+          "n": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nba/articles/celtics-beat-spurs-94-84-163221181.html"
         }
       ]
     },
@@ -106,110 +277,37 @@ window.PORTAL = {
           "n": "Bem Paraná",
           "u": "https://www.bemparana.com.br/esportes/paranaense-2027-vai-repetir-formula-de-2026-decidem-clubes/"
         }
-      ]
+      ],
+      "destaque": true
     },
     {
-      "id": "palmeiras-mamelodi",
+      "id": "flamengo-brasileirao",
       "cores": [
-        "#006437",
-        "#f6c400"
+        "#c4161c",
+        "#111111"
       ],
       "cat": "futebol",
-      "comp": "Copa Intercontinental",
-      "data": "2026-12-12",
-      "destaque": true,
-      "titulo": "Palmeiras para no goleiro, cai nos pênaltis e fica fora da final do Intercontinental",
-      "linha": "Depois de 120 minutos sem gols em Doha, o Mamelodi Sundowns venceu por 5 a 4 nas cobranças e vai enfrentar o PSG.",
-      "placar": {
-        "a": "Palmeiras",
-        "pa": "0 (4)",
-        "b": "Mamelodi",
-        "pb": "(5) 0",
-        "nota": "Semifinal · Doha, Catar"
-      },
-      "corpo": [
-        "O ano mágico do Palmeiras não terminou com o título mundial. No sábado (12), o time de Abel Ferreira empatou por 0 a 0 com o Mamelodi Sundowns, da África do Sul, na semifinal da Copa Intercontinental, disputada no Estádio Jassim Bin Hamad, e foi eliminado nos pênaltis por 5 a 4.",
-        "O Verdão dominou a partida e finalizou 26 vezes, mas esbarrou no goleiro Ronwen Williams, que fez sete defesas entre tempo normal e prorrogação. Foi a primeira eliminação do Palmeiras em mata-mata na temporada.",
-        "Com a vitória, os sul-africanos ficaram com a taça da Copa Challenger e decidem o título contra o Paris Saint-Germain, campeão europeu, nesta quarta-feira (16), em Al Rayyan. Na estreia, o Palmeiras tinha batido o Toluca por 2 a 1, com gols de Flaco López e Ramón Sosa."
-      ],
-      "fontes": [
-        {
-          "n": "SpaceMoney",
-          "u": "https://www.spacemoney.com.br/esportes/palmeiras-mamelodi-sundowns-penaltis-semifinal-copa-intercontinental/"
-        },
-        {
-          "n": "A Crítica",
-          "u": "https://acritica.net/esportes/palmeiras-perde-penaltis-mamelodi-sundowns-eliminado-intercontinental/"
-        },
-        {
-          "n": "O Liberal / Estadão",
-          "u": "https://www.oliberal.com/esportes/palmeiras-perde-muitos-gols-cai-para-o-mamelodi-e-da-adeus-ao-sonho-do-titulo-intercontinental-1.1203847"
-        }
-      ]
-    },
-    {
-      "id": "fraga-tri",
-      "cat": "automobilismo",
-      "comp": "Stock Car",
-      "data": "2026-12-13",
-      "destaque": true,
-      "titulo": "Felipe Fraga é tricampeão da Stock Car dez anos depois do primeiro título",
-      "linha": "O título saiu no sábado, em Interlagos; no domingo, Guilherme Salas venceu a corrida final e garantiu o vice.",
+      "comp": "Série A",
+      "data": "2026-12-07",
+      "titulo": "Flamengo é bicampeão brasileiro com 82 pontos e só quatro derrotas",
+      "linha": "O título saiu com empate na casa do Palmeiras e deixa o Rubro-Negro como maior campeão nacional do século.",
       "numero": {
-        "v": "3",
-        "l": "títulos de Fraga na Stock Car"
+        "v": "82",
+        "l": "pontos do campeão"
       },
       "corpo": [
-        "Felipe Fraga confirmou matematicamente o tricampeonato da Stock Car no sábado (12), na Super Final em Interlagos, e recebeu o troféu no domingo. A conquista chega exatamente uma década depois do primeiro título, em 2016, quando ele se tornou o campeão mais jovem da história da categoria, aos 21 anos.",
-        "A corrida principal de domingo (13) ficou com Guilherme Salas, que cruzou a linha apenas 46 milésimos à frente do segundo colocado e fechou o ano como vice-campeão. Felipe Massa venceu a prova sprint — sua quarta vitória na categoria e a primeira do Time Lubrax TMG no ano — e ainda subiu ao pódio na principal.",
-        "A temporada 2027 da Stock Car, a 49ª da história, está prevista para começar em março."
+        "O Flamengo confirmou o título do Brasileirão 2026 ao buscar um empate contra o Palmeiras, fora de casa, em novembro. A campanha terminou com 82 pontos em 38 jogos — 24 vitórias, 10 empates e apenas 4 derrotas —, sete pontos à frente do vice.",
+        "É o quinto título brasileiro do clube neste século (2009, 2019, 2020, 2025 e 2026), marca que o isola no período.",
+        "A edição de 2026 deu cinco vagas diretas à Libertadores em vez de seis, porque o vice da Copa do Brasil passou a ir para a fase preliminar do torneio continental."
       ],
       "fontes": [
         {
-          "n": "ABC do ABC",
-          "u": "https://abcdoabc.com.br/felipe-fraga-e-tricampeao-stock-car-interlagos/"
+          "n": "Centauro Arena",
+          "u": "https://www.centauro.com.br/arena/artigo/futebol/campeao-brasileiro"
         },
         {
-          "n": "ABC do ABC",
-          "u": "https://abcdoabc.com.br/salas-vence-em-interlagos-e-fica-vice-stock-car/"
-        },
-        {
-          "n": "ABC do ABC",
-          "u": "https://abcdoabc.com.br/felipe-massa-vence-sprint-stock-car-interlagos"
-        }
-      ]
-    },
-    {
-      "id": "pato-futsal",
-      "cat": "futsal",
-      "comp": "Paranaense Série Ouro",
-      "data": "2026-12-05",
-      "titulo": "Pato goleia o Umuarama e é o primeiro tetracampeão seguido da Série Ouro",
-      "linha": "Com 4 a 0 diante de cerca de 4,5 mil torcedores em Pato Branco, o clube chega ao quinto título estadual.",
-      "placar": {
-        "a": "Pato",
-        "pa": "4",
-        "b": "Umuarama",
-        "pb": "0",
-        "nota": "Final (volta) · Arena Cláudio Petrycoski"
-      },
-      "corpo": [
-        "Depois do 4 a 4 eletrizante no jogo de ida, em Umuarama, o Pato Futsal não deu chance na volta: goleou por 4 a 0 no sábado (5), na Arena Cláudio Petrycoski lotada, e levantou a taça da Série Ouro do Campeonato Paranaense de 2026. O goleiro Djony foi um dos autores dos gols.",
-        "Com os títulos de 2023, 2024, 2025 e agora 2026, o time comandado por Luciano Bonfim virou o primeiro a ganhar quatro edições seguidas da elite estadual. Somando a conquista de 2017, são cinco títulos — dois a menos que o Cascavel, maior campeão do Paraná, com sete.",
-        "O Umuarama, que buscava encerrar um jejum de 18 anos, termina como vice e com o artilheiro do campeonato: Capinha, com 27 gols."
-      ],
-      "fontes": [
-        {
-          "n": "Diário do Sudoeste",
-          "u": "https://diariodosudoeste.com.br/pato-futsal-goleia-umuarama-e-e-pentacampeao-paranaense/"
-        },
-        {
-          "n": "LNF",
-          "u": "https://lnfoficial.com.br/noticias/pato-e-o-primeiro-tetracampeao-consecutivo-da-serie-ouro-do-paranaense/"
-        },
-        {
-          "n": "O Bem Dito",
-          "u": "https://obemdito.com.br/noticia/479647/umuarama-futsal-vice-campeao-paranaense"
+          "n": "O Povo",
+          "u": "https://mais.opovo.com.br/jornal/esportes/2026/11/22/flamengo-busca-empate-e-conquista-brasileirao-serie-a-na-casa-do-palmeiras.html"
         }
       ]
     },
@@ -283,33 +381,69 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "flamengo-brasileirao",
+      "id": "vasco-lnf-silver",
       "cores": [
-        "#c4161c",
-        "#111111"
+        "#111111",
+        "#ffffff"
       ],
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-07",
-      "titulo": "Flamengo é bicampeão brasileiro com 82 pontos e só quatro derrotas",
-      "linha": "O título saiu com empate na casa do Palmeiras e deixa o Rubro-Negro como maior campeão nacional do século.",
-      "numero": {
-        "v": "82",
-        "l": "pontos do campeão"
+      "cat": "futsal",
+      "comp": "LNF Silver",
+      "data": "2026-12-06",
+      "titulo": "Vasco empata com o Chopinzinho e é o primeiro campeão da LNF Silver",
+      "linha": "Os dois finalistas já tinham garantido vaga na elite da Liga Nacional de Futsal em 2027.",
+      "placar": {
+        "a": "Vasco",
+        "pa": "4",
+        "b": "Chopinzinho",
+        "pb": "4",
+        "nota": "Final (volta) · Cabo Frio"
       },
       "corpo": [
-        "O Flamengo confirmou o título do Brasileirão 2026 ao buscar um empate contra o Palmeiras, fora de casa, em novembro. A campanha terminou com 82 pontos em 38 jogos — 24 vitórias, 10 empates e apenas 4 derrotas —, sete pontos à frente do vice.",
-        "É o quinto título brasileiro do clube neste século (2009, 2019, 2020, 2025 e 2026), marca que o isola no período.",
-        "A edição de 2026 deu cinco vagas diretas à Libertadores em vez de seis, porque o vice da Copa do Brasil passou a ir para a fase preliminar do torneio continental."
+        "Com a vantagem do 4 a 2 conquistado no Paraná, o Vasco só precisava empatar em casa — e foi o que fez: 4 a 4 contra a ACEL Chopinzinho no domingo (6), em Cabo Frio, para ficar com a taça da primeira edição da LNF Silver, a segunda divisão da Liga Nacional.",
+        "O título encerra um jejum de 26 anos do Vasco sem conquista nacional no futsal. A competição teve 16 equipes, e os dois finalistas sobem juntos para a LNF de 2027 — boa notícia para o futsal paranaense, que ganha mais um representante na elite."
       ],
       "fontes": [
         {
-          "n": "Centauro Arena",
-          "u": "https://www.centauro.com.br/arena/artigo/futebol/campeao-brasileiro"
+          "n": "NetVasco",
+          "u": "https://www.netvasco.com.br/n/397876/futsal-vasco-empata-com-o-chopinzinho-por-4-a-4-e-e-campeao-da-lnf-silver"
         },
         {
-          "n": "O Povo",
-          "u": "https://mais.opovo.com.br/jornal/esportes/2026/11/22/flamengo-busca-empate-e-conquista-brasileirao-serie-a-na-casa-do-palmeiras.html"
+          "n": "NetVasco",
+          "u": "https://netvasco.com.br/n/397846/futsal-vasco-decide-a-lnf-silver-contra-o-chopinzinho-neste-domingo-as-14h-em-cabo-frio-com-xsports-e-youtube"
+        }
+      ]
+    },
+    {
+      "id": "pato-futsal",
+      "cat": "futsal",
+      "comp": "Paranaense Série Ouro",
+      "data": "2026-12-05",
+      "titulo": "Pato goleia o Umuarama e é o primeiro tetracampeão seguido da Série Ouro",
+      "linha": "Com 4 a 0 diante de cerca de 4,5 mil torcedores em Pato Branco, o clube chega ao quinto título estadual.",
+      "placar": {
+        "a": "Pato",
+        "pa": "4",
+        "b": "Umuarama",
+        "pb": "0",
+        "nota": "Final (volta) · Arena Cláudio Petrycoski"
+      },
+      "corpo": [
+        "Depois do 4 a 4 eletrizante no jogo de ida, em Umuarama, o Pato Futsal não deu chance na volta: goleou por 4 a 0 no sábado (5), na Arena Cláudio Petrycoski lotada, e levantou a taça da Série Ouro do Campeonato Paranaense de 2026. O goleiro Djony foi um dos autores dos gols.",
+        "Com os títulos de 2023, 2024, 2025 e agora 2026, o time comandado por Luciano Bonfim virou o primeiro a ganhar quatro edições seguidas da elite estadual. Somando a conquista de 2017, são cinco títulos — dois a menos que o Cascavel, maior campeão do Paraná, com sete.",
+        "O Umuarama, que buscava encerrar um jejum de 18 anos, termina como vice e com o artilheiro do campeonato: Capinha, com 27 gols."
+      ],
+      "fontes": [
+        {
+          "n": "Diário do Sudoeste",
+          "u": "https://diariodosudoeste.com.br/pato-futsal-goleia-umuarama-e-e-pentacampeao-paranaense/"
+        },
+        {
+          "n": "LNF",
+          "u": "https://lnfoficial.com.br/noticias/pato-e-o-primeiro-tetracampeao-consecutivo-da-serie-ouro-do-paranaense/"
+        },
+        {
+          "n": "O Bem Dito",
+          "u": "https://obemdito.com.br/noticia/479647/umuarama-futsal-vice-campeao-paranaense"
         }
       ]
     },
@@ -349,6 +483,33 @@ window.PORTAL = {
       ]
     },
     {
+      "id": "selecao-renovacao",
+      "cat": "selecao",
+      "comp": "Seleção Brasileira",
+      "data": "2026-11-13",
+      "titulo": "Seleção de Ancelotti troca 17 nomes desde a Copa e acelera a renovação",
+      "linha": "Após a queda para a Noruega nas oitavas, o técnico encerrou o ciclo de veteranos e já testou 14 estreantes.",
+      "corpo": [
+        "Cinco meses depois da eliminação para a Noruega nas oitavas de final da Copa do Mundo de 2026, a Seleção Brasileira que encerrou o ano contra Japão e Singapura tinha cara nova: 17 jogadores diferentes em relação ao grupo do Mundial.",
+        "Carlo Ancelotti indicou o fim do ciclo para veteranos como Neymar, Casemiro, Danilo e Fabinho e já chamou 14 atletas que nunca tinham sido convocados para a equipe principal — entre eles o goleiro Pedro Morisco, do Coritiba, e o zagueiro Arthur Dias, do Athletico.",
+        "Segundo o treinador, a Data Fifa de novembro fechou o período de testes. As críticas recentes de torcida e imprensa foram tratadas por ele como normais neste início de ciclo para a Copa de 2030."
+      ],
+      "fontes": [
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/selecao-de-ancelotti-muda-17-nomes-da-copa-e-ainda-busca-uma-identidade/IPz1uX2L/"
+        },
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/periodo-de-testes-na-selecao-acaba-nos-jogos-contra-japao-e-singapura-diz-ancelotti/"
+        },
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/futebol/selecao-brasileira/mapa-dos-convocados-de-onde-vem-as-novidades-de-ancelotti-pos-copa"
+        }
+      ]
+    },
+    {
       "id": "maringa-serie-c",
       "cat": "futebol",
       "comp": "Série C",
@@ -379,66 +540,6 @@ window.PORTAL = {
         {
           "n": "CBF",
           "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-c/a/titulo-do-maringa-encerra-ultima-serie-c-com-20-clubes"
-        }
-      ]
-    },
-    {
-      "id": "selecao-renovacao",
-      "cat": "selecao",
-      "comp": "Seleção Brasileira",
-      "data": "2026-11-13",
-      "titulo": "Seleção de Ancelotti troca 17 nomes desde a Copa e acelera a renovação",
-      "linha": "Após a queda para a Noruega nas oitavas, o técnico encerrou o ciclo de veteranos e já testou 14 estreantes.",
-      "corpo": [
-        "Cinco meses depois da eliminação para a Noruega nas oitavas de final da Copa do Mundo de 2026, a Seleção Brasileira que encerrou o ano contra Japão e Singapura tinha cara nova: 17 jogadores diferentes em relação ao grupo do Mundial.",
-        "Carlo Ancelotti indicou o fim do ciclo para veteranos como Neymar, Casemiro, Danilo e Fabinho e já chamou 14 atletas que nunca tinham sido convocados para a equipe principal — entre eles o goleiro Pedro Morisco, do Coritiba, e o zagueiro Arthur Dias, do Athletico.",
-        "Segundo o treinador, a Data Fifa de novembro fechou o período de testes. As críticas recentes de torcida e imprensa foram tratadas por ele como normais neste início de ciclo para a Copa de 2030."
-      ],
-      "fontes": [
-        {
-          "n": "Flashscore",
-          "u": "https://www.flashscore.com.br/noticias/selecao-de-ancelotti-muda-17-nomes-da-copa-e-ainda-busca-uma-identidade/IPz1uX2L/"
-        },
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/periodo-de-testes-na-selecao-acaba-nos-jogos-contra-japao-e-singapura-diz-ancelotti/"
-        },
-        {
-          "n": "Band",
-          "u": "https://www.band.com.br/esportes/futebol/selecao-brasileira/mapa-dos-convocados-de-onde-vem-as-novidades-de-ancelotti-pos-copa"
-        }
-      ]
-    },
-    {
-      "id": "vasco-lnf-silver",
-      "cores": [
-        "#111111",
-        "#ffffff"
-      ],
-      "cat": "futsal",
-      "comp": "LNF Silver",
-      "data": "2026-12-06",
-      "titulo": "Vasco empata com o Chopinzinho e é o primeiro campeão da LNF Silver",
-      "linha": "Os dois finalistas já tinham garantido vaga na elite da Liga Nacional de Futsal em 2027.",
-      "placar": {
-        "a": "Vasco",
-        "pa": "4",
-        "b": "Chopinzinho",
-        "pb": "4",
-        "nota": "Final (volta) · Cabo Frio"
-      },
-      "corpo": [
-        "Com a vantagem do 4 a 2 conquistado no Paraná, o Vasco só precisava empatar em casa — e foi o que fez: 4 a 4 contra a ACEL Chopinzinho no domingo (6), em Cabo Frio, para ficar com a taça da primeira edição da LNF Silver, a segunda divisão da Liga Nacional.",
-        "O título encerra um jejum de 26 anos do Vasco sem conquista nacional no futsal. A competição teve 16 equipes, e os dois finalistas sobem juntos para a LNF de 2027 — boa notícia para o futsal paranaense, que ganha mais um representante na elite."
-      ],
-      "fontes": [
-        {
-          "n": "NetVasco",
-          "u": "https://www.netvasco.com.br/n/397876/futsal-vasco-empata-com-o-chopinzinho-por-4-a-4-e-e-campeao-da-lnf-silver"
-        },
-        {
-          "n": "NetVasco",
-          "u": "https://netvasco.com.br/n/397846/futsal-vasco-decide-a-lnf-silver-contra-o-chopinzinho-neste-domingo-as-14h-em-cabo-frio-com-xsports-e-youtube"
         }
       ]
     }
@@ -947,7 +1048,7 @@ window.PORTAL = {
     {
       "id": "f1-2026",
       "cat": "automobilismo",
-      "nome": "F1 2026",
+      "nome": "Fórmula 1 2026",
       "atualizado": "2026-12-06",
       "nota": "Mundial de Pilotos · classificação final",
       "fonte": {
@@ -1095,14 +1196,89 @@ window.PORTAL = {
       ]
     },
     {
+      "id": "stock-car-2026",
+      "cat": "automobilismo",
+      "nome": "Stock Car 2026",
+      "atualizado": "2026-12-13",
+      "nota": "Classificação final de pilotos (extraoficial) · top 10",
+      "fonte": {
+        "n": "Autoracing",
+        "u": "https://www.autoracing.com.br/guilherme-salas-vence-em-interlagos-e-garante-vice-campeonato-da-stock-car-2026/"
+      },
+      "final": true,
+      "grupos": [
+        {
+          "nome": "",
+          "cols": [
+            "#",
+            "Piloto",
+            "Pts"
+          ],
+          "destaque": 3,
+          "linhas": [
+            [
+              "1",
+              "Felipe Fraga",
+              "1.005"
+            ],
+            [
+              "2",
+              "Guilherme Salas",
+              "950"
+            ],
+            [
+              "3",
+              "Gaetano Di Mauro",
+              "948"
+            ],
+            [
+              "4",
+              "Gabriel Casagrande",
+              "834"
+            ],
+            [
+              "5",
+              "Rafael Suzuki",
+              "773"
+            ],
+            [
+              "6",
+              "Arthur Leist",
+              "752"
+            ],
+            [
+              "7",
+              "Enzo Elias",
+              "746"
+            ],
+            [
+              "8",
+              "Sérgio Sette Câmara",
+              "741"
+            ],
+            [
+              "9",
+              "Felipe Baptista",
+              "741"
+            ],
+            [
+              "10",
+              "Felipe Massa",
+              "725"
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "nfl-2026",
       "cat": "nfl",
       "nome": "NFL 2026",
-      "atualizado": "2026-12-14",
-      "nota": "Temporada regular · ordem por aproveitamento",
+      "atualizado": "2026-12-16",
+      "nota": "Temporada regular · após a semana 14 · ordem por aproveitamento",
       "fonte": {
-        "n": "ESPN",
-        "u": "https://www.espn.com/nfl/standings"
+        "n": "Standings Today",
+        "u": "https://standingstoday.com/nfl/"
       },
       "grupos": [
         {
@@ -1126,27 +1302,27 @@ window.PORTAL = {
             ],
             [
               "3",
-              "Cincinnati Bengals",
+              "Jacksonville Jaguars",
               "9-4"
             ],
             [
               "4",
-              "Kansas City Chiefs",
+              "Cincinnati Bengals",
               "9-4"
             ],
             [
               "5",
-              "Pittsburgh Steelers",
-              "8-4"
+              "Kansas City Chiefs",
+              "9-4"
             ],
             [
               "6",
-              "Jacksonville Jaguars",
-              "8-4"
+              "Cleveland Browns",
+              "8-5"
             ],
             [
               "7",
-              "Cleveland Browns",
+              "Pittsburgh Steelers",
               "8-5"
             ],
             [
@@ -1171,12 +1347,12 @@ window.PORTAL = {
             ],
             [
               "12",
-              "Baltimore Ravens",
+              "Indianapolis Colts",
               "4-9"
             ],
             [
               "13",
-              "Indianapolis Colts",
+              "Baltimore Ravens",
               "4-9"
             ],
             [
@@ -1237,7 +1413,7 @@ window.PORTAL = {
             ],
             [
               "7",
-              "Green Bay Packers",
+              "Carolina Panthers",
               "7-6"
             ],
             [
@@ -1247,7 +1423,7 @@ window.PORTAL = {
             ],
             [
               "9",
-              "Carolina Panthers",
+              "Green Bay Packers",
               "7-6"
             ],
             [
@@ -1257,22 +1433,22 @@ window.PORTAL = {
             ],
             [
               "11",
-              "Tampa Bay Buccaneers",
-              "5-8"
-            ],
-            [
-              "12",
               "Dallas Cowboys",
               "5-8"
             ],
             [
+              "12",
+              "Tampa Bay Buccaneers",
+              "5-8"
+            ],
+            [
               "13",
-              "Arizona Cardinals",
+              "Philadelphia Eagles",
               "4-9"
             ],
             [
               "14",
-              "Philadelphia Eagles",
+              "Arizona Cardinals",
               "4-9"
             ],
             [
@@ -1476,6 +1652,8 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "pato-futsal"
+    "pato-futsal",
+    "operario-reforcos-2027",
+    "psg-bi-intercontinental"
   ]
 };
