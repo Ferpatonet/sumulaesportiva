@@ -32,6 +32,11 @@ nav button{flex:none;min-height:44px;padding:0 16px;border:1px solid var(--line)
 nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .sub{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 0 12px;margin-top:-4px}
 .sub[hidden]{display:none}
+.busca{flex:1 1 260px;max-width:440px;position:relative;margin:0}
+.busca input{width:100%;min-height:44px;padding:0 14px 0 42px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-size:15px}
+.busca input:focus{border-color:var(--red);outline:0}
+.busca svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--mut);pointer-events:none}
+@media(max-width:700px){.busca{order:3;flex-basis:100%;max-width:none}}
 .sub button{flex:none;min-height:40px;padding:0 12px;border:0;border-bottom:3px solid transparent;background:transparent;color:var(--mut);font-weight:600;font-size:14px}
 .sub button:hover{color:var(--ink)}
 .sub button[aria-pressed=true]{color:var(--ink);border-bottom-color:#e1061b}
@@ -40,6 +45,10 @@ nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color
   <div class="wrap">
     <div class="top">
       <a class="logo" href="#"><i></i>Súmula Esportiva</a>
+      <form class="busca" role="search" id="busca" onsubmit="return false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="q" placeholder="Buscar: time, piloto, competição…" aria-label="Buscar no site" autocomplete="off" enterkeyhint="search">
+      </form>
       <span class="upd" id="upd"></span>
     </div>
     <nav id="nav" aria-label="Modalidades"></nav>
@@ -120,6 +129,17 @@ aside h2{font-size:26px}
 .ag li span::after{content:" ›";color:var(--red);font-weight:700}
 .note{background:var(--card);border-radius:6px;padding:16px;font-size:14px;color:var(--mut)}
 .empty{color:var(--mut);padding:24px 0}
+.rq{color:var(--mut);font-size:15px;margin:0 0 4px}
+.rbox{background:var(--card);border-radius:6px;padding:20px;margin:20px 0}
+.rbox h3{font-size:24px;margin-bottom:6px}.rbox p{margin:0 0 14px;color:var(--mut)}
+.ragl{list-style:none;margin:8px 0 0;padding:0}
+.ragl li{padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.ragl li b{color:var(--red);font-family:var(--hd);font-size:19px;margin-right:10px}
+.ragl li:hover span{text-decoration:underline}
+.pauta{border:2px solid var(--red);border-radius:6px;padding:16px;margin-bottom:16px}
+.pauta h3{font-size:22px;margin-bottom:4px}.pauta p{margin:0 0 12px;font-size:14px;color:var(--mut)}
+.cta.red{background:var(--red);color:#fff}
+.cta.out{background:transparent;color:var(--ink);border:1px solid var(--line)}
 @media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.list article{grid-template-columns:minmax(0,1fr) 84px}.list h3{font-size:22px}.chip{font-size:20px;min-height:72px}}
 </style>
@@ -131,6 +151,7 @@ aside h2{font-size:26px}
   <aside>
     <h2>Agenda</h2>
     <ul class="ag" id="agenda"></ul>
+    <div class="pauta"><h3>Tem uma pauta?</h3><p>Um jogo, um atleta, um evento da sua cidade: conte para a redação.</p><button class="cta red" data-pauta="">Sugerir pauta</button></div>
     <div class="note">Notas da redação com informações dos veículos citados em cada matéria. Conheça o nosso <a href="expediente.html">expediente</a>.</div>
   </aside>
 </div>
@@ -174,6 +195,11 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 .db .board{margin-bottom:20px;box-shadow:none}
 .src{border-top:1px solid var(--line);padding-top:14px;margin-top:8px;font-size:14px}
 .src a{display:inline-block;margin:4px 14px 4px 0;color:var(--red);font-weight:600}
+.pf label{display:block;font-weight:600;font-size:14px;margin-bottom:14px}
+.pf textarea,.pf input{display:block;width:100%;margin-top:6px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:inherit;font-size:16px}
+.pf textarea{min-height:130px;resize:vertical}
+.pbtn{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+.pmsg{font-size:14px;color:var(--mut);margin-top:14px}
 </style>
 <dialog id="dlg" aria-labelledby="dt"><div id="dIn"></div></dialog>
 
@@ -183,7 +209,7 @@ footer .wrap{padding-block:28px;display:flex;justify-content:space-between;gap:1
 footer b{font-family:var(--hd);font-size:24px;color:#fff}
 footer a{color:#fff}
 </style>
-<footer><div class="wrap"><b>Súmula Esportiva</b><span>Futebol, automobilismo, vôlei, basquete e futsal — com foco no Brasil e no Paraná.</span><span><a href="expediente.html">Expediente</a> · <a href="mailto:agenciaftsports@gmail.com">agenciaftsports@gmail.com</a> · <a href="https://www.instagram.com/sumula.esportiva/">@sumula.esportiva</a></span></div></footer>
+<footer><div class="wrap"><b>Súmula Esportiva</b><span>Futebol, automobilismo, vôlei, basquete e futsal — com foco no Brasil e no Paraná.</span><span><a href="expediente.html">Expediente</a> · <a href="#" data-pauta="">Sugira uma pauta</a> · <a href="mailto:agenciaftsports@gmail.com">agenciaftsports@gmail.com</a> · <a href="https://www.instagram.com/sumula.esportiva/">@sumula.esportiva</a></span></div></footer>
 
 <script src="noticias.js"></script>
 <script src="capas/capas.js" onerror="window.CAPAS=window.CAPAS||{}"></script>
@@ -398,8 +424,87 @@ function renderCls(){
     <p class="fonte">${tb.nota ? esc(tb.nota) + " · " : ""}Atualizado em ${esc(fd(tb.atualizado))}${tb.fonte ? ` · Fonte: <a href="${esc(tb.fonte.u)}" target="_blank" rel="noopener">${esc(tb.fonte.n)}</a>` : ""}</p>`;
 }
 document.getElementById("clsTabs").addEventListener("click", e => { const b = e.target.closest("[data-tb]"); if (!b) return; tbSel = b.dataset.tb; renderCls(); });
+// ---- Busca dentro do site ----
+const qEl = document.getElementById("q");
+const norm = s => String(s ?? "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const IDX = news.map(n => ({n, tit: norm([n.titulo, n.comp, n.placar ? n.placar.a + " " + n.placar.b : ""].join(" ")),
+  all: norm([n.titulo, n.linha, n.comp, NOME[n.cat], (n.corpo || []).join(" "), n.placar ? [n.placar.a, n.placar.b, n.placar.nota].join(" ") : "", n.numero ? n.numero.l : ""].join(" "))}));
+const termos = () => norm(qEl.value).split(/\s+/).filter(w => w.length > 1);
+function renderBusca(){
+  const ws = termos();
+  clearInterval(htimer);
+  hero.hidden = true;
+  document.getElementById("dest").style.display = "none";
+  document.getElementById("cls").hidden = true;
+  nav.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", "false"));
+  subEl.hidden = true;
+  const res = IDX.filter(x => ws.every(w => x.all.includes(w)))
+    .map(x => ({n: x.n, sc: ws.filter(w => x.tit.includes(w)).length}))
+    .sort((a, b) => b.sc - a.sc || (b.n.data || "").localeCompare(a.n.data || "")).map(x => x.n);
+  const ags = AG.map((a, i) => ({a, i})).filter(({a}) => { const h = norm(a.t + " " + [].concat(a.nota || []).join(" ")); return ws.every(w => h.includes(w)); });
+  const q = qEl.value.trim();
+  document.getElementById("lt").textContent = `Busca: “${q}”`;
+  const cont = res.length + ags.length;
+  document.getElementById("list").innerHTML =
+    `<p class="rq" role="status">${cont ? `${res.length} matéria${res.length === 1 ? "" : "s"}${ags.length ? ` e ${ags.length} evento${ags.length === 1 ? "" : "s"} na agenda` : ""}` : "Nenhum resultado no site"} · <a href="#" data-limpa="">limpar busca</a></p>` +
+    (ags.length ? `<ul class="ragl">${ags.map(({a, i}) => `<li data-ag="${i}" tabindex="0" role="button"><b>${esc(a.d)}</b><span>${esc(a.t)}</span></li>`).join("")}</ul>` : "") +
+    res.map(n => `<article data-id="${esc(n.id)}" tabindex="0">
+      <div><span class="tag">${esc(n.comp)}</span><h3>${esc(n.titulo)}</h3><p>${esc(n.linha)}</p>
+      <div class="meta">${esc(NOME[n.cat]||"")} · ${esc(fd(n.data))}</div></div>
+      <div class="chip">${mini(n)}</div></article>`).join("") +
+    `<div class="rbox">${cont ? `<h3>Não achou o que procurava?</h3><p>Conte para a redação o que você quer ver no Súmula.</p>`
+      : `<h3>Ainda não temos nada sobre “${esc(q)}”</h3><p>O site guarda as notícias mais recentes. Sugira esse assunto como pauta para a redação.</p>`}
+      <button class="cta red" data-pauta="${esc(q)}">Sugerir essa pauta</button></div>`;
+}
+const buscando = () => termos().length > 0;
+let qt = null;
+qEl.addEventListener("input", () => { clearTimeout(qt); qt = setTimeout(() => render(), 180); });
+qEl.addEventListener("keydown", e => { if (e.key === "Escape") { qEl.value = ""; render(); } if (e.key === "Enter") qEl.blur(); });
+const limpa = () => { if (qEl.value) qEl.value = ""; };
+nav.addEventListener("click", limpa, true);
+subEl.addEventListener("click", limpa, true);
+document.querySelector(".logo").addEventListener("click", e => { e.preventDefault(); limpa(); cat = "tudo"; sub = null; render(); scrollTo(0, 0); });
+
+// ---- Sugestão de pauta ----
+const EMAIL = "agenciaftsports@gmail.com";
+function openPauta(pre){
+  document.getElementById("dIn").innerHTML = `<div class="dh"><button class="x" aria-label="Fechar">×</button>
+    <div class="kick">Fale com a redação</div><h2 id="dt">Sugira uma pauta</h2>
+    <p>Um jogo, um time, um atleta, um evento da sua cidade: conte o que você quer ver no Súmula Esportiva.</p></div>
+    <div class="db"><form class="pf" id="pf">
+      <label>Sua sugestão<textarea id="pt" required maxlength="1500"></textarea></label>
+      <label>Seu nome e cidade (opcional)<input id="pn" maxlength="100" autocomplete="name"></label>
+      <div class="pbtn"><button type="submit" class="cta red">Enviar por e-mail</button><button type="button" class="cta out" id="pig">Mandar pelo Instagram</button></div>
+      <p class="pmsg" id="pmsg" role="status">A sugestão vai para a redação, no e-mail ${EMAIL} ou no Instagram @sumula.esportiva.</p>
+    </form></div>`;
+  document.getElementById("pt").value = pre ? "Gostaria de ver no Súmula: " + pre : "";
+  try { dlg.showModal(); } catch(e) { dlg.setAttribute("open",""); }
+  dlg.scrollTop = 0;
+  document.getElementById("pt").focus();
+}
+const textoPauta = () => { const t = document.getElementById("pt").value.trim(), n = document.getElementById("pn").value.trim(); return t ? t + (n ? "\n\n— " + n : "") : ""; };
+const abre = u => { const a = document.createElement("a"); a.href = u; a.target = "_blank"; a.rel = "noopener"; document.body.appendChild(a); a.click(); a.remove(); };
+document.addEventListener("submit", e => {
+  if (e.target.id !== "pf") return; e.preventDefault();
+  const t = textoPauta(); if (!t) return;
+  abre(`mailto:${EMAIL}?subject=${encodeURIComponent("Sugestão de pauta — Súmula Esportiva")}&body=${encodeURIComponent(t)}`);
+  document.getElementById("pmsg").textContent = `Seu aplicativo de e-mail deve abrir com a mensagem pronta; é só enviar. Se não abrir, mande o texto para ${EMAIL}.`;
+});
+document.body.addEventListener("click", e => {
+  const p = e.target.closest("[data-pauta]"); if (p) { e.preventDefault(); openPauta(p.dataset.pauta); return; }
+  if (e.target.closest("[data-limpa]")) { e.preventDefault(); limpa(); render(); qEl.focus(); return; }
+  if (e.target.closest("#pig")) {
+    const t = textoPauta(); const m = document.getElementById("pmsg");
+    if (!t) { document.getElementById("pt").reportValidity(); return; }
+    const ok = () => { m.textContent = "Texto copiado. Cole na conversa com @sumula.esportiva que abriu no Instagram."; };
+    try { navigator.clipboard.writeText(t).then(ok, () => { m.textContent = "Copie o seu texto e cole na conversa com @sumula.esportiva no Instagram."; }); } catch(err) { m.textContent = "Copie o seu texto e cole na conversa com @sumula.esportiva no Instagram."; }
+    abre("https://ig.me/m/sumula.esportiva");
+  }
+}, true);
+document.getElementById("list").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.dataset.ag) { e.preventDefault(); openAg(+e.target.dataset.ag); } });
+
 const _render = render;
-render = function(){ _render(); renderCls(); };
+render = function(){ if (buscando()) return renderBusca(); hero.hidden = false; _render(); renderCls(); };
 render();
 }
 </script>
