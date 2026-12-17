@@ -1,46 +1,791 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-17T06:05:00-03:00",
+  "atualizado": "2026-12-17T10:45:00-03:00",
   "ticker": [
-    "Brasileirão 2027 acaba com limite de jogos para transferências entre clubes da Série A",
-    "Athletico perde Terán para o Vitória e empresta Léo Pelé ao Mirassol",
-    "Mundial de vôlei: quinta tem Cruzeiro x Al Ahly (13h) e Campinas x Zawiercie (15h30)",
-    "NBA: Wembanyama comanda sexta vitória seguida dos Spurs",
-    "Jorginho, do Flamengo, é suspenso por quatro meses por doping",
-    "Intercontinental: PSG 2 x 0 Mamelodi Sundowns — franceses bicampeões",
-    "Copa Feminina 2027: Brasil estreia contra a Nova Zelândia em 24/6, no Maracanã"
+    "São Paulo assina com o técnico Rafael Guanaes, ex-Mirassol, para 2027",
+    "Mundial de vôlei: Cruzeiro joga por vaga na semi contra o Al Ahly nesta quinta (13h)",
+    "Conselho Técnico da Série A 2027 é nesta sexta, às 11h, na CBF",
+    "Paranaense 2027: Operário estreia contra o Maringá em 6/1, no Germano Krüger",
+    "Brasil Bowl: Locomotiva vence o Cavalaria por 39 a 6 e é campeão inédito",
+    "Daytona 2027 terá cinco brasileiros, entre eles Nasr e Pietro Fittipaldi",
+    "Bundesliga: Bayern perde a primeira e Dortmund assume a liderança",
+    "Seleção de futsal vence a Alemanha por 3 a 2 em Munique"
   ],
   "agenda": [
     {
       "d": "17/12 · 13h",
-      "t": "Mundial de Clubes de vôlei: Cruzeiro x Al Ahly (Katowice)"
+      "t": "Mundial de Clubes de vôlei: Al Ahly x Sada Cruzeiro",
+      "rel": "mundial-volei",
+      "nota": [
+        "Última rodada do Grupo B do Mundial de Clubes masculino, na Polônia. O Sada Cruzeiro, que perdeu para o Perugia e venceu o Jakarta, depende só de si: vencendo o Al Ahly, do Egito, garante vaga na semifinal.",
+        "Às 15h30, o Vôlei Renata/Campinas, já sem chances, encerra a participação contra o Aluron Zawiercie, dono da casa."
+      ],
+      "fonte": {
+        "n": "Central da Toca",
+        "u": "https://www.centraldatoca.com.br/sada/2026/12/17/sada-cruzeiro-tem-decisao-nesta-quinta-17-para-chegar-a-semi-do-mundial-veja-classificados"
+      }
     },
     {
-      "d": "17/12 · 15h30",
-      "t": "Mundial de Clubes de vôlei: Campinas x Aluron Zawiercie"
-    },
-    {
-      "d": "17–21/12",
-      "t": "NFL: semana 15 da temporada regular"
+      "d": "17/12 · 22h15",
+      "t": "NFL: San Francisco 49ers x Los Angeles Chargers",
+      "rel": "nfl-49ers-playoffs",
+      "nota": [
+        "O jogo de quinta-feira abre a semana 15 da NFL. Os 49ers, donos da melhor campanha da liga (12-1) e já classificados, visitam os Chargers, que têm apenas duas vitórias e acabaram de demitir o coordenador ofensivo Mike McDaniel.",
+        "A transmissão nos Estados Unidos é do Prime Video."
+      ],
+      "fonte": {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/schedule/_/week/15"
+      }
     },
     {
       "d": "18/12 · 11h",
-      "t": "Conselho Técnico da Série A 2027, na sede da CBF (Rio)"
+      "t": "Conselho Técnico da Série A 2027, na sede da CBF (Rio)",
+      "rel": "brasileirao-2027-regulamento",
+      "nota": [
+        "Os 20 clubes da Série A de 2027 se reúnem na sede da CBF, no Rio de Janeiro, para o Conselho Técnico do Brasileirão. O regulamento já divulgado acaba com o limite de transferências entre clubes da elite e muda as regras de inscrição de atletas.",
+        "O campeonato começa em 27 de janeiro e termina em 1º de dezembro de 2027."
+      ],
+      "fonte": {
+        "n": "CBF",
+        "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/cbf-divulga-regulamento-e-plano-geral-de-acao-do-brasileirao-serie-a-2027"
+      }
     },
     {
-      "d": "20/12",
-      "t": "Final do Mundial de Clubes de vôlei masculino (Polônia)"
+      "d": "19/12 · 14h30",
+      "t": "Bundesliga: RB Leipzig x Borussia Dortmund",
+      "rel": "bundesliga-hoffenheim-bayern",
+      "nota": [
+        "Na última rodada antes da pausa de inverno, o líder Borussia Dortmund visita o RB Leipzig, quinto colocado. O Bayern, que perdeu a primeira no campeonato, recebe o Werder Bremen na sexta (18), às 16h30."
+      ],
+      "fonte": {
+        "n": "hessenschau",
+        "u": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"
+      }
     },
     {
-      "d": "06/01/2027",
-      "t": "Paranaense 2027: Operário x Maringá, no Germano Krüger"
+      "d": "20/12 · 13h30",
+      "t": "Premier League: Arsenal x Manchester United",
+      "rel": "premier-arsenal-bournemouth",
+      "nota": [
+        "O líder Arsenal, seis pontos à frente do Manchester City, recebe o Manchester United no Emirates pela 16ª rodada. O United vive temporada difícil e está na zona de rebaixamento."
+      ],
+      "fonte": {
+        "n": "Sportschau",
+        "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse"
+      }
     },
     {
-      "d": "24/06/2027",
-      "t": "Copa do Mundo Feminina: Brasil x Nova Zelândia, no Maracanã"
+      "d": "20/12 · 14h",
+      "t": "Final do Mundial de Clubes de vôlei masculino (Polônia)",
+      "rel": "mundial-volei",
+      "nota": [
+        "As semifinais são no sábado (19), às 11h e às 14h30, e a decisão do título mundial de clubes masculino será no domingo (20), às 14h, em Częstochowa, na Polônia. A disputa do terceiro lugar é às 10h30.",
+        "Zawiercie e Perugia já estão nas semifinais."
+      ],
+      "fonte": {
+        "n": "Correio da Manhã",
+        "u": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/amp/343350-volei-renata-abre-mundial-diante-do-ziraat-da-turquia.html"
+      }
+    },
+    {
+      "d": "06/01 · 20h",
+      "t": "Paranaense 2027: Operário x Maringá, no Germano Krüger",
+      "rel": "operario-gramado-estreia-2027",
+      "nota": [
+        "O Operário abre a defesa do título estadual em Ponta Grossa, contra o Maringá, recém-promovido à Série B. Na mesma noite, Coritiba x Cianorte, Athletico x Azuriz e Foz do Iguaçu x Londrina abrem o campeonato.",
+        "A primeira fase, com 12 clubes em dois grupos, vai até 23 de janeiro."
+      ],
+      "fonte": {
+        "n": "Band",
+        "u": "https://www.band.com.br/esportes/futebol/paranaense-2027-veja-os-jogos-da-primeira-rodada-e-o-regulamento"
+      }
+    },
+    {
+      "d": "09/01",
+      "t": "Rally Dakar 2027: prólogo em Loulé, Portugal",
+      "rel": "dakar-2027-lucas-moraes",
+      "nota": [
+        "O 49º Dakar começa com o prólogo no Estádio Algarve, em Portugal, antes de cruzar para o Marrocos. A chegada será em Marrakech, em 23 de janeiro. O brasileiro Lucas Moraes estreia pela Aston Martin."
+      ],
+      "fonte": {
+        "n": "TimesLIVE",
+        "u": "https://www.timeslive.co.za/motoring/2026-12-15-sa-built-hiluxes-head-strong-sa-dakar-field-back-into-africa/"
+      }
     }
   ],
   "noticias": [
+    {
+      "id": "sao-paulo-rafael-guanaes",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-16",
+      "destaque": true,
+      "titulo": "São Paulo assina com Rafael Guanaes, ex-Mirassol, para comandar o time em 2027",
+      "linha": "Treinador chega com contrato de duas temporadas; apresentação deve ocorrer no início de janeiro.",
+      "numero": {
+        "v": "2",
+        "l": "temporadas de contrato"
+      },
+      "corpo": [
+        "O São Paulo definiu o técnico para a próxima temporada. Na quarta-feira (16), o clube do Morumbi formalizou o contrato com Rafael Guanaes, que deixou o Mirassol depois de um trabalho de destaque no interior paulista. O vínculo vale por duas temporadas.",
+        "A chegada de Guanaes faz parte da reformulação do departamento de futebol tricolor, que tem Cícero Souza como executivo e passa a ser comandado pela nova gestão do presidente eleito Marcelo Portugal Gouvêa. A expectativa é que o treinador seja apresentado oficialmente em 4 de janeiro de 2027, data da reapresentação do elenco e da abertura da janela de transferências.",
+        "Enquanto isso, a CBF reúne os clubes da Série A nesta sexta-feira (18), no Conselho Técnico que fecha os detalhes do Brasileirão de 2027, competição que começa em 27 de janeiro."
+      ],
+      "fontes": [
+        {
+          "n": "CartaCapital",
+          "u": "https://www.cartacapital.com.br/esporte/sao-paulo-assina-contrato-com-rafael-guanaes-para-comandar-equipe-em-2027/"
+        },
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://gazetaesportiva.com/campeonatos/brasileiro-serie-a/calendario-futebol-brasileiro-2027-cbf-datas-mudancas/"
+        },
+        {
+          "n": "CBF",
+          "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/cbf-divulga-regulamento-e-plano-geral-de-acao-do-brasileirao-serie-a-2027"
+        }
+      ]
+    },
+    {
+      "id": "ceara-carlinhos-serie-b",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-16",
+      "titulo": "Ceará anuncia o atacante Carlinhos, oitavo reforço para a Série B de 2027",
+      "linha": "Ex-Flamengo e Corinthians, centroavante de 29 anos estava no Athletic-MG.",
+      "numero": {
+        "v": "8",
+        "l": "reforços do Ceará para 2027"
+      },
+      "corpo": [
+        "O Ceará segue montando o elenco para a disputa da Série B de 2027. Na noite de quarta-feira (16), o clube alvinegro anunciou a contratação do centroavante Carlinhos, de 29 anos, revelado pelo Flamengo e com passagem pelo Corinthians. Ele estava no Athletic, de Minas Gerais, e é a oitava contratação do Vozão para a próxima temporada.",
+        "A Série B de 2027 terá quatro clubes que caíram da elite — Botafogo, Internacional, Remo e Chapecoense — e quatro que subiram da Série C: Maringá, Ferroviária, Santa Cruz e Inter de Limeira. O paranaense Operário segue na competição, ao lado de Atlético-GO, Athletic, Botafogo-SP, Ceará, CRB, Criciúma, Cuiabá, Goiás, Náutico, São Bernardo e Sport.",
+        "Pelo calendário da CBF, a Série B começa em 20 de março e vai até 27 de novembro de 2027, com jogos de playoff de acesso nos dias 23 e 27 de novembro."
+      ],
+      "fontes": [
+        {
+          "n": "Diário do Nordeste",
+          "u": "https://diariodonordeste.verdesmares.com.br/jogada/ceara-anuncia-carlinhos-ex-flamengo-e-corinthians-para-a-temporada-2027-1.3812509"
+        },
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17588215/serie-b-quais-20-clubes-disputarao-a-segunda-divisao-brasileira-na-proxima-temporada"
+        },
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://gazetaesportiva.com/campeonatos/brasileiro-serie-a/calendario-futebol-brasileiro-2027-cbf-datas-mudancas/"
+        }
+      ]
+    },
+    {
+      "id": "londrina-serie-c-2027",
+      "cat": "futebol",
+      "comp": "Série C",
+      "data": "2026-11-27",
+      "titulo": "Rebaixado, Londrina monta elenco para a Série C de 2027, que terá 24 clubes",
+      "linha": "Tubarão anunciou o terceiro reforço; competição começa em abril e vai até outubro.",
+      "numero": {
+        "v": "24",
+        "l": "clubes na Série C 2027"
+      },
+      "corpo": [
+        "Depois da queda na Série B, o Londrina já trabalha no elenco para a terceira divisão. O clube anunciou o volante Alison Silva, ex-Operário, como terceira contratação para 2027, depois de Breno Santos e Romarinho. A equipe será comandada pelo técnico Higo Magalhães.",
+        "A Série C de 2027 terá 24 clubes, quatro a mais que neste ano, e um novo formato que ainda não foi detalhado pela CBF. Além do Londrina, caíram da Série B Avaí, América-MG e Ponte Preta; subiram da Série D Uberlândia, ASA, Gama, ABC, Goiatuba e Nacional-AM. O paranaense Maringá fez o caminho inverso e jogará a Série B.",
+        "Pelo calendário divulgado pela CBF, a Série C será disputada de 4 de abril a 31 de outubro de 2027, com pausa entre 19 de junho e 10 de julho por causa da Copa do Mundo Feminina."
+      ],
+      "fontes": [
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/londrina-anuncia-terceira-contratacao-para-2027/"
+        },
+        {
+          "n": "Tribuna de Jundiaí",
+          "u": "https://tribunadejundiai.com.br/mais/esportes/brasileirao-serie-c-2027-lista-dos-24-clubes-foi-definida-veja-todos/"
+        },
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://gazetaesportiva.com/campeonatos/brasileiro-serie-a/calendario-futebol-brasileiro-2027-cbf-datas-mudancas/"
+        }
+      ]
+    },
+    {
+      "id": "copa-do-brasil-2027-sorteio",
+      "cat": "futebol",
+      "comp": "Copa do Brasil",
+      "data": "2026-12-10",
+      "titulo": "CBF sorteia a primeira fase da Copa do Brasil 2027; Paraná e São Joseense jogam fora",
+      "linha": "Edição terá 128 clubes, final em jogo único em 5 de dezembro e sorteio próprio para as semifinais.",
+      "numero": {
+        "v": "128",
+        "l": "clubes na Copa do Brasil 2027"
+      },
+      "corpo": [
+        "A CBF realizou na quinta-feira (10), de forma eletrônica e com auditoria da EY, o sorteio da primeira fase da Copa do Brasil de 2027. Foram definidos 20 confrontos em jogo único, com adversários preferencialmente a até 800 km de distância e sem duelos entre clubes do mesmo estado. Os paranaenses viajam: o Paraná Clube enfrenta o Novo Hamburgo-RS, e o São Joseense encara o Naviraiense-MS. A data de referência da rodada é 6 de janeiro.",
+        "A competição terá 128 clubes distribuídos em nove fases, e os 20 times da Série A entram apenas na quinta fase. A decisão será em jogo único, marcada para 5 de dezembro de 2027.",
+        "Outra novidade é que os confrontos das semifinais deixam de ser definidos com antecedência: haverá um sorteio específico quando os quatro semifinalistas forem conhecidos."
+      ],
+      "fontes": [
+        {
+          "n": "Jovem Pan",
+          "u": "https://jovempan.com.br/esportes/copa-do-brasil-2027-cbf-define-confrontos-da-primeira-fase/"
+        },
+        {
+          "n": "Correio da Manhã",
+          "u": "https://www.correiodamanha.com.br/esporte/esportes/2026/12/342888-cbf-sorteia-confrontos-da-primeira-fase-da-copa-do-brasil-2027.html"
+        },
+        {
+          "n": "NetVasco",
+          "u": "https://www.netvasco.com.br/n/398242/copa-do-brasil-2027-tera-sorteio-exclusivo-para-a-fase-semifinal"
+        }
+      ]
+    },
+    {
+      "id": "operario-gramado-estreia-2027",
+      "cat": "futebol",
+      "comp": "Operário-PR",
+      "data": "2026-12-10",
+      "titulo": "Operário troca a drenagem do Germano Krüger e prepara estreia contra o Maringá em 6 de janeiro",
+      "linha": "Fantasma abre o Paranaense 2027 em casa, às 20h, num duelo entre dois times da Série B.",
+      "numero": {
+        "v": "150 mil",
+        "l": "litros na nova cisterna do estádio"
+      },
+      "corpo": [
+        "O Estádio Germano Krüger, em Ponta Grossa, ganhou um novo sistema de drenagem em todo o gramado. A obra usou tubulações de 150 mm e uma cisterna de 150 mil litros instalada sob as arquibancadas, para melhorar o escoamento da água em dias de chuva. O elenco alvinegro se reapresentou na segunda-feira (14) para os testes físicos da pré-temporada.",
+        "A estreia no Paranaense de 2027 está marcada para quarta-feira, 6 de janeiro, às 20h, contra o Maringá, em casa. Será um encontro de dois clubes que vão disputar a Série B: o Operário permaneceu na divisão e o Maringá subiu da Série C. Na mesma rodada, Coritiba recebe o Cianorte, Athletico enfrenta o Azuriz e o Londrina visita o Foz do Iguaçu.",
+        "O estadual terá 12 clubes em dois grupos de seis, e cada um enfrenta os times da outra chave. Os quatro melhores de cada grupo avançam às quartas de final, e os quatro piores disputam playoffs contra o rebaixamento. Para 2027, o Operário, comandado por Alberto Valentim, já acertou com Raynan, Marlon, Rodrigo Rodrigues e Clinton."
+      ],
+      "fontes": [
+        {
+          "n": "A Rede",
+          "u": "https://arede.info/esporte/698751/operario-ferroviario-instala-novo-sistema-de-drenagem-no-gramado-do-estadio-germano-kruger"
+        },
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/futebol/paranaense-2027-veja-os-jogos-da-primeira-rodada-e-o-regulamento"
+        },
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
+        }
+      ]
+    },
+    {
+      "id": "champions-arsenal-real-madrid",
+      "cat": "mundial",
+      "comp": "Champions League",
+      "data": "2026-12-09",
+      "titulo": "Mbappé marca duas vezes, Real Madrid vence o Arsenal em Londres e segue 100% na Champions",
+      "linha": "Merengues somam 18 pontos em seis jogos; Raphinha decide para o Barcelona contra o City.",
+      "placar": {
+        "a": "Arsenal",
+        "pa": "2",
+        "b": "Real Madrid",
+        "pb": "4",
+        "nota": "Champions League · 6ª rodada · Emirates"
+      },
+      "corpo": [
+        "O Real Madrid manteve a campanha perfeita na fase de liga da Champions League ao vencer o Arsenal por 4 a 2, no Emirates Stadium, na quarta-feira (9). Kylian Mbappé marcou duas vezes, Diomande e Bellingham completaram; Ødegaard e Gyökeres descontaram para os ingleses. Com seis vitórias em seis jogos, os espanhóis lideram com 18 pontos e já garantiram lugar entre os oito primeiros.",
+        "Na terça (8), o Barcelona bateu o Manchester City por 2 a 1, com gol da vitória do brasileiro Raphinha aos 33 do segundo tempo, e é o segundo colocado, com 15 pontos. A maior surpresa da rodada foi a derrota do Bayern de Munique em casa para o Slavia Praga por 5 a 3.",
+        "A fase de liga entrou em pausa de inverno e volta com a sétima rodada em 19 e 20 de janeiro de 2027. A oitava e última rodada, com os 18 jogos no mesmo horário, será em 27 de janeiro."
+      ],
+      "fontes": [
+        {
+          "n": "Real Madrid",
+          "u": "https://www.realmadrid.com/pt-PT/noticias/futebol/primeira-equipa/cronicas/cronica-arsenal-real-madrid-j6-champions-09-12-2026"
+        },
+        {
+          "n": "Emol",
+          "u": "https://www.emol.com/noticias/Deportes/2026/12/08/1219415/barcelona-city-bayern-tabla-champions.html"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscoreusa.com/news/soccer-champions-league-champions-league-review-slavia-stun-bayern-in-munich-mbappe-runs-the-show-at-the-emirates/Isd1hIXH/"
+        }
+      ]
+    },
+    {
+      "id": "premier-arsenal-bournemouth",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-13",
+      "titulo": "Arsenal goleia o Bournemouth, encerra jejum e abre seis pontos na Premier League",
+      "linha": "Ødegaard marcou duas vezes; Manchester City empatou com o Chelsea por 3 a 3.",
+      "placar": {
+        "a": "Arsenal",
+        "pa": "4",
+        "b": "Bournemouth",
+        "pb": "1",
+        "nota": "Premier League · 15ª rodada · Emirates"
+      },
+      "corpo": [
+        "O Arsenal voltou a vencer e ampliou a vantagem na liderança da Premier League. No domingo (13), os Gunners golearam o Bournemouth por 4 a 1 no Emirates Stadium, com dois gols de Martin Ødegaard e um de Kai Havertz, de pênalti. O resultado encerrou uma sequência de seis jogos sem vitória somando todas as competições.",
+        "O tropeço do Manchester City ajudou: no sábado (12), o time de Pep Guardiola ficou no 3 a 3 com o Chelsea. Com isso, o Arsenal chegou a 34 pontos, seis à frente do City. Brighton e Liverpool completam o G-4.",
+        "A 16ª rodada tem Liverpool x Tottenham no sábado (19), às 14h30 (de Brasília), e o clássico Arsenal x Manchester United no domingo (20), às 13h30."
+      ],
+      "fontes": [
+        {
+          "n": "TimesLIVE",
+          "u": "https://www.timeslive.co.za/sport/soccer/2026-12-13-odegaard-double-helps-arsenal-thrash-bournemouth-stretch-lead-to-six-points/"
+        },
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/sports/2026/12/13/arsenal-end-winless-run-to-take-charge-at-the-top-of-premier-league"
+        },
+        {
+          "n": "Football Web Pages",
+          "u": "https://www.footballwebpages.co.uk/league-table/premier-league"
+        }
+      ]
+    },
+    {
+      "id": "laliga-barcelona-malaga",
+      "cat": "mundial",
+      "comp": "LaLiga",
+      "data": "2026-12-12",
+      "titulo": "Barcelona faz 6 a 0 no Málaga com gols de Raphinha e Gabriel Jesus e lidera por oito pontos",
+      "linha": "Real Madrid respondeu com 5 a 0 no Osasuna, com gol de Vinícius Júnior.",
+      "placar": {
+        "a": "Málaga",
+        "pa": "0",
+        "b": "Barcelona",
+        "pb": "6",
+        "nota": "LaLiga · 16ª rodada · La Rosaleda"
+      },
+      "corpo": [
+        "O Barcelona passeou em La Rosaleda no sábado (12). Os catalães venceram o Málaga por 6 a 0, com dois gols de Fermín López, dois de Gabriel Jesus, um de Raphinha, de pênalti, e um de Adeyemi. Dois brasileiros deixaram a sua marca na goleada.",
+        "No domingo (13), o Real Madrid goleou o Osasuna por 5 a 0, no Bernabéu, com gols de Mbappé, Bernardo Silva, Arda Güler, Vinícius Júnior e Carlos Espí. O Atlético de Madrid ficou no 2 a 2 com o Valencia.",
+        "O Barcelona soma 48 pontos e lidera com oito de vantagem sobre o Real Madrid. No domingo (20), às 17h (de Brasília), os merengues visitam o Deportivo La Coruña no Riazor."
+      ],
+      "fontes": [
+        {
+          "n": "LaLiga",
+          "u": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-malaga-cf-fc-barcelona-16"
+        },
+        {
+          "n": "LaLiga",
+          "u": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-ca-osasuna-16"
+        },
+        {
+          "n": "El Heraldo",
+          "u": "https://www.elheraldo.hn/deportes/tabla-posiciones-liga-espana-real-madrid-acerca-barcelona-reves-atletico-CJ32917401"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-lazio-derby",
+      "cat": "mundial",
+      "comp": "Serie A italiana",
+      "data": "2026-12-13",
+      "titulo": "Lazio vence o clássico contra a Roma e segue invicta na liderança da Serie A",
+      "linha": "Gasperini foi expulso antes do intervalo; Napoli e Milan empataram por 1 a 1.",
+      "placar": {
+        "a": "Lazio",
+        "pa": "2",
+        "b": "Roma",
+        "pb": "1",
+        "nota": "Serie A · 15ª rodada · Olímpico de Roma"
+      },
+      "corpo": [
+        "A Lazio ganhou o dérbi da capital no domingo (13) e reforçou a liderança do Campeonato Italiano. Noslin abriu o placar logo no início, Malen empatou para a Roma, e Zaccagni, de pênalti aos 28 do segundo tempo, garantiu o 2 a 1. A Roma ainda teve um gol de Soulé anulado pelo VAR por toque de mão, e o técnico Gian Piero Gasperini foi expulso antes do intervalo.",
+        "Com 12 vitórias e três empates, a Lazio chegou a 39 pontos, cinco a mais que Inter e Milan. O Milan ficou no 1 a 1 com o Napoli no mesmo dia.",
+        "A Roma, quarta colocada com 33 pontos, recebe a Juventus no sábado (19), às 16h45 (de Brasília), pela 16ª rodada."
+      ],
+      "fontes": [
+        {
+          "n": "TSN",
+          "u": "https://www.tsn.ca/soccer/serie-a/article/unbeaten-lazio-extend-serie-a-lead-with-derby-win-as-roma-coach-sent-off-n1-50745876/"
+        },
+        {
+          "n": "Sportschau",
+          "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/italien-serie-a/ma12131248/ssc-neapel_ac-mailand/blitztabelle"
+        },
+        {
+          "n": "Juventus",
+          "u": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19"
+        }
+      ]
+    },
+    {
+      "id": "bundesliga-hoffenheim-bayern",
+      "cat": "mundial",
+      "comp": "Bundesliga",
+      "data": "2026-12-13",
+      "titulo": "Bayern perde pela primeira vez na Bundesliga e cai para o quarto lugar; Dortmund lidera",
+      "linha": "Hoffenheim venceu por 3 a 1 e encerrou série de 32 jogos sem derrota do Bayern fora de casa.",
+      "placar": {
+        "a": "Hoffenheim",
+        "pa": "3",
+        "b": "Bayern",
+        "pb": "1",
+        "nota": "Bundesliga · 13ª rodada · Sinsheim"
+      },
+      "corpo": [
+        "O Bayern de Munique sofreu a primeira derrota no Campeonato Alemão de 2026/27. No domingo (13), em Sinsheim, o Hoffenheim venceu por 3 a 1, com dois gols de Hlozek e um de Asllani; Nathaniel Brown marcou para os bávaros. O time de Munique, que não contou com Kane, Musiala, Olise e Kimmich, viu terminar uma série de 32 partidas sem perder como visitante.",
+        "Quem aproveitou foi o Borussia Dortmund. No sábado (12), o time aurinegro fez 4 a 2 no Augsburg, com os quatro gols saindo de jogadas de bola parada, e assumiu a ponta com 30 pontos. O Bayer Leverkusen é o segundo, com 28, e o Bayern caiu para o quarto lugar, quatro pontos atrás do líder.",
+        "A 14ª rodada, a última antes da pausa de inverno, tem Bayern x Werder Bremen na sexta-feira (18) e RB Leipzig x Borussia Dortmund no sábado (19), às 14h30 (de Brasília)."
+      ],
+      "fontes": [
+        {
+          "n": "FC Bayern",
+          "u": "https://fcbayern.com/en/news/matchreports/2026/12/match-report-bundesliga-tsg-hoffenheim-v-fc-bayern-131226"
+        },
+        {
+          "n": "Stuttgarter Zeitung",
+          "u": "https://www.stuttgarter-zeitung.de/sport/fussball-bundesliga-13-bei-hoffenheim-fc-bayern-kassiert-erste-saisonniederlage-79852583.html"
+        },
+        {
+          "n": "Volksstimme",
+          "u": "https://www.volksstimme.de/panorama/bvb-schlagt-augsburg-und-sichert-tabellenfuhrung-4373026"
+        }
+      ]
+    },
+    {
+      "id": "ligue1-lyon-marselha",
+      "cat": "mundial",
+      "comp": "Ligue 1",
+      "data": "2026-12-13",
+      "titulo": "Com assistência de Igor Paixão, Olympique de Marselha vence o Lyon e fecha o ano como vice-líder",
+      "linha": "PSG ganhou o clássico contra o Paris FC e lidera a Ligue 1 com oito pontos de vantagem.",
+      "placar": {
+        "a": "Lyon",
+        "pa": "1",
+        "b": "Olympique",
+        "pb": "2",
+        "nota": "Ligue 1 · 14ª rodada · Groupama Stadium"
+      },
+      "corpo": [
+        "O Olympique de Marselha venceu o Lyon por 2 a 1, fora de casa, no domingo (13), na última rodada da Ligue 1 antes da pausa de fim de ano. Gouiri marcou os dois gols do time marselhês — o segundo com assistência do brasileiro Igor Paixão —, e Athekame descontou para o Lyon.",
+        "Na véspera, o PSG venceu o Paris FC por 2 a 0, no Parque dos Príncipes, com gols de Vitinha, de pênalti, e do jovem Quentin Ndjantou. O capitão Marquinhos foi titular. Os parisienses terminam o ano com 35 pontos, oito a mais que o Olympique.",
+        "O Campeonato Francês volta em 2 e 3 de janeiro de 2027, com Lens x PSG e Brest x Olympique de Marselha."
+      ],
+      "fontes": [
+        {
+          "n": "Maxifoot",
+          "u": "https://m.maxifoot.fr/ligue-1/lyon-1-2-marseille-fini-foot-469583.htm"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.fr/actualites/marseille-fait-le-bon-coup-a-lyon-et-passera-la-treve-comme-dauphin-du-psg-en-ligue-1/6ZC66VT9/"
+        },
+        {
+          "n": "PSG",
+          "u": "https://www.psg.fr/content/les-rouge-et-bleu-s-emparent-du-derby-compte-rendu-paris-saint-germain-paris-fc-ligue-1-20262027/"
+        }
+      ]
+    },
+    {
+      "id": "portugal-benfica-braga",
+      "cat": "mundial",
+      "comp": "Liga Portugal",
+      "data": "2026-12-14",
+      "titulo": "Palhinha decide nos acréscimos, Benfica vence o Braga e fica a três pontos do líder Porto",
+      "linha": "Porto bateu o Estrela da Amadora por 3 a 2; Zalazar fez três na goleada do Sporting.",
+      "placar": {
+        "a": "Benfica",
+        "pa": "3",
+        "b": "Braga",
+        "pb": "2",
+        "nota": "Liga Portugal · 14ª rodada · Estádio da Luz"
+      },
+      "corpo": [
+        "O Benfica precisou dos acréscimos para vencer o Braga por 3 a 2 na segunda-feira (14), no Estádio da Luz. Schjelderup e Echeverri marcaram para os encarnados, Pau Víctor e Ricardo Horta empataram para os bracarenses, e João Palhinha fez o gol da vitória aos 50 minutos do segundo tempo. Foi a sétima vitória seguida do Benfica no campeonato.",
+        "O líder Porto também venceu: no sábado (13), bateu o Estrela da Amadora por 3 a 2, no Dragão, com dois gols de Froholdt e um de Samu. Os dragões têm 40 pontos, três a mais que o Benfica. O Sporting, terceiro com 30, goleou o Gil Vicente por 4 a 0 com três gols de Rodrigo Zalazar.",
+        "A 15ª rodada começa no domingo (20). Na segunda (21), o Benfica visita o Rio Ave e o Porto vai a Famalicão. O clássico Benfica x Sporting está marcado para 29 de dezembro."
+      ],
+      "fontes": [
+        {
+          "n": "Observador",
+          "u": "https://observador.pt/liveblogs/benfica-sp-braga-aguias-procuram-setima-vitoria-seguida-na-liga-para-se-aproximarem-do-lider-fc-porto/"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-destaques-da-jornada-14-zalazar-faz-historia-a-bomba-de-ricardo-horta-e-palhinha-engolido-pela-luz/lzz63KUj/"
+        },
+        {
+          "n": "A Bola",
+          "u": "https://abola.pt/noticias/froholdt-na-melhor-versao-samu-e-diogo-salvadores-as-notas-do-fc-porto-2026121323230259132"
+        }
+      ]
+    },
+    {
+      "id": "f1-motores-v8-2030",
+      "cat": "automobilismo",
+      "comp": "Fórmula 1",
+      "data": "2026-12-10",
+      "titulo": "FIA confirma: Fórmula 1 volta a usar motores V8 a partir de 2030",
+      "linha": "Conselho Mundial aprovou motores 2.1 turbo com combustível sustentável e menos energia elétrica.",
+      "numero": {
+        "v": "2030",
+        "l": "ano da volta dos V8"
+      },
+      "corpo": [
+        "O Conselho Mundial de Automobilismo da FIA, reunido em Xangai na quinta-feira (10), ratificou a volta dos motores V8 à Fórmula 1 a partir de 2030. As unidades terão 2,1 litros, turbo, funcionarão com combustível sustentável e terão massa mínima de 150 kg. A parte elétrica cai para cerca de 100 kW, com outros 100 kW disponíveis no modo de ultrapassagem.",
+        "A proposta já tinha recebido apoio unânime da Comissão da F1 em 16 de novembro e dos fabricantes de motores dois dias depois. O regulamento técnico detalhado dos motores será levado ao Conselho em junho de 2027, e as regras de chassi devem ficar prontas até o fim daquele ano.",
+        "Enquanto isso, a categoria se prepara para 2027, que terá dois brasileiros no grid: Gabriel Bortoleto segue na Audi e Rafael Câmara estreia como titular da Haas. A pré-temporada começa com testes no Bahrein entre 24 e 27 de fevereiro."
+      ],
+      "fontes": [
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/sports/2026/12/10/fia-confirms-formula-one-return-of-v8-engines-for-2030"
+        },
+        {
+          "n": "Motorsport.com",
+          "u": "https://motorsport.com/f1/news/f1s-return-to-v8-engines-in-2030-confirmed/10881988/"
+        },
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/formula-1/com-rafa-camara-e-gabriel-bortoleto-grid-da-f1-2027-e-definido.html"
+        }
+      ]
+    },
+    {
+      "id": "f2-fittipaldi-teste-abu-dhabi",
+      "cat": "automobilismo",
+      "comp": "Fórmula 2",
+      "data": "2026-12-10",
+      "titulo": "Emerson Fittipaldi Jr. termina entre os dez em teste da Fórmula 2 em Abu Dhabi",
+      "linha": "Brasileiro andou pela AIX Racing nos testes de pós-temporada em Yas Marina.",
+      "numero": {
+        "v": "7º",
+        "l": "melhor posição em uma sessão"
+      },
+      "corpo": [
+        "O brasileiro Emerson Fittipaldi Jr. participou dos testes de pós-temporada da Fórmula 2 no circuito de Yas Marina, em Abu Dhabi, pela equipe AIX Racing. No primeiro dia, quarta-feira (9), foi 15º pela manhã e 10º à tarde, com 1min36s392. Na quinta (10), completou 59 voltas na sessão da tarde e terminou em sétimo.",
+        "Os mais rápidos dos dois primeiros dias foram Ugo Ugochukwu, da Campos, e Tuukka Taponen, da ART, que marcou 1min35s009 na quinta. Os testes servem para as equipes avaliarem pilotos para a temporada de 2027, e a vaga de Fittipaldi Jr. para o próximo ano ainda não foi anunciada.",
+        "Na Fórmula 1, o caminho da base já rendeu frutos para o Brasil: Rafael Câmara, campeão da F3 em 2025, sobe para a Haas em 2027 depois de disputar as duas últimas etapas de 2026 pela equipe."
+      ],
+      "fontes": [
+        {
+          "n": "RACER",
+          "u": "https://racer.com/2026/12/09/ugochukwu-shines-again-in-postseason-f2-testing"
+        },
+        {
+          "n": "GPblog",
+          "u": "https://www.gpblog.com/en/news/f2-full-results-american-talent-continues-to-shine-in-abu-dhabi"
+        },
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/formula-1/com-rafa-camara-e-gabriel-bortoleto-grid-da-f1-2027-e-definido.html"
+        }
+      ]
+    },
+    {
+      "id": "daytona-2027-brasileiros",
+      "cat": "automobilismo",
+      "comp": "IMSA",
+      "data": "2026-12-10",
+      "titulo": "24 Horas de Daytona 2027 terá cinco brasileiros entre os 61 carros inscritos",
+      "linha": "Felipe Nasr defende a Porsche Penske; Pietro Fittipaldi, Sette Câmara, Daniel Serra e Felipe Fraga também estão na lista.",
+      "numero": {
+        "v": "5",
+        "l": "brasileiros em Daytona"
+      },
+      "corpo": [
+        "A IMSA divulgou a lista provisória de inscritos para a 65ª edição das 24 Horas de Daytona, que abre a temporada de endurance nos Estados Unidos em 30 e 31 de janeiro de 2027. São 61 carros: nove na GTP, 14 na LMP2, 15 na GTD Pro e 23 na GTD.",
+        "O Brasil terá cinco representantes. Felipe Nasr segue no Porsche 963 nº 7 da Penske, na classe principal, e Pietro Fittipaldi guia o Porsche 963 nº 5 da JDC-Miller. Sérgio Sette Câmara está no Oreca nº 37 da Intersport, na LMP2; Daniel Serra corre com a Ferrari 296 nº 033 da Triarsi, na GTD Pro; e o tricampeão da Stock Car Felipe Fraga guia o Ford Mustang nº 16 da Myers Riley, na GTD.",
+        "No Mundial de Endurance (WEC), o calendário de 2027 começa no Catar, de 25 a 27 de março, e as 6 Horas de São Paulo, em Interlagos, serão de 9 a 11 de julho."
+      ],
+      "fontes": [
+        {
+          "n": "RACER",
+          "u": "https://racer.com/2026/12/09/61-car-provisional-entry-for-65th-rolex-24-at-daytona"
+        },
+        {
+          "n": "Motorsport.com",
+          "u": "https://www.motorsport.com/imsa/news/full-2027-rolex-24-at-daytona-entry-list/10881916/"
+        },
+        {
+          "n": "FIA WEC",
+          "u": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598"
+        }
+      ]
+    },
+    {
+      "id": "dakar-2027-lucas-moraes",
+      "cat": "automobilismo",
+      "comp": "Rally Dakar",
+      "data": "2026-11-17",
+      "titulo": "Lucas Moraes vai ao Dakar 2027 pela Aston Martin, que terá Alonso e Loeb",
+      "linha": "Rali sai de Portugal em 9 de janeiro e termina em Marrakech, no Marrocos, em 23 de janeiro.",
+      "numero": {
+        "v": "7.824",
+        "l": "km de percurso total"
+      },
+      "corpo": [
+        "O brasileiro Lucas Moraes, campeão mundial de Rally-Raid em 2025, foi confirmado pela Aston Martin para o Rally Dakar de 2027. A marca britânica faz sua estreia na prova com três carros, e o brasileiro terá como companheiros o bicampeão de Fórmula 1 Fernando Alonso, navegado por Marc Coma, e o nove vezes campeão mundial de rali Sébastien Loeb. Será o quinto Dakar de Moraes.",
+        "A 49ª edição do rali deixou a Arábia Saudita por causa do conflito no Oriente Médio. A largada, com o prólogo, será em 9 de janeiro no Estádio Algarve, em Loulé, Portugal. Os competidores cruzam de balsa para Nador, no Marrocos, e a chegada está marcada para 23 de janeiro em Marrakech.",
+        "O percurso total terá cerca de 7.824 km, sendo 4.341 km de trechos cronometrados, com um dia de descanso em Agadir."
+      ],
+      "fontes": [
+        {
+          "n": "Brazil Journal",
+          "u": "https://braziljournal.com/o-brasileiro-da-aston-martin-no-rally-dakar"
+        },
+        {
+          "n": "RACER",
+          "u": "https://racer.com/2026/10/30/dakar-rally-set-for-portugal-to-morocco-route-in-2027"
+        },
+        {
+          "n": "TimesLIVE",
+          "u": "https://www.timeslive.co.za/motoring/2026-12-15-sa-built-hiluxes-head-strong-sa-dakar-field-back-into-africa/"
+        }
+      ]
+    },
+    {
+      "id": "brasileiro-kart-2026",
+      "cat": "automobilismo",
+      "comp": "Kart",
+      "data": "2026-11-28",
+      "titulo": "Brasileiro de Kart em Birigui reúne 547 pilotos; Olin Galli chega ao 16º título",
+      "linha": "Baiano Eduardo Rosário, de 11 anos, foi campeão em duas categorias.",
+      "numero": {
+        "v": "16",
+        "l": "títulos brasileiros de Olin Galli"
+      },
+      "corpo": [
+        "A 61ª edição do Campeonato Brasileiro de Kart terminou no sábado, 28 de novembro, no Speed Park de Birigui (SP). Foram cerca de 547 inscritos disputando 21 títulos nacionais ao longo de quase duas semanas de competição, iniciada em 16 de novembro.",
+        "O veterano Olin Galli conquistou o 16º título brasileiro da carreira. Entre os mais jovens, o destaque foi o baiano Eduardo Rosário, de 11 anos, que venceu duas categorias: a Mini 2T, em 21 de novembro, por 0s103 de vantagem, e a Cadete, na rodada final, por 0s113.",
+        "O Brasileiro de Kart é a principal vitrine do kartismo nacional e costuma revelar os pilotos que depois seguem para as categorias de fórmula."
+      ],
+      "fontes": [
+        {
+          "n": "Times Brasil",
+          "u": "https://timesbrasil.com.br/esportes/olin-galli-16-titulo-campeonato-brasileiro-kart/"
+        },
+        {
+          "n": "A Tarde",
+          "u": "https://atarde.com.br/esportes/aos-11-anos-eduardo-rosario-leva-dois-titulos-no-brasileiro-de-kart-1411334"
+        },
+        {
+          "n": "Times Brasil",
+          "u": "https://timesbrasil.com.br/esportes/campeonato-brasileiro-kart-547-pilotos/"
+        }
+      ]
+    },
+    {
+      "id": "formula-e-indycar-2027",
+      "cat": "automobilismo",
+      "comp": "Fórmula E",
+      "data": "2026-12-10",
+      "titulo": "Fórmula E começa em janeiro com Drugovich e Enzo Fittipaldi; IndyCar terá corrida na Europa",
+      "linha": "Temporada 13 abre no México em 16 de janeiro; FIA liberou IndyCar e Nascar a correr fora da América do Norte.",
+      "numero": {
+        "v": "16/1",
+        "l": "abertura da Fórmula E"
+      },
+      "corpo": [
+        "A temporada 13 da Fórmula E, a primeira com os carros GEN4, começa em 16 de janeiro de 2027, no Autódromo Hermanos Rodríguez, na Cidade do México. A rodada dupla de Jeddah, prevista para 18 e 19 de dezembro, foi adiada para abril por causa do conflito no Oriente Médio. O E-Prix de São Paulo, no Anhembi, está marcado para 13 de março.",
+        "O Brasil terá dois pilotos no grid: Felipe Drugovich continua na Andretti, ao lado de Jake Dennis, e Enzo Fittipaldi, vice-campeão da Indy NXT em 2026, estreia pela Lola-Yamaha no lugar de Lucas di Grassi.",
+        "Já o Conselho Mundial da FIA aprovou, na quinta-feira (10), um acordo de dez anos que permite à IndyCar e à Nascar realizarem até três corridas por ano fora da América do Norte. A IndyCar vai correr em Barcelona em 2027, sua primeira prova na Europa em quase duas décadas."
+      ],
+      "fontes": [
+        {
+          "n": "Autosport",
+          "u": "https://www.autosport.com/formula-e/news/mexico-to-host-formula-e-opener-after-jeddah-postponement/10874055/"
+        },
+        {
+          "n": "Diário do Grande ABC",
+          "u": "https://www.dgabc.com.br/Noticia/4368358/enzo-fittipaldi-substitui-di-grassi-em-equipe-da-formula-e-e-se-junta-a-drugovich-na-categoria"
+        },
+        {
+          "n": "RACER",
+          "u": "https://racer.com/2026/12/10/f1-s-return-to-v8s-in-2030-nascar-and-indycar-expansion-officially-ratified-by-wmsc"
+        }
+      ]
+    },
+    {
+      "id": "selecao-futsal-alemanha",
+      "cat": "futsal",
+      "comp": "Seleção de Futsal",
+      "data": "2026-12-09",
+      "titulo": "Com gol nos segundos finais, seleção de futsal vence a Alemanha em Munique e fecha 2026",
+      "linha": "Higor decidiu o amistoso a cerca de 15 segundos do fim; Brasil foi campeão da Copa América no ano.",
+      "placar": {
+        "a": "Alemanha",
+        "pa": "2",
+        "b": "Brasil",
+        "pb": "3",
+        "nota": "Amistoso · SAP Garden, Munique"
+      },
+      "corpo": [
+        "A seleção brasileira de futsal encerrou a temporada com vitória por 3 a 2 sobre a Alemanha, na quarta-feira (9), no SAP Garden, em Munique. Arthur e Pedrinho marcaram no primeiro tempo, os alemães empataram, e Higor fez o gol da vitória a cerca de 15 segundos do fim.",
+        "O amistoso foi o último compromisso do time do técnico Marquinhos Xavier em 2026. No ano, o Brasil conquistou a Copa América em fevereiro, ao bater a Argentina por 2 a 1 na final — 12º título continental —, e a Copa das Nações em outubro, com 6 a 0 sobre o Afeganistão na decisão."
+      ],
+      "fontes": [
+        {
+          "n": "CBF",
+          "u": "https://www.cbf.com.br/selecao-brasileira/noticias/futsal/a/selecao-de-futsal-fecha-2026-com-vitoria-sobre-a-alemanha-em-munique"
+        },
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://www.gazetaesportiva.com/mais-esportes/futsal/com-gol-no-fim-brasil-vence-alemanha-em-amistoso-de-futsal/"
+        }
+      ]
+    },
+    {
+      "id": "brasil-bowl-2026-locomotiva",
+      "cat": "nfl",
+      "comp": "Brasil Bowl",
+      "data": "2026-12-13",
+      "titulo": "Locomotiva vence o Brasil Bowl e conquista título inédito do futebol americano nacional",
+      "linha": "Time de Belo Horizonte fez 39 a 6 no Cavalaria 2 de Julho e fechou a temporada invicto; paranaense Arapongas foi vice na D2.",
+      "placar": {
+        "a": "Locomotiva",
+        "pa": "39",
+        "b": "Cavalaria",
+        "pb": "6",
+        "nota": "Brasil Bowl 2026 · Feira de Santana (BA)"
+      },
+      "corpo": [
+        "O Locomotiva FA, de Belo Horizonte, é o campeão brasileiro de futebol americano de 2026. No domingo (13), em Feira de Santana, na Bahia, o time mineiro venceu o Cavalaria 2 de Julho por 39 a 6 no Brasil Bowl, a final da Superliga Nacional, num calor entre 34 °C e 37 °C. Foi o primeiro título nacional da equipe, que terminou a temporada com oito vitórias em oito jogos, 343 pontos marcados e só 43 sofridos.",
+        "O Paraná esteve na decisão da segunda divisão. No dia 5, o Arapongas Golden Phoenix perdeu o Nacional Bowl para o Moura Lacerda Dragons, de Ribeirão Preto, por 24 a 16, debaixo de chuva. O kicker João Ferrari, do Arapongas, foi eleito o melhor da posição na competição."
+      ],
+      "fontes": [
+        {
+          "n": "Correio da Manhã",
+          "u": "https://www.correiodamanha.com.br/esporte/esportes/2026/12/343501-locomotiva-f-a-conquista-o-brasil-bowl-2026.html"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/futebol-americano-bfa-minas-locomotiva-faz-historia-vence-brasil-bowl-e-conquista-titulo-inedito/8SdfsJfL/"
+        },
+        {
+          "n": "Bra1",
+          "u": "https://www.bra1.com.br/esportes/id-739859/moura_lacerda_dragons_vence_na_chuva_e_e_campeao_da_superliga_d2_de_futebol_americano"
+        }
+      ]
+    },
+    {
+      "id": "brasil-basquete-copa-2027",
+      "cat": "basquete",
+      "comp": "FIBA",
+      "data": "2026-11-30",
+      "titulo": "Brasil vence EUA e México no Ibirapuera e garante vaga na Copa do Mundo de basquete de 2027",
+      "linha": "Seleção tem oito vitórias em dez jogos nas Eliminatórias; Mundial será no Catar.",
+      "placar": {
+        "a": "Brasil",
+        "pa": "85",
+        "b": "México",
+        "pb": "71",
+        "nota": "Eliminatórias da Copa do Mundo FIBA · Ibirapuera"
+      },
+      "corpo": [
+        "A seleção brasileira masculina de basquete está classificada para a Copa do Mundo de 2027, no Catar. A vaga veio com duas vitórias no Ginásio do Ibirapuera, em São Paulo, que voltou a receber a seleção depois de 42 anos. Na sexta-feira, 27 de novembro, o Brasil bateu os Estados Unidos por 92 a 88, com 24 pontos de Lucas Dias; na segunda, 30, venceu o México por 85 a 71, com 20 de Lucas Dias e 16 de Gabriel Jaú.",
+        "O Brasil soma oito vitórias e duas derrotas no Grupo E das Eliminatórias das Américas. A última janela, em fevereiro, terá dois jogos fora de casa: contra a República Dominicana, em 25 de fevereiro, e contra os Estados Unidos, em 28. A Copa do Mundo será disputada de 27 de agosto a 12 de setembro de 2027."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/mais-esportes/brasil-vence-eua-basquete-perto-vaga-mundial.html"
+        },
+        {
+          "n": "O Hoje",
+          "u": "https://ohoje.com/2026/12/01/brasil-vence-mexico-e-garante-vaga-na-copa-do-mundo-de-basquete-de-2027/"
+        }
+      ]
+    },
     {
       "id": "athletico-teran-vitoria",
       "cat": "futebol",
@@ -247,7 +992,7 @@ window.PORTAL = {
           "u": "https://www.espn.com/soccer/match/_/gameId/401931554/mamelodi-sundowns-paris-saint-germain"
         }
       ],
-      "destaque": true
+      "destaque": false
     },
     {
       "id": "mundial-volei",
@@ -689,41 +1434,6 @@ window.PORTAL = {
         {
           "n": "Band",
           "u": "https://www.band.com.br/esportes/futebol/selecao-brasileira/mapa-dos-convocados-de-onde-vem-as-novidades-de-ancelotti-pos-copa"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "maringa-serie-c",
-      "cat": "futebol",
-      "comp": "Série C",
-      "data": "2026-10-24",
-      "titulo": "Maringá conquista a Série C e o primeiro título nacional de sua história",
-      "linha": "O time paranaense venceu a Ferroviária por 2 a 1 em Araraquara e garantiu vaga na 3ª fase da Copa do Brasil 2027.",
-      "placar": {
-        "a": "Ferroviária",
-        "pa": "1",
-        "b": "Maringá",
-        "pb": "2",
-        "nota": "Final (volta) · Arena Fonte Luminosa"
-      },
-      "corpo": [
-        "Com 16 anos de fundação, o Maringá fechou uma temporada histórica: depois de garantir o acesso à Série B, venceu a Ferroviária por 2 a 1, fora de casa, e levantou a taça da Série C. Lucas Bonifácio e Ronald Camarão marcaram; o time paulista só descontou no fim.",
-        "Além do troféu, o título leva o clube direto à terceira fase da Copa do Brasil de 2027.",
-        "Esta foi a última Série C com 20 clubes: a CBF ampliará a competição para 24 equipes em 2027 e para 28 em 2028."
-      ],
-      "fontes": [
-        {
-          "n": "CBF",
-          "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-c/a/maringa-e-campeao-da-serie-c-2026"
-        },
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/maringa-e-campeao-da-serie-c-2026-apos-vitoria-e-confusao-em-araraquara/"
-        },
-        {
-          "n": "CBF",
-          "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-c/a/titulo-do-maringa-encerra-ultima-serie-c-com-20-clubes"
         }
       ],
       "destaque": false
@@ -1225,6 +1935,200 @@ window.PORTAL = {
             [
               "Copa do Brasil 2027",
               "Athletico, Coritiba, Londrina e Operário"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "champions-league-2026-27",
+      "cat": "mundial",
+      "nome": "Champions League 2026/27",
+      "atualizado": "2026-12-09",
+      "nota": "Fase de liga · após 6 de 8 rodadas · 24 primeiros",
+      "fonte": {
+        "n": "FC Bayern",
+        "u": "https://fcbayern.com/en/matches/profis/champions-league/2026-2027/fc-bayern-muenchen-sk-slavia-prag-08-12-2026/standings"
+      },
+      "grupos": [
+        {
+          "nome": "",
+          "cols": [
+            "#",
+            "Time",
+            "P",
+            "J",
+            "SG"
+          ],
+          "destaque": 8,
+          "linhas": [
+            [
+              "1",
+              "Real Madrid",
+              "18",
+              "6",
+              "+12"
+            ],
+            [
+              "2",
+              "Barcelona",
+              "15",
+              "6",
+              "+12"
+            ],
+            [
+              "3",
+              "PSG",
+              "14",
+              "6",
+              "+15"
+            ],
+            [
+              "4",
+              "Como",
+              "13",
+              "6",
+              "+14"
+            ],
+            [
+              "5",
+              "Betis",
+              "13",
+              "6",
+              "+4"
+            ],
+            [
+              "6",
+              "Borussia Dortmund",
+              "13",
+              "6",
+              "+3"
+            ],
+            [
+              "7",
+              "Liverpool",
+              "12",
+              "6",
+              "+6"
+            ],
+            [
+              "8",
+              "Sporting",
+              "11",
+              "6",
+              "+4"
+            ],
+            [
+              "9",
+              "Arsenal",
+              "11",
+              "6",
+              "+3"
+            ],
+            [
+              "10",
+              "Aston Villa",
+              "10",
+              "6",
+              "+5"
+            ],
+            [
+              "11",
+              "Manchester City",
+              "10",
+              "6",
+              "+4"
+            ],
+            [
+              "12",
+              "Galatasaray",
+              "10",
+              "6",
+              "0"
+            ],
+            [
+              "13",
+              "Inter de Milão",
+              "9",
+              "6",
+              "+3"
+            ],
+            [
+              "14",
+              "Porto",
+              "9",
+              "6",
+              "+1"
+            ],
+            [
+              "15",
+              "Club Brugge",
+              "9",
+              "6",
+              "0"
+            ],
+            [
+              "16",
+              "Villarreal",
+              "9",
+              "6",
+              "-3"
+            ],
+            [
+              "17",
+              "Fenerbahçe",
+              "9",
+              "6",
+              "-4"
+            ],
+            [
+              "18",
+              "Bayern de Munique",
+              "8",
+              "6",
+              "+4"
+            ],
+            [
+              "19",
+              "Atlético de Madrid",
+              "8",
+              "6",
+              "+1"
+            ],
+            [
+              "20",
+              "Manchester United",
+              "8",
+              "6",
+              "0"
+            ],
+            [
+              "21",
+              "Shakhtar Donetsk",
+              "7",
+              "6",
+              "+2"
+            ],
+            [
+              "22",
+              "LASK",
+              "7",
+              "6",
+              "0"
+            ],
+            [
+              "23",
+              "Stuttgart",
+              "7",
+              "6",
+              "0"
+            ],
+            [
+              "24",
+              "Viking",
+              "7",
+              "6",
+              "-2"
             ]
           ]
         }
@@ -2608,11 +3512,11 @@ window.PORTAL = {
       "id": "nba-2026-27",
       "cat": "basquete",
       "nome": "NBA 2026/27",
-      "atualizado": "2026-12-14",
-      "nota": "Temporada regular",
+      "atualizado": "2026-12-16",
+      "nota": "Temporada regular · até os jogos de 15/12 · 10 primeiros",
       "fonte": {
         "n": "ESPN",
-        "u": "https://www.espn.com/nba/standings"
+        "u": "https://africa.espn.com/nba/standings"
       },
       "grupos": [
         {
@@ -2626,78 +3530,53 @@ window.PORTAL = {
           "linhas": [
             [
               "1",
-              "Philadelphia 76ers",
+              "Boston Celtics",
               "18-8"
             ],
             [
               "2",
-              "Boston Celtics",
+              "Miami Heat",
               "17-8"
             ],
             [
               "3",
-              "Miami Heat",
-              "16-8"
+              "Philadelphia 76ers",
+              "18-9"
             ],
             [
               "4",
               "Atlanta Hawks",
-              "15-9"
+              "15-10"
             ],
             [
               "5",
               "Detroit Pistons",
-              "15-9"
+              "15-10"
             ],
             [
               "6",
               "Orlando Magic",
-              "12-11"
+              "13-11"
             ],
             [
               "7",
               "New York Knicks",
-              "13-12"
+              "14-12"
             ],
             [
               "8",
               "Toronto Raptors",
-              "10-14"
+              "10-15"
             ],
             [
               "9",
               "Chicago Bulls",
-              "10-14"
+              "10-15"
             ],
             [
               "10",
-              "Cleveland Cavaliers",
-              "10-15"
-            ],
-            [
-              "11",
               "Indiana Pacers",
               "10-15"
-            ],
-            [
-              "12",
-              "Washington Wizards",
-              "9-16"
-            ],
-            [
-              "13",
-              "Brooklyn Nets",
-              "8-16"
-            ],
-            [
-              "14",
-              "Charlotte Hornets",
-              "6-17"
-            ],
-            [
-              "15",
-              "Milwaukee Bucks",
-              "5-21"
             ]
           ]
         },
@@ -2713,77 +3592,52 @@ window.PORTAL = {
             [
               "1",
               "San Antonio Spurs",
-              "21-5"
+              "22-5"
             ],
             [
               "2",
-              "Houston Rockets",
+              "Los Angeles Lakers",
               "19-6"
             ],
             [
               "3",
-              "Los Angeles Lakers",
-              "18-6"
+              "Minnesota Timberwolves",
+              "20-7"
             ],
             [
               "4",
-              "Minnesota Timberwolves",
+              "Houston Rockets",
               "19-7"
             ],
             [
               "5",
               "Memphis Grizzlies",
-              "17-9"
+              "18-9"
             ],
             [
               "6",
-              "Portland Trail Blazers",
-              "15-10"
+              "Dallas Mavericks",
+              "14-10"
             ],
             [
               "7",
-              "Golden State Warriors",
+              "Denver Nuggets",
               "14-10"
             ],
             [
               "8",
-              "Dallas Mavericks",
-              "13-10"
+              "Portland Trail Blazers",
+              "15-11"
             ],
             [
               "9",
-              "Denver Nuggets",
-              "13-10"
+              "Golden State Warriors",
+              "14-11"
             ],
             [
               "10",
               "Oklahoma City Thunder",
               "13-12"
-            ],
-            [
-              "11",
-              "Phoenix Suns",
-              "10-14"
-            ],
-            [
-              "12",
-              "New Orleans Pelicans",
-              "8-18"
-            ],
-            [
-              "13",
-              "Utah Jazz",
-              "7-19"
-            ],
-            [
-              "14",
-              "LA Clippers",
-              "5-19"
-            ],
-            [
-              "15",
-              "Sacramento Kings",
-              "3-21"
             ]
           ]
         }
