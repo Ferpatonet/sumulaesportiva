@@ -1,15 +1,15 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-17T10:45:00-03:00",
+  "atualizado": "2026-12-17T12:15:00-03:00",
   "ticker": [
+    "Série B 2027: rebaixado, Inter anuncia Jair Ventura como técnico até o fim de 2027",
+    "Goiás oficializa Roger Silva, ex-Atlético-GO, para buscar o acesso",
     "São Paulo assina com o técnico Rafael Guanaes, ex-Mirassol, para 2027",
     "Mundial de vôlei: Cruzeiro joga por vaga na semi contra o Al Ahly nesta quinta (13h)",
     "Conselho Técnico da Série A 2027 é nesta sexta, às 11h, na CBF",
     "Paranaense 2027: Operário estreia contra o Maringá em 6/1, no Germano Krüger",
     "Brasil Bowl: Locomotiva vence o Cavalaria por 39 a 6 e é campeão inédito",
-    "Daytona 2027 terá cinco brasileiros, entre eles Nasr e Pietro Fittipaldi",
-    "Bundesliga: Bayern perde a primeira e Dortmund assume a liderança",
-    "Seleção de futsal vence a Alemanha por 3 a 2 em Munique"
+    "Daytona 2027 terá cinco brasileiros, entre eles Nasr e Pietro Fittipaldi"
   ],
   "agenda": [
     {
@@ -115,6 +115,38 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "inter-jair-ventura-serie-b",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-15",
+      "destaque": false,
+      "titulo": "Rebaixado, Inter aposta em Jair Ventura para voltar à elite; Goiás fecha com Roger Silva",
+      "linha": "Técnico de 47 anos assina até o fim de 2027 com o Colorado, que disputa a Série B pela segunda vez na história.",
+      "numero": {
+        "v": "2027",
+        "l": "fim do contrato de Jair Ventura no Inter"
+      },
+      "corpo": [
+        "O Internacional definiu o comandante para a temporada de 2027, quando vai disputar a Série B do Campeonato Brasileiro. Na terça-feira (15), o clube gaúcho anunciou a contratação de Jair Ventura, de 47 anos, com vínculo até o fim do próximo ano. O treinador carioca tinha como último trabalho o Vitória, de onde saiu em novembro de 2025. A missão, segundo a Agência Brasil, é \"reconduzir o clube à elite do futebol brasileiro\".",
+        "No mesmo dia, o Goiás oficializou Roger Silva como técnico para 2027. Ele deixou o Atlético-GO, onde fez 24 partidas, e chega ao rival com o objetivo de levar o time esmeraldino de volta à Série A depois de quatro temporadas longe da primeira divisão.",
+        "A Série B de 2027, que começa em 20 de março, reúne quatro rebaixados da elite — Botafogo, Internacional, Remo e Chapecoense — e terá o paranaense Operário mais uma vez na disputa, além do Maringá, que subiu da Série C."
+      ],
+      "fontes": [
+        {
+          "n": "Agência Brasil / Acessa",
+          "u": "https://www.acessa.com/esporte/2026/12/346303-inter-contrata-tecnico-jair-ventura-para-campanha-na-serie-b-de-2027.html"
+        },
+        {
+          "n": "CNN Brasil / TNH1",
+          "u": "https://www.tnh1.com.br/noticia/nid/internacional-anuncia-a-contratacao-do-tecnico-jair-ventura-ex-vitoria/"
+        },
+        {
+          "n": "Mais Goiás",
+          "u": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-esporte-clube/goias-oficializa-roger-silva-e-define-treinador-para-a-temporada-2027/"
+        }
+      ]
+    },
     {
       "id": "sao-paulo-rafael-guanaes",
       "cat": "futebol",
@@ -3655,6 +3687,8 @@ window.PORTAL = {
     "athletico-teran-vitoria",
     "brasileirao-2027-regulamento",
     "sao-paulo-rafael-guanaes",
-    "daytona-2027-brasileiros"
+    "daytona-2027-brasileiros",
+    "inter-jair-ventura-serie-b",
+    "nfl-49ers-playoffs"
   ]
 };
