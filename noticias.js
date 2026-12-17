@@ -1,15 +1,15 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-16T18:05:00-03:00",
+  "atualizado": "2026-12-16T21:10:00-03:00",
   "ticker": [
+    "Jorginho, do Flamengo, é suspenso por quatro meses por doping",
     "Copa Feminina 2027: Brasil estreia contra a Nova Zelândia em 24/6, no Maracanã",
     "Flamengo anuncia o uruguaio Joaquín Papa como técnico para 2027",
     "Intercontinental: PSG 2 x 0 Mamelodi Sundowns — franceses bicampeões",
     "Mundial de vôlei: quinta tem Cruzeiro x Al Ahly (13h) e Campinas x Zawiercie (15h30)",
     "NBA: Celtics batem os Spurs e levam a Copa NBA; Tatum é o MVP",
     "Stock Car: Fraga tri com 1.005 pontos; Salas é vice por dois pontos",
-    "NFL: 49ers são os primeiros garantidos nos playoffs",
-    "Operário estreia no Paranaense em 6/1, contra o Maringá"
+    "NFL: 49ers são os primeiros garantidos nos playoffs"
   ],
   "agenda": [
     {
@@ -43,11 +43,39 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "jorginho-suspenso-doping",
+      "cat": "futebol",
+      "comp": "Libertadores",
+      "data": "2026-12-16",
+      "destaque": true,
+      "titulo": "Jorginho pega quatro meses de suspensão por doping e desfalca o Flamengo no início de 2027",
+      "linha": "Tribunal da Conmebol puniu o volante por diurético detectado antes da semifinal da Libertadores; retorno previsto para 15 de abril.",
+      "numero": {
+        "v": "4",
+        "l": "meses de suspensão"
+      },
+      "corpo": [
+        "O volante Jorginho, do Flamengo, foi suspenso por quatro meses pelo tribunal da Conmebol nesta quarta-feira (16). O jogador testou positivo para um diurético no exame antidoping feito antes da semifinal da Libertadores contra o Estudiantes, e o resultado foi confirmado tanto na amostra quanto na contraprova. Substâncias desse tipo são proibidas porque podem mascarar o uso de outras, como estimulantes.",
+        "Pela decisão, o meio-campista só volta a jogar em 15 de abril. Com isso, ele está fora da final da Supercopa Rei contra o Palmeiras, do início do Campeonato Carioca e do Brasileirão de 2027 e de uma rodada da fase de grupos da Libertadores. Durante o período de punição, Jorginho também não pode treinar no Ninho do Urubu.",
+        "Antes do julgamento, a defesa alegou que o atleta confundiu a substância com um medicamento usado pela esposa e que a quantidade encontrada foi inferior a um comprimido. Em casos semelhantes, a pena poderia chegar a dois anos. A decisão é de primeira instância e ainda cabe recurso."
+      ],
+      "fontes": [
+        {
+          "n": "O Liberal / Estadão",
+          "u": "https://www.oliberal.com/esportes/jorginho-e-suspenso-por-doping-e-desfalca-flamengo-na-supercopa-rei-contra-o-palmeiras-1.1205158"
+        },
+        {
+          "n": "Diário do Rio",
+          "u": "https://diariodorio.com/esporte/flamengo/2026/12/14/jorginho-do-flamengo-pode-pegar-ate-dois-anos-de-suspensao-por-doping-em-julgamento-na-conmebol.html"
+        }
+      ]
+    },
+    {
       "id": "copa-feminina-2027-sorteio",
       "cat": "selecao",
       "comp": "Seleção Brasileira",
       "data": "2026-12-11",
-      "destaque": true,
+      "destaque": false,
       "titulo": "Brasil abre a Copa do Mundo Feminina contra a Nova Zelândia no Maracanã",
       "linha": "Sorteio no Rio colocou a Seleção de Arthur Elias no Grupo A, com Coreia do Norte e o vencedor de Áustria x El Salvador.",
       "numero": {
