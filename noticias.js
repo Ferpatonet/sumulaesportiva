@@ -1,15 +1,14 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-16T21:10:00-03:00",
+  "atualizado": "2026-12-17T06:45:00-03:00",
   "ticker": [
-    "Jorginho, do Flamengo, é suspenso por quatro meses por doping",
-    "Copa Feminina 2027: Brasil estreia contra a Nova Zelândia em 24/6, no Maracanã",
-    "Flamengo anuncia o uruguaio Joaquín Papa como técnico para 2027",
-    "Intercontinental: PSG 2 x 0 Mamelodi Sundowns — franceses bicampeões",
+    "Brasileirão 2027 acaba com limite de jogos para transferências entre clubes da Série A",
+    "Athletico perde Terán para o Vitória e empresta Léo Pelé ao Mirassol",
     "Mundial de vôlei: quinta tem Cruzeiro x Al Ahly (13h) e Campinas x Zawiercie (15h30)",
-    "NBA: Celtics batem os Spurs e levam a Copa NBA; Tatum é o MVP",
-    "Stock Car: Fraga tri com 1.005 pontos; Salas é vice por dois pontos",
-    "NFL: 49ers são os primeiros garantidos nos playoffs"
+    "NBA: Wembanyama comanda sexta vitória seguida dos Spurs",
+    "Jorginho, do Flamengo, é suspenso por quatro meses por doping",
+    "Intercontinental: PSG 2 x 0 Mamelodi Sundowns — franceses bicampeões",
+    "Copa Feminina 2027: Brasil estreia contra a Nova Zelândia em 24/6, no Maracanã"
   ],
   "agenda": [
     {
@@ -25,6 +24,10 @@ window.PORTAL = {
       "t": "NFL: semana 15 da temporada regular"
     },
     {
+      "d": "18/12 · 11h",
+      "t": "Conselho Técnico da Série A 2027, na sede da CBF (Rio)"
+    },
+    {
       "d": "20/12",
       "t": "Final do Mundial de Clubes de vôlei masculino (Polônia)"
     },
@@ -33,15 +36,104 @@ window.PORTAL = {
       "t": "Paranaense 2027: Operário x Maringá, no Germano Krüger"
     },
     {
-      "d": "Mar/2027",
-      "t": "Stock Car abre sua 49ª temporada"
-    },
-    {
       "d": "24/06/2027",
       "t": "Copa do Mundo Feminina: Brasil x Nova Zelândia, no Maracanã"
     }
   ],
   "noticias": [
+    {
+      "id": "athletico-teran-vitoria",
+      "cat": "futebol",
+      "comp": "Athletico",
+      "data": "2026-12-16",
+      "titulo": "Athletico perde o zagueiro Terán para o Vitória e empresta Léo Pelé ao Mirassol",
+      "linha": "Colombiano assinou pré-contrato com o clube baiano; Furacão também montou elenco de aspirantes para o Paranaense 2027.",
+      "numero": {
+        "v": "2",
+        "l": "zagueiros a menos para 2027"
+      },
+      "corpo": [
+        "O Athletico vai começar 2027 com duas baixas na defesa. O colombiano Carlos Terán, de 26 anos, cujo contrato com o Furacão termina no fim de 2026, acertou com o Vitória. O clube baiano confirmou o acordo na segunda-feira (14), em pré-contrato, e o jogador chega sem custo de transferência para repor a saída do lateral Luan Cândido. Terán disputou 29 partidas pelo Athletico, 18 delas nesta temporada.",
+        "Outro zagueiro que deixa o CT do Caju é Léo Pelé, de 30 anos. O técnico do Mirassol, Mozart Santos, confirmou na terça-feira (15) o empréstimo do defensor até o fim de 2027. Léo Pelé tem contrato com o Athletico até dezembro de 2028 e entrou em campo sete vezes em 2026.",
+        "Enquanto isso, o clube divulgou um grupo de 22 atletas de aspirantes, comandado pela comissão do sub-20 e reforçado por sete jogadores do elenco principal, para iniciar a preparação para o Campeonato Paranaense de 2027. Também na terça, a equipe sub-17 ficou com o vice da Supercopa do Brasil da categoria ao perder a final para o Corinthians por 2 a 0, em São Paulo."
+      ],
+      "fontes": [
+        {
+          "n": "Bahia Notícias",
+          "u": "https://www.bahianoticias.com.br/esportes/vitoria/31915-vitoria-acerta-contratacoes-de-teran-e-richard-para-a-proxima-temporada"
+        },
+        {
+          "n": "Muita Informação",
+          "u": "https://muitainformacao.com.br/esporte/vitoria-contrata-zagueiro-carlos-teran-ex-athletico-pr-ate-2027/"
+        },
+        {
+          "n": "Blog do Lago",
+          "u": "https://blogdolago.com.br/boletim-do-futebol-16-de-dezembro-de-2026/"
+        }
+      ]
+    },
+    {
+      "id": "brasileirao-2027-regulamento",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-15",
+      "destaque": true,
+      "titulo": "Brasileirão 2027 acaba com limite de jogos para transferências e cria duas listas de inscritos",
+      "linha": "Regulamento divulgado pela CBF libera trocas entre clubes da Série A e muda os critérios de desempate; Conselho Técnico é nesta sexta (18).",
+      "numero": {
+        "v": "50",
+        "l": "jogadores inscritos por clube (30 + 20)"
+      },
+      "corpo": [
+        "A CBF divulgou o regulamento da Série A de 2027 com uma mudança importante para o mercado: deixa de existir o limite de partidas para que um jogador se transfira de um clube da elite para outro durante o campeonato. Até 2026, quem atuasse em 12 jogos por uma equipe não podia mais defender outra na mesma edição. Continua valendo, porém, a regra de que o atleta só pode jogar por até dois clubes da Série A no mesmo torneio.",
+        "Cada time poderá inscrever até 50 jogadores, divididos em duas listas: a Lista A, com até 30 atletas acima de 23 anos, e a Lista B, com até 20 abaixo dessa idade. As inscrições ficam abertas até a véspera da 30ª rodada, e as substituições na lista, limitadas a oito, até a véspera da 32ª.",
+        "O desempate também muda: depois de vitórias, saldo de gols e gols marcados, vem o confronto direto, seguido de menos cartões vermelhos, menos amarelos e sorteio. Os cartões passam a contar só para quem está relacionado na súmula. O ingresso mínimo será de R$ 40 (meia de R$ 20). Os clubes se reúnem no Conselho Técnico nesta sexta-feira (18), às 11h, na sede da CBF, no Rio."
+      ],
+      "fontes": [
+        {
+          "n": "Diário do Nordeste",
+          "u": "https://diariodonordeste.verdesmares.com.br/jogada/cbf-anuncia-mudancas-no-regulamento-do-brasileirao-2027-veja-o-que-muda-1.3812018"
+        },
+        {
+          "n": "Máquina do Esporte",
+          "u": "https://maquinadoesporte.com.br/futebol/cbf-libera-transferencias-entre-clubes-da-serie-a-e-cria-listas-de-inscricao-para-o-brasileirao-2027/"
+        },
+        {
+          "n": "NetVasco",
+          "u": "https://www.netvasco.com.br/n/398404/brasileiro-2027-tera-regulamento-diferente-sobre-transferencias-criterios-de-desempate-e-contagem-de-cartoes"
+        }
+      ]
+    },
+    {
+      "id": "spurs-wembanyama-sequencia",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-16",
+      "titulo": "Wembanyama brilha em duas noites seguidas e Spurs chegam a seis vitórias consecutivas",
+      "linha": "Francês fez 39 pontos em Cleveland e, um dia depois, somou 26 pontos, 16 rebotes e oito tocos em Toronto.",
+      "placar": {
+        "a": "Spurs",
+        "pa": "106",
+        "b": "Raptors",
+        "pb": "93",
+        "nota": "NBA · temporada regular · Toronto"
+      },
+      "corpo": [
+        "O San Antonio Spurs segue embalado na temporada da NBA. Na noite de terça-feira, a equipe venceu o Cleveland Cavaliers fora de casa por 117 a 113, com 39 pontos e 12 rebotes de Victor Wembanyama — 19 deles no último quarto. Stephon Castle contribuiu com 23 pontos e 14 assistências, e o time quebrou uma série de sete derrotas seguidas para os Cavs, que vinham desde dezembro de 2022.",
+        "Na quarta-feira (16), sem descanso, os Spurs bateram o Toronto Raptors por 106 a 93, também como visitantes. Wembanyama terminou com 26 pontos, 16 rebotes e oito bloqueios, igualando sua melhor marca de tocos na temporada. Castle anotou 21 pontos e Dylan Harper, 17. Pelo lado canadense, Jakob Poeltl fez 24, e Scottie Barnes deixou a quadra no terceiro quarto com dores no joelho direito.",
+        "Foi a sexta vitória seguida de San Antonio, que tem a melhor campanha da liga até aqui."
+      ],
+      "fontes": [
+        {
+          "n": "WJOX",
+          "u": "https://www.joxfm.com/2026/12/16/victor-wembanyamas-26-points-16-rebounds-propel-spurs-past-raptors/"
+        },
+        {
+          "n": "Blog de Basket",
+          "u": "https://www.blogdebasket.com/en/2026/12/16/wembanyama-delivers-another-exhibition-with-39-points-and-leads-the-spurs-to-their-fifth"
+        }
+      ]
+    },
     {
       "id": "jorginho-suspenso-doping",
       "cat": "futebol",
@@ -261,7 +353,7 @@ window.PORTAL = {
           "u": "https://abcdoabc.com.br/felipe-massa-vence-sprint-stock-car-interlagos"
         }
       ],
-      "destaque": true
+      "destaque": false
     },
     {
       "id": "palmeiras-mamelodi",
@@ -2705,6 +2797,8 @@ window.PORTAL = {
     "copa-feminina-2027-sorteio",
     "flamengo-joaquin-papa",
     "jorginho-suspenso-doping",
-    "fraga-tri"
+    "fraga-tri",
+    "athletico-teran-vitoria",
+    "brasileirao-2027-regulamento"
   ]
 };
