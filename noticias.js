@@ -3653,6 +3653,8 @@ window.PORTAL = {
     "jorginho-suspenso-doping",
     "fraga-tri",
     "athletico-teran-vitoria",
-    "brasileirao-2027-regulamento"
+    "brasileirao-2027-regulamento",
+    "sao-paulo-rafael-guanaes",
+    "daytona-2027-brasileiros"
   ]
 };
