@@ -2703,6 +2703,8 @@ window.PORTAL = {
     "operario-reforcos-2027",
     "psg-bi-intercontinental",
     "copa-feminina-2027-sorteio",
-    "flamengo-joaquin-papa"
+    "flamengo-joaquin-papa",
+    "jorginho-suspenso-doping",
+    "fraga-tri"
   ]
 };
