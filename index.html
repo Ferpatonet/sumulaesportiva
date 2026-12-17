@@ -241,15 +241,19 @@ const mini = n => n.placar ? `${esc(n.placar.pa)}–${esc(n.placar.pb)}<small>${
   : n.numero ? `${esc(n.numero.v)}<small>${esc(n.numero.l)}</small>` : `${esc(fd(n.data))}<small>${esc(n.comp)}</small>`;
 
 const nav = document.getElementById("nav");
-nav.innerHTML = CATS.map(([k,v]) => `<button data-c="${k}">${v}</button>`).join("");
+// Só mostra abas e subabas que têm pelo menos uma notícia
+const temNoticia = (c, s) => news.some(n => catOf(n) === c && (!s || inSub(subText(n), c, s, n.cat)));
+const CATS_V = CATS.filter(([k]) => k === "tudo" || temNoticia(k));
+if (!CATS_V.some(c => c[0] === cat)) cat = "tudo";
+nav.innerHTML = CATS_V.map(([k,v]) => `<button data-c="${k}">${v}</button>`).join("");
 nav.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; cat = b.dataset.c; sub = null; try{localStorage.setItem("arq-cat",cat)}catch(e){} render(); });
 const subEl = document.getElementById("sub");
 let subShown = null;
 function drawSub(c){
   subShown = c;
-  const l = SUBS[c];
-  subEl.hidden = !l;
-  if (!l) { subEl.innerHTML = ""; return; }
+  const l = (SUBS[c] || []).filter(([nm]) => temNoticia(c, nm));
+  subEl.hidden = !l.length;
+  if (!l.length) { subEl.innerHTML = ""; return; }
   subEl.innerHTML = [["Todas",null]].concat(l).map(([nm]) => `<button data-cat="${c}" data-s="${nm === "Todas" ? "" : esc(nm)}" aria-pressed="${c === cat && (sub || "") === (nm === "Todas" ? "" : nm)}">${esc(nm)}</button>`).join("");
 }
 subEl.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; cat = b.dataset.cat; sub = b.dataset.s || null; try{localStorage.setItem("arq-cat",cat)}catch(e){} render(); });
