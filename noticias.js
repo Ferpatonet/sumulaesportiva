@@ -1,6 +1,6 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-17T06:45:00-03:00",
+  "atualizado": "2026-12-17T06:05:00-03:00",
   "ticker": [
     "Brasileirão 2027 acaba com limite de jogos para transferências entre clubes da Série A",
     "Athletico perde Terán para o Vitória e empresta Léo Pelé ao Mirassol",
