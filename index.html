@@ -322,11 +322,13 @@ function render(){
   let f = cat === "tudo" ? news : news.filter(n => catOf(n) === cat && (!sub || inSub(subText(n), cat, sub, n.cat)));
   if (cat === "futebol") f = f.filter(n => n.cat !== "mundial").concat(f.filter(n => n.cat === "mundial"));
   // Carrossel: as matérias em destaque (completando até 3 com as mais recentes), no máximo 5
+  // Com poucas matérias, só 1 vai para a manchete e o resto fica na lista (a lista nunca fica vazia)
+  const maxS = f.length >= 9 ? 5 : f.length >= 6 ? 3 : 1;
   let slides = f.filter(n => n.destaque);
-  slides = slides.concat(f.filter(n => !n.destaque).slice(0, Math.max(0, 3 - slides.length))).slice(0, 5);
+  slides = slides.concat(f.filter(n => !n.destaque).slice(0, Math.max(0, Math.min(3, maxS) - slides.length))).slice(0, maxS);
   setHero(slides);
   const rest = f.filter(n => !slides.includes(n));
-  const top = rest.filter(n => n.destaque).concat(rest.filter(n => !n.destaque)).slice(0,2);
+  const top = rest.length >= 4 ? rest.filter(n => n.destaque).concat(rest.filter(n => !n.destaque)).slice(0,2) : [];
   document.getElementById("dest").innerHTML = top.map(n => `<button class="dc" data-id="${esc(n.id)}">
       <div class="mini">${mini(n)}</div><div><span class="tag">${esc(n.comp)}</span><h3>${esc(n.titulo)}</h3></div></button>`).join("");
   document.getElementById("dest").style.display = top.length ? "" : "none";
