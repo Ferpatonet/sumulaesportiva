@@ -116,6 +116,8 @@ aside h2{font-size:26px}
 .ag{list-style:none;margin:12px 0 28px;padding:0}
 .ag li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
 .ag b{font-family:var(--hd);font-size:19px;color:var(--red)}
+.ag li{cursor:pointer}.ag li:hover span{text-decoration:underline;text-decoration-color:var(--red)}
+.ag li span::after{content:" ›";color:var(--red);font-weight:700}
 .note{background:var(--card);border-radius:6px;padding:16px;font-size:14px;color:var(--mut)}
 .empty{color:var(--mut);padding:24px 0}
 @media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}}
@@ -164,7 +166,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 .dh{background:var(--red);color:#fff;padding:26px 24px 22px;position:relative}
 .dh h2{font-size:clamp(28px,4vw,40px);font-weight:800;padding-right:44px}
 .dh p{margin:12px 0 0;font-size:17px}
-.x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:rgba(0,0,0,.25);color:#fff;border-radius:50%;font-size:22px}
+.x{position:absolute;z-index:3;top:10px;right:10px;width:44px;height:44px;border:0;background:rgba(0,0,0,.25);color:#fff;border-radius:50%;font-size:22px}
 .db{padding:22px 24px 28px}
 .db p{margin:0 0 14px;max-width:68ch}
 .by{font-size:14px;color:var(--mut);margin-bottom:18px}
@@ -226,7 +228,8 @@ document.getElementById("upd").textContent = isNaN(upd) ? "" :
 const t = D.ticker.map(x => `<span><b>●</b>${esc(x)}</span>`).join("");
 document.getElementById("tick").innerHTML = t + t;
 
-document.getElementById("agenda").innerHTML = D.agenda.map(a => `<li><b>${esc(a.d)}</b><span>${esc(a.t)}</span></li>`).join("");
+const AG = D.agenda || [];
+document.getElementById("agenda").innerHTML = AG.map((a, i) => `<li data-ag="${i}" tabindex="0" role="button"><b>${esc(a.d)}</b><span>${esc(a.t)}</span></li>`).join("");
 
 const board = n => n.placar ? `<div class="board">
   <div class="row"><span class="tm">${esc(n.placar.a)}</span><span class="sc">${esc(n.placar.pa)}</span></div>
@@ -345,8 +348,31 @@ function open(id){
   try { dlg.showModal(); } catch(e) { dlg.setAttribute("open",""); }
   dlg.scrollTop = 0;
 }
+// Agenda: abre uma nota curta sobre o evento (campo "nota"), com link para a matéria relacionada ("rel") quando houver
+const palavras = t => new Set(String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").split(/[^a-z0-9]+/).filter(w => w.length > 3));
+function relDe(a){
+  if (a.rel) return news.find(n => n.id === a.rel);
+  const pa = palavras(a.t); let best = null, bs = 1;
+  for (const n of news) { const pn = palavras(n.titulo + " " + n.comp + " " + n.linha); let k = 0; pa.forEach(w => pn.has(w) && k++); if (k > bs) { bs = k; best = n; } }
+  return best;
+}
+function openAg(i){
+  const a = AG[i]; if (!a) return;
+  const r = relDe(a);
+  const texto = a.nota ? (Array.isArray(a.nota) ? a.nota : [a.nota]) : (r ? [] : ["Mais detalhes sobre este evento serão publicados aqui mais perto da data."]);
+  document.getElementById("dIn").innerHTML = `<div class="dh"><button class="x" aria-label="Fechar">×</button>
+    <div class="kick">Agenda · ${esc(a.d)}</div><h2 id="dt">${esc(a.t)}</h2></div>
+    <div class="db">${texto.map(p => `<p>${esc(p)}</p>`).join("")}
+    ${r ? `<p style="margin-top:18px"><b>Matéria relacionada:</b></p><button class="cta" style="background:var(--red);color:#fff;height:auto;min-height:48px;padding:10px 18px;text-align:left" data-goto="${esc(r.id)}">${esc(r.titulo)}</button>` : ""}
+    ${a.fonte && a.fonte.u ? `<div class="src"><b>Fonte:</b><br><a href="${esc(a.fonte.u)}" target="_blank" rel="noopener">${esc(a.fonte.n || a.fonte.u)}</a></div>` : ""}</div>`;
+  try { dlg.showModal(); } catch(e) { dlg.setAttribute("open",""); }
+  dlg.scrollTop = 0;
+}
+document.getElementById("agenda").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.dataset.ag) { e.preventDefault(); openAg(+e.target.dataset.ag); } });
 document.body.addEventListener("click", e => {
   if (e.target.closest(".x")) { dlg.close(); return; }
+  const g = e.target.closest("[data-goto]"); if (g) { open(g.dataset.goto); return; }
+  const ag = e.target.closest("[data-ag]"); if (ag) { openAg(+ag.dataset.ag); return; }
   if (e.target === dlg) { dlg.close(); return; }
   const el = e.target.closest("[data-id]"); if (el && !el.closest("dialog")) open(el.dataset.id);
 });
