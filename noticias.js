@@ -1,15 +1,15 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-17T23:15:00-03:00",
+  "atualizado": "2026-12-18T06:11:00-03:00",
   "ticker": [
-    "Copa do Rei: Vini Jr. marca, Endrick dá assistência e Real Madrid avança",
-    "Endrick após o jogo: \"Quero sair, ter minutos, jogar\"",
-    "Mundial de vôlei: Renata cai no tie-break e semifinais saem sem brasileiros",
-    "Pré-Libertadores 2027: Athletico pega Real Potosí ou Melgar; Santos encara o Everton",
+    "NFL: Purdy lança três TDs e 49ers chegam a 13-1 contra os Chargers",
+    "Joaquín Papa desembarca no Rio e começa reuniões no Flamengo",
+    "Ex-alvo do Flamengo, André Jardine é anunciado pelo Orlando City",
+    "Pavlidis marca dois e Benfica vira sobre o Tondela na Taça de Portugal",
+    "Everton goleia o Fleetwood e completa as semis da Copa da Liga Inglesa",
+    "Napoli recua por André, e Corinthians faz contraproposta",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1, no Germano Krüger",
-    "Haas contrata Kokoro Sato, primeira japonesa da F1 Academy",
-    "NBA: Tatum decide e Celtics chegam a oito vitórias seguidas",
-    "Bundesliga fecha 2026 com Leipzig x Dortmund no sábado"
+    "Conselho Técnico da Série A 2027 se reúne hoje na CBF"
   ],
   "agenda": [
     {
@@ -101,11 +101,414 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "nfl-49ers-vencem-chargers-13-1",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-17",
+      "destaque": true,
+      "titulo": "Purdy lança três touchdowns e 49ers chegam a 13-1 com vitória sobre os Chargers",
+      "linha": "San Francisco vence por 31 a 21 em Los Angeles, mantém a ponta da NFC e segue na briga pela folga na primeira rodada dos playoffs.",
+      "placar": {
+        "a": "Chargers",
+        "pa": "21",
+        "b": "49ers",
+        "pb": "31",
+        "nota": "Semana 15 · Thursday Night Football"
+      },
+      "corpo": [
+        "O San Francisco 49ers abriu a semana 15 da NFL com mais uma vitória. Na noite de quinta-feira (17), no SoFi Stadium, o time bateu o Los Angeles Chargers por 31 a 21 e chegou a 13 vitórias e uma derrota, campanha que só aparece pela terceira vez na história da franquia a esta altura da temporada.",
+        "Brock Purdy comandou o ataque com 24 passes completos em 33 tentativas, 327 jardas, três touchdowns e uma interceptação. O recebedor Mike Evans somou 106 jardas em cinco recepções, e o time de San Francisco terminou com 434 jardas contra 319 do adversário. Do lado dos Chargers, Justin Herbert lançou para 291 jardas e dois touchdowns, mas a equipe converteu só uma de 13 terceiras descidas.",
+        "Já classificados e campeões da NFC Oeste, os 49ers mantêm um jogo de vantagem sobre o Chicago Bears na liderança da conferência, de olho na folga da primeira rodada dos playoffs. Os Chargers, eliminados desde o início do mês, caem para 2-12. O próximo Thursday Night Football, na véspera de Natal, é Houston Texans x Philadelphia Eagles."
+      ],
+      "fontes": [
+        {
+          "n": "theScore",
+          "u": "https://www.thescore.com/nfl/event/140785"
+        },
+        {
+          "n": "ABC7 / ESPN",
+          "u": "https://abc7news.com/post/49ers-chase-first-round-bye-chargers-try-spring-thursday-night-spoiler/20169036/"
+        },
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nfl/schedule/tnf"
+        }
+      ]
+    },
+    {
+      "id": "benfica-tondela-taca-de-portugal-pavlidis",
+      "cat": "mundial",
+      "comp": "Liga Portugal",
+      "data": "2026-12-17",
+      "titulo": "Pavlidis marca duas vezes e Benfica vira sobre o Tondela na Taça de Portugal",
+      "linha": "Com time quase todo reserva, encarnados saem atrás, perdem pênalti e vencem por 3 a 1 na Luz para chegar às quartas de final.",
+      "placar": {
+        "a": "Benfica",
+        "pa": "3",
+        "b": "Tondela",
+        "pb": "1",
+        "nota": "Taça de Portugal · oitavas de final"
+      },
+      "corpo": [
+        "O Benfica precisou de reação para seguir na Taça de Portugal. Na noite de quinta-feira (17), no Estádio da Luz, o time de Marco Silva levou um gol cedo, de Xabi Huarte, em chute de longe por volta dos dez minutos, e só virou no segundo tempo, vencendo o Tondela por 3 a 1 pelas oitavas de final.",
+        "O treinador mudou quase toda a equipe em relação ao jogo anterior, contra o Braga, e a resposta veio do banco: Prestianni entrou no intervalo, empatou em chute desviado e deu o cruzamento para o primeiro gol de Pavlidis. O grego fechou a conta perto do fim, aproveitando falha da defesa visitante. Antes disso, Jhon Durán desperdiçou um pênalti, defendido pelo goleiro Ruly Garcia.",
+        "Com a classificação, o Benfica se junta a Sporting e Porto, que avançaram no início da semana. O Braga, quarto clube grande do país, só entra em campo pelas oitavas em 3 de janeiro, fora de casa, contra o Gil Vicente."
+      ],
+      "fontes": [
+        {
+          "n": "A Bola",
+          "u": "https://www.abola.pt/noticias/marco-a-contragosto-teve-de-ir-ao-banco-levantar-as-economias-cronica-2026121723282243814"
+        },
+        {
+          "n": "Maisfutebol",
+          "u": "https://maisfutebol.iol.pt/taca/taca-de-portugal/taca-benfica-tondela-3-1-cronica"
+        },
+        {
+          "n": "DNoticias",
+          "u": "https://www.dnoticias.pt/2026/12/15/516357-benfica-fc-porto-e-sporting-com-via-aberta-rumo-aos-quartos-de-final/"
+        }
+      ]
+    },
+    {
+      "id": "everton-goleia-fleetwood-copa-da-liga-semifinal",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-17",
+      "titulo": "Everton goleia o Fleetwood, algoz do Arsenal, e completa as semifinais da Copa da Liga Inglesa",
+      "linha": "Time da Premier League vence por 4 a 0 fora de casa e acaba com a campanha da zebra da quarta divisão.",
+      "placar": {
+        "a": "Fleetwood",
+        "pa": "0",
+        "b": "Everton",
+        "pb": "4",
+        "nota": "Copa da Liga Inglesa · quartas de final"
+      },
+      "corpo": [
+        "A campanha surpreendente do Fleetwood Town na Copa da Liga Inglesa terminou na quinta-feira (17). Jogando no Highbury Stadium, o time que ocupa o nono lugar da League Two, a quarta divisão do país, perdeu por 4 a 0 para o Everton e ficou fora das semifinais.",
+        "O Fleetwood havia chegado às quartas eliminando, entre outros, o Sheffield United e o Arsenal, este nos pênaltis, depois de empate por 1 a 1. Contra o Everton, que não contou com o dinamarquês Norgaard, operado no tendão de Aquiles, não houve espaço para nova surpresa.",
+        "O Everton se junta a Liverpool, Manchester City e Crystal Palace, que avançaram na quarta-feira (16): o Liverpool venceu o Bournemouth por 4 a 2, o City goleou o Bradford por 5 a 0 e o Palace bateu o Sunderland por 1 a 0."
+      ],
+      "fontes": [
+        {
+          "n": "Football Web Pages",
+          "u": "https://www.footballwebpages.co.uk/efl-cup/20261217"
+        },
+        {
+          "n": "Football Web Pages",
+          "u": "https://www.footballwebpages.co.uk/efl-cup/20261216"
+        },
+        {
+          "n": "Sports Mole",
+          "u": "https://sportsmole.co.uk/football/fleetwood-town/league-cup/preview/fleetwood-vs-everton-prediction-team-news-lineups_611227.html"
+        }
+      ]
+    },
+    {
+      "id": "jardine-orlando-city-ex-alvo-flamengo",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-17",
+      "titulo": "Ex-alvo do Flamengo, André Jardine é anunciado pelo Orlando City",
+      "linha": "Técnico brasileiro assina com o clube da MLS até a temporada 2029-30, depois de o Flamengo optar por Joaquín Papa.",
+      "corpo": [
+        "André Jardine tem novo destino, e não é o futebol brasileiro. O Orlando City, dos Estados Unidos, anunciou na quinta-feira (17) o treinador como seu novo comandante, com contrato válido até a temporada 2029-30 da MLS.",
+        "O nome de Jardine esteve na lista do Flamengo para substituir Leonardo Jardim, mas o clube carioca acabou acertando com o uruguaio Joaquín Papa. Segundo o Lance!, a proposta financeira do Orlando foi superior à do Flamengo, considerada baixa pelos representantes do técnico.",
+        "A ida para a MLS já vinha sendo noticiada desde o início do mês pela imprensa mexicana, que apontava um vínculo de três anos e meio. Jardine terá no elenco do Orlando o atacante francês Antoine Griezmann."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/futebol-nacional/antigo-alvo-do-flamengo-jardine-e-anunciado-por-novo-clube.html"
+        },
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-quinta-17-12.html"
+        },
+        {
+          "n": "Excelsior",
+          "u": "https://www.excelsior.com.mx/deportes/andre-jardine-sera-nuevo-entrenador-orlando-city-dirigira-griezmann"
+        }
+      ]
+    },
+    {
+      "id": "corinthians-andre-napoli-contraproposta",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-17",
+      "titulo": "Napoli recua na oferta por André, e Corinthians faz contraproposta",
+      "linha": "Clube italiano havia oferecido 15 milhões de euros pelo volante de 20 anos; mercado da Série A também mexe com Vasco, Grêmio e Santos.",
+      "corpo": [
+        "A negociação do volante André, de 20 anos, com o Napoli ganhou um novo capítulo nesta quinta-feira (17). De acordo com o Lance!, o clube italiano recuou da oferta inicial de 15 milhões de euros (cerca de R$ 93 milhões), e o Corinthians respondeu com uma contraproposta, à espera de retorno.",
+        "No início do mês, o Corinthians já havia recusado investidas do próprio Napoli e do Olympiacos, da Grécia, que ofereceu 11 milhões de euros pelo jogador, uma das revelações do clube.",
+        "O mercado da Série A teve outras movimentações no dia: o Vasco recebeu do Mirassol proposta de empréstimo do atacante argentino Spinelli até dezembro de 2027, o Grêmio deve perder Cristian Pavón, que recusou renovar com salário menor e está perto do Talleres, e o Santos confirmou a permanência de Cuca no comando."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-quinta-17-12.html"
+        },
+        {
+          "n": "Revista Oeste",
+          "u": "https://revistaoeste.com/esporte/mercado-bola-corinthians-andre-propostas-2027/"
+        }
+      ]
+    },
+    {
+      "id": "palmeiras-orcamento-2027-vendas",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-16",
+      "titulo": "Palmeiras prevê R$ 442 milhões em vendas de jogadores no orçamento de 2027",
+      "linha": "Negociações de atletas respondem por mais de um terço da receita de cerca de R$ 1,3 bilhão projetada pelo clube.",
+      "numero": {
+        "v": "R$ 442 mi",
+        "l": "em vendas de atletas previstas para 2027"
+      },
+      "corpo": [
+        "O Palmeiras conta com a venda de jogadores para fechar as contas de 2027. O orçamento do clube para a próxima temporada prevê R$ 442 milhões com transferências de atletas, valor que representa mais de 34% de uma arrecadação total estimada em cerca de R$ 1,3 bilhão.",
+        "Entre as demais fontes de receita, o planejamento projeta R$ 277,5 milhões em patrocínios e R$ 182,8 milhões com direitos de TV. A previsão é terminar o ano com superávit de R$ 4,5 milhões.",
+        "Os números saem dias depois do título da Copa do Brasil, o quinto do clube, conquistado sobre o Grêmio em Brasília. Em 2027, o Palmeiras disputa a Supercopa contra o Flamengo, em 24 de janeiro, além do Brasileirão, da Libertadores e do Paulista."
+      ],
+      "fontes": [
+        {
+          "n": "Tribuna de Jundiaí",
+          "u": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-preve-mais-de-r-400-milhoes-em-vendas-na-temporada-de-2027/"
+        },
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-quinta-17-12.html"
+        },
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/palmeiras/vitor-roque-e-suspenso-pelo-stjd-e-perdera-final-da-supercopa-entre-palmeiras-e-flamengo.html"
+        }
+      ]
+    },
+    {
+      "id": "relembre-serie-ouro-2026-pato-capinha",
+      "cat": "futsal",
+      "comp": "Paranaense Série Ouro",
+      "data": "2026-12-05",
+      "titulo": "Relembre: como foi a Série Ouro 2026, dos 14 clubes ao tetra seguido do Pato",
+      "linha": "Estadual começou em março, teve Paraná Clube eliminado nas oitavas e uma final de ida com quatro gols de Capinha para o Umuarama.",
+      "corpo": [
+        "A temporada 2026 do Campeonato Paranaense de Futsal Série Ouro começou em 14 de março, com 14 clubes: Acel Chopinzinho, AFI Itaipulândia, Ampére, CAD Guarapuava, Campo Mourão, Cresol Pluma Dois Vizinhos, Manoel Ribas/AERM, Marreco, Palmas, Paraná Clube, Pato, São Miguel, Cascavel e Umuarama.",
+        "Na fase de mata-mata, Pato, Marreco, Campo Mourão e Dois Vizinhos foram direto às quartas de final. Nas oitavas, o Manoel Ribas eliminou o Paraná Clube com duas vitórias, por 2 a 0 e 4 a 1. A decisão reeditou a final de 2024 entre Pato e Umuarama: no jogo de ida, no Ginásio Amário Vieira da Costa, em Umuarama, o placar foi 4 a 4, com os quatro gols do time da casa marcados por Capinha, apontado como artilheiro da competição.",
+        "Na volta, em 5 de dezembro, na Arena Cláudio Petrycoski, o Pato confirmou o quarto título seguido do estadual. O Umuarama, campeão em 2007 e 2008, ficou mais uma vez com o vice, como já havia acontecido em 2024."
+      ],
+      "fontes": [
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/pato-e-umuarama-decidem-titulo-estadual-apos-jogo-eletrizante/"
+        },
+        {
+          "n": "Sicredi Vale do Piquiri",
+          "u": "https://www.sicredi.com.br/coop/vale-piquiri/noticias/noticias/campeonato-paranaense-sicredi-de-futsal-serie-ouro-comeca-em-14-de-marco/"
+        },
+        {
+          "n": "Um Dois Esportes",
+          "u": "https://www.umdoisesportes.com.br/parana-clube/parana-clube-encerra-temporada-futsal-eliminacao-campeonato-paranaense/"
+        }
+      ]
+    },
+    {
+      "id": "relembre-campeoes-lnf-magnus-jaragua",
+      "cat": "futsal",
+      "comp": "LNF",
+      "data": "2026-12-12",
+      "titulo": "Relembre: os campeões da Liga Nacional de Futsal desde 2015 e o caminho do Magnus até o tri",
+      "linha": "Clube de Sorocaba, campeão em 2020 e 2026, foi vice três vezes no período; Jaraguá segue como maior vencedor da competição.",
+      "corpo": [
+        "O título conquistado pelo Magnus em dezembro de 2026 foi o terceiro do clube de Sorocaba na Liga Nacional de Futsal. Fundado em 2014 com o nome Futsal Brasil Kirin e rebatizado em 2016, o time ganhou a LNF pela primeira vez em 2014 e repetiu o feito em 2020, quando bateu o Corinthians na final por 3 a 0, em Votorantim, depois de empate por 1 a 1 na ida, e se tornou o primeiro campeão invicto da competição.",
+        "Na última década, a liga teve campeões variados: Carlos Barbosa (2015), Corinthians (2016 e 2022), Joinville (2017), Pato (2018 e 2019), Magnus (2020), Cascavel (2021), Atlântico (2023) e Jaraguá (2024 e 2025). O Magnus ainda foi vice em 2016, 2019 e 2021.",
+        "Mesmo sem vencer em 2026, o Jaraguá segue como o maior campeão da história da LNF, com seis títulos, seguido pelo Carlos Barbosa, com cinco. O Paraná soma conquistas com Pato e Cascavel no período."
+      ],
+      "fontes": [
+        {
+          "n": "Wikipedia (LNF)",
+          "u": "https://en.wikipedia.org/wiki/Liga_Nacional_de_Futsal"
+        },
+        {
+          "n": "Wikipedia (Magnus Futsal)",
+          "u": "https://en.wikipedia.org/wiki/Magnus_Futsal"
+        },
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://www.gazetaesportiva.com/?p=2956368"
+        }
+      ]
+    },
+    {
+      "id": "relembre-campeoes-recentes-copa-do-brasil-futsal",
+      "cat": "futsal",
+      "comp": "Copa do Brasil de Futsal",
+      "data": "2026-08-27",
+      "titulo": "Relembre: Dois Vizinhos, Ceará, Pato e Atlântico, os campeões recentes da Copa do Brasil de futsal",
+      "linha": "Antes do título do Joinville em 2026, competição da CBFS teve decisões levadas à prorrogação e dois campeões paranaenses.",
+      "corpo": [
+        "A Copa do Brasil de futsal, organizada pela CBFS em mata-mata com jogos de ida e volta, costuma ter finais apertadas. Em 2020, o Dois Vizinhos, do Paraná, ficou com o título sobre o Ceará. No ano seguinte, os cearenses deram o troco no próprio destino: em 26 de setembro de 2021, empataram por 2 a 2 na ida e venceram o Jaraguá na prorrogação da volta, na Arena Jaraguá, para levantar a taça pela primeira vez.",
+        "Em 2022, foi a vez do Pato. O time de Pato Branco venceu o Jijoca por 2 a 1 na ida e, mesmo derrotado por 5 a 4 na volta, em Cruz (CE), garantiu o título com um 1 a 0 na prorrogação, em 18 de setembro. Em 2024, o Atlântico, de Erechim, venceu o Fortaleza nos dois jogos, por 4 a 3 e 3 a 2, e foi campeão no CFO, em 29 de setembro.",
+        "Em 2026, o Joinville encerrou a sequência ao bater o Minas na decisão. Em caso de empate no placar agregado, o regulamento prevê prorrogação de dois tempos de cinco minutos e, persistindo a igualdade, disputa de pênaltis."
+      ],
+      "fontes": [
+        {
+          "n": "Diário do Nordeste",
+          "u": "https://diariodonordeste.verdesmares.com.br/jogada/e-campeao-ceara-vence-o-jaragua-na-prorrogacao-e-conquista-titulo-da-copa-do-brasil-de-futsal-1.3140904"
+        },
+        {
+          "n": "O Povo",
+          "u": "https://www.opovo.com.br/esportes/mais-esportes/2022/09/18/futsal-jijoca-forca-prorrogacao-mas-e-superado-pelo-pato-e-fica-com-o-vice-da-copa-do-brasil.html"
+        },
+        {
+          "n": "O Povo+",
+          "u": "https://mais.opovo.com.br/jornal/esportes/2024/09/30/no-cfo-fortaleza-perde-para-atlantico-e-e-vice-campeao-da-copa-do-brasil-de-futsal.html"
+        }
+      ]
+    },
+    {
+      "id": "balanco-2026-stock-car-mitsubishi-triplice-coroa",
+      "cat": "automobilismo",
+      "comp": "Stock Car",
+      "data": "2026-12-13",
+      "titulo": "Balanço 2026 da Stock Car: Mitsubishi fatura a tríplice coroa e 12 pilotos vencem corridas",
+      "linha": "Fraga leva o título de pilotos, Eurofarma RC o de equipes e a montadora japonesa é bicampeã, com 12 vitórias em 23 provas.",
+      "numero": {
+        "v": "12",
+        "l": "vitórias da Mitsubishi em 23 corridas"
+      },
+      "corpo": [
+        "A temporada 2026 da Stock Car terminou com domínio da Mitsubishi. A marca japonesa ficou com os três títulos em disputa: o de pilotos, com Felipe Fraga, da Eurofarma RC; o de equipes, com a própria Eurofarma, que fechou a conta na penúltima etapa, no Velopark; e o de montadoras, o segundo seguido, por 2.657 pontos a 2.608.",
+        "Os carros da Mitsubishi venceram 12 das 23 corridas, com cinco poles e 31 pódios. Fraga e Felipe Baptista ganharam quatro provas cada. Na classificação final de pilotos, Fraga somou 1.005 pontos, contra 950 de Guilherme Salas e 948 de Gaetano Di Mauro.",
+        "O ano foi de equilíbrio entre os vencedores, com 12 pilotos diferentes no alto do pódio. Na decisão em Interlagos, Felipe Massa ganhou a corrida sprint, em 12 de dezembro, e Salas venceu a principal no dia seguinte. Fora das pistas, a temporada teve a saída da Scuderia Bandeiras, em junho, após perder o recurso sobre as desclassificações em Goiânia."
+      ],
+      "fontes": [
+        {
+          "n": "Carzin",
+          "u": "https://carzin.com.br/eventos/mitsubishi-conquista-triplice-coroa-stock-car-bicampea-montadoras.html"
+        },
+        {
+          "n": "ABCdoABC",
+          "u": "https://abcdoabc.com.br/salas-vence-em-interlagos-e-fica-vice-stock-car/"
+        },
+        {
+          "n": "Wikipedia",
+          "u": "https://en.wikipedia.org/wiki/2026_Stock_Car_Pro_Series"
+        }
+      ]
+    },
+    {
+      "id": "relembre-brasil-bowl-crocodiles-maiores-campeoes",
+      "cat": "nfl",
+      "comp": "BFA",
+      "data": "2026-12-13",
+      "titulo": "Relembre: com o título inédito do Locomotiva, Coritiba Crocodiles seguem como maiores campeões do Brasil Bowl",
+      "linha": "Time paranaense tem quatro títulos nacionais, o último em 2025, sobre o Recife Mariners, no Couto Pereira.",
+      "corpo": [
+        "A conquista do Minas Locomotiva no Brasil Bowl de 2026 não mudou o topo da lista de campeões do futebol americano nacional. O Coritiba Crocodiles continua como o maior vencedor da decisão, com quatro títulos: 2013, 2014, 2022 e 2025. Galo FA e Timbó Rex aparecem logo atrás, com três conquistas cada.",
+        "O tetra dos Crocodiles veio em 6 de dezembro de 2025, no Couto Pereira, em Curitiba, com vitória por 28 a 22 sobre o Recife Mariners, que tentava o bicampeonato. Antes da partida, o time paranaense homenageou três jogadores que morreram em um acidente em setembro de 2024.",
+        "Em 2026, o campeão paranaense parou no Sul Bowl, diante do Timbó Rex, e a decisão nacional ficou com o Locomotiva, que conquistou o título pela primeira vez."
+      ],
+      "fontes": [
+        {
+          "n": "Um Dois Esportes",
+          "u": "https://www.umdoisesportes.com.br/coritiba/crocodiles-tetracampeao-brasil-bowl-2025/"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/futebol-americano-bfa-brasil-bowl-cavalaria-e-minas-locomotiva-disputam-final-historica-pelo-titulo-inedito/AozhOaSa/"
+        }
+      ]
+    },
+    {
+      "id": "copa-do-mundo-basquete-2027-catar-guia",
+      "cat": "basquete",
+      "comp": "FIBA",
+      "data": "2026-12-18",
+      "titulo": "Copa do Mundo de basquete 2027: datas, sedes e o caminho do Brasil até Doha",
+      "linha": "Torneio com 32 seleções será disputado de 27 de agosto a 12 de setembro, em quatro arenas da capital do Catar; sorteio dos grupos é em março.",
+      "numero": {
+        "v": "32",
+        "l": "seleções na Copa do Mundo de 2027"
+      },
+      "corpo": [
+        "Já classificada, a seleção brasileira de basquete tem data marcada para a próxima Copa do Mundo: o torneio será disputado de 27 de agosto a 12 de setembro de 2027, em Doha, no Catar. Serão 32 seleções e 92 jogos, na primeira edição realizada no Oriente Médio e no norte da África e na maior competição da FIBA concentrada em uma só cidade.",
+        "Os jogos serão distribuídos por quatro arenas: Lusail Arena, que recebe a final, Duhail Arena, Al Attiyah Arena e Al Janoub, que foi estádio da Copa do Mundo de futebol de 2022. A escolha do Catar como sede foi confirmada pela FIBA em 2023.",
+        "As eliminatórias reuniram 80 seleções em 420 jogos e terminam na janela do início de 2027, quando o Brasil enfrenta República Dominicana e Estados Unidos. O sorteio dos grupos da Copa está marcado para 19 de março de 2027, e as melhores campanhas no Catar também valem vaga para os Jogos Olímpicos de Los Angeles 2028 ou para o Pré-Olímpico."
+      ],
+      "fontes": [
+        {
+          "n": "FIBA",
+          "u": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027/draw"
+        },
+        {
+          "n": "FIBA",
+          "u": "https://about.fiba.basketball/es/news/get-ready-world-cup-2027-venues-confirmed-with-exactly-two-years-to-go"
+        },
+        {
+          "n": "Máquina do Esporte",
+          "u": "https://maquinadoesporte.com.br/basquete/apos-futebol-catar-sediara-copa-do-mundo-de-basquete-masculino-de-2027/"
+        }
+      ]
+    },
+    {
+      "id": "relembre-campeoes-copa-do-brasil-2022-2026",
+      "cat": "futebol",
+      "comp": "Copa do Brasil",
+      "data": "2026-12-06",
+      "titulo": "Relembre: os campeões da Copa do Brasil de 2022 a 2026 e o penta do Palmeiras",
+      "linha": "Flamengo, São Paulo, Flamengo, Corinthians e Palmeiras dividem as últimas cinco taças; Cruzeiro segue como maior campeão.",
+      "corpo": [
+        "O título do Palmeiras sobre o Grêmio, em 6 de dezembro, na primeira final em jogo único da história da Copa do Brasil, no Mané Garrincha, fechou mais um ciclo de campeões variados. Flaco López, de pênalti, e Jhon Arias marcaram para o time de Abel Ferreira, e Wallace descontou para os gaúchos: 2 a 1.",
+        "Nos anos anteriores, a taça passou por Flamengo (2022, sobre o Corinthians), São Paulo (2023, sobre o Flamengo), Flamengo de novo (2024, sobre o Atlético-MG) e Corinthians (2025). O título corintiano veio depois de 0 a 0 na Neo Química Arena e vitória por 2 a 1 sobre o Vasco no Maracanã, em 21 de dezembro de 2025, com gols de Yuri Alberto e Memphis.",
+        "Com a conquista de 2026, que se soma às de 1998, 2012, 2015 e 2020, o Palmeiras chegou a cinco títulos e igualou Flamengo e Grêmio. O Cruzeiro, com seis, continua como o maior campeão da competição; o Corinthians tem quatro."
+      ],
+      "fontes": [
+        {
+          "n": "CBF",
+          "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/palmeiras-e-penta-da-copa-do-brasil"
+        },
+        {
+          "n": "Tribuna de Jundiaí",
+          "u": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-conquista-quinto-titulo-e-se-torna-um-dos-segundos-maiores-campeoes-da-copa-do-brasil/"
+        },
+        {
+          "n": "CBF",
+          "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/times/a/copa-do-brasil-titulo-do-corinthians-encerra-temporada-de-2025-do-futebol-brasileiro"
+        }
+      ]
+    },
+    {
+      "id": "flamengo-joaquin-papa",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-17",
+      "titulo": "Joaquín Papa desembarca no Rio e começa a planejar o Flamengo de 2027",
+      "linha": "Uruguaio de 40 anos, contratado até dezembro de 2028 para substituir Leonardo Jardim, tem reuniões no Ninho do Urubu nesta sexta e no sábado.",
+      "corpo": [
+        "O novo técnico do Flamengo já está no Rio de Janeiro. O uruguaio Joaquín Papa, de 40 anos, desembarcou no Galeão na quinta-feira (17), sem dar entrevistas, e tem reuniões marcadas no Ninho do Urubu nesta sexta (18) e no sábado (19) com o coordenador técnico Eduardo Barroca. A apresentação oficial ainda não tem data.",
+        "Anunciado no dia 11, Papa assinou contrato até dezembro de 2028 e chega para o lugar de Leonardo Jardim, que deixou o bicampeão brasileiro ao fim da temporada. Ele vem de um 2026 vitorioso no Independiente del Valle, do Equador, com os títulos do campeonato nacional, da Copa do Equador e da Supercopa do país.",
+        "Entre os primeiros temas da nova comissão está o lateral uruguaio Viña, que volta ao clube depois de o Cruzeiro não exercer a opção de compra. Também na quinta-feira, André Jardine, outro nome que esteve na lista do Flamengo, foi anunciado pelo Orlando City, dos Estados Unidos."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/flamengo/joaquin-papa-desembarca-no-rio-de-janeiro-para-iniciar-trabalhos-no-flamengo.html"
+        },
+        {
+          "n": "SBT News",
+          "u": "https://sbtnews.sbt.com.br/noticia/brasil/flamengo-anuncia-joaquin-papa-como-novo-tecnico"
+        },
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/futebol-nacional/vina-nao-fica-no-cruzeiro-e-voltara-ao-flamengo-em-2027.html"
+        }
+      ]
+    },
+    {
       "id": "real-madrid-avila-copa-do-rei-vini-endrick",
       "cat": "mundial",
       "comp": "LaLiga",
       "data": "2026-12-17",
-      "destaque": true,
       "titulo": "Vini Jr. marca, Endrick dá assistência e Real Madrid avança na Copa do Rei",
       "linha": "Merengues vencem o Real Ávila, da quarta divisão, por 3 a 1; depois do jogo, Endrick diz que quer sair para ter minutos.",
       "placar": {
@@ -133,14 +536,14 @@ window.PORTAL = {
           "n": "RFEF",
           "u": "https://rfef.es/es/noticias/navidades-adelantadas-con-los-dieciseisavos-de-copa"
         }
-      ]
+      ],
+      "destaque": true
     },
     {
       "id": "mundial-volei-renata-eliminado-semifinais-definidas",
       "cat": "volei",
       "comp": "Mundial de Vôlei",
       "data": "2026-12-17",
-      "destaque": true,
       "titulo": "Mundial de vôlei: Renata perde no tie-break e semifinais saem sem brasileiros",
       "linha": "Zawiercie x Al Ahly e Perugia x Foolad Sirjan disputam as vagas na final no sábado, na Polônia.",
       "placar": {
@@ -2773,29 +3176,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "flamengo-joaquin-papa",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-11",
-      "titulo": "Flamengo aposta no uruguaio Joaquín Papa para substituir Leonardo Jardim",
-      "linha": "Técnico de 40 anos chega do Independiente del Valle com contrato de dois anos; Eduardo Barroca vira coordenador técnico.",
-      "corpo": [
-        "O Flamengo já tem comandante para 2027. Na sexta-feira (11), o clube anunciou o uruguaio Joaquín Papa, de 40 anos, como novo técnico, com contrato de duas temporadas. Ele assume o lugar de Leonardo Jardim, que deixou o bicampeão brasileiro ao fim da temporada usando uma cláusula do contrato.",
-        "Papa chega depois de um 2026 vitorioso no Independiente del Valle, do Equador, onde conquistou o campeonato nacional, a Copa do Equador e a Supercopa do país. O treinador começa a trabalhar no Rio em janeiro.",
-        "No mesmo anúncio, o Flamengo apresentou Eduardo Barroca como coordenador técnico, cargo fixo que fará a ponte entre a comissão do time profissional e setores como análise de desempenho, scouting, departamento médico, preparação física e categorias de base."
-      ],
-      "fontes": [
-        {
-          "n": "SBT News",
-          "u": "https://sbtnews.sbt.com.br/noticia/brasil/flamengo-anuncia-joaquin-papa-como-novo-tecnico"
-        },
-        {
-          "n": "O Liberal",
-          "u": "https://www.oliberal.com/esportes/flamengo-anuncia-uruguaio-joaquin-papa-como-novo-treinador-e-eduardo-barroca-como-coordenador-1.1203612"
-        }
-      ]
-    },
-    {
       "id": "psg-bi-intercontinental",
       "cat": "futebol",
       "comp": "Copa Intercontinental",
@@ -5139,11 +5519,11 @@ window.PORTAL = {
       "id": "nfl-2026",
       "cat": "nfl",
       "nome": "NFL 2026",
-      "atualizado": "2026-12-17",
-      "nota": "Temporada regular · após a semana 14 · antes de 49ers x Chargers",
+      "atualizado": "2026-12-18",
+      "nota": "Temporada regular · semana 15 em andamento · após 49ers x Chargers",
       "fonte": {
-        "n": "ESPN",
-        "u": "https://www.espn.com/nfl/standings"
+        "n": "theScore",
+        "u": "https://www.thescore.com/nfl/event/140785"
       },
       "grupos": [
         {
@@ -5228,7 +5608,7 @@ window.PORTAL = {
             [
               "15",
               "Los Angeles Chargers",
-              "2-11"
+              "2-12"
             ],
             [
               "16",
@@ -5249,7 +5629,7 @@ window.PORTAL = {
             [
               "1",
               "San Francisco 49ers",
-              "12-1"
+              "13-1"
             ],
             [
               "2",
@@ -5533,6 +5913,8 @@ window.PORTAL = {
     "paranaense-2027-primeira-rodada-datas-horarios",
     "stock-car-divulga-calendario-2027-chapeco-abertura",
     "real-madrid-avila-copa-do-rei-vini-endrick",
-    "mundial-volei-renata-eliminado-semifinais-definidas"
+    "mundial-volei-renata-eliminado-semifinais-definidas",
+    "jardine-orlando-city-ex-alvo-flamengo",
+    "nfl-49ers-vencem-chargers-13-1"
   ]
 };
