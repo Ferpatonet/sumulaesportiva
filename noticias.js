@@ -1,28 +1,28 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-18T06:11:00-03:00",
+  "atualizado": "2026-12-18T12:08:00-03:00",
   "ticker": [
-    "NFL: Purdy lança três TDs e 49ers chegam a 13-1 contra os Chargers",
-    "Joaquín Papa desembarca no Rio e começa reuniões no Flamengo",
-    "Ex-alvo do Flamengo, André Jardine é anunciado pelo Orlando City",
-    "Pavlidis marca dois e Benfica vira sobre o Tondela na Taça de Portugal",
-    "Everton goleia o Fleetwood e completa as semis da Copa da Liga Inglesa",
-    "Napoli recua por André, e Corinthians faz contraproposta",
-    "Paranaense 2027: Operário x Maringá abre o estadual em 6/1, no Germano Krüger",
-    "Conselho Técnico da Série A 2027 se reúne hoje na CBF"
+    "Coritiba troca Diadora pela Macron e será o 1º clube brasileiro da marca",
+    "Serie A: líder Lazio visita o Frosinone; Inter vai a Lecce nesta sexta",
+    "NFL: Bears x Bills, duelo de 11-2, agita a semana 15 no sábado",
+    "WEC 2027: 6 Horas de São Paulo serão em 11 de julho, em Interlagos",
+    "Schick lidera a artilharia da Bundesliga sem Kane",
+    "Final mundial do kart Rotax será no Chile em 2027",
+    "Goiás aposta em Roger Silva para a Série B de 2027",
+    "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
     {
-      "d": "18/12 · 11h",
-      "t": "Conselho Técnico da Série A 2027, na sede da CBF (Rio)",
-      "rel": "brasileirao-2027-regulamento",
+      "d": "18/12 · 14h30",
+      "t": "Frosinone x Lazio — Serie A italiana",
+      "rel": "serie-a-italiana-rodada-16-frosinone-lazio-lecce-inter",
       "nota": [
-        "Os 20 clubes da Série A de 2027 se reúnem na sede da CBF, no Rio de Janeiro, para o Conselho Técnico do Brasileirão. O regulamento já divulgado acaba com o limite de transferências entre clubes da elite e muda as regras de inscrição de atletas.",
-        "O campeonato começa em 27 de janeiro e termina em 1º de dezembro de 2027."
+        "A líder Lazio, ainda invicta, abre a 16ª rodada do Italiano visitando o Frosinone, sexto colocado, no Stadio Benito Stirpe. O time de Gattuso vem da vitória sobre a Roma no clássico.",
+        "Mais tarde, às 16h45, a Inter visita o Lecce."
       ],
       "fonte": {
-        "n": "CBF",
-        "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/cbf-divulga-regulamento-e-plano-geral-de-acao-do-brasileirao-serie-a-2027"
+        "n": "Sports Mole",
+        "u": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html"
       }
     },
     {
@@ -100,6 +100,237 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "coritiba-troca-diadora-pela-macron-2027",
+      "cat": "futebol",
+      "comp": "Coritiba",
+      "data": "2026-12-14",
+      "destaque": false,
+      "titulo": "Coritiba acerta com a Macron e será o primeiro clube brasileiro da marca italiana em 2027",
+      "linha": "Acordo encerra a parceria com a Diadora, que fornece os uniformes do Coxa desde junho de 2024.",
+      "corpo": [
+        "O Coritiba vai trocar de fornecedora de material esportivo para a temporada 2027. O clube acertou com a italiana Macron, que assume o lugar da Diadora e passa a ter no Coxa o seu primeiro clube no futebol brasileiro. A informação foi publicada inicialmente pelo ge e confirmada por outros veículos no domingo (14).",
+        "A Diadora veste o time do Alto da Glória desde junho de 2024, quando substituiu a marca própria 1909. O contrato atual termina no fim de 2026, condição para que a mudança seja oficializada. Antes de fechar com a Macron, a diretoria também avaliou propostas da espanhola Kelme e da japonesa Mizuno, além da renovação com a fornecedora atual.",
+        "A Macron veste clubes como Crystal Palace, Wrexham, Bologna, Udinese, Alavés e Osasuna, além de mais de 20 seleções, e desde 2023 fornece os uniformes da arbitragem da CBF. A permanência na Série A e a vaga na Sul-Americana de 2027 pesaram na negociação. A data de lançamento e o modelo da nova camisa ainda não foram divulgados."
+      ],
+      "fontes": [
+        {
+          "n": "Correio",
+          "u": "https://www.correio24horas.com.br/esportes/clube-da-serie-a-troca-fornecedora-de-uniformes-e-tera-marca-inedita-no-futebol-nacional-em-2027-1226"
+        }
+      ]
+    },
+    {
+      "id": "goias-roger-silva-serie-b-2027",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-08",
+      "destaque": false,
+      "titulo": "Goiás fecha com Roger Silva, ex-Atlético-GO, para a Série B de 2027",
+      "linha": "Técnico de 41 anos assina até dezembro de 2027 e substitui Mozart, que foi para o Mirassol.",
+      "corpo": [
+        "O Goiás definiu o comandante para a temporada 2027. O clube acertou com Roger Silva, de 41 anos, que deixou o rival Atlético-GO depois de o time perder a chance de subir à Série A nos playoffs, após terminar a fase de pontos em sexto, com 61 pontos. O vínculo, segundo a ESPN, vale até dezembro de 2027.",
+        "Roger Silva chega com currículo de acessos recentes: levou o Athletic-MG à Série B em 2024 e o Londrina à mesma divisão em 2025. No Goiás, ele ocupa a vaga de Mozart, que saiu para o Mirassol. O time esmeraldino fechou a Série B de 2026 em oitavo lugar, com 58 pontos.",
+        "A diretoria prometeu reduzir os gastos com o futebol em 2027. O elenco voltou aos treinos na quarta-feira (16), e o Campeonato Goiano começa em 6 de janeiro."
+      ],
+      "fontes": [
+        {
+          "n": "Space Money",
+          "u": "https://www.spacemoney.com.br/esportes/roger-silva-acerta-com-goias-serie-b-2027/"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-italiana-rodada-16-frosinone-lazio-lecce-inter",
+      "cat": "mundial",
+      "comp": "Serie A italiana",
+      "data": "2026-12-18",
+      "destaque": false,
+      "titulo": "Líder invicta, Lazio abre a 16ª rodada da Serie A contra o Frosinone; Inter visita o Lecce",
+      "linha": "Jogos de sexta-feira antecedem a Supercopa da Itália, em que Lazio e Inter voltam a se cruzar.",
+      "corpo": [
+        "A 16ª rodada do Campeonato Italiano começa nesta sexta-feira (18) com a líder Lazio em campo. O time de Gennaro Gattuso visita o Frosinone no Stadio Benito Stirpe, às 14h30 (de Brasília). Ainda invicta, a equipe chega embalada pela vitória por 2 a 1 sobre a Roma no clássico do último domingo e enfrenta um adversário que ocupa a sexta posição e venceu a Udinese por 3 a 2 na rodada passada.",
+        "Na sequência, às 16h45, a Inter vai a Lecce. O time de Milão vem de empate por 3 a 3 com o Torino, com dois gols de Lautaro Martínez, e sofreu nove gols nos últimos três jogos. O lateral brasileiro Carlos Augusto, lesionado, está fora, assim como Calhanoglu e Zielinski; Thuram e Bastoni voltaram a treinar normalmente. O Lecce está perto da zona de rebaixamento e perdeu os últimos oito confrontos com a Inter pelo campeonato.",
+        "Depois da rodada, Lazio e Inter voltam a se encontrar na semana que vem, pela Supercopa da Itália."
+      ],
+      "fontes": [
+        {
+          "n": "Sports Mole (Frosinone x Lazio)",
+          "u": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html"
+        },
+        {
+          "n": "Sports Mole (Lecce x Inter)",
+          "u": "https://sportsmole.co.uk/football/lecce/preview/lecce-vs-inter-milan-prediction-team-news-lineups_611304.html"
+        },
+        {
+          "n": "Opta Analyst",
+          "u": "https://theanalyst.com/articles/lazio-vs-roma-prediction-serie-a-derby-della-capitale-preview-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "ligue-1-artilharia-lepaul-gouiri-pausa-2026-27",
+      "cat": "mundial",
+      "comp": "Ligue 1",
+      "data": "2026-12-14",
+      "destaque": false,
+      "titulo": "Lepaul, do Rennes, chega à pausa como artilheiro da Ligue 1; Gouiri vem logo atrás",
+      "linha": "Atacante tem 12 gols; Sinayoko, do Paris FC, e Wahi, do Nice, dividem o terceiro lugar com 9.",
+      "corpo": [
+        "A Ligue 1 2026/27 parou para as festas de fim de ano com Estéban Lepaul, do Rennes, na frente da corrida pela artilharia: são 12 gols. O atacante do Olympique de Marselha Amine Gouiri, que marcou os dois gols da vitória sobre o Lyon na última rodada antes da pausa, aparece em segundo, com 11.",
+        "Lassine Sinayoko, do Paris FC, e Elye Wahi, do Nice, têm 9 gols cada. Boulaye Dia, companheiro de Lepaul no Rennes, e Cameron Archer, do Auxerre, somam 7. Entre os jogadores com 6 gols está o espanhol Ferran Torres, do líder PSG.",
+        "No começo de dezembro, Gouiri, Lepaul, Wahi e Sinayoko chegaram a dividir a ponta da lista. O campeonato francês volta no início de janeiro."
+      ],
+      "fontes": [
+        {
+          "n": "Daily Mercato",
+          "u": "https://www.dailymercato.com/news/ligue-1-meilleur-buteur-gouiri-lepaul-wahi-sinayoko-course"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscoreusa.com/news/psg-paris-fc-report-ligue-1-december-12-2026/8xd6hqbM/"
+        }
+      ]
+    },
+    {
+      "id": "bundesliga-artilharia-schick-fullkrug-2026-27",
+      "cat": "mundial",
+      "comp": "Bundesliga",
+      "data": "2026-12-16",
+      "destaque": false,
+      "titulo": "Sem Kane, Schick lidera a corrida pela artilharia da Bundesliga; Füllkrug é o segundo",
+      "linha": "Atacante do Leverkusen marcou em 11 dos 13 jogos e tem 13 gols, recorde do clube nesta altura do campeonato.",
+      "corpo": [
+        "Com Harry Kane fora por lesão de longa duração, a disputa pela artilharia do Campeonato Alemão 2026/27 ficou aberta. Depois de 13 rodadas, quem lidera é o tcheco Patrik Schick, do Bayer Leverkusen: ele balançou a rede em 11 das 13 partidas e soma 13 gols, a melhor marca de um jogador do clube nesse ponto de uma temporada.",
+        "O alemão Niclas Füllkrug, emprestado ao Werder Bremen desde o meio do ano, tem 11 gols desde o retorno. Logo atrás aparecem Younes Ebnoutalib, do Eintracht Frankfurt, e Phillip Tietz, do Mainz, com 8 cada; Igor Matanović, do Freiburg, também está na briga. Ebnoutalib fez três gols na estreia da liga e marcou outros cinco na Copa da Alemanha, incluindo um hat-trick contra o Borussia Dortmund.",
+        "Füllkrug foi o último artilheiro da Bundesliga que não se chamava Kane: dividiu o prêmio com Nkunku em 2022/23, com 16 gols. Schick já foi vice-artilheiro duas vezes, em 2021/22 e 2024/25."
+      ],
+      "fontes": [
+        {
+          "n": "Bundesliga",
+          "u": "https://www.bundesliga.com/en/bundesliga/news/ebnoutalib-matanovic-tietz-in-top-scorers-race-2026-27-40425"
+        }
+      ]
+    },
+    {
+      "id": "relembre-como-9-a-1-lens-estreia-champions",
+      "cat": "mundial",
+      "comp": "Champions League",
+      "data": "2026-11-04",
+      "destaque": false,
+      "titulo": "Relembre: Como faz 9 a 1 no Lens e vira sensação da estreia na Champions",
+      "linha": "Time de Fàbregas foi o primeiro visitante a marcar nove gols num jogo do torneio e é o 4º da fase de liga.",
+      "corpo": [
+        "Estreante na Champions League, o Como escreveu uma das páginas mais marcantes da fase de liga 2026/27 em 4 de novembro: venceu o Lens por 9 a 1, na França. Foi a primeira vez que um time visitante marcou nove gols numa partida da competição; a maior goleada fora de casa até então era o 8 a 2 do Bayern sobre o Barcelona, em 2020, em campo neutro. O grego Tasos Douvikas fez três gols, e o argentino Nico Paz também deixou o seu.",
+        "A trajetória do clube explica o barulho. Em 2019, quando disputava a quarta divisão italiana, o Como foi comprado pelos irmãos indonésios Robert e Michael Hartono. Cesc Fàbregas chegou em 2022 como jogador e assumiu o comando técnico em 2024, ano em que o time voltou à Serie A. Em 2025/26, o quarto lugar no Italiano deu a vaga inédita na Champions.",
+        "Depois de seis das oito rodadas, o Como é o quarto colocado da fase de liga, com 13 pontos e saldo de 14 gols, dentro da zona de classificação direta para as oitavas. A fase de liga termina em janeiro."
+      ],
+      "fontes": [
+        {
+          "n": "AP / Fox News",
+          "u": "https://www.foxnews.com/sports/como-breaks-bayern-munichs-champions-league-record-9-goals-vs-lens"
+        },
+        {
+          "n": "UEFA",
+          "u": "https://www.uefa.com/uefachampionsleague/news/02a9-217ee7d71634-0271b4ccb49a-1000--como-s-remarkable-road-to-the-champions-league/"
+        },
+        {
+          "n": "NBC Sports",
+          "u": "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-table-latest-standings"
+        }
+      ]
+    },
+    {
+      "id": "wec-2027-calendario-datas-6-horas-sao-paulo-11-julho",
+      "cat": "automobilismo",
+      "comp": "WEC",
+      "data": "2026-12-04",
+      "destaque": false,
+      "titulo": "WEC 2027: 6 Horas de São Paulo serão em 11 de julho; veja o calendário completo",
+      "linha": "Temporada tem nove etapas, de março a novembro, com Le Mans em 12 e 13 de junho e a volta de Silverstone.",
+      "corpo": [
+        "O Mundial de Endurance de 2027 terá nove provas, entre 27 de março e 6 de novembro. A temporada começa com o prólogo de testes em Lusail, no Catar, em 21 e 22 de março, e a abertura com os 1.812 km do Catar no dia 27. Depois vêm as 6 Horas de Imola (11 de abril), a volta de Silverstone ao calendário após oito anos (25 de abril) e as 6 Horas de Spa-Francorchamps (15 de maio).",
+        "A 95ª edição das 24 Horas de Le Mans, principal prova do ano, larga no sábado, 12 de junho. Quatro semanas depois, o campeonato desembarca em Interlagos para as 6 Horas de São Paulo, com corrida no domingo, 11 de julho, e programação de 9 a 11 de julho. A segunda metade segue com Austin (12 de setembro), Fuji (26 de setembro) e as 8 Horas do Bahrein, que encerram o ano em 6 de novembro.",
+        "Os ingressos para a etapa brasileira estão à venda desde setembro, com valores a partir de R$ 110 no primeiro lote. Os horários das corridas ainda não foram divulgados."
+      ],
+      "fontes": [
+        {
+          "n": "RTR Sports",
+          "u": "https://rtrsports.com/pt-pt/blog/calendario-wec-2027-datas/"
+        },
+        {
+          "n": "ABC do ABC",
+          "u": "https://abcdoabc.com.br/rolex-6-horas-de-sp-2027-abre-venda-ingressos/"
+        },
+        {
+          "n": "FIA",
+          "u": "https://api.fia.com/news/wec-expanded-2027-calendar-revealed-2030-hypercar-vision-takes-shape-le-mans"
+        }
+      ]
+    },
+    {
+      "id": "kart-rotax-grand-finals-2027-chile-las-perdices",
+      "cat": "automobilismo",
+      "comp": "Kart",
+      "data": "2026-12-03",
+      "destaque": false,
+      "titulo": "Final mundial do kart Rotax será no Chile em 2027, a segunda na América do Sul",
+      "linha": "Rotax Grand Finals acontecem de 27 de novembro a 4 de dezembro no kartódromo Las Perdices, em Melipilla.",
+      "corpo": [
+        "O Chile vai receber pela primeira vez as Rotax Grand Finals, a decisão mundial da categoria de kart Rotax. O evento está marcado para 27 de novembro a 4 de dezembro de 2027, no kartódromo Las Perdices, em Melipilla, homologado pela FIA. O traçado previsto tem 1,7 km, o mais longo da história da competição.",
+        "Será a segunda vez que a final é disputada na América do Sul — a primeira foi no Brasil, em 2019. A expectativa é de mais de 400 pilotos de 65 países, nas categorias Micro MAX, Mini MAX, Junior MAX, Senior MAX, DD2 e DD2 Masters. No formato, todos correm com equipamento igual: cada piloto recebe um kart novo por sorteio, e não há convites.",
+        "A organização local ainda busca apoio do governo e de empresas para fechar o financiamento do evento."
+      ],
+      "fontes": [
+        {
+          "n": "El Mercurio (Emol)",
+          "u": "https://www.emol.com/noticias/Deportes/2026/12/03/1219011/mundial-de-karting-2027-chile.html"
+        }
+      ]
+    },
+    {
+      "id": "kart-san-marino-2027-calendario-paulinia",
+      "cat": "automobilismo",
+      "comp": "Kart",
+      "data": "2026-12-08",
+      "destaque": false,
+      "titulo": "San Marino de Kart divulga calendário 2027 com dez etapas em Paulínia",
+      "linha": "Quarta temporada começa em 13 de fevereiro e termina com a Super Final em 6 de novembro.",
+      "corpo": [
+        "O San Marino de Kart, campeonato disputado no Kartódromo Internacional de Paulínia (SP), definiu o calendário da quarta temporada. Serão dez etapas em 2027, a partir de 13 de fevereiro, sempre aos sábados: 13 de março, 17 de abril, 22 de maio, 26 de junho, 10 de julho, 14 de agosto, 11 de setembro e 2 de outubro completam a fase regular, e a Super Final será em 6 de novembro.",
+        "Criado em 2024 com supervisão da Federação de Automobilismo de São Paulo, o torneio tem as categorias Mirim, Cadete, F4 Graduados e F4 Sênior. Em 2026, a terceira edição reuniu 122 pilotos e somou 547 inscrições ao longo das dez rodadas."
+      ],
+      "fontes": [
+        {
+          "n": "ABC do ABC",
+          "u": "https://abcdoabc.com.br/san-marino-de-kart-temporada-2027-fevereiro/"
+        }
+      ]
+    },
+    {
+      "id": "nfl-semana-15-bears-bills-lions-vikings",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-18",
+      "destaque": false,
+      "titulo": "Semana 15 da NFL tem Bears x Bills, duelo de 11-2, e Lions x Vikings no domingo à noite",
+      "linha": "Bills, Jaguars, Panthers, Bears e Broncos podem garantir vaga ou título de divisão neste fim de semana.",
+      "corpo": [
+        "Depois da vitória dos 49ers sobre os Chargers na quinta-feira, a semana 15 da NFL tem no sábado (19) o confronto entre duas das melhores campanhas da liga: o Chicago Bears visita o Buffalo Bills, ambos com 11 vitórias e duas derrotas. No mesmo dia, o Seattle Seahawks (8-5) vai à Filadélfia enfrentar os Eagles (4-9), que serão eliminados se perderem.",
+        "No domingo (20), o destaque é o Sunday Night Football entre Detroit Lions e Minnesota Vikings, ambos com 10-3 e brigando por posição nos playoffs da NFC. A rodada também tem Browns x Giants, Bengals x Panthers, Broncos x Raiders e Cowboys x Rams, e termina com Kansas City Chiefs x New England Patriots.",
+        "Já campeão da NFC Oeste, o San Francisco (13-1) é o único classificado até aqui. Os Bills fecham a AFC Leste se vencerem ou empatarem com os Bears e os Patriots não vencerem os Chiefs; os Jaguars garantem a AFC Sul com vitória ou empate diante dos Texans; os Bears se classificam com vitória ou empate. Broncos e Panthers também podem confirmar vaga, dependendo de outros resultados."
+      ],
+      "fontes": [
+        {
+          "n": "NBC Sports",
+          "u": "https://www.nbcsportsboston.com/nfl/nfl-week-15-schedule-games-matchups-times-tv-2026/819890/"
+        },
+        {
+          "n": "Bleacher Report",
+          "u": "https://bleacherreport.com/articles/25545553-nfl-playoff-picture-2026-27-bracket-clinching-and-elimination-scenarios-week-15"
+        }
+      ]
+    },
     {
       "id": "nfl-49ers-vencem-chargers-13-1",
       "cat": "nfl",
@@ -5915,6 +6146,8 @@ window.PORTAL = {
     "real-madrid-avila-copa-do-rei-vini-endrick",
     "mundial-volei-renata-eliminado-semifinais-definidas",
     "jardine-orlando-city-ex-alvo-flamengo",
-    "nfl-49ers-vencem-chargers-13-1"
+    "nfl-49ers-vencem-chargers-13-1",
+    "coritiba-troca-diadora-pela-macron-2027",
+    "nfl-semana-15-bears-bills-lions-vikings"
   ]
 };
