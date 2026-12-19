@@ -1,6 +1,6 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-19T13:05:00-03:00",
+  "atualizado": "2026-12-19T12:10:00-03:00",
   "ticker": [
     "Palmeiras acerta compra de Lucas Barbosa, do Bragantino, por R$ 45 milhões",
     "Sport acerta com Fábio Matias, que deixa o CRB",
@@ -7605,6 +7605,8 @@ window.PORTAL = {
     "ferrari-togninalli-deixa-equipe-vasseur-se-despede",
     "serie-a-rodada-16-frosinone-2x6-lazio-lecce-1x5-inter",
     "coritiba-renova-josue-2027",
-    "londrina-willian-bigode-2027"
+    "londrina-willian-bigode-2027",
+    "palmeiras-acerta-lucas-barbosa-bragantino-2027",
+    "nba-wizards-knicks-brunson-bulls-spurs-suggs-45"
   ]
 };
