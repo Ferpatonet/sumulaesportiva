@@ -1,30 +1,17 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-19T06:15:00-03:00",
+  "atualizado": "2026-12-19T13:05:00-03:00",
   "ticker": [
+    "Palmeiras acerta compra de Lucas Barbosa, do Bragantino, por R$ 45 milhões",
+    "Sport acerta com Fábio Matias, que deixa o CRB",
+    "Brunson erra lances livres e Wizards batem os Knicks",
+    "Bulls encerram série de seis vitórias dos Spurs",
+    "Copa do Brasil 2027 terá 128 clubes; Maringá entra na 3ª fase",
     "Coritiba renova com Josué, líder de assistências da Série A",
-    "Aos 40 anos, Willian Bigode acerta com o Londrina",
-    "Fluminense oficializa Marcão como técnico para 2027",
-    "Grêmio quita dívidas e é liberado para inscrever reforços",
-    "Lazio faz 6 a 2 no Frosinone e abre cinco pontos na Serie A",
-    "Bayern bate o Werder e fica a um ponto do Dortmund",
-    "Marselha perde um ponto por punição financeira na França",
+    "Dakar 2027 terá 7.824 km entre Portugal e Marrocos",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
-    {
-      "d": "19/12 · 11h",
-      "t": "Mundial de vôlei: semifinais Zawiercie x Al Ahly e Perugia x Foolad",
-      "nota": [
-        "As semifinais do Mundial de Clubes masculino serão no sábado na DMD Arena, em Częstochowa (Polônia), às 11h e às 14h30 (de Brasília). O anfitrião Zawiercie enfrenta o Al Ahly, primeiro africano a chegar a essa fase, e o tricampeão Perugia pega o iraniano Foolad Sirjan.",
-        "Os brasileiros Sada Cruzeiro e Vôlei Renata foram eliminados na fase de grupos."
-      ],
-      "fonte": {
-        "n": "Volleyball World",
-        "u": "https://www.volleyballworld.com/volleyball/competitions/club-world-championship-men/schedule/"
-      },
-      "rel": "mundial-volei-renata-eliminado-semifinais-definidas"
-    },
     {
       "d": "19/12 · 14h30",
       "t": "RB Leipzig x Borussia Dortmund — Bundesliga",
@@ -36,6 +23,18 @@ window.PORTAL = {
         "u": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"
       },
       "rel": "bundesliga-rodada-14-leipzig-dortmund-pausa"
+    },
+    {
+      "d": "19/12 · 14h30",
+      "t": "Liverpool x Tottenham — Premier League",
+      "nota": [
+        "Liverpool e Tottenham fecham o sábado da 16ª rodada da Premier League em Anfield, às 17h30 de Londres (14h30 de Brasília). O Liverpool vem de vitória por 4 a 2 sobre o Bournemouth na Copa da Liga Inglesa, mas não deve contar com o zagueiro Virgil van Dijk; o meia Sandro Tonali está disponível para o Tottenham.",
+        "Mais cedo, o Newcastle venceu o Brentford fora de casa por 4 a 1, na abertura da rodada."
+      ],
+      "fonte": {
+        "n": "Sport News Africa",
+        "u": "https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-19-21-december-2026/"
+      }
     },
     {
       "d": "19/12 · 16h45",
@@ -103,6 +102,240 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "palmeiras-acerta-lucas-barbosa-bragantino-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-19",
+      "destaque": true,
+      "titulo": "Palmeiras acerta a compra de Lucas Barbosa, do Bragantino, por R$ 45 milhões",
+      "linha": "Meia-atacante canhoto teve 19 participações diretas em gols em 2026; clube paulista fica com 80% dos direitos",
+      "numero": {
+        "v": "R$ 45 mi",
+        "l": "por 80% dos direitos de Lucas Barbosa"
+      },
+      "corpo": [
+        "O Palmeiras acertou neste sábado (19) a contratação de Lucas Barbosa, do Red Bull Bragantino, para a temporada de 2027, segundo o Lance!. Pelo acordo, o clube alviverde vai desembolsar R$ 45 milhões por 80% dos direitos econômicos do jogador, e um atleta revelado na base palmeirense também entra na negociação. A duração do contrato não foi divulgada.",
+        "Canhoto, Lucas Barbosa atua como meia-atacante, mas também pode jogar pelos lados do campo, no meio ou na lateral esquerda. Em 2026, foram 40 partidas, 9 gols e 10 assistências pelo Bragantino, que o tirou do Juventude em 2025 e tinha contrato com ele até dezembro de 2029. Pelo clube de Bragança Paulista, ele soma 16 gols e 13 assistências em 90 jogos.",
+        "Até a quinta-feira, o Bragantino tinha sondagens de um clube da MLS e de outro da Turquia, e o Cruzeiro também havia demonstrado interesse. A janela de transferências no Brasil abre em 4 de janeiro e vai até 2 de março de 2027."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-deste-sabado-19-12.html"
+        },
+        {
+          "n": "SpaceMoney",
+          "u": "https://www.spacemoney.com.br/esportes/lucas-barbosa-palmeiras-bragantino-venda/"
+        }
+      ]
+    },
+    {
+      "id": "sport-acerta-fabio-matias-crb-multa",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-19",
+      "titulo": "Sport acerta com Fábio Matias, que deixa o CRB, e deve pagar multa rescisória",
+      "linha": "Técnico levou o time alagoano do 14º ao 7º lugar na Série B de 2026 e é esperado no Recife na segunda-feira",
+      "corpo": [
+        "O Sport chegou a um acordo com o técnico Fábio Matias, que comandava o CRB, segundo informação do ge Pernambuco reproduzida pela imprensa neste sábado (19). O treinador já teria comunicado a decisão à diretoria alagoana e é esperado no Recife na segunda-feira (21). O CRB ainda não havia se manifestado.",
+        "Como o vínculo de Matias com o CRB ia até dezembro de 2027, o Sport terá de pagar uma multa para tirá-lo de Maceió; o valor não foi revelado. O presidente rubro-negro, Paulo Bivar, participou diretamente da negociação. No Sport, o técnico vai reencontrar o executivo Guilherme Sousa, com quem trabalhou no Coritiba.",
+        "Matias assumiu o CRB em julho de 2026, quando o time ocupava a 14ª posição da Série B, e terminou a competição em sétimo, com 59 pontos."
+      ],
+      "fontes": [
+        {
+          "n": "Francês News (com ge)",
+          "u": "https://francesnews.com.br/post/2026/12/19/50205-sport-acerta-com-fabio-matias-e-deve-pagar-multa-ao-crb-diz-ge"
+        },
+        {
+          "n": "TNH1",
+          "u": "https://www.tnh1.com.br/noticia/nid/site-publica-acerto-do-sport-com-tecnico-fabio-matias-do-crb/"
+        }
+      ]
+    },
+    {
+      "id": "nba-wizards-knicks-brunson-bulls-spurs-suggs-45",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-18",
+      "titulo": "Brunson erra lances livres e Wizards batem os Knicks; Bulls encerram série dos Spurs",
+      "linha": "Jalen Suggs faz 45 pontos, recorde da carreira, na vitória do Magic sobre os Nets no Brooklyn",
+      "placar": {
+        "a": "Wizards",
+        "pa": "108",
+        "b": "Knicks",
+        "pb": "105",
+        "nota": "NBA · temporada regular"
+      },
+      "corpo": [
+        "O Washington Wizards venceu o New York Knicks por 108 a 105 na noite de sexta-feira (18), em Washington, num fim de jogo decidido na linha de lance livre. Com o time da casa vencendo por 104 a 101, Jalen Brunson sofreu falta num arremesso de três e converteu só um dos três lances livres; depois, a 9,5 segundos do fim, errou mais dois. Kyshawn George fez dois lances livres a 2,2 segundos do final e ainda bloqueou a última tentativa de Brunson, que terminou com 28 pontos. Karl-Anthony Towns somou 23 pontos e 15 rebotes; pelos Wizards, George, AJ Dybantsa e Alex Sarr marcaram 18 cada.",
+        "Em San Antonio, o Chicago Bulls venceu o Spurs por 111 a 107 e encerrou a sequência de seis vitórias do time texano, apesar dos 28 pontos, 13 rebotes e 5 tocos de Victor Wembanyama. No Brooklyn, Jalen Suggs anotou 45 pontos, a maior marca da carreira, na vitória do Orlando Magic sobre os Nets por 101 a 97.",
+        "Na mesma noite, o Toronto Raptors bateu o Golden State Warriors por 115 a 112, com 30 pontos de Immanuel Quickley, e o Charlotte Hornets surpreendeu o Oklahoma City Thunder por 121 a 109; Shai Gilgeous-Alexander acertou só 5 de 21 arremessos."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN (AP)",
+          "u": "https://www.espn.com.au/nba/recap?gameId=401910135"
+        },
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nba/recap?gameId=401910139"
+        },
+        {
+          "n": "CBNC",
+          "u": "https://cbnc.com/saturday-morning-nba-recap-december-19-2026/"
+        }
+      ]
+    },
+    {
+      "id": "copa-do-brasil-2027-128-clubes-maringa-terceira-fase",
+      "cat": "futebol",
+      "comp": "Copa do Brasil",
+      "data": "2026-12-07",
+      "titulo": "Copa do Brasil 2027 terá 128 clubes; Maringá entra direto na terceira fase",
+      "linha": "Os 20 times da Série A estreiam na quinta fase; campeões das copas regionais e das Séries C e D pulam etapas",
+      "corpo": [
+        "A CBF divulgou a relação dos 128 clubes classificados para a Copa do Brasil de 2027. Os 20 participantes da Série A do próximo ano só entram na quinta fase. Outras seis vagas foram para os campeões de 2026 da Copa do Nordeste, Copa Norte, Copa Centro-Oeste, Copa Sul-Sudeste e das Séries C e D, que começam na terceira fase: Sport, Paysandu, Anápolis, Avaí, Maringá e Uberlândia.",
+        "Também iniciam na terceira fase Criciúma e Atlético-GO, os dois melhores colocados da Série B de 2026 que não conseguiram o acesso. As 102 vagas restantes saíram dos campeonatos estaduais, distribuídas entre as federações conforme o ranking nacional de federações.",
+        "A segunda fase reúne até 60 clubes, entre campeões estaduais e os mais bem colocados no ranking da CBF, e os outros 40 começam na primeira fase, que abre a competição em janeiro. O torneio de 2027 terá ainda um novo contrato de transmissão, avaliado em mais de R$ 4 bilhões até 2030."
+      ],
+      "fontes": [
+        {
+          "n": "CBF",
+          "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil/a/copa-do-brasil-2027-tera-128-clubes-confira-os-participantes"
+        },
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/cbf-fecha-acordo-de-r-4-bilhoes-para-copa-do-brasil/"
+        }
+      ]
+    },
+    {
+      "id": "futsal-candidato-olimpico-brisbane-2032",
+      "cat": "futsal",
+      "comp": "Seleção de Futsal",
+      "data": "2026-12-04",
+      "titulo": "Futsal é oficializado como candidato aos Jogos Olímpicos de Brisbane 2032",
+      "linha": "CBF, COB, LNF e CBFS se reuniram no Rio para apoiar a entrada da modalidade no programa olímpico",
+      "corpo": [
+        "O futsal foi oficializado como candidato a integrar o programa dos Jogos Olímpicos de Brisbane, na Austrália, em 2032. O anúncio foi feito após reunião na sede do Comitê Olímpico do Brasil, no Rio de Janeiro, com representantes da CBF, do COB, da Liga Nacional de Futsal e da Confederação Brasileira de Futsal.",
+        "Presidente da CBF e integrante da comissão de futsal da Fifa, Samir Xaud tratou a inclusão olímpica como uma das metas da entidade para a modalidade. O diretor de futsal da CBF, Mauro Carmélio, também participou do encontro.",
+        "O Brasil é a maior potência do esporte, com seis títulos mundiais no masculino e o primeiro Mundial feminino, conquistado em 2025. A próxima Copa do Mundo masculina será de 7 a 29 de outubro de 2028."
+      ],
+      "fontes": [
+        {
+          "n": "CBF",
+          "u": "https://www.cbf.com.br/selecao-brasileira/noticias/x/a/futsal-e-oficializado-como-candidato-aos-jogos-olimpicos-de-brisbane-2032"
+        },
+        {
+          "n": "Agência Brasil",
+          "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2025-12/brasil-e-campeao-mundial-de-futsal-feminino"
+        }
+      ]
+    },
+    {
+      "id": "relembre-g-league-united-campeao-intercontinental-fiba-2026",
+      "cat": "basquete",
+      "comp": "FIBA",
+      "data": "2026-09-27",
+      "titulo": "Relembre: G League United vence o Rytas e leva a Copa Intercontinental da FIBA 2026",
+      "linha": "Retrospectiva: time da liga de desenvolvimento da NBA devolveu o título aos EUA após 52 anos; Boca Juniors foi o terceiro",
+      "placar": {
+        "a": "G League United",
+        "pa": "89",
+        "b": "Rytas Vilnius",
+        "pb": "86",
+        "nota": "Copa Intercontinental FIBA · Pequim"
+      },
+      "corpo": [
+        "O NBA G League United conquistou a Copa Intercontinental da FIBA de 2026 ao vencer o lituano Rytas Vilnius por 89 a 86, em 27 de setembro, no Estádio Nacional Coberto de Pequim. O time americano chegou a abrir 13 pontos a seis minutos do fim, viu o Rytas empatar duas vezes nos últimos 90 segundos e garantiu o título com uma bola de três e um gancho de Eric Dixon, eleito o melhor jogador, e lances livres de Sean East II.",
+        "Foi o primeiro título de uma equipe dos Estados Unidos desde o Maryland Terrapins, em 1974. O G League United havia perdido as finais de 2024 e 2025 para o Unicaja, da Espanha. O argentino Boca Juniors ficou com o bronze ao bater o RSSB Tigers, de Ruanda, por 93 a 62.",
+        "A edição, a primeira em Pequim, teve público de 8.342 pessoas na final, o maior da era moderna do torneio. Nenhum clube brasileiro participou; a cidade chinesa recebe a competição até 2028."
+      ],
+      "fontes": [
+        {
+          "n": "FIBA",
+          "u": "https://www.fiba.basketball/en/events/fiba-intercontinental-cup-2026/news/nba-g-league-united-crowned-fiba-intercontinental-cup-winners"
+        },
+        {
+          "n": "Eurohoops",
+          "u": "https://www.eurohoops.net/en/fiba/fiba-intercontinental-cup/2012930/nba-g-league-united-crowned-fiba-intercontinental-cup-winners-over-rytas-vilnius/"
+        }
+      ]
+    },
+    {
+      "id": "stock-car-bradesco-naming-rights-2027",
+      "cat": "automobilismo",
+      "comp": "Stock Car",
+      "data": "2026-12-14",
+      "titulo": "Bradesco segue como patrocinador master e mantém o nome da Stock Car em 2027",
+      "linha": "Acordo com a Vicar também inclui TCR Brasil, TCR South America e F4 Brasil",
+      "corpo": [
+        "O Bradesco vai continuar dando nome à Stock Car Pro Series em 2027, no segundo ano seguido como patrocinador master da principal categoria do automobilismo nacional. O acordo com o Grupo Veloci, organizador do campeonato, também garante ao banco os naming rights do TCR Brasil, do TCR South America e da Fórmula 4 Brasil.",
+        "A estreia do Bradesco como patrocinador master foi em junho de 2026, na etapa noturna de Cuiabá. O investimento do banco no automobilismo começou em 2025, com o apoio aos pilotos Léo Reis, Rafael Reis, Heitor Dall'Agnol e Rafael Câmara.",
+        "Para 2027, a marca prevê espaços próprios nos autódromos, áreas de hospitalidade e experiências de bastidores para clientes e torcedores. A temporada terá 12 etapas, com abertura em Chapecó e Super Final em Interlagos."
+      ],
+      "fontes": [
+        {
+          "n": "Meio & Mensagem",
+          "u": "https://www.meioemensagem.com.br/marketing/bradesco-mantem-naming-rights-da-stock-car-em-2027"
+        },
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/velocidade/stock-car/stock-car-texaco-renova-parceria-com-crown-racing-e-arthur-leist-para-2027"
+        }
+      ]
+    },
+    {
+      "id": "stock-car-2027-arthur-leist-crown-racing-texaco",
+      "cat": "automobilismo",
+      "comp": "Stock Car",
+      "data": "2026-10-28",
+      "titulo": "Mercado 2027: Arthur Leist segue na Crown Racing com o apoio da Texaco",
+      "linha": "Terceiro colocado em 2025, piloto do Corolla Cross #81 renovou para a quarta temporada da parceria da marca com a equipe",
+      "corpo": [
+        "Arthur Leist continuará na Crown Racing na temporada 2027 da Stock Car, com o patrocínio da Texaco. Será o terceiro ano seguido do piloto com a marca e a quarta temporada da Texaco ao lado da equipe chefiada por William Lube.",
+        "A relação começou em 2023, no automobilismo virtual. Leist estreou na Stock Car em tempo integral em 2024, por outra equipe, e foi o melhor estreante do ano. Em 2025, já na Crown, conquistou seis pódios, com duas vitórias, além de uma pole, e terminou o campeonato em terceiro.",
+        "Em 2026, ao volante do Corolla Cross #81, o piloto somou dois pódios e pontuou em 17 das 19 corridas disputadas até o fim de outubro."
+      ],
+      "fontes": [
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/velocidade/stock-car/stock-car-texaco-renova-parceria-com-crown-racing-e-arthur-leist-para-2027"
+        },
+        {
+          "n": "Meio & Mensagem",
+          "u": "https://www.meioemensagem.com.br/marketing/bradesco-mantem-naming-rights-da-stock-car-em-2027"
+        }
+      ]
+    },
+    {
+      "id": "dakar-2027-roteiro-7824-km-portugal-marrocos",
+      "cat": "automobilismo",
+      "comp": "Rally Dakar",
+      "data": "2026-12-15",
+      "titulo": "Dakar 2027 terá 7.824 km entre Portugal e Marrocos e 350 inscritos",
+      "linha": "Prova volta à África depois de 20 anos, com prólogo e 12 etapas; Al-Attiyah defende o título pela Ford",
+      "numero": {
+        "v": "7.824",
+        "l": "km no percurso do Dakar 2027"
+      },
+      "corpo": [
+        "A 49ª edição do Rally Dakar será disputada de 9 a 23 de janeiro de 2027, com largada em Portugal e chegada em Marrakech, no Marrocos. É a primeira vez em 20 anos que o rali volta ao continente africano. O percurso terá um prólogo e 12 etapas, num total de 7.824 km, dos quais 4.341 km cronometrados, e seis acampamentos; o dia de descanso será em 17 de janeiro, em Agadir.",
+        "A organização recebeu 350 inscrições. Entre os carros, o catariano Nasser Al-Attiyah, atual campeão, defende o título numa equipe de cinco Ford Raptor que também tem Carlos Sainz. A Toyota estreia o novo Hilux com motor V6 biturbo, entre outros com o americano Seth Quintero, campeão mundial de rally-raid em 2026, e Fernando Alonso faz sua volta ao Dakar pela Aston Martin.",
+        "O brasileiro Lucas Moraes integra o time da Aston Martin, que também tem Sébastien Loeb. A prova faz parte dos Mundiais de rally-raid da FIA e da FIM."
+      ],
+      "fontes": [
+        {
+          "n": "Motonline",
+          "u": "https://motonline.com.br/noticia/veja-roteiro-do-dakar-2027-ira-passar/"
+        },
+        {
+          "n": "TimesLIVE",
+          "u": "https://www.timeslive.co.za/motoring/2026-12-15-sa-built-hiluxes-head-strong-sa-dakar-field-back-into-africa/"
+        }
+      ]
+    },
+    {
       "id": "coritiba-renova-josue-2027",
       "cat": "futebol",
       "comp": "Coritiba",
@@ -159,8 +392,7 @@ window.PORTAL = {
           "n": "Itatiaia",
           "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-sul/londrina/ex-america-willian-bigode-reage-a-acerto-com-clube-da-serie-c-novo-ciclo/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "athletico-encaminha-luan-candido-2027",
@@ -183,8 +415,7 @@ window.PORTAL = {
           "n": "Flashscore",
           "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "inter-nao-renova-bruno-henrique-thiago-maia",
@@ -207,8 +438,7 @@ window.PORTAL = {
           "n": "Flashscore",
           "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "botafogo-rodrigo-caetano-prioridade",
@@ -231,8 +461,7 @@ window.PORTAL = {
           "n": "Flashscore",
           "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "fluminense-oficializa-marcao-2027",
@@ -286,8 +515,7 @@ window.PORTAL = {
           "n": "Flashscore",
           "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "sao-paulo-negocia-zagueiro-patrick-novorizontino",
@@ -309,8 +537,7 @@ window.PORTAL = {
           "n": "Flashscore",
           "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "ceara-anuncia-marlon-kaique-rocha",
@@ -336,8 +563,7 @@ window.PORTAL = {
           "n": "Um Dois Esportes",
           "u": "https://www.umdoisesportes.com.br/futebol/clube-alex-serie-b-pacote-reforcos-atacantes-ex-coritiba-operario/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "ligue-1-marselha-perde-ponto-dncg",
@@ -368,8 +594,7 @@ window.PORTAL = {
           "n": "Maxifoot",
           "u": "https://www.maxifoot.fr/resultat-ligue-1.htm"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "f1-2027-lancamentos-testes-bahrein",
@@ -392,8 +617,7 @@ window.PORTAL = {
           "n": "Band",
           "u": "https://www.band.com.br/esportes/velocidade/formula-1/f1-2027-comeca-em-marco-veja-calendario-testes-e-grid-completo"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "liga-portugal-metade-dos-clubes-troca-tecnico",
@@ -416,8 +640,7 @@ window.PORTAL = {
           "n": "Flashscore Portugal",
           "u": "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-metade-das-equipas-ja-mudaram-de-treinador-em-2026-27/OYqyOh0m/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "liga-portugal-pavlidis-artilharia-16-gols",
@@ -444,8 +667,7 @@ window.PORTAL = {
           "n": "Futdados",
           "u": "https://futdados.com/pt/liga-portugal-2026-27-classificacao-marcadores/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-imsa-cadillac-bicampea-gtp",
@@ -471,8 +693,7 @@ window.PORTAL = {
           "n": "Motorsport.com",
           "u": "https://www.motorsport.com/imsa/news/full-2027-rolex-24-at-daytona-entry-list/10881916/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "selecao-flag-football-convocada-dezembro",
@@ -495,8 +716,7 @@ window.PORTAL = {
           "n": "Correio da Manhã",
           "u": "https://www.correiodamanha.com.br/esporte/esportes/2026/12/344603-selecao-brasileira-feminina-de-flag-football-e-convocada-com-atleta-premiada-pelo-cob.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-f3-ugochukwu-campeao",
@@ -526,8 +746,7 @@ window.PORTAL = {
           "n": "Formula 1",
           "u": "https://formula1.com/en/latest/article/f2-dunne-crowned-2026-champion-as-ugochukwu-claims-maiden-f2-win.2iTJdVJ39NKfwgdOLUx32k"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "porsche-cup-2026-pipo-massa-campeao-rookie",
@@ -553,8 +772,7 @@ window.PORTAL = {
           "n": "ABC do ABC",
           "u": "https://abcdoabc.com.br/porsche-carrera-cup-pipo-massa-campeao-em-sp/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "chapecoense-reginaldo-parede-nathan-camargo-serie-b-2027",
@@ -573,8 +791,7 @@ window.PORTAL = {
           "n": "Mais Goiás",
           "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/apos-dupla-ex-vila-bicampeao-pelo-atletico-reforca-chapecoense-para-temporada-2027/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "ponte-preta-14-contratacoes-serie-c-2027",
@@ -601,8 +818,7 @@ window.PORTAL = {
           "n": "Diário do Nordeste",
           "u": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/vladimir-marques/mais-dificil-para-o-floresta-serie-c-2027-tem-todos-os-participantes-definidos-e-tera-24-clubes-1.3806616"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "londrina-alison-silva-reforcos-serie-c-2027",
@@ -625,8 +841,7 @@ window.PORTAL = {
           "n": "Diário do Nordeste",
           "u": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/vladimir-marques/mais-dificil-para-o-floresta-serie-c-2027-tem-todos-os-participantes-definidos-e-tera-24-clubes-1.3806616"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "relembre-indio-encerra-trajetoria-operario-249-jogos",
@@ -649,8 +864,7 @@ window.PORTAL = {
           "n": "Bem Paraná",
           "u": "https://www.bemparana.com.br/esportes/apos-recordes-e-titulos-indio-encerra-trajetoria-no-operario/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "libertadores-2027-calendario-final-27-novembro",
@@ -673,8 +887,7 @@ window.PORTAL = {
           "n": "Flashscore",
           "u": "https://www.flashscore.com.br/noticias/futebol-copa-libertadores-conmebol-define-calendario-de-2027-veja-datas-de-libertadores-sul-americana-e-recopa/l0LRmIiL/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "sul-americana-recopa-2027-calendario",
@@ -697,8 +910,7 @@ window.PORTAL = {
           "n": "Diário do Nordeste",
           "u": "https://diariodonordeste.verdesmares.com.br/jogada/copa-libertadores-2027-tera-pausa-durante-a-copa-do-mundo-feminina-veja-o-calendario-1.3786954"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "champions-2026-27-mata-mata-datas-final-madrid",
@@ -717,8 +929,7 @@ window.PORTAL = {
           "n": "FIFA World Cup News",
           "u": "https://www.fifaworldcupnews.com/2026-27-champions-league-play-offs/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-selecao-ancelotti-renovacao-pos-copa",
@@ -745,8 +956,7 @@ window.PORTAL = {
           "n": "Flashscore",
           "u": "https://www.flashscore.com.br/noticias/selecao-de-ancelotti-muda-17-nomes-da-copa-e-ainda-busca-uma-identidade/IPz1uX2L/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "dakar-2027-toyota-honda-definem-equipes",
@@ -777,8 +987,7 @@ window.PORTAL = {
           "n": "Brazil Journal",
           "u": "https://braziljournal.com/o-brasileiro-da-aston-martin-no-rally-dakar"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "indycar-caio-collet-2027-sem-vaga-reserva-indy-500",
@@ -805,15 +1014,13 @@ window.PORTAL = {
           "n": "Fox Sports",
           "u": "https://www.foxsports.com/stories/motor/ten-indycar-storylines-watch-offseason-heading-2027"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "petraglia-assume-presidencia-futebol-forte-uniao",
       "cat": "futebol",
       "comp": "Athletico",
       "data": "2026-12-17",
-      "destaque": false,
       "titulo": "Presidente do Athletico, Petraglia assume o comando da Futebol Forte União",
       "linha": "Dirigente rubro-negro terá mandato até o fim de 2027 no bloco de clubes, no lugar de Alessandro Barcellos, que deixa a presidência do Internacional.",
       "corpo": [
@@ -837,7 +1044,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Série B",
       "data": "2026-12-18",
-      "destaque": false,
       "titulo": "Apresentado no Beira-Rio, Jair Ventura diz que o Inter é \"o time a ser batido\" na Série B",
       "linha": "Elenco rebaixado voltou aos treinos na quinta-feira; diretoria admite interesse em Pedro Raul, mas descarta salários altos.",
       "corpo": [
@@ -865,7 +1071,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Série A",
       "data": "2026-12-17",
-      "destaque": false,
       "titulo": "Santos renova com Everton Cebolinha até 2029 e frustra o Grêmio",
       "linha": "Atacante de 30 anos, autor de três gols na goleada que garantiu a vaga na Libertadores, tinha contrato só até o fim de dezembro.",
       "numero": {
@@ -897,7 +1102,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Série C",
       "data": "2026-10-24",
-      "destaque": false,
       "titulo": "Relembre: os campeões da Série C desde 2012 e a despedida do formato com 20 clubes",
       "linha": "Título do Maringá fechou a última edição com 20 participantes; Paraná soma duas taças, com o Operário em 2018.",
       "numero": {
@@ -929,7 +1133,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Copa do Brasil",
       "data": "2026-12-06",
-      "destaque": false,
       "titulo": "Balanço 2026: Copa do Brasil distribuiu cerca de R$ 500 milhões, e título valeu R$ 78 milhões",
       "linha": "Primeira edição com 126 clubes pagou prêmio recorde na final, mas o teto para o campeão ficou abaixo do de 2025.",
       "numero": {
@@ -957,7 +1160,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Serie A italiana",
       "data": "2026-12-18",
-      "destaque": true,
       "titulo": "Lazio faz 6 a 2 no Frosinone e segue invicta; Inter goleia o Lecce e fica a cinco pontos",
       "linha": "Rovella marca duas vezes no Stirpe, Barella também; os dois times se enfrentam na terça pela Supercopa",
       "placar": {
@@ -992,7 +1194,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Ligue 1",
       "data": "2026-12-18",
-      "destaque": false,
       "titulo": "Nice vence o Toulouse por 3 a 1 no único duelo entre times da Ligue 1 nos 32 avos da Copa da França",
       "linha": "Diop, Abdi e N'Goumou marcam; semifinalista da edição passada, Toulouse é o primeiro time da elite eliminado",
       "placar": {
@@ -1027,7 +1228,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "LaLiga",
       "data": "2026-12-18",
-      "destaque": false,
       "titulo": "Copa do Rei: Real Madrid visita o Europa e Barcelona vai a Gijón nas oitavas de final",
       "linha": "Sorteio define confrontos em jogo único entre 5 e 7 de janeiro; Athletic chega após fazer 6 a 0 no Granada",
       "corpo": [
@@ -1055,7 +1255,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Premier League",
       "data": "2026-12-18",
-      "destaque": false,
       "titulo": "Na zona de rebaixamento, Manchester United visita o líder Arsenal; Matheus Cunha é dúvida",
       "linha": "Pochettino tem três jogadores incertos para domingo; Van Dijk preocupa o Liverpool antes de pegar o Tottenham",
       "corpo": [
@@ -1079,7 +1278,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Bundesliga",
       "data": "2026-12-18",
-      "destaque": false,
       "titulo": "Bayern vence o Werder Bremen, encerra série de derrotas e fica a um ponto do líder Dortmund",
       "linha": "Luis Díaz e Upamecano marcam; gol do colombiano foi o centésimo do clube na liga em 2026",
       "placar": {
@@ -1114,7 +1312,6 @@ window.PORTAL = {
       "cat": "automobilismo",
       "comp": "Fórmula 1",
       "data": "2026-12-18",
-      "destaque": false,
       "titulo": "Ferrari perde chefe de engenharia de pista, e Vasseur se despede da equipe",
       "linha": "Matteo Togninalli encerra 18 anos em Maranello; Vigna segue como chefe interino até a escolha de um novo diretor antes de 2027.",
       "corpo": [
@@ -1142,7 +1339,6 @@ window.PORTAL = {
       "cat": "automobilismo",
       "comp": "Stock Car",
       "data": "2026-12-12",
-      "destaque": false,
       "titulo": "Relembre: os campeões da Stock Car desde 2015, ano a ano",
       "linha": "Com o título de 2026, Felipe Fraga entra no grupo dos tricampeões; Ingo Hoffmann segue isolado com 12 conquistas.",
       "numero": {
@@ -1174,7 +1370,6 @@ window.PORTAL = {
       "cat": "automobilismo",
       "comp": "F4 Brasil",
       "data": "2026-12-12",
-      "destaque": false,
       "titulo": "Balanço 2026 da F4 Brasil: argentino Fausto Arnaudo é campeão; Bernardo Gentil fica com o vice",
       "linha": "Título saiu na 100ª corrida da categoria, em Interlagos; TMG Racing levou o campeonato de equipes por 13 pontos.",
       "numero": {
@@ -1202,7 +1397,6 @@ window.PORTAL = {
       "cat": "futsal",
       "comp": "Seleção de Futsal",
       "data": "2026-12-18",
-      "destaque": false,
       "titulo": "Calendário: próxima Copa do Mundo de futsal será de 7 a 29 de outubro de 2028; Copa América vale vaga",
       "linha": "Atual hexacampeã, a seleção brasileira defende o título em um Mundial com 24 equipes; vagas sul-americanas saem do torneio continental de 2028.",
       "numero": {
@@ -1234,7 +1428,6 @@ window.PORTAL = {
       "cat": "futsal",
       "comp": "Paranaense Série Ouro",
       "data": "2026-12-05",
-      "destaque": false,
       "titulo": "Relembre: Cascavel segue como maior campeão da Série Ouro, e Pato chega ao quinto título",
       "linha": "Desde 2021, estadual de futsal do Paraná teve só três campeões: Cascavel, Chopinzinho e Pato.",
       "numero": {
@@ -1266,7 +1459,6 @@ window.PORTAL = {
       "cat": "futsal",
       "comp": "LNF Silver",
       "data": "2026-12-06",
-      "destaque": false,
       "titulo": "Balanço 2026: Vasco e ACEL Chopinzinho dominam a seleção da primeira LNF Silver",
       "linha": "Finalistas emplacam quatro dos cinco jogadores do quinteto eleito pelo público; Sandro Zanetti é o técnico da temporada.",
       "corpo": [
@@ -1290,7 +1482,6 @@ window.PORTAL = {
       "cat": "basquete",
       "comp": "NBA",
       "data": "2026-12-17",
-      "destaque": false,
       "titulo": "Maxey e Embiid somam 61 pontos, e Sixers estragam o primeiro triplo-duplo de Cooper Flagg",
       "linha": "Philadelphia vence o Dallas por 111 a 108 em casa e chega a 19 vitórias, colado no líder Boston",
       "placar": {
@@ -1321,7 +1512,6 @@ window.PORTAL = {
       "cat": "basquete",
       "comp": "NBA",
       "data": "2026-12-17",
-      "destaque": false,
       "titulo": "Hawks tiram diferença de 19 pontos e vencem os Nuggets em Denver; Blazers encerram jejum",
       "linha": "Alexander-Walker faz 32 contra 33 de Murray e 29 de Jokic; Portland bate o Indiana fora de casa",
       "placar": {
@@ -1352,7 +1542,6 @@ window.PORTAL = {
       "cat": "nfl",
       "comp": "NFL",
       "data": "2026-12-17",
-      "destaque": false,
       "titulo": "Trevor Lawrence segue no protocolo de concussão, e Jaguars podem ter Quinn Ewers contra os Texans",
       "linha": "Líder da AFC Sul, Jacksonville decide a divisão no domingo em Houston e pode ter estreia de reserva como titular",
       "corpo": [
@@ -1380,7 +1569,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Coritiba",
       "data": "2026-12-14",
-      "destaque": false,
       "titulo": "Coritiba acerta com a Macron e será o primeiro clube brasileiro da marca italiana em 2027",
       "linha": "Acordo encerra a parceria com a Diadora, que fornece os uniformes do Coxa desde junho de 2024.",
       "corpo": [
@@ -1400,7 +1588,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Série B",
       "data": "2026-12-08",
-      "destaque": false,
       "titulo": "Goiás fecha com Roger Silva, ex-Atlético-GO, para a Série B de 2027",
       "linha": "Técnico de 41 anos assina até dezembro de 2027 e substitui Mozart, que foi para o Mirassol.",
       "corpo": [
@@ -1420,7 +1607,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Serie A italiana",
       "data": "2026-12-18",
-      "destaque": false,
       "titulo": "Líder invicta, Lazio abre a 16ª rodada da Serie A contra o Frosinone; Inter visita o Lecce",
       "linha": "Jogos de sexta-feira antecedem a Supercopa da Itália, em que Lazio e Inter voltam a se cruzar.",
       "corpo": [
@@ -1448,7 +1634,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Ligue 1",
       "data": "2026-12-14",
-      "destaque": false,
       "titulo": "Lepaul, do Rennes, chega à pausa como artilheiro da Ligue 1; Gouiri vem logo atrás",
       "linha": "Atacante tem 12 gols; Sinayoko, do Paris FC, e Wahi, do Nice, dividem o terceiro lugar com 9.",
       "corpo": [
@@ -1472,7 +1657,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Bundesliga",
       "data": "2026-12-16",
-      "destaque": false,
       "titulo": "Sem Kane, Schick lidera a corrida pela artilharia da Bundesliga; Füllkrug é o segundo",
       "linha": "Atacante do Leverkusen marcou em 11 dos 13 jogos e tem 13 gols, recorde do clube nesta altura do campeonato.",
       "corpo": [
@@ -1492,7 +1676,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Champions League",
       "data": "2026-11-04",
-      "destaque": false,
       "titulo": "Relembre: Como faz 9 a 1 no Lens e vira sensação da estreia na Champions",
       "linha": "Time de Fàbregas foi o primeiro visitante a marcar nove gols num jogo do torneio e é o 4º da fase de liga.",
       "corpo": [
@@ -1520,7 +1703,6 @@ window.PORTAL = {
       "cat": "automobilismo",
       "comp": "WEC",
       "data": "2026-12-04",
-      "destaque": false,
       "titulo": "WEC 2027: 6 Horas de São Paulo serão em 11 de julho; veja o calendário completo",
       "linha": "Temporada tem nove etapas, de março a novembro, com Le Mans em 12 e 13 de junho e a volta de Silverstone.",
       "corpo": [
@@ -1548,7 +1730,6 @@ window.PORTAL = {
       "cat": "automobilismo",
       "comp": "Kart",
       "data": "2026-12-03",
-      "destaque": false,
       "titulo": "Final mundial do kart Rotax será no Chile em 2027, a segunda na América do Sul",
       "linha": "Rotax Grand Finals acontecem de 27 de novembro a 4 de dezembro no kartódromo Las Perdices, em Melipilla.",
       "corpo": [
@@ -1568,7 +1749,6 @@ window.PORTAL = {
       "cat": "automobilismo",
       "comp": "Kart",
       "data": "2026-12-08",
-      "destaque": false,
       "titulo": "San Marino de Kart divulga calendário 2027 com dez etapas em Paulínia",
       "linha": "Quarta temporada começa em 13 de fevereiro e termina com a Super Final em 6 de novembro.",
       "corpo": [
@@ -1587,7 +1767,6 @@ window.PORTAL = {
       "cat": "nfl",
       "comp": "NFL",
       "data": "2026-12-18",
-      "destaque": false,
       "titulo": "Semana 15 da NFL tem Bears x Bills, duelo de 11-2, e Lions x Vikings no domingo à noite",
       "linha": "Bills, Jaguars, Panthers, Bears e Broncos podem garantir vaga ou título de divisão neste fim de semana.",
       "corpo": [
@@ -1611,7 +1790,6 @@ window.PORTAL = {
       "cat": "nfl",
       "comp": "NFL",
       "data": "2026-12-17",
-      "destaque": false,
       "titulo": "Purdy lança três touchdowns e 49ers chegam a 13-1 com vitória sobre os Chargers",
       "linha": "San Francisco vence por 31 a 21 em Los Angeles, mantém a ponta da NFC e segue na briga pela folga na primeira rodada dos playoffs.",
       "placar": {
@@ -1673,8 +1851,7 @@ window.PORTAL = {
           "n": "DNoticias",
           "u": "https://www.dnoticias.pt/2026/12/15/516357-benfica-fc-porto-e-sporting-com-via-aberta-rumo-aos-quartos-de-final/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "everton-goleia-fleetwood-copa-da-liga-semifinal",
@@ -1708,8 +1885,7 @@ window.PORTAL = {
           "n": "Sports Mole",
           "u": "https://sportsmole.co.uk/football/fleetwood-town/league-cup/preview/fleetwood-vs-everton-prediction-team-news-lineups_611227.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "jardine-orlando-city-ex-alvo-flamengo",
@@ -1736,8 +1912,7 @@ window.PORTAL = {
           "n": "Excelsior",
           "u": "https://www.excelsior.com.mx/deportes/andre-jardine-sera-nuevo-entrenador-orlando-city-dirigira-griezmann"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "corinthians-andre-napoli-contraproposta",
@@ -1760,8 +1935,7 @@ window.PORTAL = {
           "n": "Revista Oeste",
           "u": "https://revistaoeste.com/esporte/mercado-bola-corinthians-andre-propostas-2027/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "palmeiras-orcamento-2027-vendas",
@@ -1792,8 +1966,7 @@ window.PORTAL = {
           "n": "Lance!",
           "u": "https://www.lance.com.br/palmeiras/vitor-roque-e-suspenso-pelo-stjd-e-perdera-final-da-supercopa-entre-palmeiras-e-flamengo.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "relembre-serie-ouro-2026-pato-capinha",
@@ -1820,8 +1993,7 @@ window.PORTAL = {
           "n": "Um Dois Esportes",
           "u": "https://www.umdoisesportes.com.br/parana-clube/parana-clube-encerra-temporada-futsal-eliminacao-campeonato-paranaense/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "relembre-campeoes-lnf-magnus-jaragua",
@@ -1848,8 +2020,7 @@ window.PORTAL = {
           "n": "Gazeta Esportiva",
           "u": "https://www.gazetaesportiva.com/?p=2956368"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "relembre-campeoes-recentes-copa-do-brasil-futsal",
@@ -1876,8 +2047,7 @@ window.PORTAL = {
           "n": "O Povo+",
           "u": "https://mais.opovo.com.br/jornal/esportes/2024/09/30/no-cfo-fortaleza-perde-para-atlantico-e-e-vice-campeao-da-copa-do-brasil-de-futsal.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-stock-car-mitsubishi-triplice-coroa",
@@ -1908,8 +2078,7 @@ window.PORTAL = {
           "n": "Wikipedia",
           "u": "https://en.wikipedia.org/wiki/2026_Stock_Car_Pro_Series"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "relembre-brasil-bowl-crocodiles-maiores-campeoes",
@@ -1932,8 +2101,7 @@ window.PORTAL = {
           "n": "Flashscore",
           "u": "https://www.flashscore.com.br/noticias/futebol-americano-bfa-brasil-bowl-cavalaria-e-minas-locomotiva-disputam-final-historica-pelo-titulo-inedito/AozhOaSa/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "copa-do-mundo-basquete-2027-catar-guia",
@@ -1964,8 +2132,7 @@ window.PORTAL = {
           "n": "Máquina do Esporte",
           "u": "https://maquinadoesporte.com.br/basquete/apos-futebol-catar-sediara-copa-do-mundo-de-basquete-masculino-de-2027/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "relembre-campeoes-copa-do-brasil-2022-2026",
@@ -1992,8 +2159,7 @@ window.PORTAL = {
           "n": "CBF",
           "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/times/a/copa-do-brasil-titulo-do-corinthians-encerra-temporada-de-2025-do-futebol-brasileiro"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "flamengo-joaquin-papa",
@@ -2020,8 +2186,7 @@ window.PORTAL = {
           "n": "Lance!",
           "u": "https://www.lance.com.br/futebol-nacional/vina-nao-fica-no-cruzeiro-e-voltara-ao-flamengo-em-2027.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "real-madrid-avila-copa-do-rei-vini-endrick",
@@ -2055,8 +2220,7 @@ window.PORTAL = {
           "n": "RFEF",
           "u": "https://rfef.es/es/noticias/navidades-adelantadas-con-los-dieciseisavos-de-copa"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "mundial-volei-renata-eliminado-semifinais-definidas",
@@ -2090,8 +2254,7 @@ window.PORTAL = {
           "n": "Volleyball World",
           "u": "https://www.volleyballworld.com/volleyball/competitions/club-world-championship-men/schedule/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "f1-academy-haas-kokoro-sato-2027",
@@ -2109,8 +2272,7 @@ window.PORTAL = {
           "n": "Formula 1",
           "u": "https://www.formula1.com/en/latest/article/haas-recruit-kokoro-sato-for-2027-f1-academy-season.1g8zOf17gIuZDCIOOGp8ZB"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "nba-tatum-celtics-oitava-vitoria-seguida",
@@ -2139,8 +2301,7 @@ window.PORTAL = {
           "n": "CBS Sports",
           "u": "https://www.cbssports.com/nba/scoreboard/20261216/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "relembre-joinville-campeao-copa-do-brasil-futsal-2026",
@@ -2169,8 +2330,7 @@ window.PORTAL = {
           "n": "Metrópoles",
           "u": "https://www.metropoles.com/esportes/fidas-futsal-recebe-minas-tc-pelas-quartas-de-final-da-copa-do-brasil"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "copa-do-brasil-futsal-campeoes-minas-campanha",
@@ -2196,8 +2356,7 @@ window.PORTAL = {
           "n": "Diário do Nordeste",
           "u": "https://diariodonordeste.verdesmares.com.br/jogada/fortaleza-x-atlantico-erechim-rs-na-final-da-copa-do-brasil-de-futsal-veja-horario-e-onde-assistir-1.3563411"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-joinville-futsal-copa-do-brasil-vice-lnf",
@@ -2223,8 +2382,7 @@ window.PORTAL = {
           "n": "Máquina do Esporte",
           "u": "https://maquinadoesporte.com.br/futsal/lnf-e-centauro-transformam-traves-das-finais-em-propriedade-para-ativacao-comercial/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "serie-c-2027-participantes-formato",
@@ -2250,8 +2408,7 @@ window.PORTAL = {
           "n": "Diário do Nordeste",
           "u": "https://diariodonordeste.verdesmares.com.br/jogada/cbf-divulga-calendario-do-futebol-brasileiro-para-2027-veja-datas-das-competicoes-1.3797779"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "serie-c-2027-ponte-preta-guarani-reforcos",
@@ -2277,8 +2434,7 @@ window.PORTAL = {
           "n": "Bem Paraná",
           "u": "https://www.bemparana.com.br/esportes/londrina-anuncia-terceira-contratacao-para-2027/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "champions-artilharia-mbappe-raphinha-fase-de-liga",
@@ -2308,8 +2464,7 @@ window.PORTAL = {
           "n": "Sports Illustrated",
           "u": "https://www.si.com/soccer/2026-27-champions-league-dates-kickoff-times-all-league-phase-fixtures"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "bundesliga-rodada-14-leipzig-dortmund-pausa",
@@ -2335,8 +2490,7 @@ window.PORTAL = {
           "n": "Bundesliga",
           "u": "https://www.bundesliga.com/pt/bundesliga/estatistica/jogadores/gols"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "copa-da-franca-32-avos-psg-ligue-1-pausa",
@@ -2362,8 +2516,7 @@ window.PORTAL = {
           "n": "Foot Mercato",
           "u": "https://www.footmercato.net/ligue1/classement-buteurs"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "wec-2027-lista-inscritos-derani-genesis",
@@ -2389,8 +2542,7 @@ window.PORTAL = {
           "n": "FIA WEC",
           "u": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "relembre-mundial-kart-2026-hoogendoorn-francisco-rocha",
@@ -2416,8 +2568,7 @@ window.PORTAL = {
           "n": "GPFans",
           "u": "https://www.gpfans.com/en/f1-news/1092916/ferrari-junior-disqualified-fia-world-karting-championship/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-umuarama-vice-serie-ouro",
@@ -2439,8 +2590,7 @@ window.PORTAL = {
           "n": "Bem Paraná",
           "u": "https://www.bemparana.com.br/esportes/pato-e-umuarama-decidem-titulo-estadual-apos-jogo-eletrizante/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-lnf-gold-silver-copa-lnf",
@@ -2466,8 +2616,7 @@ window.PORTAL = {
           "n": "Máquina do Esporte",
           "u": "https://maquinadoesporte.com.br/futsal/liga-nacional-de-futsal-e-patrocinadores-preparam-ativacoes-para-final-da-copa-lnf/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "relembre-copa-das-nacoes-futsal-sao-jose-dos-pinhais",
@@ -2500,8 +2649,7 @@ window.PORTAL = {
           "n": "CBF",
           "u": "https://www.cbf.com.br/selecao-brasileira/noticias/futsal/a/selecao-de-futsal-fecha-2026-com-vitoria-sobre-a-alemanha-em-munique"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "basquete-selecao-janela-fevereiro-2027-dominicana-eua",
@@ -2527,8 +2675,7 @@ window.PORTAL = {
           "n": "FIBA",
           "u": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027/draw"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "vnl-2027-brasil-sedia-duas-semanas-russia-volta",
@@ -2550,8 +2697,7 @@ window.PORTAL = {
           "n": "Lance!",
           "u": "https://www.lance.com.br/volei/russia-retorna-a-vnl-em-2027-com-formato-ampliado-entenda.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "sorteio-pre-libertadores-2027-athletico-santos",
@@ -2578,8 +2724,7 @@ window.PORTAL = {
           "n": "Al Aire Libre",
           "u": "https://www.alairelibre.cl/futbol/copa-libertadores/sorteo-fase-previa-libertadores-everton-coquimbo/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "paranaense-2027-primeira-rodada-datas-horarios",
@@ -2606,8 +2751,7 @@ window.PORTAL = {
           "n": "Band",
           "u": "https://www.band.com.br/esportes/futebol/paranaense-2027-veja-os-jogos-da-primeira-rodada-e-o-regulamento"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "botafogo-pezzolano-serie-b-2027-sem-tecnico",
@@ -2634,8 +2778,7 @@ window.PORTAL = {
           "n": "Super Rádio Tupi",
           "u": "https://www.tupi.fm/esportes/botafogo-novo-tecnico-serie-b-2027-nomes-cotados/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "sporting-porto-quartas-taca-de-portugal-2026",
@@ -2669,8 +2812,7 @@ window.PORTAL = {
           "n": "Executive Digest",
           "u": "https://executivedigest.sapo.pt/taca-de-portugal-fc-porto-bate-uniao-de-leiria-com-bis-de-samu-e-esta-nos-quartos/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "stock-car-divulga-calendario-2027-chapeco-abertura",
@@ -2697,8 +2839,7 @@ window.PORTAL = {
           "n": "Top Car News",
           "u": "https://topcarnews.net/pt/stock-car-confirma-calendario-da-temporada-2027-veja-datas-e-circuitos-s1776.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "mundial-volei-cruzeiro-eliminado-al-ahly",
@@ -2732,8 +2873,7 @@ window.PORTAL = {
           "n": "Web Vôlei",
           "u": "https://webvolei.com.br/mundial-iranianos-eliminam-o-ziraat-e-estao-na-semi/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "nfl-quadro-playoffs-antes-semana-15-aj-brown",
@@ -2764,8 +2904,7 @@ window.PORTAL = {
           "n": "Yahoo Sports",
           "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "boschilia-proposta-china-saida-operario",
@@ -2788,8 +2927,7 @@ window.PORTAL = {
           "n": "Bem Paraná",
           "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "coritiba-efetiva-guila-bossle-tecnico-2027",
@@ -2812,8 +2950,7 @@ window.PORTAL = {
           "n": "UmDois Esportes",
           "u": "https://www.umdoisesportes.com.br/coritiba/coritiba-bossle-aposta-rebaixamentos-demissoes-titulo/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "fiorentina-elimina-napoli-penaltis-coppa-italia-de-gea",
@@ -2847,8 +2984,7 @@ window.PORTAL = {
           "n": "Sky Sport Italia (calendário)",
           "u": "https://sport.sky.it/calcio/coppa-italia/calendario-risultati"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "liverpool-city-semifinal-copa-da-liga-inglesa-2026",
@@ -2882,8 +3018,7 @@ window.PORTAL = {
           "n": "Football Web Pages",
           "u": "https://www.footballwebpages.co.uk/efl-cup/20261216"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "alex-dunne-campeao-f2-indycar-dale-coyne-2027",
@@ -2906,8 +3041,7 @@ window.PORTAL = {
           "n": "RacingNews365",
           "u": "https://racingnews365.com/formula-2-champion-alex-dunne-lands-full-time-seat-for-2027-season"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "ferrari-confirma-sf-27-lancamento-apos-saida-vasseur",
@@ -2934,8 +3068,7 @@ window.PORTAL = {
           "n": "PlanetF1",
           "u": "https://www.planetf1.com/news/fred-vasseur-quits-ferrari"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "nba-doncic-42-lakers-vencem-wolves",
@@ -2965,8 +3098,7 @@ window.PORTAL = {
           "n": "uxscoreboard",
           "u": "https://uxscoreboard.com/nba/scores/2026-12-16"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "santa-cruz-12-reforcos-serie-b-2027",
@@ -2993,8 +3125,7 @@ window.PORTAL = {
           "n": "TNH1",
           "u": "https://tnh1.com.br/noticia/nid/matheus-albino-se-despede-do-crb-em-carta-aberta-sempre-procurei-honrar-essa-camisa/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "barcelona-3x0-zaragoza-copa-del-rey-gabriel-jesus",
@@ -3024,8 +3155,7 @@ window.PORTAL = {
           "n": "Emisoras Unidas",
           "u": "https://emisorasunidas.com/deportes/2026/12/15/resultado-zaragoza-vs-barcelona-16avos-copa-del-rey/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "selecao-amistosos-marco-2027-europeus",
@@ -3048,8 +3178,7 @@ window.PORTAL = {
           "n": "Flashscore",
           "u": "https://www.flashscore.com.br/noticias/proximos-amistosos-do-brasil-cbf-negocia-com-6-selecoes-europeias/naejijce/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-premier-league-2026-27-arsenal-lider-15-rodadas",
@@ -3080,8 +3209,7 @@ window.PORTAL = {
           "n": "Sportschau",
           "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "raphinha-artilheiro-laliga-2026-27-22-gols",
@@ -3108,8 +3236,7 @@ window.PORTAL = {
           "n": "NBC Sports",
           "u": "https://www.nbcsports.com/soccer/news/la-liga-2026-27-season-table-latest-standings-scoring-leaders"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-serie-a-2026-27-lazio-gattuso-invicta-lider",
@@ -3136,8 +3263,7 @@ window.PORTAL = {
           "n": "Il Foglio",
           "u": "https://www.ilfoglio.it/en/sport/2026/12/14/news/la-lazio-non-puo-piu-nascondersi--416565"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-liga-portugal-2026-27-porto-lider-benfica",
@@ -3164,8 +3290,7 @@ window.PORTAL = {
           "n": "SpaceMoney",
           "u": "https://www.spacemoney.com.br/esportes/classificacao-campeonato-portugues-12-12-2026/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-bundesliga-2026-27-dortmund-lider-bayern-quarto",
@@ -3196,8 +3321,7 @@ window.PORTAL = {
           "n": "Hessenschau",
           "u": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-ligue-1-2026-27-psg-oito-pontos-copa-da-franca",
@@ -3228,8 +3352,7 @@ window.PORTAL = {
           "n": "Echos du Net",
           "u": "https://www.echosdunet.net/tv/actualites/coupe-de-france-32es-om-france-3-gratuit-bein-sports-15-euros-psg-18-20-decembre-2026"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "mundial-clubes-volei-feminino-2026-vakifbank-osasco-bronze",
@@ -3263,8 +3386,7 @@ window.PORTAL = {
           "n": "Times Brasil",
           "u": "https://timesbrasil.com.br/esportes/mundial-de-clubes-de-volei-feminino-2026-comeca-nesta-terca-feira/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "magnus-tricampeao-lnf-2026",
@@ -3298,8 +3420,7 @@ window.PORTAL = {
           "n": "Gazeta Esportiva",
           "u": "https://www.gazetaesportiva.com/?p=3740623"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "copa-do-brasil-2027-sorteio-semifinal-regionalizacao",
@@ -3322,8 +3443,7 @@ window.PORTAL = {
           "n": "NetVasco",
           "u": "https://www.netvasco.com.br/n/398242/copa-do-brasil-2027-tera-sorteio-exclusivo-para-a-fase-semifinal"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "champions-2026-27-situacao-fase-de-liga-calendario",
@@ -3350,8 +3470,7 @@ window.PORTAL = {
           "n": "UEFA",
           "u": "https://uefa.com/uefachampionsleague/news/02a6-20d57cfcd03e-407c22a7f465-1000--2026-27-champions-league-teams-dates-draws-format-final/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-f2-dunne-campeao-rafael-camara-terceiro",
@@ -3378,8 +3497,7 @@ window.PORTAL = {
           "n": "Diario de Pernambuco",
           "u": "https://www.diariodepernambuco.com.br/esportes-dp/automobilismo/2026/12/amp/11730852-rafael-camara-termina-campeonato-de-f2-em-3-lugar-dunne-e-o-campeao.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-selecao-feminina-fecha-ano-japao",
@@ -3409,8 +3527,7 @@ window.PORTAL = {
           "n": "O Povo",
           "u": "https://www.opovo.com.br/esportes/2026/11/29/selecao-feminina-valoriza-empate-com-japao-no-50-jogo-de-arthur-elias.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "arapongas-golden-phoenix-vice-nacional-bowl-sobe-d1",
@@ -3444,8 +3561,7 @@ window.PORTAL = {
           "n": "Bem Paraná",
           "u": "https://www.bemparana.com.br/esportes/quatro-times-de-quatro-estados-fazem-as-finais-nacionais-do-futebol-americano-2026/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "copa-do-mundo-basquete-2027-metade-classificados",
@@ -3472,8 +3588,7 @@ window.PORTAL = {
           "n": "Manila Bulletin",
           "u": "https://mb.com.ph/2026/12/01/usa-basketball-secures-2027-world-cup-berth-in-qatar"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-palmeiras-tetra-libertadores",
@@ -3507,8 +3622,7 @@ window.PORTAL = {
           "n": "Revista Oeste",
           "u": "https://revistaoeste.com/esporte/pre-libertadores-2027-times-brasileiros-classificados/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-motogp-marc-marquez-octacampeao",
@@ -3535,8 +3649,7 @@ window.PORTAL = {
           "n": "MotoGP",
           "u": "https://www.motogp.com/en/videos/2026/11/22/marc-marquez-campeao-do-mundo-de-motogp-2026/1267521"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-kart-rafael-guimaraes-campeao-mundial-rotax-e10",
@@ -3563,8 +3676,7 @@ window.PORTAL = {
           "n": "ABC do ABC",
           "u": "https://abcdoabc.com.br/rafael-guimaraes-encerra-2026-paulista-light/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-wec-toyota-buemi-hartley-hirakawa-campeoes",
@@ -3591,8 +3703,7 @@ window.PORTAL = {
           "n": "FIA WEC",
           "u": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-selecao-futsal-copa-america-nacoes-finalissima",
@@ -3623,8 +3734,7 @@ window.PORTAL = {
           "n": "Bem Paraná",
           "u": "https://www.bemparana.com.br/esportes/paranaense-e-campeao-e-artilheiro-pela-selecao-brasileira-de-futsal/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-copa-truck-leandro-totti-campeao",
@@ -3651,8 +3761,7 @@ window.PORTAL = {
           "n": "Mecânica Online",
           "u": "https://mecanicaonline.com.br/2026/11/de-mecanico-a-campeao-leandro-totti-conquista-titulo-historico-da-copa-truck-aos-49-anos/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-crocodiles-caem-sul-bowl-timbo-rex",
@@ -3686,8 +3795,7 @@ window.PORTAL = {
           "n": "Flashscore",
           "u": "https://www.flashscore.com.br/noticias/futebol-americano-bfa-minas-locomotiva-faz-historia-vence-brasil-bowl-e-conquista-titulo-inedito/8SdfsJfL/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "equipe-fittipaldi-stock-car-2027-piquet",
@@ -3710,8 +3818,7 @@ window.PORTAL = {
           "n": "ABC do ABC",
           "u": "https://abcdoabc.com.br/fittipaldi-piquet-reeditam-stock-pro-series/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "dakar-2027-portugal-marrocos-largada-algarve",
@@ -3738,8 +3845,7 @@ window.PORTAL = {
           "n": "Breaking Travel News",
           "u": "https://www.breakingtravelnews.com/news/article/algarve-takes-centre-stage-as-dakar-2027-begins-in-portugal/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-serie-c-maringa-campeao",
@@ -3773,8 +3879,7 @@ window.PORTAL = {
           "n": "Gazeta Esportiva",
           "u": "https://www.gazetaesportiva.com/?p=3870317"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-f1-academy-palmowski-campea",
@@ -3797,8 +3902,7 @@ window.PORTAL = {
           "n": "RacingNews365",
           "u": "https://racingnews365.com/red-bull-young-star-seals-emotional-title-after-stunning-drive"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-wrc-elfyn-evans-campeao-sardenha",
@@ -3821,8 +3925,7 @@ window.PORTAL = {
           "n": "A Bola",
           "u": "https://www.abola.pt/noticias/final-de-loucos-no-mundial-de-ralis-solberg-despista-se-e-provoca-titulo-inedito-2026100414220261372"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-parana-clube-volta-serie-ouro-futsal",
@@ -3849,8 +3952,7 @@ window.PORTAL = {
           "n": "UmDois Esportes",
           "u": "https://www.umdoisesportes.com.br/parana-clube/parana-clube-volta-elite-futsal-apos-14-anos/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "relembre-nfl-maracana-ravens-cowboys",
@@ -3879,8 +3981,7 @@ window.PORTAL = {
           "n": "Gazeta Esportiva",
           "u": "https://www.gazetaesportiva.com/?p=3863074"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "balanco-2026-sertoes-lucas-moraes-tetracampeao",
@@ -3907,8 +4008,7 @@ window.PORTAL = {
           "n": "Tribuna do Sertão",
           "u": "https://tribunadosertao.com.br/vida-esportiva/2026/08/30/970015-campeao-mundial-lucas-moraes-conquista-o-rally-dos-sertoes-2026"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "inter-jair-ventura-serie-b",
@@ -3939,8 +4039,7 @@ window.PORTAL = {
           "n": "Mais Goiás",
           "u": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-esporte-clube/goias-oficializa-roger-silva-e-define-treinador-para-a-temporada-2027/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "sao-paulo-rafael-guanaes",
@@ -3971,8 +4070,7 @@ window.PORTAL = {
           "n": "CBF",
           "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/cbf-divulga-regulamento-e-plano-geral-de-acao-do-brasileirao-serie-a-2027"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "ceara-carlinhos-serie-b",
@@ -4003,8 +4101,7 @@ window.PORTAL = {
           "n": "Gazeta Esportiva",
           "u": "https://gazetaesportiva.com/campeonatos/brasileiro-serie-a/calendario-futebol-brasileiro-2027-cbf-datas-mudancas/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "londrina-serie-c-2027",
@@ -4035,8 +4132,7 @@ window.PORTAL = {
           "n": "Gazeta Esportiva",
           "u": "https://gazetaesportiva.com/campeonatos/brasileiro-serie-a/calendario-futebol-brasileiro-2027-cbf-datas-mudancas/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "copa-do-brasil-2027-sorteio",
@@ -4067,8 +4163,7 @@ window.PORTAL = {
           "n": "NetVasco",
           "u": "https://www.netvasco.com.br/n/398242/copa-do-brasil-2027-tera-sorteio-exclusivo-para-a-fase-semifinal"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "operario-gramado-estreia-2027",
@@ -4099,8 +4194,7 @@ window.PORTAL = {
           "n": "Bem Paraná",
           "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "champions-arsenal-real-madrid",
@@ -4134,8 +4228,7 @@ window.PORTAL = {
           "n": "Flashscore",
           "u": "https://www.flashscoreusa.com/news/soccer-champions-league-champions-league-review-slavia-stun-bayern-in-munich-mbappe-runs-the-show-at-the-emirates/Isd1hIXH/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "premier-arsenal-bournemouth",
@@ -4169,8 +4262,7 @@ window.PORTAL = {
           "n": "Football Web Pages",
           "u": "https://www.footballwebpages.co.uk/league-table/premier-league"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "laliga-barcelona-malaga",
@@ -4204,8 +4296,7 @@ window.PORTAL = {
           "n": "El Heraldo",
           "u": "https://www.elheraldo.hn/deportes/tabla-posiciones-liga-espana-real-madrid-acerca-barcelona-reves-atletico-CJ32917401"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "serie-a-lazio-derby",
@@ -4239,8 +4330,7 @@ window.PORTAL = {
           "n": "Juventus",
           "u": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "bundesliga-hoffenheim-bayern",
@@ -4274,8 +4364,7 @@ window.PORTAL = {
           "n": "Volksstimme",
           "u": "https://www.volksstimme.de/panorama/bvb-schlagt-augsburg-und-sichert-tabellenfuhrung-4373026"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "ligue1-lyon-marselha",
@@ -4309,8 +4398,7 @@ window.PORTAL = {
           "n": "PSG",
           "u": "https://www.psg.fr/content/les-rouge-et-bleu-s-emparent-du-derby-compte-rendu-paris-saint-germain-paris-fc-ligue-1-20262027/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "portugal-benfica-braga",
@@ -4344,8 +4432,7 @@ window.PORTAL = {
           "n": "A Bola",
           "u": "https://abola.pt/noticias/froholdt-na-melhor-versao-samu-e-diogo-salvadores-as-notas-do-fc-porto-2026121323230259132"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "f1-motores-v8-2030",
@@ -4376,8 +4463,7 @@ window.PORTAL = {
           "n": "Lance!",
           "u": "https://www.lance.com.br/formula-1/com-rafa-camara-e-gabriel-bortoleto-grid-da-f1-2027-e-definido.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "f2-fittipaldi-teste-abu-dhabi",
@@ -4408,8 +4494,7 @@ window.PORTAL = {
           "n": "Lance!",
           "u": "https://www.lance.com.br/formula-1/com-rafa-camara-e-gabriel-bortoleto-grid-da-f1-2027-e-definido.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "daytona-2027-brasileiros",
@@ -4440,8 +4525,7 @@ window.PORTAL = {
           "n": "FIA WEC",
           "u": "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "dakar-2027-lucas-moraes",
@@ -4472,8 +4556,7 @@ window.PORTAL = {
           "n": "TimesLIVE",
           "u": "https://www.timeslive.co.za/motoring/2026-12-15-sa-built-hiluxes-head-strong-sa-dakar-field-back-into-africa/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "brasileiro-kart-2026",
@@ -4504,8 +4587,7 @@ window.PORTAL = {
           "n": "Times Brasil",
           "u": "https://timesbrasil.com.br/esportes/campeonato-brasileiro-kart-547-pilotos/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "formula-e-indycar-2027",
@@ -4536,8 +4618,7 @@ window.PORTAL = {
           "n": "RACER",
           "u": "https://racer.com/2026/12/10/f1-s-return-to-v8s-in-2030-nascar-and-indycar-expansion-officially-ratified-by-wmsc"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "selecao-futsal-alemanha",
@@ -4566,8 +4647,7 @@ window.PORTAL = {
           "n": "Gazeta Esportiva",
           "u": "https://www.gazetaesportiva.com/mais-esportes/futsal/com-gol-no-fim-brasil-vence-alemanha-em-amistoso-de-futsal/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "brasil-bowl-2026-locomotiva",
@@ -4600,8 +4680,7 @@ window.PORTAL = {
           "n": "Bra1",
           "u": "https://www.bra1.com.br/esportes/id-739859/moura_lacerda_dragons_vence_na_chuva_e_e_campeao_da_superliga_d2_de_futebol_americano"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "brasil-basquete-copa-2027",
@@ -4630,8 +4709,7 @@ window.PORTAL = {
           "n": "O Hoje",
           "u": "https://ohoje.com/2026/12/01/brasil-vence-mexico-e-garante-vaga-na-copa-do-mundo-de-basquete-de-2027/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "athletico-teran-vitoria",
@@ -4662,8 +4740,7 @@ window.PORTAL = {
           "n": "Blog do Lago",
           "u": "https://blogdolago.com.br/boletim-do-futebol-16-de-dezembro-de-2026/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "brasileirao-2027-regulamento",
@@ -4694,8 +4771,7 @@ window.PORTAL = {
           "n": "NetVasco",
           "u": "https://www.netvasco.com.br/n/398404/brasileiro-2027-tera-regulamento-diferente-sobre-transferencias-criterios-de-desempate-e-contagem-de-cartoes"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "spurs-wembanyama-sequencia",
@@ -4725,8 +4801,7 @@ window.PORTAL = {
           "n": "Blog de Basket",
           "u": "https://www.blogdebasket.com/en/2026/12/16/wembanyama-delivers-another-exhibition-with-39-points-and-leads-the-spurs-to-their-fifth"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "jorginho-suspenso-doping",
@@ -4753,8 +4828,7 @@ window.PORTAL = {
           "n": "Diário do Rio",
           "u": "https://diariodorio.com/esporte/flamengo/2026/12/14/jorginho-do-flamengo-pode-pegar-ate-dois-anos-de-suspensao-por-doping-em-julgamento-na-conmebol.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "copa-feminina-2027-sorteio",
@@ -4781,8 +4855,7 @@ window.PORTAL = {
           "n": "Diário do Rio",
           "u": "https://diariodorio.com/esporte/2026/12/11/brasil-conhece-grupo-da-copa-do-mundo-feminina-de-2027.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "psg-bi-intercontinental",
@@ -4816,8 +4889,7 @@ window.PORTAL = {
           "n": "ESPN",
           "u": "https://www.espn.com/soccer/match/_/gameId/401931554/mamelodi-sundowns-paris-saint-germain"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "mundial-volei",
@@ -4855,8 +4927,7 @@ window.PORTAL = {
           "n": "O Tempo",
           "u": "https://www.otempo.com.br/sports/volei/2026/12/16/sada-cruzeiro-domina-jakarta-e-segue-vivo-no-mundial-de-clubes-de-volei"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "nfl-49ers-playoffs",
@@ -4890,8 +4961,7 @@ window.PORTAL = {
           "n": "Standings Today",
           "u": "https://standingstoday.com/nfl/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "fraga-tri",
@@ -4922,8 +4992,7 @@ window.PORTAL = {
           "n": "ABC do ABC",
           "u": "https://abcdoabc.com.br/felipe-massa-vence-sprint-stock-car-interlagos"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "palmeiras-mamelodi",
@@ -4961,8 +5030,7 @@ window.PORTAL = {
           "n": "O Liberal / Estadão",
           "u": "https://www.oliberal.com/esportes/palmeiras-perde-muitos-gols-cai-para-o-mamelodi-e-da-adeus-ao-sonho-do-titulo-intercontinental-1.1203847"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "celtics-copa-nba",
@@ -4992,8 +5060,7 @@ window.PORTAL = {
           "n": "Yahoo Sports",
           "u": "https://sports.yahoo.com/nba/articles/celtics-beat-spurs-94-84-163221181.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "operario-reforcos-2027",
@@ -5024,8 +5091,7 @@ window.PORTAL = {
           "n": "Bem Paraná",
           "u": "https://www.bemparana.com.br/esportes/paranaense-2027-vai-repetir-formula-de-2026-decidem-clubes/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "flamengo-brasileirao",
@@ -5056,8 +5122,7 @@ window.PORTAL = {
           "n": "O Povo",
           "u": "https://mais.opovo.com.br/jornal/esportes/2026/11/22/flamengo-busca-empate-e-conquista-brasileirao-serie-a-na-casa-do-palmeiras.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "palmeiras-copa-brasil",
@@ -5095,8 +5160,7 @@ window.PORTAL = {
           "n": "ICL Notícias",
           "u": "https://iclnoticias.com.br/palmeiras-vence-o-gremio-e-conquista-o-penta"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "antonelli-campeao",
@@ -5127,8 +5191,7 @@ window.PORTAL = {
           "n": "ABC do ABC",
           "u": "https://abcdoabc.com.br/gp-de-abu-dhabi-verstappen-e-renova-ate-2040/"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "vasco-lnf-silver",
@@ -5161,8 +5224,7 @@ window.PORTAL = {
           "n": "NetVasco",
           "u": "https://netvasco.com.br/n/397846/futsal-vasco-decide-a-lnf-silver-contra-o-chopinzinho-neste-domingo-as-14h-em-cabo-frio-com-xsports-e-youtube"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "pato-futsal",
@@ -5196,8 +5258,7 @@ window.PORTAL = {
           "n": "O Bem Dito",
           "u": "https://obemdito.com.br/noticia/479647/umuarama-futsal-vice-campeao-paranaense"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "serie-b-acessos",
@@ -5232,8 +5293,7 @@ window.PORTAL = {
           "n": "Correio da Manhã",
           "u": "https://www.correiodamanha.com.br/esporte/esportes/2026/12/amp/340111-serie-a-2027-conhece-seus-novos-participantes.html"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "selecao-renovacao",
@@ -5260,8 +5320,7 @@ window.PORTAL = {
           "n": "Band",
           "u": "https://www.band.com.br/esportes/futebol/selecao-brasileira/mapa-dos-convocados-de-onde-vem-as-novidades-de-ancelotti-pos-copa"
         }
-      ],
-      "destaque": false
+      ]
     }
   ],
   "tabelas": [
