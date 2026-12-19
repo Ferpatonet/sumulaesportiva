@@ -1,14 +1,14 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-18T21:30:00-03:00",
+  "atualizado": "2026-12-19T06:15:00-03:00",
   "ticker": [
-    "Chapecoense acerta trio com Reginaldo, Parede e Nathan Camargo para a Série B",
-    "Ponte Preta chega a 14 contratações para a Série C 2027",
-    "Lazio faz 6 a 2 no Frosinone e segue invicta na Serie A",
-    "Bayern vence o Werder e cola no líder Dortmund na Bundesliga",
-    "Libertadores 2027 começa em 3/2; final será em 27/11",
-    "Dakar 2027 larga em Portugal em 9 de janeiro",
-    "Champions: final de 2027 será em 5/6, no Metropolitano",
+    "Coritiba renova com Josué, líder de assistências da Série A",
+    "Aos 40 anos, Willian Bigode acerta com o Londrina",
+    "Fluminense oficializa Marcão como técnico para 2027",
+    "Grêmio quita dívidas e é liberado para inscrever reforços",
+    "Lazio faz 6 a 2 no Frosinone e abre cinco pontos na Serie A",
+    "Bayern bate o Werder e fica a um ponto do Dortmund",
+    "Marselha perde um ponto por punição financeira na França",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
@@ -38,6 +38,32 @@ window.PORTAL = {
       "rel": "bundesliga-rodada-14-leipzig-dortmund-pausa"
     },
     {
+      "d": "19/12 · 16h45",
+      "t": "Roma x Juventus — Serie A",
+      "nota": [
+        "Quarta colocada com 33 pontos, a Roma recebe a Juventus, sétima com 24, no Estádio Olímpico, no encerramento do sábado da 16ª rodada da Serie A.",
+        "Mais cedo, às 14h, o Milan, terceiro com 34, enfrenta o Como, quinto com 32. A líder Lazio já venceu na rodada e tem 42 pontos."
+      ],
+      "rel": "serie-a-rodada-16-frosinone-2x6-lazio-lecce-1x5-inter",
+      "fonte": {
+        "n": "Juventus",
+        "u": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19"
+      }
+    },
+    {
+      "d": "19/12 · 22h20",
+      "t": "Bills x Bears — NFL, duelo de times com 11-2",
+      "nota": [
+        "Buffalo Bills e Chicago Bears, ambos com 11 vitórias e 2 derrotas, se enfrentam no sábado à noite, em Buffalo, pela semana 15 da NFL. Os Bills lideram a AFC, e os Bears são os segundos da NFC.",
+        "Os Bears terão quatro desfalques confirmados, entre eles o tight end Colston Loveland; nos Bills, o tight end Keleki Latu está fora. Antes, às 19h, o Philadelphia Eagles recebe o Seattle Seahawks."
+      ],
+      "rel": "nfl-semana-15-bears-bills-lions-vikings",
+      "fonte": {
+        "n": "ESPN",
+        "u": "https://africa.espn.com/nfl/schedule/_/week/15"
+      }
+    },
+    {
       "d": "20/12 · 13h30",
       "t": "Arsenal x Manchester United — Premier League",
       "nota": [
@@ -63,17 +89,6 @@ window.PORTAL = {
       }
     },
     {
-      "d": "25/12 · 14h",
-      "t": "NBA no Natal abre com Spurs x Knicks, revanche das finais",
-      "nota": [
-        "A rodada de Natal tem cinco jogos. Abre com Spurs x Knicks em Nova York (14h de Brasília) e segue com Heat x Celtics (16h30), 76ers x Lakers (19h), Thunder x Timberwolves (22h) e Nuggets x Warriors (0h30 de 26/12)."
-      ],
-      "fonte": {
-        "n": "FOX Sports",
-        "u": "https://www.foxsports.com/stories/nba/2026-nba-christmas-games-schedule-matchups-start-times"
-      }
-    },
-    {
       "d": "06/01 · 20h30",
       "t": "Operário x Maringá: bicampeão estadual estreia em casa",
       "nota": [
@@ -84,22 +99,463 @@ window.PORTAL = {
         "u": "https://www.umdoisesportes.com.br/campeonatos/paranaense/campeonato-paranaense-tem-horarios-e-datas-da-1a-rodada-confirmadas-veja-a-tabela/"
       },
       "rel": "paranaense-2027-primeira-rodada-datas-horarios"
-    },
-    {
-      "d": "09/01 · Portugal",
-      "t": "Largada do Rally Dakar 2027, com Lucas Moraes",
-      "nota": [
-        "A 49ª edição do Dakar larga em 9 de janeiro em Portugal e termina em 23 de janeiro em Marrakech, no Marrocos, marcando a volta do rali à África depois de 20 anos. São 7.824 km de percurso, dos quais 4.341 km cronometrados.",
-        "O brasileiro Lucas Moraes estreia pela Aston Martin, que terá também Fernando Alonso e Sébastien Loeb."
-      ],
-      "rel": "dakar-2027-toyota-honda-definem-equipes",
-      "fonte": {
-        "n": "TimesLIVE",
-        "u": "https://www.timeslive.co.za/motoring/2026-12-15-sa-built-hiluxes-head-strong-sa-dakar-field-back-into-africa/"
-      }
     }
   ],
   "noticias": [
+    {
+      "id": "coritiba-renova-josue-2027",
+      "cat": "futebol",
+      "comp": "Coritiba",
+      "data": "2026-12-18",
+      "destaque": true,
+      "titulo": "Coritiba renova com Josué, líder de assistências da Série A, para 2027",
+      "linha": "Meia português ganha aumento, vira o maior salário do elenco ao lado de Breno Lopes e tem cláusula para seguir até 2028.",
+      "numero": {
+        "v": "13",
+        "l": "assistências na Série A 2026"
+      },
+      "corpo": [
+        "O Coritiba anunciou na sexta-feira (18) a renovação de contrato do meia português Josué. O novo vínculo cobre toda a temporada de 2027 e tem cláusula que permite estendê-lo por mais um ano, até 2028. O jogador recebeu aumento e passou a ter o maior salário do elenco, no mesmo patamar do atacante Breno Lopes. Na divulgação, o clube brincou com o Dia do Fico de 1822: \"o Dia do Fico é do Josué!\".",
+        "Josué foi um dos principais nomes do Coxa em 2026: em 45 jogos, marcou três gols e deu 16 assistências, 13 delas na Série A, o que fez dele o líder do fundamento no campeonato. Pelo clube, soma 11 gols e 25 assistências em 100 partidas. Fluminense, São Paulo, Vasco e Athletico chegaram a ser apontados como interessados.",
+        "No início da semana, a permanência do meia ainda era tratada como indefinida. O Coritiba, que tem Guila Bossle efetivado como técnico, se prepara para a estreia no Paranaense 2027, em janeiro."
+      ],
+      "fontes": [
+        {
+          "n": "Um Dois Esportes",
+          "u": "https://www.umdoisesportes.com.br/coritiba/coritiba-renovacao-meia-josue-2027/"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
+        },
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/coritiba/reserva-da-chapecoense-e-o-primeiro-reforco-do-coritiba-para-2027/"
+        }
+      ]
+    },
+    {
+      "id": "londrina-willian-bigode-2027",
+      "cat": "futebol",
+      "comp": "Londrina",
+      "data": "2026-12-18",
+      "titulo": "Aos 40 anos, Willian Bigode acerta com o Londrina para a Série C 2027",
+      "linha": "Atacante tricampeão da Libertadores chega do América-MG e volta a jogar no Paraná, onde defendeu o Athletico.",
+      "numero": {
+        "v": "40",
+        "l": "anos do novo reforço"
+      },
+      "corpo": [
+        "O Londrina anunciou na sexta-feira (18) a contratação do atacante Willian Bigode, de 40 anos. Ele chega do América-MG, que também foi rebaixado em 2026, para reforçar o Tubarão na Série C de 2027. Segundo o clube, o vínculo é definitivo até o fim de 2027. Em 2026, o atacante fez seis gols e deu duas assistências em 40 jogos; em 2025, tinha marcado 11 vezes em 33 partidas.",
+        "Com longa carreira, Willian tem no currículo duas Libertadores pelo Palmeiras (2020 e 2021), uma pelo Corinthians (2012) e títulos brasileiros por Corinthians, Cruzeiro e Palmeiras. No Paraná, defendeu o Athletico entre 2006 e 2008 e voltou ao clube em 2023. Nas redes, falou em \"um novo ciclo, um novo desafio\".",
+        "O Londrina remonta o elenco depois da queda e terá pela frente o Paranaense e a primeira Série C com 24 clubes."
+      ],
+      "fontes": [
+        {
+          "n": "Um Dois Esportes",
+          "u": "https://www.umdoisesportes.com.br/futebol-paranaense/willian-bigode-acerto-clube-rebaixado-serie-c/"
+        },
+        {
+          "n": "Itatiaia",
+          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-sul/londrina/ex-america-willian-bigode-reage-a-acerto-com-clube-da-serie-c-novo-ciclo/"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "athletico-encaminha-luan-candido-2027",
+      "cat": "futebol",
+      "comp": "Athletico",
+      "data": "2026-12-18",
+      "titulo": "Athletico encaminha Luan Cândido como primeiro reforço de 2027; Lyanco esbarra no salário",
+      "linha": "Defensor deixa o Bragantino ao fim do contrato e chegaria sem custo de transferência; negócio ainda não foi oficializado.",
+      "corpo": [
+        "O Athletico está perto de fechar sua primeira contratação para 2027: o defensor Luan Cândido, que atua como zagueiro ou lateral-esquerdo. O contrato dele com o Red Bull Bragantino termina neste mês, e ele chegaria sem custo de transferência. Segundo o colunista PVC, do UOL, o acerto está encaminhado, mas o clube ainda não fez o anúncio oficial. Em 2026, Luan esteve emprestado ao Vitória e disputou 42 jogos, com um gol e duas assistências.",
+        "O Furacão também consultou o Atlético-MG sobre um empréstimo do zagueiro Lyanco, mas o salário do jogador afastou a negociação. A diretoria quer cerca de sete reforços e tem como prioridade um goleiro, um zagueiro e um centroavante.",
+        "O time rubro-negro abre a temporada internacional na fase preliminar da Libertadores, na altitude, contra Melgar ou Real Potosí."
+      ],
+      "fontes": [
+        {
+          "n": "Um Dois Esportes",
+          "u": "https://www.umdoisesportes.com.br/athletico/athletico-procura-zagueiro-atletico-mg-acerto-primeira-contratacao-2027/"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "inter-nao-renova-bruno-henrique-thiago-maia",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-18",
+      "titulo": "Inter não renovará com Bruno Henrique e Thiago Maia para a Série B",
+      "linha": "Vice de futebol confirma saída dos dois volantes, cujos contratos terminam em 31 de dezembro.",
+      "corpo": [
+        "O Internacional confirmou que os volantes Bruno Henrique e Thiago Maia não terão os contratos renovados. O anúncio foi feito na sexta-feira (18) pelo vice-presidente de futebol, Alexandre Chaves Barcellos, em entrevista coletiva. Os dois vínculos terminam em 31 de dezembro, e os jogadores ficam livres para negociar com outros clubes.",
+        "Rebaixado, o Inter faz uma reformulação no elenco para disputar a Série B, o Gauchão e a Copa do Brasil sob o comando de Jair Ventura. Segundo Barcellos, cada caso de fim de contrato é avaliado individualmente e algumas conversas ainda estão em andamento.",
+        "No mercado, o clube gaúcho ofereceu R$ 24 milhões pelo volante Bruno Gomes e abriu conversas pelo lateral Tadeu, do Goiás, negócio que depende da retirada de punições da Fifa que impedem o registro de novos atletas."
+      ],
+      "fontes": [
+        {
+          "n": "Itatiaia",
+          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-sul/internacional/em-reformulacao-internacional-tera-duas-saidas-no-elenco-por-fins-de-contrato/"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "botafogo-rodrigo-caetano-prioridade",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-18",
+      "titulo": "Sem acerto com o Atlético-MG, Rodrigo Caetano vira prioridade do Botafogo",
+      "linha": "Dirigente deixa a CBF e recebe do clube rebaixado a oferta de um projeto com autonomia total.",
+      "corpo": [
+        "De saída da CBF, onde era diretor de seleções, Rodrigo Caetano virou a prioridade do Botafogo para comandar o futebol em 2027. O dirigente teve uma primeira reunião virtual com o CEO do Atlético-MG, Pedro Daniel, mas as conversas não avançaram, segundo o próprio clube mineiro.",
+        "O Botafogo, que disputará a Série B, fez contato na sexta-feira (18) e, por meio do investidor Gabriel de Alba, ofereceu um projeto com autonomia total. Até a publicação das reportagens, Caetano ainda não tinha dado resposta.",
+        "O Atlético-MG trabalha com outros nomes e deve extinguir o cargo de vice-presidente de futebol ocupado por Paulo Bracks."
+      ],
+      "fontes": [
+        {
+          "n": "Itatiaia",
+          "u": "https://www.itatiaia.com.br/esportes/futebol/mercado-da-bola/sem-acerto-com-atletico-rodrigo-caetano-ganha-projeto-e-vira-prioridade-no-botafogo/"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "fluminense-oficializa-marcao-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-18",
+      "destaque": true,
+      "titulo": "Fluminense oficializa Marcão como técnico para 2027",
+      "linha": "Presidente Mattheus Montenegro diz que o contrato não tem prazo; time terminou o Brasileirão em 4º e vai direto à fase de grupos da Libertadores.",
+      "numero": {
+        "v": "63",
+        "l": "pontos no Brasileirão 2026"
+      },
+      "corpo": [
+        "O Fluminense confirmou Marcão como técnico efetivo para a temporada de 2027. O anúncio foi feito na sexta-feira (18) pelo presidente Mattheus Montenegro, em entrevista coletiva. Marcão, que comandava o time de forma interina e já integrava a comissão permanente como auxiliar, terá um contrato que, nas palavras do dirigente, \"não tem prazo\". Caso haja troca no comando no futuro, ele volta à função de auxiliar.",
+        "Sob Marcão, o Tricolor terminou o Brasileirão em quarto lugar, com 63 pontos, e garantiu vaga direta na fase de grupos da Libertadores de 2027. O time também chegou à semifinal da Libertadores de 2026. No Brasileirão, o aproveitamento do treinador nesta passagem foi de 56%.",
+        "A permanência dele já vinha sendo tratada internamente desde o início do mês; agora, o clube tornou a decisão oficial."
+      ],
+      "fontes": [
+        {
+          "n": "Itatiaia",
+          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-carioca/fluminense/fluminense-anuncia-oficialmente-marcao-como-tecnico-efetivado/"
+        },
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/fluminense/marcao-e-efetivado-e-seguira-no-comando-do-fluminense-em-2027.html"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
+        }
+      ]
+    },
+    {
+      "id": "gremio-liberado-inscrever-jogadores",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-18",
+      "titulo": "Grêmio quita dívidas com clubes paulistas e é liberado para inscrever reforços",
+      "linha": "Pagamentos a Capivariano e Votuporanguense derrubam o transfer ban; clube negocia com João Klauss, do LA Galaxy.",
+      "corpo": [
+        "O Grêmio está liberado para registrar novos jogadores. O clube quitou as dívidas com Capivariano e Votuporanguense, enviou os comprovantes em 11 de dezembro, e uma decisão da presidência do STJD, de 17 de dezembro, suspendeu a proibição de inscrições. A liberação foi publicada na sexta-feira (18).",
+        "Com o caminho aberto, o Tricolor acelera o mercado. Segundo a imprensa gaúcha, está perto de acertar com o atacante João Klauss, do LA Galaxy, e tenta o empréstimo do zagueiro Bruno Rodrigues, do Palmeiras. O atacante Cristian Pavón deve deixar o clube rumo ao Talleres, da Argentina."
+      ],
+      "fontes": [
+        {
+          "n": "Itatiaia",
+          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-sul/gremio/gremio-paga-clubes-paulistas-e-esta-liberado-para-inscrever-novos-jogadores/"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "sao-paulo-negocia-zagueiro-patrick-novorizontino",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-18",
+      "titulo": "São Paulo negocia com o Novorizontino pelo zagueiro Patrick",
+      "linha": "Defensor de 27 anos tem contrato até 2029 e também interessa ao Vasco; saída de Arboleda está encaminhada.",
+      "corpo": [
+        "O São Paulo abriu negociação com o Novorizontino pela contratação do zagueiro Patrick, de 27 anos. O jogador tem contrato com o clube do interior paulista até dezembro de 2029 e disputou 46 partidas em 2026, com um gol e duas assistências, na campanha do título da Série B e do vice no Paulista. O Vasco também consultou a situação do defensor.",
+        "Segundo o mercado acompanhado pelo Flashscore, o Tricolor já fez proposta oficial, e a saída do equatoriano Arboleda está acertada. Os valores não foram divulgados. O departamento de futebol agora é conduzido pelo executivo Cícero Souza, que deixou a CBF, e pelo técnico Rafael Guanaes, com a meta de reduzir a folha salarial."
+      ],
+      "fontes": [
+        {
+          "n": "Itatiaia",
+          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/sao-paulo-tem-interesse-e-negocia-contratacao-de-zagueiro-de-clube-paulista/"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "ceara-anuncia-marlon-kaique-rocha",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-18",
+      "titulo": "Ceará anuncia Marlon e Kaique Rocha e chega a dez reforços para a Série B",
+      "linha": "Time de Alex tem três jogadores vindos de clubes paranaenses entre as contratações para 2027.",
+      "numero": {
+        "v": "10",
+        "l": "reforços para 2027"
+      },
+      "corpo": [
+        "O Ceará, agora treinado por Alex, ídolo do Coritiba, anunciou mais duas contratações para 2027: o lateral-esquerdo Marlon, de 32 anos, que estava no Remo e teve longa passagem pelo América-MG, e o zagueiro Kaique Rocha, revelado pelo Santos, com passagem pelo Athletico e vínculo com o Casa Pia, de Portugal.",
+        "Com os dois, o Vozão chega a dez reforços para a Série B. A lista inclui Nicolas Careca, Igor Bohn, Berto (ex-Operário), Lucas Marques (ex-Londrina), Matheus Miranda, Rodrigo Ferreira, Carlinhos e Luan Polli. O Athletico mantém 40% dos direitos econômicos de Kaique Rocha."
+      ],
+      "fontes": [
+        {
+          "n": "Itatiaia",
+          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-nordeste/ceara-sc/cria-do-santos-e-ex-america-clube-da-serie-b-anuncia-mais-duas-contratacoes/"
+        },
+        {
+          "n": "Um Dois Esportes",
+          "u": "https://www.umdoisesportes.com.br/futebol/clube-alex-serie-b-pacote-reforcos-atacantes-ex-coritiba-operario/"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "ligue-1-marselha-perde-ponto-dncg",
+      "cat": "mundial",
+      "comp": "Ligue 1",
+      "data": "2026-12-17",
+      "titulo": "Olympique de Marselha perde um ponto por punição financeira, mas segue vice da Ligue 1",
+      "linha": "DNCG pune o clube por não cumprir compromissos de redução de folha; OM não vai recorrer e poderá contratar em janeiro.",
+      "numero": {
+        "v": "-1",
+        "l": "ponto na tabela"
+      },
+      "corpo": [
+        "A DNCG, órgão que fiscaliza as finanças do futebol francês, tirou um ponto do Olympique de Marselha na quinta-feira (17). A punição é definitiva, não suspensa, e foi aplicada porque o clube não cumpriu os compromissos financeiros assumidos no meio do ano: a folha salarial foi reduzida em cerca de 30%, abaixo da meta.",
+        "Com a perda, o OM cai de 27 para 26 pontos, mas segue em segundo lugar na Ligue 1, nove atrás do líder PSG e dois à frente do Paris FC. O clube anunciou que não vai recorrer. Em compensação, teve suspensa a restrição para registrar reforços e poderá ir ao mercado em janeiro.",
+        "O campeonato francês está em pausa de inverno e volta na rodada de 2 e 3 de janeiro."
+      ],
+      "fontes": [
+        {
+          "n": "Match en Direct",
+          "u": "https://www.matchendirect.fr/article/lom-cope-dun-point-de-retrait-ferme-324039.html"
+        },
+        {
+          "n": "Bluewin",
+          "u": "https://www.bluewin.ch/en/sport/football/olympique-marseille-will-have-one-point-deducted-li.3718287"
+        },
+        {
+          "n": "Maxifoot",
+          "u": "https://www.maxifoot.fr/resultat-ligue-1.htm"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "f1-2027-lancamentos-testes-bahrein",
+      "cat": "automobilismo",
+      "comp": "Fórmula 1",
+      "data": "2026-12-17",
+      "titulo": "F1 2027: Williams e Ferrari marcam lançamentos, e pré-temporada será no Bahrein",
+      "linha": "Equipes apresentam pinturas em evento em Milão em 18 de fevereiro; temporada abre em 14 de março, com Bortoleto e Rafael Câmara no grid.",
+      "corpo": [
+        "A pré-temporada de 2027 da Fórmula 1 começa a ganhar datas. Até agora, só duas equipes confirmaram o lançamento dos carros: a Williams apresenta o FW50 em 8 de fevereiro, e a Ferrari mostra o SF-27 em 17 de fevereiro. As demais, incluindo Audi e Haas, ainda não divulgaram datas. As pinturas da temporada devem aparecer no F1 Live Milão, marcado para 18 de fevereiro, na Unipol Dome.",
+        "Os testes coletivos serão no circuito de Sakhir, no Bahrein, de 24 a 27 de fevereiro. A temporada abre no mesmo local, com o GP do Bahrein entre 12 e 14 de março, em fim de semana com corrida sprint. O GP de São Paulo de 2027 está marcado para 5 a 7 de novembro, também com sprint.",
+        "O Brasil terá dois pilotos no grid: Gabriel Bortoleto, que segue na Audi ao lado de Nico Hülkenberg, e Rafael Câmara, contratado pela Haas para correr com Oliver Bearman."
+      ],
+      "fontes": [
+        {
+          "n": "PlanetF1",
+          "u": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain"
+        },
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/velocidade/formula-1/f1-2027-comeca-em-marco-veja-calendario-testes-e-grid-completo"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "liga-portugal-metade-dos-clubes-troca-tecnico",
+      "cat": "mundial",
+      "comp": "Liga Portugal",
+      "data": "2026-12-08",
+      "titulo": "Liga Portugal 2026/27: metade dos clubes já trocou de técnico",
+      "linha": "Sporting foi buscar Paulo Fonseca no Lyon; Braga, Famalicão, Rio Ave e Arouca também mudaram o comando.",
+      "corpo": [
+        "A dança das cadeiras está intensa na Liga Portugal 2026/27. Até a 13ª rodada, metade das 18 equipes da primeira divisão já tinha trocado de treinador. A mudança de maior peso foi no Sporting, que demitiu Rui Borges por volta da 10ª rodada e contratou Paulo Fonseca, que estava no Lyon.",
+        "O Braga trocou Carlos Vicens por Franclim Carvalho na oitava rodada; o Famalicão substituiu Carlos Carvalhal por Ricardo Silva; o Rio Ave passou a ser comandado por Seabra, e o Arouca, por Vítor Severino. Nacional e Estoril mudaram mais de uma vez e hoje têm João Henriques e João Gião, respectivamente. Na 13ª rodada, o Marítimo demitiu Van der Gaag e o Vitória de Guimarães se separou de Tiago Margarido.",
+        "Na tabela, o Porto lidera com 40 pontos, três à frente do Benfica; o Sporting é o terceiro, com 30."
+      ],
+      "fontes": [
+        {
+          "n": "Diário de Notícias",
+          "u": "https://www.dn.pt/11x11/metade-das-equipas-da-i-liga-j-mudaram-a-treinador-em-202627"
+        },
+        {
+          "n": "Flashscore Portugal",
+          "u": "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-metade-das-equipas-ja-mudaram-de-treinador-em-2026-27/OYqyOh0m/"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "liga-portugal-pavlidis-artilharia-16-gols",
+      "cat": "mundial",
+      "comp": "Liga Portugal",
+      "data": "2026-12-06",
+      "titulo": "Pavlidis dispara na artilharia da Liga Portugal e iguala marca de Cardozo no Benfica",
+      "linha": "Grego tem 16 gols no campeonato, sete a mais que Luis Suárez, do Sporting; Pepê, do Porto, divide a liderança de assistências.",
+      "numero": {
+        "v": "16",
+        "l": "gols na Liga Portugal"
+      },
+      "corpo": [
+        "O grego Vangelis Pavlidis é o grande nome da Liga Portugal 2026/27 até aqui. O atacante do Benfica, treinado por Marco Silva, soma 16 gols no campeonato e tem larga vantagem sobre os perseguidores: Luis Suárez, do Sporting, tem nove; Prestianni, companheiro de Benfica, oito; Gabri Veiga e Borja Sainz, do Porto, sete cada.",
+        "No dia 5 de dezembro, Pavlidis marcou três vezes na vitória por 4 a 0 sobre o Nacional. Foi o oitavo hat-trick dele pelo Benfica, o que o colocou ao lado do paraguaio Óscar Cardozo nesse quesito. Pelo clube, ele chegou a 84 gols em 133 jogos.",
+        "Entre os brasileiros, o destaque é o meia Pepê, do Porto, que divide a liderança de assistências, com seis."
+      ],
+      "fontes": [
+        {
+          "n": "A Bola",
+          "u": "https://www.abola.pt/noticias/que-numeros-no-benfica-pavlidis-na-mesma-pagina-de-cardozo-jonas-e-darwin-2026120620420000999"
+        },
+        {
+          "n": "Futdados",
+          "u": "https://futdados.com/pt/liga-portugal-2026-27-classificacao-marcadores/"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "balanco-2026-imsa-cadillac-bicampea-gtp",
+      "cat": "automobilismo",
+      "comp": "IMSA",
+      "data": "2026-10-04",
+      "titulo": "Balanço 2026 da IMSA: Cadillac é bicampeã da GTP com Aitken, Bamber e Vesti",
+      "linha": "Retrospectiva: título foi confirmado no Petit Le Mans, vencido pela Porsche Penske; Corvette levou o campeonato de marcas da GTD Pro.",
+      "corpo": [
+        "Balanço da temporada 2026: o campeonato IMSA terminou em 4 de outubro, no Petit Le Mans, em Road Atlanta, com a Cadillac conquistando pelo segundo ano seguido o título da GTP, a classe principal. Jack Aitken, Earl Bamber e Frederik Vesti, do Cadillac #31 da Action Express, ficaram com o título de pilotos, e a marca também levou os campeonatos de equipes e de fabricantes.",
+        "A corrida final foi vencida pela Porsche Penske. Na GTD Pro, a Chevrolet, com o Corvette, garantiu o título de fabricantes. A temporada 2027 começa com as 24 Horas de Daytona, em 30 e 31 de janeiro, com brasileiros como Felipe Nasr, Sérgio Sette Câmara, Felipe Fraga e Daniel Serra na lista de inscritos."
+      ],
+      "fontes": [
+        {
+          "n": "Racer",
+          "u": "https://racer.com/2026/10/04/big-night-for-gm-as-cadillac-and-chevy-celebrate-title-honors-at-petit-le-mans"
+        },
+        {
+          "n": "GM Authority",
+          "u": "https://gmauthority.com/blog/2026/10/cadillac-racing-snaps-up-second-consecutive-gtp-title/"
+        },
+        {
+          "n": "Motorsport.com",
+          "u": "https://www.motorsport.com/imsa/news/full-2027-rolex-24-at-daytona-entry-list/10881916/"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "selecao-flag-football-convocada-dezembro",
+      "cat": "nfl",
+      "comp": "Seleção Brasileira de Flag Football",
+      "data": "2026-12-17",
+      "titulo": "Seleções brasileiras de flag football são convocadas, com três atletas do Coritiba Crocodiles",
+      "linha": "Times masculino e feminino treinam em São Paulo de 18 a 20 de dezembro de olho no Pan-Americano de 2027, caminho para Los Angeles 2028.",
+      "corpo": [
+        "A Confederação Brasileira de Futebol Americano (CBFA) convocou as seleções masculina e feminina de flag football para um período de treinos no Parque CERET, em São Paulo, entre 18 e 20 de dezembro. O objetivo é a preparação para o Campeonato das Américas da IFAF em 2027, etapa do caminho classificatório para os Jogos de Los Angeles 2028, quando a modalidade estreia no programa olímpico.",
+        "A seleção masculina tem 47 atletas, sob o comando de Heitor Medeiros, com o mexicano Sérgio Gálvez como coordenador defensivo. Três jogadores são do Coritiba Crocodiles: Bernardo Horevitch, Matheus Silva e Halisson Vieira.",
+        "No feminino, o técnico Erick Galache, o Kinho, chamou 30 atletas. A capitã Gabi Bank, do Desterro Atlantis, foi eleita pelo COB a melhor atleta de flag football de 2026."
+      ],
+      "fontes": [
+        {
+          "n": "Correio da Manhã",
+          "u": "https://www.correiodamanha.com.br/esporte/esportes/2026/12/344489-selecao-brasileira-masculina-de-flag-football-e-convocada.html"
+        },
+        {
+          "n": "Correio da Manhã",
+          "u": "https://www.correiodamanha.com.br/esporte/esportes/2026/12/344603-selecao-brasileira-feminina-de-flag-football-e-convocada-com-atleta-premiada-pelo-cob.html"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "balanco-2026-f3-ugochukwu-campeao",
+      "cat": "automobilismo",
+      "comp": "Fórmula 3",
+      "data": "2026-09-13",
+      "titulo": "Balanço 2026 da F3: Ugo Ugochukwu vira sobre Slater e é campeão em Madri",
+      "linha": "Retrospectiva: piloto da Campos chegou à última etapa 15 pontos atrás e terminou o ano com 159.",
+      "numero": {
+        "v": "159",
+        "l": "pontos do campeão"
+      },
+      "corpo": [
+        "Balanço da temporada 2026: o título da Fórmula 3 foi decidido em 13 de setembro, no circuito de Madring, em Madri. Ugo Ugochukwu, da Campos Racing e ex-integrante da academia da McLaren, chegou à rodada final 15 pontos atrás de Freddie Slater, da Trident, mas virou a disputa e fechou o campeonato com 159 pontos, contra 145 do rival.",
+        "No mesmo fim de semana, o finlandês Tuukka Taponen conquistou sua primeira vitória na categoria. Em dezembro, já na Fórmula 2, Ugochukwu venceu sua primeira corrida principal na etapa final, em Abu Dhabi."
+      ],
+      "fontes": [
+        {
+          "n": "Formula 1",
+          "u": "https://www.formula1.com/en/latest/article/f3-ugochukwu-is-crowned-2026-champion-as-taponen-earns-maiden-win.7ksMVdTT8EyqtHDCSlLNXW"
+        },
+        {
+          "n": "Autosport",
+          "u": "https://www.autosport.com/fia-f3/news/ugochukwu-beats-slater-to-win-f3-title/10855297/"
+        },
+        {
+          "n": "Formula 1",
+          "u": "https://formula1.com/en/latest/article/f2-dunne-crowned-2026-champion-as-ugochukwu-claims-maiden-f2-win.2iTJdVJ39NKfwgdOLUx32k"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "porsche-cup-2026-pipo-massa-campeao-rookie",
+      "cat": "automobilismo",
+      "comp": "Porsche Cup",
+      "data": "2026-11-07",
+      "titulo": "Balanço 2026: aos 16 anos, Pipo Massa é campeão da classe Rookie da Porsche Cup",
+      "linha": "Retrospectiva: filho de Felipe Massa venceu sete de 11 baterias no ano de estreia nas pistas e garantiu o título em Interlagos.",
+      "numero": {
+        "v": "7",
+        "l": "vitórias em 11 baterias"
+      },
+      "corpo": [
+        "Balanço da temporada 2026: Pipo Massa, de 16 anos, filho do ex-piloto de Fórmula 1 Felipe Massa, conquistou em 7 de novembro, em Interlagos, o título da classe Rookie do campeonato Sprint da Porsche Carrera Cup Brasil. Foi a primeira temporada dele no automobilismo.",
+        "Ao volante do Porsche 911 GT3 Cup #19, Pipo venceu sete das 11 baterias da temporada na categoria de estreantes. Na etapa decisiva, largou na pole e terminou em oitavo na classificação geral, numa corrida disputada toda sob safety car por causa da chuva."
+      ],
+      "fontes": [
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/velocidade/pipo-massa-conquista-titulo-da-porsche-cup-em-interlagos"
+        },
+        {
+          "n": "ABC do ABC",
+          "u": "https://abcdoabc.com.br/porsche-carrera-cup-pipo-massa-campeao-em-sp/"
+        }
+      ],
+      "destaque": false
+    },
     {
       "id": "chapecoense-reginaldo-parede-nathan-camargo-serie-b-2027",
       "cat": "futebol",
@@ -381,7 +837,7 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Série B",
       "data": "2026-12-18",
-      "destaque": true,
+      "destaque": false,
       "titulo": "Apresentado no Beira-Rio, Jair Ventura diz que o Inter é \"o time a ser batido\" na Série B",
       "linha": "Elenco rebaixado voltou aos treinos na quinta-feira; diretoria admite interesse em Pedro Raul, mas descarta salários altos.",
       "corpo": [
@@ -623,7 +1079,7 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Bundesliga",
       "data": "2026-12-18",
-      "destaque": true,
+      "destaque": false,
       "titulo": "Bayern vence o Werder Bremen, encerra série de derrotas e fica a um ponto do líder Dortmund",
       "linha": "Luis Díaz e Upamecano marcam; gol do colombiano foi o centésimo do clube na liga em 2026",
       "placar": {
@@ -5839,8 +6295,8 @@ window.PORTAL = {
       "id": "serie-a-italiana-2026-27",
       "cat": "mundial",
       "nome": "Serie A italiana 2026/27",
-      "atualizado": "2026-12-17",
-      "nota": "Após 15 rodadas",
+      "atualizado": "2026-12-18",
+      "nota": "Após Frosinone x Lazio e Lecce x Inter (16ª rodada em andamento)",
       "fonte": {
         "n": "Sky Sport Italia",
         "u": "https://sport.sky.it/calcio/serie-a/classifica"
@@ -5860,16 +6316,16 @@ window.PORTAL = {
             [
               "1",
               "Lazio",
-              "39",
-              "15",
-              "+21"
+              "42",
+              "16",
+              "+25"
             ],
             [
               "2",
               "Inter",
-              "34",
-              "15",
-              "+19"
+              "37",
+              "16",
+              "+23"
             ],
             [
               "3",
@@ -5896,8 +6352,8 @@ window.PORTAL = {
               "6",
               "Frosinone",
               "27",
-              "15",
-              "+9"
+              "16",
+              "+5"
             ],
             [
               "7",
@@ -5959,8 +6415,8 @@ window.PORTAL = {
               "15",
               "Lecce",
               "13",
-              "15",
-              "-14"
+              "16",
+              "-18"
             ],
             [
               "16",
@@ -6005,11 +6461,11 @@ window.PORTAL = {
       "id": "bundesliga-2026-27",
       "cat": "mundial",
       "nome": "Bundesliga 2026/27",
-      "atualizado": "2026-12-17",
-      "nota": "Após 13 rodadas",
+      "atualizado": "2026-12-18",
+      "nota": "Após Bayern x Werder Bremen (14ª rodada em andamento)",
       "fonte": {
-        "n": "Sportschau",
-        "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/se121877/2026-2027/tabelle"
+        "n": "Hessenschau",
+        "u": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"
       },
       "grupos": [
         {
@@ -6032,24 +6488,24 @@ window.PORTAL = {
             ],
             [
               "2",
+              "Bayern de Munique",
+              "29",
+              "14",
+              "+21"
+            ],
+            [
+              "3",
               "Bayer Leverkusen",
               "28",
               "13",
               "+13"
             ],
             [
-              "3",
+              "4",
               "Freiburg",
               "27",
               "13",
               "+14"
-            ],
-            [
-              "4",
-              "Bayern de Munique",
-              "26",
-              "13",
-              "+19"
             ],
             [
               "5",
@@ -6069,8 +6525,8 @@ window.PORTAL = {
               "7",
               "Werder Bremen",
               "19",
-              "13",
-              "+2"
+              "14",
+              "0"
             ],
             [
               "8",
@@ -6158,10 +6614,10 @@ window.PORTAL = {
       "cat": "mundial",
       "nome": "Ligue 1 2026/27",
       "atualizado": "2026-12-17",
-      "nota": "Após 14 rodadas",
+      "nota": "Após 14 rodadas · Olympique de Marselha perdeu 1 ponto por punição da DNCG · pausa até 2/1",
       "fonte": {
         "n": "Maxifoot",
-        "u": "https://m.maxifoot.fr/ligue-1/le-classement-complet-foot-469584.htm"
+        "u": "https://www.maxifoot.fr/resultat-ligue-1.htm"
       },
       "grupos": [
         {
@@ -6185,7 +6641,7 @@ window.PORTAL = {
             [
               "2",
               "Olympique de Marselha",
-              "27",
+              "26",
               "14",
               "+11"
             ],
@@ -7088,6 +7544,8 @@ window.PORTAL = {
     "petraglia-assume-presidencia-futebol-forte-uniao",
     "inter-apresenta-jair-ventura-serie-b-2027-reapresentacao",
     "ferrari-togninalli-deixa-equipe-vasseur-se-despede",
-    "serie-a-rodada-16-frosinone-2x6-lazio-lecce-1x5-inter"
+    "serie-a-rodada-16-frosinone-2x6-lazio-lecce-1x5-inter",
+    "coritiba-renova-josue-2027",
+    "londrina-willian-bigode-2027"
   ]
 };
