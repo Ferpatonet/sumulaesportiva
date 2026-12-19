@@ -1,14 +1,14 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-18T18:45:00-03:00",
+  "atualizado": "2026-12-18T21:30:00-03:00",
   "ticker": [
+    "Chapecoense acerta trio com Reginaldo, Parede e Nathan Camargo para a Série B",
+    "Ponte Preta chega a 14 contratações para a Série C 2027",
     "Lazio faz 6 a 2 no Frosinone e segue invicta na Serie A",
-    "Inter goleia o Lecce por 5 a 1 e fica a cinco pontos da líder",
     "Bayern vence o Werder e cola no líder Dortmund na Bundesliga",
-    "Petraglia assume a presidência da Futebol Forte União",
-    "Jair Ventura é apresentado no Inter para a Série B 2027",
-    "Santos renova com Everton Cebolinha até 2029",
-    "Copa do Rei: Real Madrid visita o Europa nas oitavas",
+    "Libertadores 2027 começa em 3/2; final será em 27/11",
+    "Dakar 2027 larga em Portugal em 9 de janeiro",
+    "Champions: final de 2027 será em 5/6, no Metropolitano",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
@@ -84,9 +84,274 @@ window.PORTAL = {
         "u": "https://www.umdoisesportes.com.br/campeonatos/paranaense/campeonato-paranaense-tem-horarios-e-datas-da-1a-rodada-confirmadas-veja-a-tabela/"
       },
       "rel": "paranaense-2027-primeira-rodada-datas-horarios"
+    },
+    {
+      "d": "09/01 · Portugal",
+      "t": "Largada do Rally Dakar 2027, com Lucas Moraes",
+      "nota": [
+        "A 49ª edição do Dakar larga em 9 de janeiro em Portugal e termina em 23 de janeiro em Marrakech, no Marrocos, marcando a volta do rali à África depois de 20 anos. São 7.824 km de percurso, dos quais 4.341 km cronometrados.",
+        "O brasileiro Lucas Moraes estreia pela Aston Martin, que terá também Fernando Alonso e Sébastien Loeb."
+      ],
+      "rel": "dakar-2027-toyota-honda-definem-equipes",
+      "fonte": {
+        "n": "TimesLIVE",
+        "u": "https://www.timeslive.co.za/motoring/2026-12-15-sa-built-hiluxes-head-strong-sa-dakar-field-back-into-africa/"
+      }
     }
   ],
   "noticias": [
+    {
+      "id": "chapecoense-reginaldo-parede-nathan-camargo-serie-b-2027",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-16",
+      "titulo": "Chapecoense acerta trio com Reginaldo, Parede e Nathan Camargo para a Série B 2027",
+      "linha": "Lateral campeão da Sul-Americana pelo Athletico chega ao lado de dois ex-jogadores do Vila Nova.",
+      "corpo": [
+        "A Chapecoense fechou pré-contratos com três reforços para 2027, ano em que disputa o Catarinense, a Copa do Brasil e a Série B. O nome de mais experiência é o lateral-direito Reginaldo, de 33 anos, que vinha do Atlético-GO, onde foi bicampeão goiano em 2019 e 2020. No currículo, ele também tem a Copa Sul-Americana de 2018, conquistada com o Athletico.",
+        "Os outros dois chegam do Vila Nova. O volante Nathan Camargo, de 21 anos, vem emprestado pelo Red Bull Bragantino depois de disputar 34 partidas pelo time goiano em 2026, 27 delas na Série B. O atacante Guilherme Parede, de 31, teve duas passagens pelo Vila (2023 e 2025, com 70 jogos) e dividiu a última temporada entre Guarani e América-MG, somando 39 jogos, 3 gols e 4 assistências.",
+        "Segundo o clube, os exames médicos e a apresentação do trio ficaram marcados para esta sexta-feira (18), em Chapecó."
+      ],
+      "fontes": [
+        {
+          "n": "Mais Goiás",
+          "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/apos-dupla-ex-vila-bicampeao-pelo-atletico-reforca-chapecoense-para-temporada-2027/"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "ponte-preta-14-contratacoes-serie-c-2027",
+      "cat": "futebol",
+      "comp": "Série C",
+      "data": "2026-12-10",
+      "titulo": "Rebaixada, Ponte Preta chega a 14 contratações para a Série C 2027",
+      "linha": "Clube de Campinas anunciou mais cinco reforços e quer ao menos 18 nomes para a A2 do Paulista.",
+      "numero": {
+        "v": "14",
+        "l": "contratações para 2027"
+      },
+      "corpo": [
+        "A Ponte Preta segue em reformulação depois da queda para a Série C. O clube de Campinas anunciou mais cinco reforços e chegou a 14 contratações para 2027, temporada em que disputa a Série A2 do Campeonato Paulista e a terceira divisão nacional. A meta da diretoria é fechar pelo menos 18 nomes antes do estadual.",
+        "Os novos são o lateral-direito Iury Nascimento, que estava no Amazonas, o zagueiro Erick Gabriel, ex-Flamengo-SP, os meias Lima (com passagens por ABC e Guarani) e Felipe Ferreira (ex-Ypiranga-RS) e o atacante Léo Passos, revelado na base da Ponte e que defendia o Ituano.",
+        "A Série C de 2027 será a primeira com 24 clubes, quatro a mais do que em 2026, o que amplia a fase inicial de 19 para 23 rodadas. Além da Ponte, o grupo terá nomes como Londrina, Avaí, América-MG, Santa Cruz, Maringá, Ferroviária e Guarani."
+      ],
+      "fontes": [
+        {
+          "n": "Correio da Manhã",
+          "u": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/regiao-de-campinas/2026/12/amp/342117-ponte-preta-chega-a-14-contratacoes-para-2027.html"
+        },
+        {
+          "n": "Diário do Nordeste",
+          "u": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/vladimir-marques/mais-dificil-para-o-floresta-serie-c-2027-tem-todos-os-participantes-definidos-e-tera-24-clubes-1.3806616"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "londrina-alison-silva-reforcos-serie-c-2027",
+      "cat": "futebol",
+      "comp": "Série C",
+      "data": "2026-11-26",
+      "titulo": "Londrina monta elenco para a Série C 2027 e anuncia Alison Silva",
+      "linha": "Meia de 29 anos é o terceiro reforço do Tubarão, que perdeu 21 jogadores após o rebaixamento.",
+      "corpo": [
+        "O Londrina anunciou o meia Alison Silva, de 29 anos, como terceiro reforço para 2027, com contrato até dezembro. Antes dele, o clube já havia confirmado o lateral Breno Santos, de 28 anos, que fez 29 jogos pelo Caxias em 2026, e o atacante Romarinho, de 32, autor de cinco gols em 26 partidas pela Inter de Limeira.",
+        "Rebaixado da Série B, o Tubarão passou por uma limpeza no elenco: 21 jogadores saíram, 13 sem renovação de contrato e oito emprestados que voltaram aos clubes de origem. O comando técnico está com Higo Magalhães, anunciado em outubro, e o objetivo declarado é voltar à Série B em 2028.",
+        "Em 2027, o Londrina disputa o Paranaense, a Copa do Brasil, em que entra na primeira fase, e a Série C. A estreia no estadual é em 6 de janeiro, fora de casa, contra o Foz do Iguaçu."
+      ],
+      "fontes": [
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/londrina-anuncia-terceira-contratacao-para-2027/"
+        },
+        {
+          "n": "Diário do Nordeste",
+          "u": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/vladimir-marques/mais-dificil-para-o-floresta-serie-c-2027-tem-todos-os-participantes-definidos-e-tera-24-clubes-1.3806616"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "relembre-indio-encerra-trajetoria-operario-249-jogos",
+      "cat": "futebol",
+      "comp": "Operário-PR",
+      "data": "2026-11-11",
+      "titulo": "Relembre: Índio se despede do Operário como o jogador com mais partidas pelo clube",
+      "linha": "Volante de 34 anos deixou o Fantasma após 249 jogos e títulos da Série D ao bicampeonato paranaense.",
+      "numero": {
+        "v": "249",
+        "l": "jogos pelo Operário"
+      },
+      "corpo": [
+        "Em 11 de novembro, o Operário Ferroviário anunciou, em vídeo nas redes sociais, a saída do volante Índio, de 34 anos. Em duas passagens por Ponta Grossa, ele disputou 249 partidas, a maior marca de um jogador do clube desde a profissionalização, com nove gols e duas assistências.",
+        "Capitão em boa parte da trajetória, Índio esteve nas principais conquistas do Fantasma neste século: Série D de 2017, Série C e Segunda Divisão do Paranaense de 2018 e o bicampeonato estadual em 2025, nos pênaltis contra o Maringá, e 2026, também nos pênaltis, contra o Londrina.",
+        "A despedida veio na reta final da Série B de 2026, quando o Operário estava em 10º lugar, com 54 pontos e sem chances de acesso. O técnico Alberto Valentim tem contrato até o fim de 2027."
+      ],
+      "fontes": [
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/apos-recordes-e-titulos-indio-encerra-trajetoria-no-operario/"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "libertadores-2027-calendario-final-27-novembro",
+      "cat": "futebol",
+      "comp": "Libertadores",
+      "data": "2026-12-18",
+      "titulo": "Libertadores 2027 começa em 3 de fevereiro e tem final marcada para 27 de novembro",
+      "linha": "Calendário da Conmebol prevê pausa longa no meio do ano por causa da Copa do Mundo Feminina no Brasil.",
+      "corpo": [
+        "Com os confrontos da pré-Libertadores já sorteados, o calendário-base da Conmebol para 2027 mostra o caminho até a decisão. A primeira fase será em 3 e 10 de fevereiro, a segunda em 17 e 24 de fevereiro e a terceira em 3 e 10 de março. O sorteio dos grupos está marcado para 17 de março, e a fase de grupos vai de abril até o fim de maio.",
+        "Depois disso, as competições sul-americanas param por causa da Copa do Mundo Feminina, que será disputada no Brasil entre 24 de junho e 25 de julho, com final no Maracanã. As oitavas de final só começam na segunda semana de agosto, seguidas por quartas em setembro e semifinais em outubro. A final em jogo único está prevista para 27 de novembro; a Conmebol informou que as sedes ainda serão definidas.",
+        "O calendário foi aprovado pelo Conselho da Conmebol em 25 de agosto e, segundo a entidade, as datas ainda podem sofrer ajustes. Athletico e Santos são os brasileiros que começam pela fase preliminar."
+      ],
+      "fontes": [
+        {
+          "n": "Diário do Nordeste",
+          "u": "https://diariodonordeste.verdesmares.com.br/jogada/copa-libertadores-2027-tera-pausa-durante-a-copa-do-mundo-feminina-veja-o-calendario-1.3786954"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/futebol-copa-libertadores-conmebol-define-calendario-de-2027-veja-datas-de-libertadores-sul-americana-e-recopa/l0LRmIiL/"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "sul-americana-recopa-2027-calendario",
+      "cat": "futebol",
+      "comp": "Sul-Americana",
+      "data": "2026-12-18",
+      "titulo": "Sul-Americana 2027 terá primeira fase em ida e volta e final em 20 de novembro",
+      "linha": "Recopa abre o calendário continental em fevereiro; playoffs da Sula marcam a volta após a Copa Feminina.",
+      "corpo": [
+        "A Copa Sul-Americana de 2027 terá uma mudança logo no início: a primeira fase, disputada em março, passa a ser em jogos de ida e volta. O sorteio da fase de grupos acontece em 17 de março, no mesmo dia do da Libertadores, e a etapa de grupos ocupa os meses de abril e maio.",
+        "Depois da pausa para a Copa do Mundo Feminina, os playoffs da Sula abrem a retomada no fim de julho. Oitavas, quartas e semifinais seguem as mesmas semanas da Libertadores, e a decisão em jogo único está prevista para 20 de novembro, uma semana antes da final da Liberta.",
+        "Antes de tudo isso, a Recopa Sul-Americana inaugura a temporada continental com jogos em 17 e 24 de fevereiro. As datas fazem parte do calendário-base aprovado pela Conmebol em agosto e ainda podem ser ajustadas."
+      ],
+      "fontes": [
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/futebol-copa-libertadores-conmebol-define-calendario-de-2027-veja-datas-de-libertadores-sul-americana-e-recopa/l0LRmIiL/"
+        },
+        {
+          "n": "Diário do Nordeste",
+          "u": "https://diariodonordeste.verdesmares.com.br/jogada/copa-libertadores-2027-tera-pausa-durante-a-copa-do-mundo-feminina-veja-o-calendario-1.3786954"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "champions-2026-27-mata-mata-datas-final-madrid",
+      "cat": "mundial",
+      "comp": "Champions League",
+      "data": "2026-12-18",
+      "titulo": "Champions 2026/27: playoffs em fevereiro e final em 5 de junho, em Madri",
+      "linha": "Fase de liga define em janeiro quem vai direto às oitavas e quem disputa a repescagem.",
+      "corpo": [
+        "A Champions League 2026/27 retoma em janeiro as duas últimas rodadas da fase de liga, que vão definir os caminhos no mata-mata. Os oito primeiros entre os 36 participantes garantem vaga direta nas oitavas de final. Do 9º ao 16º, os clubes entram como cabeças de chave nos playoffs; do 17º ao 24º, sem a vantagem. Do 25º para baixo, a campanha termina.",
+        "Os playoffs, em ida e volta, estão marcados para 16 e 17 e 23 e 24 de fevereiro de 2027, com o cabeça de chave decidindo em casa. As oitavas ficam para março (9 e 10 e 16 e 17), as quartas para abril e as semifinais para o fim de abril e início de maio.",
+        "A final será no sábado, 5 de junho de 2027, no Estádio Metropolitano, casa do Atlético de Madrid, que já recebeu a decisão de 2019. Os confrontos do mata-mata dependem de sorteios da Uefa após o fim da fase de liga."
+      ],
+      "fontes": [
+        {
+          "n": "FIFA World Cup News",
+          "u": "https://www.fifaworldcupnews.com/2026-27-champions-league-play-offs/"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "balanco-2026-selecao-ancelotti-renovacao-pos-copa",
+      "cat": "selecao",
+      "comp": "Seleção Brasileira",
+      "data": "2026-11-17",
+      "titulo": "Balanço 2026: Ancelotti fecha o ano renovando a Seleção depois da Copa",
+      "linha": "Lista de novembro teve só nove remanescentes do Mundial e média de idade de 23,6 anos.",
+      "numero": {
+        "v": "23,6",
+        "l": "anos de média na última lista"
+      },
+      "corpo": [
+        "Eliminado pela Noruega nas oitavas de final da Copa do Mundo de 2026, o Brasil passou o segundo semestre em reconstrução. Carlo Ancelotti usou as datas Fifa pós-Mundial para testar nomes: no total, chamou 14 jogadores que nunca tinham defendido a seleção principal, com a ideia de formar uma base até o fim de 2027 e para a Copa América de 2028.",
+        "A última lista do ano, para os amistosos de novembro contra Japão e Singapura, tinha apenas nove atletas que estiveram na Copa: Douglas Santos, Gabriel Magalhães, Wesley, Bruno Guimarães, Danilo Santos, Endrick, Raphinha, Rayan e Vinícius Júnior. Nomes como Alisson, Marquinhos, Casemiro e Lucas Paquetá ficaram fora. A média de idade caiu de 29,6 anos no Mundial para 23,6.",
+        "Entre os estreantes da janela estavam Jonathan Jesus, André Luiz, Marlon Gomes, Alisson Santana e Allan. Na primeira data pós-Copa, em setembro e outubro, a seleção empatou com a Austrália por 1 a 1, venceu os australianos por 4 a 2 e goleou a Índia por 4 a 0. Os próximos compromissos são os amistosos de março de 2027."
+      ],
+      "fontes": [
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/futebol/selecao-brasileira/mapa-dos-convocados-de-onde-vem-as-novidades-de-ancelotti-pos-copa"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/selecao-de-ancelotti-muda-17-nomes-da-copa-e-ainda-busca-uma-identidade/IPz1uX2L/"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "dakar-2027-toyota-honda-definem-equipes",
+      "cat": "automobilismo",
+      "comp": "Rally Dakar",
+      "data": "2026-12-15",
+      "titulo": "Dakar 2027: Toyota e Honda definem suas equipes para a volta do rali à África",
+      "linha": "Seth Quintero, campeão mundial de 2026, lidera a Toyota; Brabec segue como trunfo da Honda nas motos.",
+      "numero": {
+        "v": "4.341",
+        "l": "km de especiais cronometradas"
+      },
+      "corpo": [
+        "As grandes equipes fecharam suas formações para o Rally Dakar de 2027, que larga em Portugal em 9 de janeiro e termina em Marrakech, no Marrocos, em 23 de janeiro. Será a primeira vez em 20 anos que a prova volta ao solo africano, com 7.824 km de percurso total e 4.341 km de trechos cronometrados.",
+        "Nos carros, a Toyota Gazoo Racing alinha quatro Hilux oficiais, com Seth Quintero (campeão mundial de 2026) e Andrew Short, Henk Lategan e Brett Cummings, Guy Botterill e Henry Köhne, e Saood Variawa e Charan Moore. A Hilux Overdrive terá Yazeed Al Rajhi e o português João Ferreira, enquanto Nasser Al-Attiyah corre de Ford Raptor. A estreante Aston Martin leva Fernando Alonso, Sébastien Loeb e o brasileiro Lucas Moraes.",
+        "Nas motos, a Honda HRC anunciou em 14 de dezembro o quarteto para o Mundial de Rally-Raid de 2027: o bicampeão do Dakar Ricky Brabec, Adrien Van Beveren, Tosha Schareina e o português Martim Ventura, que sobe para a RallyGP depois de vencer a Rally2 em 2026."
+      ],
+      "fontes": [
+        {
+          "n": "TimesLIVE",
+          "u": "https://www.timeslive.co.za/motoring/2026-12-15-sa-built-hiluxes-head-strong-sa-dakar-field-back-into-africa/"
+        },
+        {
+          "n": "Cycle News",
+          "u": "https://www.cyclenews.com/2026/12/article/honda-announces-2027-rally-raid-team/"
+        },
+        {
+          "n": "Brazil Journal",
+          "u": "https://braziljournal.com/o-brasileiro-da-aston-martin-no-rally-dakar"
+        }
+      ],
+      "destaque": false
+    },
+    {
+      "id": "indycar-caio-collet-2027-sem-vaga-reserva-indy-500",
+      "cat": "automobilismo",
+      "comp": "IndyCar",
+      "data": "2026-11-26",
+      "titulo": "Sem vaga fixa na IndyCar 2027, Caio Collet mira papel de reserva e a Indy 500",
+      "linha": "Brasileiro de 24 anos fez temporada de estreia turbulenta pela Foyt e avalia WEC, IMSA e Stock Car como plano B.",
+      "corpo": [
+        "Depois de estrear na IndyCar em 2026 pela AJ Foyt Racing, Caio Collet ainda não tem lugar garantido no grid de 2027. Segundo a Racer, todas as vagas de tempo integral da categoria já estão preenchidas, e o paulista de 24 anos trabalha para seguir ligado à série como piloto reserva de uma equipe, com a possibilidade de disputar as 500 Milhas de Indianápolis.",
+        "Vice-campeão da Indy NXT em 2025, Collet teve um ano de estreia marcado por velocidade e alguns azares. Até julho, seu melhor resultado havia sido um 12º lugar em Arlington; na Indy 500, largou em 32º, chegou a liderar sete voltas e terminou em 26º. A Foyt, por sua vez, contratou para 2027 o norueguês Dennis Hauger, que vinha da Dale Coyne.",
+        "O brasileiro diz que a IndyCar continua sendo o plano A. Como alternativa, dependendo de patrocínio, ele considera correr no WEC, na IMSA, na Fórmula E ou na Stock Car."
+      ],
+      "fontes": [
+        {
+          "n": "Racer",
+          "u": "https://racer.com/2026/11/25/what-s-next-for-caio-collet-"
+        },
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/automobilismo/formula-indy/noticias/collet-tem-futuro-nada-garantido-para-temporada-de-2027-da-indy-202607021049"
+        },
+        {
+          "n": "Fox Sports",
+          "u": "https://www.foxsports.com/stories/motor/ten-indycar-storylines-watch-offseason-heading-2027"
+        }
+      ],
+      "destaque": false
+    },
     {
       "id": "petraglia-assume-presidencia-futebol-forte-uniao",
       "cat": "futebol",
@@ -6821,6 +7086,8 @@ window.PORTAL = {
     "coritiba-troca-diadora-pela-macron-2027",
     "nfl-semana-15-bears-bills-lions-vikings",
     "petraglia-assume-presidencia-futebol-forte-uniao",
-    "inter-apresenta-jair-ventura-serie-b-2027-reapresentacao"
+    "inter-apresenta-jair-ventura-serie-b-2027-reapresentacao",
+    "ferrari-togninalli-deixa-equipe-vasseur-se-despede",
+    "serie-a-rodada-16-frosinone-2x6-lazio-lecce-1x5-inter"
   ]
 };
