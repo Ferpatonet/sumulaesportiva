@@ -1,14 +1,14 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-19T19:15:00-03:00",
+  "atualizado": "2026-12-19T21:30:00-03:00",
   "ticker": [
+    "Grêmio acerta com o Palmeiras a chegada do atacante Bruno Rodrigues até 2030",
+    "Eduardo Coudet, ex-Inter e Atlético-MG, é o novo técnico do Elche",
     "Gakpo marca duas vezes e Liverpool vence o Tottenham por 2 a 1",
     "Raphinha faz dois e Barcelona abre 11 pontos na liderança de LaLiga",
-    "Juventus goleia a Roma por 3 a 0 no Olímpico",
-    "Leipzig bate Dortmund e Leverkusen assume a ponta da Bundesliga",
+    "Leverkusen goleia o Frankfurt e assume a ponta da Bundesliga",
     "Perugia e Warta decidem o Mundial de Clubes de vôlei neste domingo",
     "Palmeiras acerta compra de Lucas Barbosa, do Bragantino, por R$ 45 milhões",
-    "Inter encaminha Pedro Raul, do Corinthians, para a Série B",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
@@ -109,6 +109,70 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "gremio-acerta-bruno-rodrigues-palmeiras-2030",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-19",
+      "destaque": true,
+      "titulo": "Grêmio chega a acordo com o Palmeiras e encaminha a contratação do atacante Bruno Rodrigues",
+      "linha": "Jogador de 29 anos assina até dezembro de 2030, sem custo de transferência; anúncio oficial deve sair no início da semana",
+      "numero": {
+        "v": "2030",
+        "l": "fim do contrato de Bruno Rodrigues com o Grêmio"
+      },
+      "corpo": [
+        "O Grêmio acertou com o Palmeiras a chegada do atacante Bruno Rodrigues, de 29 anos, para a temporada 2027. Segundo a imprensa gaúcha, o jogador aceitou a proposta salarial do clube, os documentos estão sendo trocados entre as partes e o anúncio oficial é esperado para o começo da próxima semana. O vínculo vai até dezembro de 2030.",
+        "O Tricolor não pagará taxa de transferência e assumirá integralmente o salário do atacante. Os direitos econômicos ficarão divididos entre Grêmio e Palmeiras, com 40% para cada um, e Tombense, com os 20% restantes. Bruno Rodrigues tinha contrato com o clube paulista até o fim de 2028.",
+        "Em 2026, ele defendeu o Cruzeiro por empréstimo e somou 36 jogos, com três gols e cinco assistências. O atacante é mais um nome na reformulação gremista para o próximo ano, depois de o clube quitar dívidas e ser liberado para registrar reforços."
+      ],
+      "fontes": [
+        {
+          "n": "Portal do Gremista",
+          "u": "https://portaldogremista.com.br/gremio-acerta-contratacao-bruno-rodrigues-palmeiras/"
+        }
+      ]
+    },
+    {
+      "id": "elche-anuncia-eduardo-coudet-2028",
+      "cat": "mundial",
+      "comp": "LaLiga",
+      "data": "2026-12-19",
+      "titulo": "Ex-Inter e Atlético-MG, Eduardo Coudet é o novo técnico do Elche",
+      "linha": "Argentino assina até junho de 2028 e assume o vice-lanterna de LaLiga no lugar de Martín Anselmi",
+      "corpo": [
+        "O Elche anunciou neste sábado o argentino Eduardo Coudet como novo treinador. O contrato vai até junho de 2028, com opção de renovação por mais uma temporada se as metas forem cumpridas. Ele substitui Martín Anselmi, demitido após uma sequência de maus resultados que deixou o time na penúltima posição de LaLiga, com 12 pontos em 16 jogos. O objetivo imediato é escapar do rebaixamento.",
+        "Conhecido no Brasil, Coudet comandou o Internacional em 2020, quando deixou o clube na liderança do Brasileirão para assumir o Celta, e voltou ao Beira-Rio depois para uma segunda passagem. Em 2023, foi campeão mineiro pelo Atlético-MG. Na Espanha, além do Celta, dirigiu o Alavés entre dezembro de 2024 e março de 2026; seu trabalho mais recente foi no River Plate, até agosto."
+      ],
+      "fontes": [
+        {
+          "n": "365Scores",
+          "u": "https://www.365scores.com/pt-br/news/magazine/eduardo-coudet-novo-tecnico-elche/"
+        },
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/soccer/match/_/gameId/401882760"
+        }
+      ]
+    },
+    {
+      "id": "goias-encaminha-igor-carius-vila-nova",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-19",
+      "titulo": "Goiás encaminha a contratação do lateral-esquerdo Igor Cariús, que subiu com o Vila Nova",
+      "linha": "Aos 33 anos, jogador ficou livre após o Mirassol não renovar seu vínculo; Sport também tinha interesse",
+      "corpo": [
+        "O Goiás está perto de fechar com o lateral-esquerdo Igor Cariús, de 33 anos, para 2027. Segundo a Rádio Bandeirantes Goiânia, as conversas estão avançadas, mas a assinatura ainda não foi oficializada. O Sport também havia demonstrado interesse no jogador.",
+        "Cariús defendeu o Vila Nova no segundo semestre de 2026, emprestado pelo Mirassol, e participou da campanha do acesso: foram 13 jogos na Série B, sem gols nem assistências. Como o Mirassol optou por não renovar seu contrato, que termina em dezembro, ele chega livre. O Goiás já havia acertado com o zagueiro Fábio Alemão e o volante Jean Lucas."
+      ],
+      "fontes": [
+        {
+          "n": "Mais Goiás",
+          "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/goias-esta-proximo-acertar-lateral-conseguiu-acesso-vila-nova/"
+        }
+      ]
+    },
     {
       "id": "inter-pedro-raul-tadeu-serie-b-2027",
       "cat": "futebol",
@@ -397,8 +461,7 @@ window.PORTAL = {
           "n": "SpaceMoney",
           "u": "https://www.spacemoney.com.br/esportes/lucas-barbosa-palmeiras-bragantino-venda/"
         }
-      ],
-      "destaque": true
+      ]
     },
     {
       "id": "sport-acerta-fabio-matias-crb-multa",
@@ -8250,6 +8313,8 @@ window.PORTAL = {
     "palmeiras-acerta-lucas-barbosa-bragantino-2027",
     "nba-wizards-knicks-brunson-bulls-spurs-suggs-45",
     "inter-pedro-raul-tadeu-serie-b-2027",
-    "laliga-barcelona-real-sociedad-raphinha"
+    "laliga-barcelona-real-sociedad-raphinha",
+    "gremio-acerta-bruno-rodrigues-palmeiras-2030",
+    "premier-liverpool-tottenham-gakpo"
   ]
 };
