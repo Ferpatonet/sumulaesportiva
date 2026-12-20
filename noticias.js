@@ -8568,6 +8568,8 @@ window.PORTAL = {
     "f1-rafael-camara-ultrapassagem-do-ano-fia",
     "endrick-real-madrid-fecha-porta-janeiro",
     "serie-a-bologna-vira-fiorentina-1x3",
-    "laliga-rayo-vence-malaga-3x2-paco-lopez"
+    "laliga-rayo-vence-malaga-3x2-paco-lopez",
+    "premier-arsenal-3x2-manchester-united-lanterna",
+    "mundial-clubes-volei-2026-perugia-warta-final"
   ]
 };
