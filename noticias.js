@@ -8604,6 +8604,8 @@ window.PORTAL = {
     "inter-pedro-raul-tadeu-serie-b-2027",
     "laliga-barcelona-real-sociedad-raphinha",
     "gremio-acerta-bruno-rodrigues-palmeiras-2030",
-    "premier-liverpool-tottenham-gakpo"
+    "premier-liverpool-tottenham-gakpo",
+    "f1-rafael-camara-ultrapassagem-do-ano-fia",
+    "endrick-real-madrid-fecha-porta-janeiro"
   ]
 };
