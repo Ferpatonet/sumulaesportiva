@@ -1,35 +1,22 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-19T21:30:00-03:00",
+  "atualizado": "2026-12-20T06:15:00-03:00",
   "ticker": [
-    "Grêmio acerta com o Palmeiras a chegada do atacante Bruno Rodrigues até 2030",
-    "Eduardo Coudet, ex-Inter e Atlético-MG, é o novo técnico do Elche",
-    "Gakpo marca duas vezes e Liverpool vence o Tottenham por 2 a 1",
-    "Raphinha faz dois e Barcelona abre 11 pontos na liderança de LaLiga",
-    "Leverkusen goleia o Frankfurt e assume a ponta da Bundesliga",
-    "Perugia e Warta decidem o Mundial de Clubes de vôlei neste domingo",
-    "Palmeiras acerta compra de Lucas Barbosa, do Bragantino, por R$ 45 milhões",
+    "Bills viram sobre os Bears, vencem por 34 a 28 e garantem a divisão Leste da AFC",
+    "Real Madrid fecha a porta e não vai liberar Endrick em janeiro",
+    "Rafael Câmara ganha o prêmio de Ultrapassagem do Ano da FIA",
+    "Haaland marca duas vezes e City assume a vice-liderança da Premier League",
+    "Cooper Flagg faz 48 pontos na vitória dos Mavericks sobre os Bulls",
+    "Perugia e Warta decidem o Mundial de Clubes de vôlei neste domingo, às 14h",
+    "Arsenal x Manchester United fecha o domingo da Premier League, às 13h30",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
     {
-      "d": "19/12 · 22h20",
-      "t": "Bills x Bears — NFL, duelo de times com 11-2",
-      "nota": [
-        "Buffalo Bills e Chicago Bears, ambos com 11 vitórias e 2 derrotas, se enfrentam no sábado à noite, em Buffalo, pela semana 15 da NFL. Os Bills lideram a AFC, e os Bears são os segundos da NFC.",
-        "Os Bears terão quatro desfalques confirmados, entre eles o tight end Colston Loveland; nos Bills, o tight end Keleki Latu está fora. Antes, às 19h, o Philadelphia Eagles recebe o Seattle Seahawks."
-      ],
-      "rel": "nfl-semana-15-bears-bills-lions-vikings",
-      "fonte": {
-        "n": "ESPN",
-        "u": "https://africa.espn.com/nfl/schedule/_/week/15"
-      }
-    },
-    {
       "d": "20/12 · 13h30",
       "t": "Arsenal x Manchester United — Premier League",
       "nota": [
-        "Líder com 34 pontos, o Arsenal recebe no Emirates o Manchester United, 19º colocado com 11 pontos, pela 16ª rodada."
+        "Líder com 34 pontos, o Arsenal recebe no Emirates o Manchester United, 19º colocado com 11 pontos, pela 16ª rodada. Uma vitória devolve aos Gunners a vantagem de seis pontos sobre o Manchester City, que bateu o Hull no sábado."
       ],
       "fonte": {
         "n": "Sportschau",
@@ -39,10 +26,10 @@ window.PORTAL = {
     },
     {
       "d": "20/12 · 14h",
-      "t": "Final do Mundial de Clubes de vôlei masculino",
+      "t": "Perugia x Warta Zawiercie — final do Mundial de Clubes de vôlei",
       "nota": [
-        "A decisão do Mundial de Clubes masculino de 2026 será no domingo, às 14h (de Brasília), na DMD Arena, em Częstochowa, na Polônia. Antes, às 10h30, acontece a disputa do terceiro lugar.",
-        "Os finalistas saem das semifinais de sábado entre Zawiercie e Al Ahly e entre Perugia e Foolad Sirjan. O Perugia busca o quarto título seguido."
+        "A decisão do Mundial de Clubes masculino de 2026 será neste domingo, às 14h (de Brasília), em Częstochowa, na Polônia. Antes, às 10h30, acontece a disputa do terceiro lugar.",
+        "O Perugia, atual campeão, enfrenta o Aluron CMC Warta Zawiercie, que eliminou o Vôlei Renata na fase de grupos. Pela primeira vez desde 2018, nenhum clube brasileiro chegou às semifinais."
       ],
       "rel": "mundial-clubes-volei-2026-perugia-warta-final",
       "fonte": {
@@ -51,36 +38,41 @@ window.PORTAL = {
       }
     },
     {
-      "d": "20/12 · 16h45",
-      "t": "Atalanta x Napoli — Serie A italiana",
-      "nota": [
-        "Duelo que fecha a 16ª rodada do Campeonato Italiano, em Bérgamo. Antes da rodada, a Atalanta tinha 22 pontos e o Napoli, 20, ambos fora da zona de classificação para a Champions League."
-      ],
-      "fonte": {
-        "n": "TifoJuventus",
-        "u": "https://www.tifojuventus.it/2026/12/19/serie-a-i-risultati-e-la-classifica-dopo-gli-anticipi-del-16esimo-turno/"
-      }
-    },
-    {
       "d": "20/12 · 17h",
       "t": "Deportivo La Coruña x Real Madrid — LaLiga",
       "nota": [
-        "O Real Madrid, vice-líder do Campeonato Espanhol, visita o Deportivo no estádio Abanca-Riazor no último jogo do time em 2026, pela 17ª rodada."
+        "O Real Madrid, vice-líder do Campeonato Espanhol, visita o Deportivo no estádio Abanca-Riazor no último jogo do time em 2026, pela 17ª rodada. O Barcelona venceu a Real Sociedad no sábado e abriu 11 pontos na ponta.",
+        "A partida acontece um dia depois de o clube decidir não liberar Endrick na janela de janeiro."
       ],
       "fonte": {
         "n": "Real Madrid",
         "u": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-deportivo-real-madrid-se-jugara-el-domingo-20-de-diciembre-a-las-21-00-h-30-11-2026"
-      }
+      },
+      "rel": "endrick-real-madrid-fecha-porta-janeiro"
     },
     {
       "d": "20/12 · 22h20",
       "t": "Vikings x Lions — NFL, duelo de times com 10-3",
       "nota": [
-        "Minnesota recebe Detroit no U.S. Bank Stadium, em Minneapolis, no jogo de domingo à noite da semana 15. As duas equipes chegam com 10 vitórias e 3 derrotas."
+        "Minnesota recebe Detroit no U.S. Bank Stadium, em Minneapolis, no jogo de domingo à noite da semana 15. As duas equipes chegam com 10 vitórias e 3 derrotas.",
+        "Como os Bears perderam para os Bills no sábado e caíram para 11-3, quem vencer em Minneapolis empata com Chicago na liderança da divisão Norte da NFC."
       ],
       "fonte": {
-        "n": "ESPN",
-        "u": "https://www.espn.com/nfl/schedule/_/week/15"
+        "n": "Minnesota Vikings",
+        "u": "https://www.vikings.com/news/how-to-watch-listen-to-stream-lions-week-15-2026"
+      },
+      "rel": "nfl-bills-viram-bears-34-28-garantem-afc-leste"
+    },
+    {
+      "d": "25/12 · 14h",
+      "t": "Knicks x Spurs abre a rodada de Natal da NBA",
+      "nota": [
+        "A NBA tem cinco jogos no dia de Natal. O primeiro é New York Knicks x San Antonio Spurs, às 14h (de Brasília); depois vêm Celtics x Heat (16h30), Lakers x 76ers (19h), Timberwolves x Thunder (22h) e Warriors x Nuggets (0h30 de sábado)."
+      ],
+      "rel": "nba-flagg-48-pontos-mavericks-bulls",
+      "fonte": {
+        "n": "CBS Sports",
+        "u": "https://cbssports.com/nba/news/2026-nba-christmas-day-schedule-rankings"
       }
     },
     {
@@ -110,11 +102,368 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "nfl-bills-viram-bears-34-28-garantem-afc-leste",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-19",
+      "destaque": true,
+      "titulo": "Bills buscam virada sobre os Bears, vencem por 34 a 28 e são os primeiros da AFC garantidos nos playoffs",
+      "linha": "Josh Allen lança quatro passes para touchdown, Buffalo sai de 0 a 14 e conquista a divisão Leste; Chicago perde depois de oito vitórias seguidas",
+      "placar": {
+        "a": "Bills",
+        "pa": 34,
+        "b": "Bears",
+        "pb": 28,
+        "nota": "NFL · semana 15 · Orchard Park"
+      },
+      "corpo": [
+        "No duelo entre os dois times que chegaram à semana 15 com 11 vitórias e 2 derrotas, o Buffalo Bills levou a melhor sobre o Chicago Bears por 34 a 28, no sábado à noite, no Highmark Stadium. Os donos da casa chegaram a perder por 14 a 0, mas viraram e seguraram o resultado no fim: os Bears falharam no onside kick e o kicker brasileiro Cairo Santos errou um field goal de 50 jardas.",
+        "Josh Allen completou 17 de 28 passes para 296 jardas, com quatro touchdowns e uma interceptação, e ainda correu 47 jardas. DJ Moore recebeu dois passes para touchdown e somou 113 jardas, Khalil Shakir teve 130 jardas e James Cook correu 115. Do lado de Chicago, Caleb Williams passou para 391 jardas e um touchdown e anotou outro correndo.",
+        "Com a vitória, o Buffalo chegou a 12-2, conquistou a divisão Leste da AFC e se tornou o primeiro time da conferência com vaga garantida nos playoffs. Os Bears caíram para 11-3, viram terminar uma série de oito vitórias e seguem na liderança da divisão Norte da NFC, uma vitória à frente de Lions e Vikings, que se enfrentam neste domingo."
+      ],
+      "fontes": [
+        {
+          "n": "theScore",
+          "u": "https://www.thescore.com/nfl/event/140787"
+        },
+        {
+          "n": "OutKick / Fox News",
+          "u": "https://www.foxnews.com/outkick-sports/bills-take-down-bears-potential-super-bowl-preview-become-first-team-afc-clinch-playoff-spot"
+        }
+      ]
+    },
+    {
+      "id": "nfl-seahawks-vencem-eagles-25-17",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-19",
+      "titulo": "Seahawks vencem os Eagles na Filadélfia e se fortalecem na briga pelo wild card da NFC",
+      "linha": "Sam Darnold lança dois passes para touchdown na virada por 25 a 17; Philadelphia cai para 4-10 e está eliminado",
+      "placar": {
+        "a": "Seahawks",
+        "pa": 25,
+        "b": "Eagles",
+        "pb": 17,
+        "nota": "NFL · semana 15 · Filadélfia"
+      },
+      "corpo": [
+        "O Seattle Seahawks venceu o Philadelphia Eagles por 25 a 17, no sábado, no Lincoln Financial Field, e chegou a nove vitórias na temporada. Sam Darnold completou 21 de 28 passes para 221 jardas e dois touchdowns, sem interceptações: um para Cooper Kupp, a pouco mais de dez minutos do fim, e outro para Jaxon Smith-Njigba, que chegou a 15 recepções para touchdown no ano.",
+        "Pelos Eagles, o quarterback Joe Milton passou para 235 jardas, com um touchdown de 73 jardas para DeVonta Smith, e marcou outro correndo. Saquon Barkley ficou limitado a 37 jardas em 11 corridas.",
+        "Com 9-5, Seattle ocupa a última vaga de wild card da NFC, à frente de Green Bay Packers e Los Angeles Rams, ambos com 7-6. Os Eagles caíram para 4-10 e estão fora da disputa dos playoffs."
+      ],
+      "fontes": [
+        {
+          "n": "theScore",
+          "u": "https://www.thescore.com/nfl/event/140786"
+        },
+        {
+          "n": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/seahawks-rally-past-eagles-boost-011427508.html"
+        }
+      ]
+    },
+    {
+      "id": "premier-city-vence-hull-haaland-dois-gols",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-19",
+      "titulo": "Haaland marca duas vezes, City vence o Hull e assume a vice-liderança da Premier League",
+      "linha": "Manchester City bate o promovido por 2 a 1 e fica a três pontos do Arsenal, que ainda joga na rodada",
+      "placar": {
+        "a": "Man. City",
+        "pa": 2,
+        "b": "Hull City",
+        "pb": 1,
+        "nota": "Premier League · 16ª rodada"
+      },
+      "corpo": [
+        "O Manchester City venceu o Hull City por 2 a 1, neste sábado, pela 16ª rodada do Campeonato Inglês. Erling Haaland abriu o placar aos 42 minutos do primeiro tempo e ampliou aos 31 da etapa final. O Hull, que subiu nesta temporada, descontou com Ansah a quatro minutos do fim.",
+        "Com o resultado, o time de Pep Guardiola foi a 31 pontos em 16 jogos e passou a ocupar o segundo lugar, três atrás do líder Arsenal, que tem um jogo a menos e recebe o Manchester United neste domingo. O Liverpool, que bateu o Tottenham, é o terceiro, com 29.",
+        "Ainda no sábado, o Newcastle goleou o Brentford por 4 a 1 fora de casa, o Leeds fez 3 a 0 no Fulham e Bournemouth e Coventry empataram por 1 a 1. O Hull segue em oitavo, com 24 pontos."
+      ],
+      "fontes": [
+        {
+          "n": "Football Web Pages",
+          "u": "https://www.footballwebpages.co.uk/premier-league/20261219"
+        },
+        {
+          "n": "SportyTrader",
+          "u": "https://www.sportytrader.com/en/results-live/manchester-city-hull-8558970/"
+        }
+      ]
+    },
+    {
+      "id": "laliga-sevilla-goleia-racing-4x0",
+      "cat": "mundial",
+      "comp": "LaLiga",
+      "data": "2026-12-19",
+      "titulo": "Sevilla goleia o Racing Santander por 4 a 0 e sobe para o quinto lugar em LaLiga",
+      "linha": "Time andaluz chega a 29 pontos; Espanyol vence o Valencia fora e Villarreal bate o Osasuna",
+      "placar": {
+        "a": "Sevilla",
+        "pa": 4,
+        "b": "Racing",
+        "pb": 0,
+        "nota": "LaLiga · 17ª rodada"
+      },
+      "corpo": [
+        "O Sevilla não deu chances ao Racing Santander e venceu por 4 a 0, neste sábado, pela 17ª rodada do Campeonato Espanhol. Ure abriu o placar aos 14 minutos, Vargas ampliou aos 34, e Kochorashvili e Scuri completaram no segundo tempo, aos 38 e aos 45.",
+        "Com a vitória, o Sevilla foi a 29 pontos e assumiu o quinto lugar, que hoje dá vaga em competição europeia. O Racing, que voltou à elite nesta temporada, estacionou nos 21 pontos, em 11º.",
+        "Na mesma rodada, o Espanyol venceu o Valencia por 2 a 0, em Mestalla, com gol de Roberto Fernández e um contra de Copete, e o Villarreal ganhou do Osasuna por 3 a 1 em Pamplona. À noite, o líder Barcelona fez 3 a 0 na Real Sociedad e abriu 11 pontos sobre o Real Madrid, que joga no domingo."
+      ],
+      "fontes": [
+        {
+          "n": "Fox Sports",
+          "u": "https://www.foxsports.com/soccer/la-liga-sevilla-vs-racing-sant-dec-20-2026-game-boxscore-909119"
+        },
+        {
+          "n": "t-online",
+          "u": "https://www.t-online.de/sport/live-ticker/fussball/la-liga/sdc_fm-59073/valencia-espanyol-la-liga-im-liveticker.html"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-milan-como-1x1-pulisic-nico-paz",
+      "cat": "mundial",
+      "comp": "Serie A italiana",
+      "data": "2026-12-19",
+      "titulo": "Milan e Como empatam em 1 a 1 em San Siro, e a Lazio segue isolada na liderança do Italiano",
+      "linha": "Pulisic abre o placar e Nico Paz empata no segundo tempo; rossoneri ficam em terceiro, cinco pontos atrás da Inter",
+      "placar": {
+        "a": "Milan",
+        "pa": 1,
+        "b": "Como",
+        "pb": 1,
+        "nota": "Serie A italiana · 16ª rodada"
+      },
+      "corpo": [
+        "O Milan ficou no empate por 1 a 1 com o Como, neste sábado, em San Siro, pela 16ª rodada do Campeonato Italiano. O norte-americano Christian Pulisic fez o gol do time da casa aos 40 minutos do primeiro tempo, e o argentino Nico Paz, um dos destaques da temporada, igualou aos 17 da etapa final.",
+        "Com o resultado, o Milan chegou a 35 pontos e é o terceiro colocado, sete atrás da líder Lazio, que goleou o Frosinone por 6 a 2 na sexta-feira, e dois atrás da Inter, que fez 5 a 1 no Lecce. O Como soma 33, empatado com a Roma, derrotada pela Juventus por 3 a 0.",
+        "Também no sábado, o Sassuolo venceu o Parma por 4 a 1. A rodada termina no domingo com cinco jogos, entre eles Atalanta x Napoli, em Bérgamo."
+      ],
+      "fontes": [
+        {
+          "n": "AC Milan",
+          "u": "https://www.acmilan.com/en/match-center/2026-27-serie-a-%E7%B1%B3%E5%85%B0%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8-%E7%A7%91%E8%8E%AB%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8-85sx8dq3k4h8e3dhyhuo2qplg"
+        },
+        {
+          "n": "Sportschau",
+          "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/italien-serie-a/ma12131263/as-rom_juventus-turin/blitztabelle"
+        }
+      ]
+    },
+    {
+      "id": "bundesliga-bayern-2x0-werder-luis-diaz",
+      "cat": "mundial",
+      "comp": "Bundesliga",
+      "data": "2026-12-18",
+      "titulo": "Bayern vence o Werder Bremen por 2 a 0 com gols de Luis Díaz e Upamecano",
+      "linha": "Time de Munique abriu a 14ª rodada na sexta-feira e chegou a 29 pontos, em terceiro",
+      "placar": {
+        "a": "Bayern",
+        "pa": 2,
+        "b": "Werder",
+        "pb": 0,
+        "nota": "Bundesliga · 14ª rodada"
+      },
+      "corpo": [
+        "O Bayern de Munique venceu o Werder Bremen por 2 a 0, na sexta-feira, na abertura da 14ª rodada do Campeonato Alemão. O colombiano Luis Díaz marcou aos 13 minutos do primeiro tempo e o zagueiro Dayot Upamecano fechou o placar aos 21 do segundo.",
+        "A vitória levou o Bayern a 29 pontos, mas o time terminou a rodada de sábado em terceiro: o Bayer Leverkusen goleou o Eintracht Frankfurt por 4 a 1 e assumiu a ponta com 31, enquanto o Borussia Dortmund, que perdeu para o RB Leipzig por 2 a 0, ficou com 30.",
+        "O Werder Bremen segue com 19 pontos, no meio da tabela. A rodada termina no domingo com Freiburg x Stuttgart, Union Berlin x Hoffenheim e Schalke x Borussia Mönchengladbach."
+      ],
+      "fontes": [
+        {
+          "n": "Bundesliga",
+          "u": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-werder-bremen-match-report-highlights-matchday-14-olise-diaz-40476"
+        },
+        {
+          "n": "hessenschau",
+          "u": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"
+        }
+      ]
+    },
+    {
+      "id": "endrick-real-madrid-fecha-porta-janeiro",
+      "cat": "mundial",
+      "comp": "LaLiga",
+      "data": "2026-12-19",
+      "destaque": true,
+      "titulo": "Real Madrid encerra conversas e decide não liberar Endrick na janela de janeiro",
+      "linha": "Atacante de 20 anos pediu para sair após jogo da Copa do Rei; Milan ofereceu até 80 milhões de euros, e Mourinho endureceu o discurso",
+      "numero": {
+        "v": "171",
+        "l": "minutos jogados por Endrick em nove partidas na temporada"
+      },
+      "corpo": [
+        "O Real Madrid decidiu que não vai negociar Endrick na janela de transferências de janeiro e encerrou neste sábado (19) as conversas sobre empréstimo ou venda do atacante, segundo a imprensa brasileira e espanhola. O Milan chegou a oferecer até 80 milhões de euros pelo jogador, valor que não convenceu o clube espanhol.",
+        "O brasileiro, de 20 anos, manifestou o desejo de deixar o clube depois da vitória por 3 a 1 sobre o Real Ávila, pela Copa do Rei, na quinta-feira, partida em que deu uma assistência. O empresário do atacante também cobrou publicamente mais minutos. O técnico José Mourinho respondeu em entrevista coletiva que, se a porta já estava fechada, agora está ainda mais.",
+        "Na temporada, Endrick soma 171 minutos em nove jogos, oito deles saindo do banco, com um gol e uma assistência. A expectativa é que uma eventual saída fique para o meio de 2027. O Real Madrid visita o Deportivo La Coruña neste domingo, às 17h (de Brasília), pela 17ª rodada de LaLiga."
+      ],
+      "fontes": [
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/real-madrid-toma-decisao-sobre-futuro-de-endrick-apos-manifestacao-do-atacante/Y1lBxmbK/"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/futebol-laliga-mourinho-fecha-as-portas-para-esperancas-de-saida-de-endrick/AmJCN2QH/"
+        }
+      ]
+    },
+    {
+      "id": "nba-flagg-48-pontos-mavericks-bulls",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-19",
+      "titulo": "Cooper Flagg faz 48 pontos, recorde dele na temporada, e Mavericks atropelam os Bulls",
+      "linha": "Ala acerta 18 de 24 arremessos no último jogo antes de completar 20 anos; Dallas vence por 128 a 107",
+      "placar": {
+        "a": "Mavericks",
+        "pa": 128,
+        "b": "Bulls",
+        "pb": 107,
+        "nota": "NBA · temporada regular"
+      },
+      "corpo": [
+        "Cooper Flagg teve a melhor noite da temporada e comandou a vitória do Dallas Mavericks sobre o Chicago Bulls por 128 a 107, no sábado. O ala marcou 48 pontos, com 18 acertos em 24 arremessos, e ainda distribuiu oito assistências, no último jogo dele antes de deixar a adolescência.",
+        "Pelos Bulls, Tre Jones foi o cestinha, com 23 pontos. Chicago vinha de vitória sobre o San Antonio Spurs na sexta-feira, mas não conseguiu conter o ala de Dallas.",
+        "Na mesma noite, o Los Angeles Lakers venceu o Denver Nuggets por 114 a 106, fora de casa, com 27 pontos de Austin Reaves, o Atlanta Hawks bateu o Orlando Magic por 99 a 91 e o Portland Trail Blazers superou o Charlotte Hornets por 119 a 108 na prorrogação, com 31 pontos de Ja Morant."
+      ],
+      "fontes": [
+        {
+          "n": "Fox Sports",
+          "u": "https://www.foxsports.com/nba/chicago-bulls-vs-dallas-mavericks-dec-19-2026-game-boxscore-106914"
+        },
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nba/boxscore/_/gameId/401910148"
+        }
+      ]
+    },
+    {
+      "id": "f1-rafael-camara-ultrapassagem-do-ano-fia",
+      "cat": "automobilismo",
+      "comp": "Fórmula 1",
+      "data": "2026-12-18",
+      "destaque": true,
+      "titulo": "Rafael Câmara ganha o prêmio de Ultrapassagem do Ano da FIA pela manobra sobre Alonso e Albon em Abu Dhabi",
+      "linha": "Brasileiro de 21 anos levou a votação dos fãs com a passagem dupla na última volta; em 2027, ele será titular da Haas",
+      "numero": {
+        "v": "21",
+        "l": "anos de Rafael Câmara ao receber o primeiro prêmio individual na F1"
+      },
+      "corpo": [
+        "O brasileiro Rafael Câmara venceu o prêmio de Ultrapassagem do Ano da FIA, definido por votação do público. A manobra premiada aconteceu na última volta do GP de Abu Dhabi, em 6 de dezembro: no terceiro setor, depois de Fernando Alonso, da Aston Martin, sair do traçado na curva 9, Câmara passou de uma só vez pelo espanhol e por Alex Albon, da Williams.",
+        "A ultrapassagem garantiu ao piloto da Haas o 15º lugar, melhor resultado dele na temporada. Câmara disputou quatro GPs em 2026 — São Paulo, Las Vegas, Catar e Abu Dhabi — depois da saída de Esteban Ocon no meio do campeonato. Criado em 2022, o prêmio já foi de Sebastian Vettel, Charles Leclerc, Franco Colapinto e Max Verstappen.",
+        "Em 2027, Câmara será titular da Haas ao lado de Oliver Bearman, e o Brasil terá dois pilotos no grid, com Gabriel Bortoleto na Audi. A temporada começa com testes no Bahrein, de 24 a 27 de fevereiro, e o primeiro GP está marcado para 14 de março, no mesmo circuito."
+      ],
+      "fontes": [
+        {
+          "n": "O Liberal",
+          "u": "https://www.oliberal.com/esportes/rafael-camara-ganha-premio-de-ultrapassagem-do-ano-por-manobra-sobre-fernando-alonso-na-f-1-1.1205784"
+        },
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/formula-1/aos-21-anos-rafael-camara-vence-primeiro-premio-na-formula-1.html"
+        },
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/velocidade/formula-1/f1-2027-comeca-em-marco-veja-calendario-testes-e-grid-completo"
+        }
+      ]
+    },
+    {
+      "id": "sao-paulo-gustavo-santana-recusa-udinese",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-19",
+      "titulo": "Gustavo Santana recusa sondagem da Udinese e decide ficar no São Paulo em 2027",
+      "linha": "Jovem atacante, que chegou por empréstimo e teve os direitos comprados, nem levou a proposta italiana à diretoria",
+      "corpo": [
+        "O atacante Gustavo Santana, do São Paulo, recebeu uma sondagem e uma proposta da Udinese, da Itália, mas decidiu permanecer no clube paulista na próxima temporada. Segundo o Lance!, o jogador avaliou que continuar no Morumbi é o melhor caminho para a carreira neste momento e preferiu nem encaminhar a oferta à diretoria. O valor não foi divulgado.",
+        "Santana chegou ao São Paulo por empréstimo no começo de 2026 e depois teve os direitos econômicos comprados pelo clube. Ambidestro, pode jogar como centroavante ou como segundo atacante.",
+        "O jogador ficou conhecido na Copinha de 2026, quando marcou três gols em um mesmo jogo diante do Operário-PR. Agora, a meta do atacante é ganhar mais espaço no elenco profissional em 2027."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/sao-paulo/sao-paulo-gustavo-santana-recebe-proposta-de-clube-italiano-e-define-futuro.html"
+        }
+      ]
+    },
+    {
+      "id": "palmeiras-jefte-suspenso-doping-dois-anos",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-18",
+      "titulo": "Lateral Jefté, do Palmeiras, é suspenso por dois anos por doping",
+      "linha": "Tribunal antidopagem não aceitou a tese de ingestão acidental de furosemida; clube já havia suspendido contrato e salários",
+      "numero": {
+        "v": "2",
+        "l": "anos de suspensão aplicados a Jefté"
+      },
+      "corpo": [
+        "O lateral-esquerdo Jefté, de 22 anos, foi condenado a dois anos de suspensão pelo Tribunal de Justiça Desportiva Antidopagem (TJD-AD) depois de testar positivo para furosemida, substância diurética proibida. A defesa alegou ingestão acidental, mas o tribunal considerou que a tese não foi comprovada.",
+        "O Palmeiras já tinha suspendido o contrato e o pagamento de salários do jogador em outubro. Jefté chegou ao clube em agosto de 2025, contratado por 6 milhões de euros, com vínculo até julho de 2030.",
+        "O lateral não entra em campo desde junho, quando passou por uma cirurgia no joelho. Com a punição, ele fica afastado das competições oficiais por todo o período definido pelo tribunal."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/palmeiras/jefte-do-palmeiras-e-condenado-por-doping-e-recebe-suspensao-de-dois-anos.html"
+        }
+      ]
+    },
+    {
+      "id": "vasco-encerra-negociacao-richarlison",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-18",
+      "titulo": "Vasco desiste de Richarlison e segue com reformulação para 2027",
+      "linha": "Clube nunca fez proposta formal ao atacante, que tem oferta do Trabzonspor; Robert Renan, Carlos Vinícius e Cuiabano já estão encaminhados",
+      "corpo": [
+        "O Vasco encerrou as conversas pela contratação do atacante Richarlison. Segundo o Lance!, o clube nunca chegou a formalizar uma proposta, e o diretor Admar Lopes era contra o negócio. O jogador tem uma oferta do Trabzonspor, da Turquia.",
+        "Mesmo sem o centroavante, o Vasco segue movimentado no mercado. O clube comprou o zagueiro Robert Renan, que pertencia ao Zenit, por 8 milhões de euros, tem pré-contrato com o atacante Carlos Vinícius, ex-Grêmio, e acertou com o lateral Cuiabano, que estava no Nottingham Forest, por 7 milhões de euros.",
+        "A lista de reforços para 2027 ainda inclui Henry Mosquera, que estava no Bragantino, e Lucas Rodrigues, que defendia o Goiás."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/vasco/vasco-encerra-negociacoes-por-richarlison-entenda-movimentacao.html"
+        }
+      ]
+    },
+    {
+      "id": "relembre-silverhawks-tricampeas-superliga-feminina-2026",
+      "cat": "nfl",
+      "comp": "BFA",
+      "data": "2026-10-17",
+      "titulo": "Relembre: Curitiba Silverhawks viram na prorrogação e são tricampeãs da Superliga Feminina de futebol americano",
+      "linha": "Balanço 2026: time paranaense bateu o Brasília Pilots por 15 a 14 no Centro Politécnico da UFPR e conquistou o terceiro título nacional",
+      "placar": {
+        "a": "Silverhawks",
+        "pa": 15,
+        "b": "Brasília Pilots",
+        "pb": 14,
+        "nota": "Final da Superliga Feminina 2026 · prorrogação"
+      },
+      "corpo": [
+        "O futebol americano paranaense teve motivo para comemorar em 2026 com as Curitiba Silverhawks. Em 17 de outubro, no Centro Politécnico da UFPR, em Curitiba, o time venceu o Brasília Pilots por 15 a 14, na prorrogação, e ficou com o título da Superliga Feminina.",
+        "O tempo normal terminou empatado em 7 a 7, e as brasilienses chegaram a abrir 14 a 7 no tempo extra. As curitibanas responderam com um touchdown de Blue e garantiram a virada com a conversão de dois pontos da quarterback Luiza Mehl.",
+        "Foi o terceiro título das Silverhawks, campeãs também em 2019 e 2023, o que as coloca ao lado do Cariocas FA como segundas maiores vencedoras da competição, atrás da Portuguesa, com quatro conquistas. Para o Brasília Pilots, era a primeira final."
+      ],
+      "fontes": [
+        {
+          "n": "Correio da Manhã",
+          "u": "https://www.correiodamanha.com.br/esporte/esportes/2026/10/327905-curitiba-silverhawks-vira-sobre-brasilia-pilots-na-prorrogacao-e-e-tricampeao-brasileiro-da-superliga-feminina-de-fa.html"
+        }
+      ]
+    },
+    {
       "id": "gremio-acerta-bruno-rodrigues-palmeiras-2030",
       "cat": "futebol",
       "comp": "Série A",
       "data": "2026-12-19",
-      "destaque": true,
       "titulo": "Grêmio chega a acordo com o Palmeiras e encaminha a contratação do atacante Bruno Rodrigues",
       "linha": "Jogador de 29 anos assina até dezembro de 2030, sem custo de transferência; anúncio oficial deve sair no início da semana",
       "numero": {
@@ -266,8 +615,7 @@ window.PORTAL = {
           "n": "Sportschau (tabela)",
           "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153589/liverpool-fc_leeds-united/blitztabelle"
         }
-      ],
-      "destaque": true
+      ]
     },
     {
       "id": "bundesliga-leipzig-dortmund-leverkusen-lider",
@@ -399,8 +747,7 @@ window.PORTAL = {
           "n": "Herqles",
           "u": "https://herqles.com/2026/12/19/sevilla-villarreal-espanyol-ganan-europa-laliga/"
         }
-      ],
-      "destaque": true
+      ]
     },
     {
       "id": "mundial-clubes-volei-2026-perugia-warta-final",
@@ -4902,41 +5249,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "serie-b-acessos",
-      "cores": [
-        "#ffd200",
-        "#111111"
-      ],
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-11-28",
-      "titulo": "Novorizontino, Juventude, Vila Nova e Fortaleza: a Série A de 2027 está completa",
-      "linha": "O Tigre do Vale foi campeão inédito; nos playoffs, o Vila Nova voltou à elite após 41 anos e o Fortaleza virou contra o Criciúma.",
-      "numero": {
-        "v": "73",
-        "l": "pontos do Novorizontino"
-      },
-      "corpo": [
-        "A primeira Série B com playoffs de acesso terminou com campeão inédito. O Novorizontino venceu o Criciúma por 1 a 0 na última rodada, fechou com 73 pontos — 21 vitórias, 10 empates e 7 derrotas — e fará sua estreia na Série A em 2027. O Juventude, com 71, ficou com a outra vaga direta.",
-        "Do 3º ao 6º lugar, os times foram para o mata-mata. No clássico goiano, o Vila Nova bateu o Atlético-GO por 2 a 0 no OBA e encerrou uma espera de 41 anos pela elite. Em Fortaleza, o Tricolor do Pici reverteu a derrota da ida, fez 2 a 0 no Criciúma diante de um Castelão lotado e volta à Série A após uma temporada.",
-        "Na parte de baixo, o Ceará empatou com o CRB na rodada final e escapou de um rebaixamento inédito para a Série C."
-      ],
-      "fontes": [
-        {
-          "n": "Revista Oeste",
-          "u": "https://revistaoeste.com/esporte/classificacao-final-serie-b-2026-tabela-38-rodada/"
-        },
-        {
-          "n": "Gazeta Esportiva",
-          "u": "https://www.gazetaesportiva.com/?p=3894930"
-        },
-        {
-          "n": "Correio da Manhã",
-          "u": "https://www.correiodamanha.com.br/esporte/esportes/2026/12/amp/340111-serie-a-2027-conhece-seus-novos-participantes.html"
-        }
-      ]
-    },
-    {
       "id": "londrina-serie-c-2027",
       "cat": "futebol",
       "comp": "Série C",
@@ -5235,29 +5547,6 @@ window.PORTAL = {
         {
           "n": "Band",
           "u": "https://www.band.com.br/esportes/futebol/selecao-brasileira/mapa-dos-convocados-de-onde-vem-as-novidades-de-ancelotti-pos-copa"
-        }
-      ]
-    },
-    {
-      "id": "relembre-indio-encerra-trajetoria-operario-249-jogos",
-      "cat": "futebol",
-      "comp": "Operário-PR",
-      "data": "2026-11-11",
-      "titulo": "Relembre: Índio se despede do Operário como o jogador com mais partidas pelo clube",
-      "linha": "Volante de 34 anos deixou o Fantasma após 249 jogos e títulos da Série D ao bicampeonato paranaense.",
-      "numero": {
-        "v": "249",
-        "l": "jogos pelo Operário"
-      },
-      "corpo": [
-        "Em 11 de novembro, o Operário Ferroviário anunciou, em vídeo nas redes sociais, a saída do volante Índio, de 34 anos. Em duas passagens por Ponta Grossa, ele disputou 249 partidas, a maior marca de um jogador do clube desde a profissionalização, com nove gols e duas assistências.",
-        "Capitão em boa parte da trajetória, Índio esteve nas principais conquistas do Fantasma neste século: Série D de 2017, Série C e Segunda Divisão do Paranaense de 2018 e o bicampeonato estadual em 2025, nos pênaltis contra o Maringá, e 2026, também nos pênaltis, contra o Londrina.",
-        "A despedida veio na reta final da Série B de 2026, quando o Operário estava em 10º lugar, com 54 pontos e sem chances de acesso. O técnico Alberto Valentim tem contrato até o fim de 2027."
-      ],
-      "fontes": [
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/apos-recordes-e-titulos-indio-encerra-trajetoria-no-operario/"
         }
       ]
     },
@@ -6727,10 +7016,10 @@ window.PORTAL = {
       "cat": "mundial",
       "nome": "Premier League 2026/27",
       "atualizado": "2026-12-19",
-      "nota": "Após os jogos de sábado da 16ª rodada; Arsenal e outros nove clubes ainda jogam no domingo e na segunda",
+      "nota": "Após os jogos de sábado da 16ª rodada; dez clubes ainda jogam no domingo e na segunda",
       "fonte": {
-        "n": "Sportschau",
-        "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153589/liverpool-fc_leeds-united/blitztabelle"
+        "n": "Football Web Pages",
+        "u": "https://www.footballwebpages.co.uk/league-table/premier-league"
       },
       "grupos": [
         {
@@ -6774,7 +7063,7 @@ window.PORTAL = {
             ],
             [
               "5",
-              "Leeds",
+              "Leeds United",
               "27",
               "16",
               "+10"
@@ -6837,7 +7126,7 @@ window.PORTAL = {
             ],
             [
               "14",
-              "Coventry",
+              "Coventry City",
               "16",
               "16",
               "-17"
@@ -6865,7 +7154,7 @@ window.PORTAL = {
             ],
             [
               "18",
-              "Ipswich",
+              "Ipswich Town",
               "12",
               "15",
               "-13"
@@ -6893,10 +7182,10 @@ window.PORTAL = {
       "cat": "mundial",
       "nome": "LaLiga 2026/27",
       "atualizado": "2026-12-19",
-      "nota": "Após os jogos de sábado da 17ª rodada; Real Madrid, Atlético e outros dez clubes jogam domingo e segunda. Empates em pontos são desfeitos pelo confronto direto, e a ordem pode variar",
+      "nota": "Após os jogos de sábado da 17ª rodada; seis jogos no domingo e na segunda",
       "fonte": {
-        "n": "Sportschau (base) e resultados de 19/12",
-        "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188287/fc-barcelona_real-sociedad-san-sebastian/blitztabelle"
+        "n": "Sportschau",
+        "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188308/espanyol-barcelona_fc-barcelona/blitztabelle"
       },
       "grupos": [
         {
@@ -6961,7 +7250,7 @@ window.PORTAL = {
             ],
             [
               "8",
-              "Athletic Bilbao",
+              "Athletic Club",
               "24",
               "16",
               "+9"
@@ -6982,7 +7271,7 @@ window.PORTAL = {
             ],
             [
               "11",
-              "Racing de Santander",
+              "Racing Santander",
               "21",
               "17",
               "-15"
@@ -7017,7 +7306,7 @@ window.PORTAL = {
             ],
             [
               "16",
-              "Celta de Vigo",
+              "Celta",
               "14",
               "16",
               "-5"
@@ -7059,10 +7348,10 @@ window.PORTAL = {
       "cat": "mundial",
       "nome": "Serie A italiana 2026/27",
       "atualizado": "2026-12-19",
-      "nota": "Após os jogos de sexta e sábado da 16ª rodada (inclui Roma 0x3 Juventus); dez clubes ainda jogam no domingo",
+      "nota": "Após os jogos de sábado da 16ª rodada; cinco jogos no domingo",
       "fonte": {
-        "n": "Bloooog (base) e ANSA",
-        "u": "https://www.bloooog.it/2026/12/18/serie-a-2026-27-16a-giornata-risultati-classifica-tabellini/"
+        "n": "Sportschau",
+        "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/italien-serie-a/ma12131263/as-rom_juventus-turin/blitztabelle"
       },
       "grupos": [
         {
@@ -7085,7 +7374,7 @@ window.PORTAL = {
             ],
             [
               "2",
-              "Inter de Milão",
+              "Inter",
               "37",
               "16",
               "+23"
@@ -7197,17 +7486,17 @@ window.PORTAL = {
             ],
             [
               "18",
-              "Parma",
-              "11",
-              "16",
-              "-18"
-            ],
-            [
-              "19",
               "Venezia",
               "11",
               "15",
               "-16"
+            ],
+            [
+              "19",
+              "Parma",
+              "11",
+              "16",
+              "-18"
             ],
             [
               "20",
@@ -7225,10 +7514,10 @@ window.PORTAL = {
       "cat": "mundial",
       "nome": "Bundesliga 2026/27",
       "atualizado": "2026-12-19",
-      "nota": "Após os jogos de sexta e sábado da 14ª rodada; Freiburg, Stuttgart, Union Berlin, Hoffenheim, Schalke e Gladbach jogam domingo",
+      "nota": "Após os jogos de sábado da 14ª rodada; três jogos no domingo",
       "fonte": {
-        "n": "Fussballnationalmannschaft.net",
-        "u": "https://www.fussballnationalmannschaft.net/bundesliga-tabelle-ergebnisse-fussball-heute-14-spieltag-123358743.html"
+        "n": "hessenschau",
+        "u": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"
       },
       "grupos": [
         {
@@ -7307,7 +7596,7 @@ window.PORTAL = {
             ],
             [
               "10",
-              "Colônia",
+              "Köln",
               "17",
               "14",
               "+2"
@@ -7529,10 +7818,10 @@ window.PORTAL = {
       "cat": "mundial",
       "nome": "Liga Portugal 2026/27",
       "atualizado": "2026-12-19",
-      "nota": "Após Alverca 0x1 Gil Vicente, primeiro jogo da 15ª rodada; não inclui Arouca x Casa Pia, em andamento no fechamento",
+      "nota": "Após os jogos de sábado da 15ª rodada; Porto, Benfica e Sporting jogam entre segunda e terça",
       "fonte": {
         "n": "Sportschau",
-        "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/portugal-primeira-liga/ma12223909/sl-benfica_sporting-braga/blitztabelle"
+        "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/portugal-primeira-liga/ma12223960/sl-benfica_sporting-cp/blitztabelle"
       },
       "grupos": [
         {
@@ -7584,8 +7873,8 @@ window.PORTAL = {
             [
               "6",
               "Arouca",
-              "22",
-              "14",
+              "23",
+              "15",
               "+4"
             ],
             [
@@ -7654,8 +7943,8 @@ window.PORTAL = {
             [
               "16",
               "Casa Pia",
-              "10",
-              "14",
+              "11",
+              "15",
               "-15"
             ],
             [
@@ -7905,11 +8194,11 @@ window.PORTAL = {
       "id": "nfl-2026",
       "cat": "nfl",
       "nome": "NFL 2026",
-      "atualizado": "2026-12-18",
-      "nota": "Temporada regular · semana 15 em andamento · após 49ers x Chargers",
+      "atualizado": "2026-12-19",
+      "nota": "Temporada regular · semana 15 em andamento · após os jogos de sábado · ordem por aproveitamento",
       "fonte": {
         "n": "theScore",
-        "u": "https://www.thescore.com/nfl/event/140785"
+        "u": "https://www.thescore.com/nfl/event/140787"
       },
       "grupos": [
         {
@@ -7924,7 +8213,7 @@ window.PORTAL = {
             [
               "1",
               "Buffalo Bills",
-              "11-2"
+              "12-2"
             ],
             [
               "2",
@@ -7978,12 +8267,12 @@ window.PORTAL = {
             ],
             [
               "12",
-              "Indianapolis Colts",
+              "Baltimore Ravens",
               "4-9"
             ],
             [
               "13",
-              "Baltimore Ravens",
+              "Indianapolis Colts",
               "4-9"
             ],
             [
@@ -8020,7 +8309,7 @@ window.PORTAL = {
             [
               "2",
               "Chicago Bears",
-              "11-2"
+              "11-3"
             ],
             [
               "3",
@@ -8035,7 +8324,7 @@ window.PORTAL = {
             [
               "5",
               "Seattle Seahawks",
-              "8-5"
+              "9-5"
             ],
             [
               "6",
@@ -8064,23 +8353,23 @@ window.PORTAL = {
             ],
             [
               "11",
-              "Dallas Cowboys",
-              "5-8"
-            ],
-            [
-              "12",
               "Tampa Bay Buccaneers",
               "5-8"
             ],
             [
+              "12",
+              "Dallas Cowboys",
+              "5-8"
+            ],
+            [
               "13",
-              "Philadelphia Eagles",
+              "Arizona Cardinals",
               "4-9"
             ],
             [
               "14",
-              "Arizona Cardinals",
-              "4-9"
+              "Philadelphia Eagles",
+              "4-10"
             ],
             [
               "15",
@@ -8100,11 +8389,11 @@ window.PORTAL = {
       "id": "nba-2026-27",
       "cat": "basquete",
       "nome": "NBA 2026/27",
-      "atualizado": "2026-12-18",
-      "nota": "Temporada regular · após os jogos de 17/12 · ordem por aproveitamento",
+      "atualizado": "2026-12-19",
+      "nota": "Temporada regular · após os jogos de sexta-feira (18/12) · ordem por aproveitamento",
       "fonte": {
         "n": "ESPN",
-        "u": "https://www.espn.com/nba/recap?gameId=401910132"
+        "u": "https://www.espn.com/nba/table"
       },
       "grupos": [
         {
@@ -8119,7 +8408,7 @@ window.PORTAL = {
             [
               "1",
               "Boston Celtics",
-              "19-8"
+              "20-8"
             ],
             [
               "2",
@@ -8129,7 +8418,7 @@ window.PORTAL = {
             [
               "3",
               "Miami Heat",
-              "17-9"
+              "18-9"
             ],
             [
               "4",
@@ -8139,57 +8428,57 @@ window.PORTAL = {
             [
               "5",
               "Detroit Pistons",
-              "15-11"
+              "16-11"
             ],
             [
               "6",
-              "New York Knicks",
-              "15-12"
+              "Orlando Magic",
+              "14-12"
             ],
             [
               "7",
-              "Orlando Magic",
-              "13-12"
+              "New York Knicks",
+              "15-13"
             ],
             [
               "8",
               "Chicago Bulls",
-              "11-15"
+              "12-15"
             ],
             [
               "9",
-              "Indiana Pacers",
+              "Toronto Raptors",
               "11-16"
             ],
             [
               "10",
-              "Cleveland Cavaliers",
+              "Indiana Pacers",
               "11-16"
             ],
             [
               "11",
-              "Toronto Raptors",
-              "10-16"
+              "Cleveland Cavaliers",
+              "11-17"
             ],
             [
               "12",
-              "Brooklyn Nets",
-              "9-17"
+              "Washington Wizards",
+              "10-18"
             ],
             [
               "13",
-              "Washington Wizards",
-              "9-18"
+              "Charlotte Hornets",
+              "9-17"
             ],
             [
               "14",
-              "Charlotte Hornets",
-              "8-17"
+              "Brooklyn Nets",
+              "9-18"
             ],
             [
               "15",
               "Milwaukee Bucks",
-              "5-23"
+              "5-24"
             ]
           ]
         },
@@ -8205,27 +8494,27 @@ window.PORTAL = {
             [
               "1",
               "San Antonio Spurs",
-              "23-5"
+              "23-6"
             ],
             [
               "2",
               "Los Angeles Lakers",
-              "20-6"
+              "21-6"
             ],
             [
               "3",
               "Houston Rockets",
-              "20-7"
+              "21-7"
             ],
             [
               "4",
               "Minnesota Timberwolves",
-              "20-8"
+              "20-9"
             ],
             [
               "5",
               "Memphis Grizzlies",
-              "19-9"
+              "19-10"
             ],
             [
               "6",
@@ -8245,37 +8534,37 @@ window.PORTAL = {
             [
               "9",
               "Oklahoma City Thunder",
-              "14-12"
+              "14-13"
             ],
             [
               "10",
               "Golden State Warriors",
-              "14-12"
+              "14-13"
             ],
             [
               "11",
               "Phoenix Suns",
-              "12-14"
+              "13-14"
             ],
             [
               "12",
               "New Orleans Pelicans",
-              "8-20"
+              "8-21"
             ],
             [
               "13",
               "Utah Jazz",
-              "7-21"
+              "7-22"
             ],
             [
               "14",
               "LA Clippers",
-              "5-20"
+              "5-21"
             ],
             [
               "15",
               "Sacramento Kings",
-              "3-22"
+              "4-22"
             ]
           ]
         }
