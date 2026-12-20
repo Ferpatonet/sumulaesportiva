@@ -1,12 +1,12 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-20T06:15:00-03:00",
+  "atualizado": "2026-12-20T12:40:00-03:00",
   "ticker": [
+    "Bologna vira no Franchi e vence a Fiorentina por 3 a 1 na Serie A",
+    "Rayo vence o Málaga por 3 a 2 e estraga a estreia de Paco López",
     "Bills viram sobre os Bears, vencem por 34 a 28 e garantem a divisão Leste da AFC",
     "Real Madrid fecha a porta e não vai liberar Endrick em janeiro",
     "Rafael Câmara ganha o prêmio de Ultrapassagem do Ano da FIA",
-    "Haaland marca duas vezes e City assume a vice-liderança da Premier League",
-    "Cooper Flagg faz 48 pontos na vitória dos Mavericks sobre os Bulls",
     "Perugia e Warta decidem o Mundial de Clubes de vôlei neste domingo, às 14h",
     "Arsenal x Manchester United fecha o domingo da Premier League, às 13h30",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
@@ -101,6 +101,66 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "serie-a-bologna-vira-fiorentina-1x3",
+      "cat": "mundial",
+      "comp": "Serie A italiana",
+      "data": "2026-12-20",
+      "titulo": "Bologna vira no Franchi, vence a Fiorentina por 3 a 1 e sobe para o oitavo lugar",
+      "linha": "Darmian, Piccoli de pênalti e Odgaard marcam no segundo tempo; time de Florença perde Oulaï expulso e segue na zona de rebaixamento",
+      "placar": {
+        "a": "Fiorentina",
+        "pa": "1",
+        "b": "Bologna",
+        "pb": "3",
+        "nota": "Serie A italiana · 16ª rodada"
+      },
+      "corpo": [
+        "O Bologna buscou a virada no Artemio Franchi e venceu a Fiorentina por 3 a 1, neste domingo, pela 16ª rodada do Campeonato Italiano. Os donos da casa abriram o placar aos 12 minutos, com Mateo Pellegrino, mas o jogo mudou no início do segundo tempo.",
+        "Matteo Darmian empatou aos 6 minutos da etapa final e, logo depois, a Fiorentina ficou com um a menos: Christ Inao Oulaï recebeu o segundo amarelo aos 54. Com vantagem numérica, o Bologna virou aos 66, com Roberto Piccoli cobrando pênalti sofrido por Cambiaghi, e Jens Odgaard fechou a conta aos 87. O lateral brasileiro Dodô foi titular na Fiorentina.",
+        "Com o resultado, o Bologna chegou a 25 pontos e ocupa provisoriamente a oitava colocação. A Fiorentina parou nos 12 pontos e continua entre os quatro últimos da tabela."
+      ],
+      "fontes": [
+        {
+          "n": "ANSA",
+          "u": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-fiorentina-bologna-1-3_e012476f-5d0a-431f-97d2-e17efffee6a7.html"
+        },
+        {
+          "n": "VAVEL Italia",
+          "u": "https://vavel.it/calcio/2026/12/20/1284544-fiorentina-bologna-in-diretta-risultato-gol-e-cronaca-in-tempo-reale-in-serie-a.html"
+        }
+      ]
+    },
+    {
+      "id": "laliga-rayo-vence-malaga-3x2-paco-lopez",
+      "cat": "mundial",
+      "comp": "LaLiga",
+      "data": "2026-12-20",
+      "titulo": "Rayo vira sobre o Málaga em Vallecas e estraga a estreia de Paco López",
+      "linha": "Time madrilenho vence por 3 a 2 e sobe para 11º; lanterna, Málaga segue com cinco pontos",
+      "placar": {
+        "a": "Rayo Vallecano",
+        "pa": "3",
+        "b": "Málaga",
+        "pb": "2",
+        "nota": "LaLiga · 17ª rodada"
+      },
+      "corpo": [
+        "O Rayo Vallecano venceu o Málaga por 3 a 2, neste domingo, no Estádio de Vallecas, pela 17ª rodada do Campeonato Espanhol. O visitante saiu na frente aos 3 minutos, com Adrián Niño, mas o goleiro Alfonso Herrero falhou aos 23 e marcou contra, deixando tudo igual no primeiro tempo.",
+        "Na volta do intervalo, o Rayo resolveu em dois minutos: Adrià Pedrosa virou aos 50 e Jorge de Frutos ampliou aos 52, após passe de Isi Palazón. Adrián Niño ainda descontou aos 82, mas não evitou a derrota no primeiro jogo de Paco López como técnico do Málaga.",
+        "Com a vitória, o Rayo chegou a 21 pontos e subiu para a 11ª posição. O Málaga continua na lanterna, com apenas cinco pontos em 17 rodadas. A rodada segue ainda neste domingo com Celta x Atlético de Madrid e Deportivo x Real Madrid."
+      ],
+      "fontes": [
+        {
+          "n": "La Nación",
+          "u": "https://www.lanacion.com.ar/deportes/canchallena/rayo-vallecano-vencio-3-2-a-malaga-por-la-liga-de-espana-nid20122026/"
+        },
+        {
+          "n": "El Español",
+          "u": "https://www.elespanol.com/malaga/deporte/malaga-c-f/20261220/rayo-vallecano-vs-malaga-cf-primera-division-directo-minuto-alineaciones-goles-estadisticas/1003744501168_10.html"
+        }
+      ]
+    },
     {
       "id": "nfl-bills-viram-bears-34-28-garantem-afc-leste",
       "cat": "nfl",
@@ -4504,25 +4564,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "goias-roger-silva-serie-b-2027",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-08",
-      "titulo": "Goiás fecha com Roger Silva, ex-Atlético-GO, para a Série B de 2027",
-      "linha": "Técnico de 41 anos assina até dezembro de 2027 e substitui Mozart, que foi para o Mirassol.",
-      "corpo": [
-        "O Goiás definiu o comandante para a temporada 2027. O clube acertou com Roger Silva, de 41 anos, que deixou o rival Atlético-GO depois de o time perder a chance de subir à Série A nos playoffs, após terminar a fase de pontos em sexto, com 61 pontos. O vínculo, segundo a ESPN, vale até dezembro de 2027.",
-        "Roger Silva chega com currículo de acessos recentes: levou o Athletic-MG à Série B em 2024 e o Londrina à mesma divisão em 2025. No Goiás, ele ocupa a vaga de Mozart, que saiu para o Mirassol. O time esmeraldino fechou a Série B de 2026 em oitavo lugar, com 58 pontos.",
-        "A diretoria prometeu reduzir os gastos com o futebol em 2027. O elenco voltou aos treinos na quarta-feira (16), e o Campeonato Goiano começa em 6 de janeiro."
-      ],
-      "fontes": [
-        {
-          "n": "Space Money",
-          "u": "https://www.spacemoney.com.br/esportes/roger-silva-acerta-com-goias-serie-b-2027/"
-        }
-      ]
-    },
-    {
       "id": "kart-san-marino-2027-calendario-paulinia",
       "cat": "automobilismo",
       "comp": "Kart",
@@ -4586,37 +4627,6 @@ window.PORTAL = {
         {
           "n": "Bem Paraná",
           "u": "https://www.bemparana.com.br/esportes/cbf-fecha-acordo-de-r-4-bilhoes-para-copa-do-brasil/"
-        }
-      ]
-    },
-    {
-      "id": "flamengo-brasileirao",
-      "cores": [
-        "#c4161c",
-        "#111111"
-      ],
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-07",
-      "titulo": "Flamengo é bicampeão brasileiro com 82 pontos e só quatro derrotas",
-      "linha": "O título saiu com empate na casa do Palmeiras e deixa o Rubro-Negro como maior campeão nacional do século.",
-      "numero": {
-        "v": "82",
-        "l": "pontos do campeão"
-      },
-      "corpo": [
-        "O Flamengo confirmou o título do Brasileirão 2026 ao buscar um empate contra o Palmeiras, fora de casa, em novembro. A campanha terminou com 82 pontos em 38 jogos — 24 vitórias, 10 empates e apenas 4 derrotas —, sete pontos à frente do vice.",
-        "É o quinto título brasileiro do clube neste século (2009, 2019, 2020, 2025 e 2026), marca que o isola no período.",
-        "A edição de 2026 deu cinco vagas diretas à Libertadores em vez de seis, porque o vice da Copa do Brasil passou a ir para a fase preliminar do torneio continental."
-      ],
-      "fontes": [
-        {
-          "n": "Centauro Arena",
-          "u": "https://www.centauro.com.br/arena/artigo/futebol/campeao-brasileiro"
-        },
-        {
-          "n": "O Povo",
-          "u": "https://mais.opovo.com.br/jornal/esportes/2026/11/22/flamengo-busca-empate-e-conquista-brasileirao-serie-a-na-casa-do-palmeiras.html"
         }
       ]
     },
@@ -7181,11 +7191,11 @@ window.PORTAL = {
       "id": "laliga-2026-27",
       "cat": "mundial",
       "nome": "LaLiga 2026/27",
-      "atualizado": "2026-12-19",
-      "nota": "Após os jogos de sábado da 17ª rodada; seis jogos no domingo e na segunda",
+      "atualizado": "2026-12-20",
+      "nota": "Após Rayo 3x2 Málaga, no domingo; cinco jogos da 17ª rodada ainda por fazer",
       "fonte": {
-        "n": "Sportschau",
-        "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188308/espanyol-barcelona_fc-barcelona/blitztabelle"
+        "n": "La Nación",
+        "u": "https://www.lanacion.com.ar/deportes/canchallena/rayo-vallecano-vencio-3-2-a-malaga-por-la-liga-de-espana-nid20122026/"
       },
       "grupos": [
         {
@@ -7271,31 +7281,31 @@ window.PORTAL = {
             ],
             [
               "11",
+              "Rayo Vallecano",
+              "21",
+              "17",
+              "-11"
+            ],
+            [
+              "12",
               "Racing Santander",
               "21",
               "17",
               "-15"
             ],
             [
-              "12",
+              "13",
               "Deportivo La Coruña",
               "19",
               "16",
               "-4"
             ],
             [
-              "13",
+              "14",
               "Osasuna",
               "19",
               "17",
               "-15"
-            ],
-            [
-              "14",
-              "Rayo Vallecano",
-              "18",
-              "16",
-              "-12"
             ],
             [
               "15",
@@ -7336,8 +7346,8 @@ window.PORTAL = {
               "20",
               "Málaga",
               "5",
-              "16",
-              "-27"
+              "17",
+              "-28"
             ]
           ]
         }
@@ -7347,11 +7357,11 @@ window.PORTAL = {
       "id": "serie-a-italiana-2026-27",
       "cat": "mundial",
       "nome": "Serie A italiana 2026/27",
-      "atualizado": "2026-12-19",
-      "nota": "Após os jogos de sábado da 16ª rodada; cinco jogos no domingo",
+      "atualizado": "2026-12-20",
+      "nota": "Após Fiorentina 1x3 Bologna, no domingo; quatro jogos da 16ª rodada ainda neste domingo",
       "fonte": {
-        "n": "Sportschau",
-        "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/italien-serie-a/ma12131263/as-rom_juventus-turin/blitztabelle"
+        "n": "ANSA",
+        "u": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-fiorentina-bologna-1-3_e012476f-5d0a-431f-97d2-e17efffee6a7.html"
       },
       "grupos": [
         {
@@ -7417,9 +7427,9 @@ window.PORTAL = {
             [
               "8",
               "Bologna",
-              "22",
-              "15",
-              "+2"
+              "25",
+              "16",
+              "+4"
             ],
             [
               "9",
@@ -7481,8 +7491,8 @@ window.PORTAL = {
               "17",
               "Fiorentina",
               "12",
-              "15",
-              "-11"
+              "16",
+              "-13"
             ],
             [
               "18",
