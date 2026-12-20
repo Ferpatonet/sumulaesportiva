@@ -1,55 +1,17 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-20T12:15:00-03:00",
+  "atualizado": "2026-12-20T18:25:00-03:00",
   "ticker": [
-    "Bologna vira no Franchi e vence a Fiorentina por 3 a 1 na Serie A",
-    "Rayo vence o Málaga por 3 a 2 e estraga a estreia de Paco López",
+    "Arsenal vence o Manchester United por 3 a 2 e volta a abrir seis pontos na Premier League",
+    "Perugia bate o Warta por 3 a 0 e é tetracampeão mundial de clubes de vôlei",
+    "Schalke vira nos acréscimos e vence o Gladbach por 2 a 1 na Bundesliga",
     "Bills viram sobre os Bears, vencem por 34 a 28 e garantem a divisão Leste da AFC",
     "Real Madrid fecha a porta e não vai liberar Endrick em janeiro",
-    "Rafael Câmara ganha o prêmio de Ultrapassagem do Ano da FIA",
-    "Perugia e Warta decidem o Mundial de Clubes de vôlei neste domingo, às 14h",
-    "Arsenal x Manchester United fecha o domingo da Premier League, às 13h30",
+    "Vikings x Lions fecha o domingo da NFL, às 22h20",
+    "Natal na NBA: Knicks x Spurs abre a rodada às 14h do dia 25",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
-    {
-      "d": "20/12 · 13h30",
-      "t": "Arsenal x Manchester United — Premier League",
-      "nota": [
-        "Líder com 34 pontos, o Arsenal recebe no Emirates o Manchester United, 19º colocado com 11 pontos, pela 16ª rodada. Uma vitória devolve aos Gunners a vantagem de seis pontos sobre o Manchester City, que bateu o Hull no sábado."
-      ],
-      "fonte": {
-        "n": "Sportschau",
-        "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse"
-      },
-      "rel": "balanco-premier-league-2026-27-arsenal-lider-15-rodadas"
-    },
-    {
-      "d": "20/12 · 14h",
-      "t": "Perugia x Warta Zawiercie — final do Mundial de Clubes de vôlei",
-      "nota": [
-        "A decisão do Mundial de Clubes masculino de 2026 será neste domingo, às 14h (de Brasília), em Częstochowa, na Polônia. Antes, às 10h30, acontece a disputa do terceiro lugar.",
-        "O Perugia, atual campeão, enfrenta o Aluron CMC Warta Zawiercie, que eliminou o Vôlei Renata na fase de grupos. Pela primeira vez desde 2018, nenhum clube brasileiro chegou às semifinais."
-      ],
-      "rel": "mundial-clubes-volei-2026-perugia-warta-final",
-      "fonte": {
-        "n": "Volleyball World",
-        "u": "https://www.volleyballworld.com/volleyball/competitions/club-world-championship-men/schedule/"
-      }
-    },
-    {
-      "d": "20/12 · 17h",
-      "t": "Deportivo La Coruña x Real Madrid — LaLiga",
-      "nota": [
-        "O Real Madrid, vice-líder do Campeonato Espanhol, visita o Deportivo no estádio Abanca-Riazor no último jogo do time em 2026, pela 17ª rodada. O Barcelona venceu a Real Sociedad no sábado e abriu 11 pontos na ponta.",
-        "A partida acontece um dia depois de o clube decidir não liberar Endrick na janela de janeiro."
-      ],
-      "fonte": {
-        "n": "Real Madrid",
-        "u": "https://www.realmadrid.com/de-DE/news/fussball/erste-mannshaft/latest-news/el-deportivo-real-madrid-se-jugara-el-domingo-20-de-diciembre-a-las-21-00-h-30-11-2026"
-      },
-      "rel": "endrick-real-madrid-fecha-porta-janeiro"
-    },
     {
       "d": "20/12 · 22h20",
       "t": "Vikings x Lions — NFL, duelo de times com 10-3",
@@ -73,6 +35,19 @@ window.PORTAL = {
       "fonte": {
         "n": "CBS Sports",
         "u": "https://cbssports.com/nba/news/2026-nba-christmas-day-schedule-rankings"
+      }
+    },
+    {
+      "d": "26/12 · 17h",
+      "t": "Newcastle x Manchester City — Boxing Day na Premier League",
+      "nota": [
+        "Vice-líder, seis pontos atrás do Arsenal, o Manchester City fecha o dia 26 de dezembro visitando o Newcastle, no St James' Park. É o último dos sete jogos que a Premier League marcou para o Boxing Day, que volta a ter rodada cheia nesta temporada.",
+        "O jogo começa às 20h no horário britânico, 17h em Brasília."
+      ],
+      "rel": "premier-arsenal-3x2-manchester-united-lanterna",
+      "fonte": {
+        "n": "Band",
+        "u": "https://www.band.com.br/esportes/futebol/premier-league-tera-sete-jogos-especiais-no-boxing-day-de-2026"
       }
     },
     {
@@ -101,6 +76,106 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "premier-arsenal-3x2-manchester-united-lanterna",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-20",
+      "destaque": true,
+      "titulo": "Arsenal vence o Manchester United por 3 a 2 e volta a abrir seis pontos na liderança da Premier League",
+      "linha": "Tzolis, Hincapié e Havertz marcam no Emirates; Bruno Fernandes faz dois, mas o United fecha a rodada na lanterna",
+      "placar": {
+        "a": "Arsenal",
+        "pa": "3",
+        "b": "Man. United",
+        "pb": "2",
+        "nota": "Premier League · 16ª rodada · Emirates Stadium"
+      },
+      "corpo": [
+        "O Arsenal venceu o Manchester United por 3 a 2, neste domingo, no Emirates Stadium, pela 16ª rodada do Campeonato Inglês, e chegou a 37 pontos. Com isso, o time de Mikel Arteta recuperou a vantagem de seis pontos sobre o Manchester City, que tinha diminuído a diferença ao bater o Hull no sábado. Foi a segunda vitória seguida dos Gunners na liga, depois de uma série de quatro empates.",
+        "Christos Tzolis abriu o placar logo no começo, após tabela com o zagueiro brasileiro Gabriel Magalhães, e Piero Hincapié ampliou de cabeça, num cruzamento de Ben White em jogada iniciada por Bruno Guimarães. Nos acréscimos do primeiro tempo, Gabriel foi punido por segurar Harry Maguire na área, e Bruno Fernandes cobrou o pênalti. Kai Havertz fez o terceiro no início da etapa final, e o capitão do United voltou a marcar pouco depois, mas a reação parou aí.",
+        "O resultado afunda o Manchester United de Mauricio Pochettino: com 11 pontos, o time caiu para a 20ª e última posição depois do empate entre Crystal Palace e Sunderland. Na mesma tarde, o Brighton goleou o Ipswich por 4 a 0 e o Nottingham Forest venceu o Everton por 2 a 1."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/futebol-internacional/arsenal-vence-manchester-united-em-classico-e-afunda-rival-na-lanterna-da-premier-league.html"
+        },
+        {
+          "n": "Metrópoles",
+          "u": "https://www.metropoles.com/esportes/premier-league-arsenal-bate-united-por-3-x-2-e-afunda-o-rival-na-lanterna"
+        },
+        {
+          "n": "A Crítica (Estadão Conteúdo)",
+          "u": "https://acritica.net/esportes/arsenal-vence-manchester-united-3-a-2-premier-league-seis-pontos-city"
+        }
+      ]
+    },
+    {
+      "id": "mundial-clubes-volei-2026-perugia-warta-final",
+      "cat": "volei",
+      "comp": "Mundial de Clubes de Vôlei",
+      "data": "2026-12-20",
+      "titulo": "Perugia bate o Warta Zawiercie por 3 a 0 e é tetracampeão mundial de clubes de vôlei",
+      "linha": "Italianos repetem a final da Champions, vencem o torneio sem perder sets e somam o quarto título, o segundo seguido",
+      "placar": {
+        "a": "Perugia",
+        "pa": "3",
+        "b": "Warta Zawiercie",
+        "pb": "0",
+        "nota": "Final · Mundial de Clubes · Czestochowa (POL)"
+      },
+      "corpo": [
+        "O Sir Sicoma Monini Perugia é tetracampeão mundial de clubes de vôlei masculino. Neste domingo (20), na DMD Arena, em Czestochowa, na Polônia, o time italiano venceu o Aluron CMC Warta Zawiercie, dono da casa, por 3 sets a 0, com parciais de 26/24, 25/21 e 25/22, na repetição da final da última Champions League europeia.",
+        "O belga Ferre Reggers foi o maior pontuador da decisão, com 18 pontos segundo o Jornal do Vôlei, seguido do ucraniano Oleh Plotnytskyi (11) e do polonês Kamil Semeniuk (10), sob a distribuição do levantador Simone Giannelli. Pelo Warta, Kamil Rychlicki fez 13 e Tomasz Fornal, 10. O Perugia terminou a competição sem perder nenhum set e soma títulos em 2022, 2023, 2025 e 2026; Sada Cruzeiro e Trentino ainda têm mais conquistas.",
+        "Mais cedo, o Foolad Sirjan, do Irã, ficou com o bronze ao virar sobre o Al Ahly, do Egito, por 3 a 2 (25/27, 23/25, 25/18, 25/17 e 15/10). Os brasileiros Sada Cruzeiro e Vôlei Renata, de Campinas, foram eliminados ainda na fase de grupos."
+      ],
+      "fontes": [
+        {
+          "n": "Jornal do Vôlei",
+          "u": "https://jornaldovolei.com.br/perugia-e-tetracampeao-mundial-de-clubes/"
+        },
+        {
+          "n": "No Ataque",
+          "u": "https://noataque.com.br/noticia/2026/12/20/perugia-mostra-forca-vence-o-warta-e-conquista-o-tetracampeonato-mundial-de-volei/"
+        },
+        {
+          "n": "O Tempo",
+          "u": "https://www.otempo.com.br/economia/2026/12/20/perugia-confirma-favoritismo-e-e-campeao-invicto-do-mundial-de-clubes-de-volei-masculino-2026"
+        }
+      ],
+      "destaque": true
+    },
+    {
+      "id": "bundesliga-schalke-2x1-gladbach-ayhan-acrescimos",
+      "cat": "mundial",
+      "comp": "Bundesliga",
+      "data": "2026-12-20",
+      "titulo": "Schalke vira no último lance, bate o Gladbach por 2 a 1 e respira na Bundesliga",
+      "linha": "Mertcan Ayhan marca de cabeça aos 49 do segundo tempo; Borussia segue na lanterna com seis pontos",
+      "placar": {
+        "a": "Schalke 04",
+        "pa": "2",
+        "b": "M'gladbach",
+        "pb": "1",
+        "nota": "Bundesliga · 14ª rodada · Veltins-Arena"
+      },
+      "corpo": [
+        "O Schalke 04 venceu o Borussia Mönchengladbach por 2 a 1, neste domingo, na Veltins-Arena, pela 14ª rodada do Campeonato Alemão. O sul-coreano Hwang Hee-chan abriu o placar aos 30 minutos, Tim Kleindienst empatou aos 5 do segundo tempo, e o gol da vitória saiu nos acréscimos: aos 49, o zagueiro Mertcan Ayhan desviou de cabeça um cruzamento de Adil Aouchiche.",
+        "Com a segunda vitória seguida, o time de Gelsenkirchen chegou a 13 pontos e ocupa a 16ª posição, a de playoff contra o rebaixamento. O Gladbach, com apenas uma vitória em 14 jogos, segue em último, com 6 pontos, um atrás do Union Berlin.",
+        "No alto da tabela, o Bayer Leverkusen lidera com 31 pontos, seguido de Freiburg e Borussia Dortmund, com 30, e do Bayern de Munique, com 29."
+      ],
+      "fontes": [
+        {
+          "n": "news.de",
+          "u": "https://www.news.de/sport/860287033/fc-schalke-04-vs-borussia-moenchengladbach-am-20-12-2026-in-der-bundesliga-26-27-tv-spielbericht-tore-aufstellung-und-tabelle-in-der-zusammenfassung/1/"
+        },
+        {
+          "n": "kicker",
+          "u": "https://www.kicker.de/bundesliga/spieltag"
+        }
+      ]
+    },
     {
       "id": "serie-a-bologna-vira-fiorentina-1x3",
       "cat": "mundial",
@@ -166,7 +241,6 @@ window.PORTAL = {
       "cat": "nfl",
       "comp": "NFL",
       "data": "2026-12-19",
-      "destaque": true,
       "titulo": "Bills buscam virada sobre os Bears, vencem por 34 a 28 e são os primeiros da AFC garantidos nos playoffs",
       "linha": "Josh Allen lança quatro passes para touchdown, Buffalo sai de 0 a 14 e conquista a divisão Leste; Chicago perde depois de oito vitórias seguidas",
       "placar": {
@@ -190,7 +264,8 @@ window.PORTAL = {
           "n": "OutKick / Fox News",
           "u": "https://www.foxnews.com/outkick-sports/bills-take-down-bears-potential-super-bowl-preview-become-first-team-afc-clinch-playoff-spot"
         }
-      ]
+      ],
+      "destaque": true
     },
     {
       "id": "nfl-seahawks-vencem-eagles-25-17",
@@ -347,7 +422,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "LaLiga",
       "data": "2026-12-19",
-      "destaque": true,
       "titulo": "Real Madrid encerra conversas e decide não liberar Endrick na janela de janeiro",
       "linha": "Atacante de 20 anos pediu para sair após jogo da Copa do Rei; Milan ofereceu até 80 milhões de euros, e Mourinho endureceu o discurso",
       "numero": {
@@ -405,7 +479,6 @@ window.PORTAL = {
       "cat": "automobilismo",
       "comp": "Fórmula 1",
       "data": "2026-12-18",
-      "destaque": true,
       "titulo": "Rafael Câmara ganha o prêmio de Ultrapassagem do Ano da FIA pela manobra sobre Alonso e Albon em Abu Dhabi",
       "linha": "Brasileiro de 21 anos levou a votação dos fãs com a passagem dupla na última volta; em 2027, ele será titular da Haas",
       "numero": {
@@ -806,40 +879,6 @@ window.PORTAL = {
         {
           "n": "Herqles",
           "u": "https://herqles.com/2026/12/19/sevilla-villarreal-espanyol-ganan-europa-laliga/"
-        }
-      ]
-    },
-    {
-      "id": "mundial-clubes-volei-2026-perugia-warta-final",
-      "cat": "volei",
-      "comp": "Mundial de Clubes de Vôlei",
-      "data": "2026-12-19",
-      "titulo": "Perugia e Warta Zawiercie vencem sem perder sets e repetem a final da Champions no Mundial de Clubes",
-      "linha": "Italianos batem o Foolad Sirjan e buscam o quarto título mundial; donos da casa atropelam o Al Ahly em Czestochowa.",
-      "placar": {
-        "a": "Perugia",
-        "pa": "3",
-        "b": "Foolad Sirjan",
-        "pb": "0",
-        "nota": "Semifinal · Mundial de Clubes · Czestochowa (POL)"
-      },
-      "corpo": [
-        "O Mundial de Clubes masculino de vôlei de 2026 terá na final deste domingo (20) a mesma decisão da última Champions League europeia: Sir Sicoma Monini Perugia, da Itália, contra o Aluron CMC Warta Zawiercie, da Polônia. As duas semifinais foram disputadas neste sábado (19), em Czestochowa, e terminaram por 3 sets a 0. A final está marcada para as 18h locais, 14h em Brasília, e a disputa do bronze, entre Al Ahly e Foolad Sirjan, para as 10h30 de Brasília.",
-        "Na primeira semifinal, o Warta precisou de 64 minutos para despachar o Al Ahly, do Egito, com parciais de 25/12, 25/13 e 25/14. Tomasz Fornal e Kamil Rychlicki marcaram 16 pontos cada, e Jakub Kochanowski, 13. O time do Cairo já tinha feito história ao se tornar o primeiro africano a chegar às semifinais do torneio. Será a primeira final mundial do clube polonês.",
-        "Mais tarde, o Perugia bateu o Foolad Sirjan, do Irã, por 25/19, 25/19 e 25/18, com 18 pontos do belga Ferre Reggers, 13 de Kamil Semeniuk e 11 de Oleh Plotnytskyi. Atual campeão italiano, europeu e mundial, o time de Simone Giannelli não perdeu nenhum set no torneio e tenta o quarto título, depois de 2022, 2023 e 2025. Os brasileiros Sada Cruzeiro e Vôlei Renata caíram na fase de grupos."
-      ],
-      "fontes": [
-        {
-          "n": "Volleyball World",
-          "u": "https://www.volleyballworld.com/volleyball/competitions/club-world-championship-men/news/aluron-cmc-warta-progress-to-club-s-first-world-final"
-        },
-        {
-          "n": "Sport2U",
-          "u": "https://sport2u.tv/volley-mondiale-per-club-a-czestochowa-sir-sicoma-monini-perugia-batte-3-0-il-foolad-sirjan-iranian-e-conquista-la-finale"
-        },
-        {
-          "n": "Corner TV",
-          "u": "https://www.cornertv.it/perugia-e-in-finale-mondiale-3-0-al-foolad-sirjan-domani-la-rivincita-con-lo-zawiercie/"
         }
       ]
     },
@@ -2422,37 +2461,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "palmeiras-orcamento-2027-vendas",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-16",
-      "titulo": "Palmeiras prevê R$ 442 milhões em vendas de jogadores no orçamento de 2027",
-      "linha": "Negociações de atletas respondem por mais de um terço da receita de cerca de R$ 1,3 bilhão projetada pelo clube.",
-      "numero": {
-        "v": "R$ 442 mi",
-        "l": "em vendas de atletas previstas para 2027"
-      },
-      "corpo": [
-        "O Palmeiras conta com a venda de jogadores para fechar as contas de 2027. O orçamento do clube para a próxima temporada prevê R$ 442 milhões com transferências de atletas, valor que representa mais de 34% de uma arrecadação total estimada em cerca de R$ 1,3 bilhão.",
-        "Entre as demais fontes de receita, o planejamento projeta R$ 277,5 milhões em patrocínios e R$ 182,8 milhões com direitos de TV. A previsão é terminar o ano com superávit de R$ 4,5 milhões.",
-        "Os números saem dias depois do título da Copa do Brasil, o quinto do clube, conquistado sobre o Grêmio em Brasília. Em 2027, o Palmeiras disputa a Supercopa contra o Flamengo, em 24 de janeiro, além do Brasileirão, da Libertadores e do Paulista."
-      ],
-      "fontes": [
-        {
-          "n": "Tribuna de Jundiaí",
-          "u": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-preve-mais-de-r-400-milhoes-em-vendas-na-temporada-de-2027/"
-        },
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-quinta-17-12.html"
-        },
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/palmeiras/vitor-roque-e-suspenso-pelo-stjd-e-perdera-final-da-supercopa-entre-palmeiras-e-flamengo.html"
-        }
-      ]
-    },
-    {
       "id": "nba-tatum-celtics-oitava-vitoria-seguida",
       "cat": "basquete",
       "comp": "NBA",
@@ -2979,33 +2987,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "santa-cruz-12-reforcos-serie-b-2027",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-15",
-      "titulo": "De volta à Série B, Santa Cruz encaminha 12 reforços para 2027",
-      "linha": "Goleiro Matheus Albino, ex-CRB, é o único anunciado oficialmente até agora; atacante Anselmo Ramon está na lista.",
-      "corpo": [
-        "Promovido da Série C, o Santa Cruz prepara uma reformulação ampla para a disputa da Série B de 2027. Segundo o Diario de Pernambuco, o clube tem 12 reforços acertados, embora apenas o goleiro Matheus Albino, ex-CRB, tenha sido anunciado oficialmente. Os demais nomes devem ser confirmados aos poucos nas próximas semanas.",
-        "A lista inclui o goleiro Gabriel Mesquita (ex-Paysandu), os zagueiros Ricardo Graça (ex-Júbilo Iwata, do Japão) e Ricardo Silva (ex-América-MG), os laterais Igor Inocêncio (ex-Cuiabá), Guilherme Sityá (ex-Konyaspor, da Turquia) e Sávio (ex-Ceará), o volante Fernandinho (ex-Ferroviária), o meia Kauan Lindes (ex-Athletic) e os atacantes Anselmo Ramon (ex-Goiás), Hélio Borges (ex-Novorizontino) e André Bava (ex-Arda Kardzhali, da Bulgária). Renato, Vini Hora, Thiago Ennes e William Alves permanecem.",
-        "Albino, de 31 anos, deixou o CRB depois de três temporadas, 143 jogos e três títulos alagoanos (2024, 2025 e 2026). No início de dezembro, o Santa Cruz já contabilizava 24 saídas no elenco que conquistou o acesso. O técnico para 2027 é Zé Ricardo."
-      ],
-      "fontes": [
-        {
-          "n": "Diario de Pernambuco",
-          "u": "https://www.diariodepernambuco.com.br/esportes-dp/santa-cruz/2026/12/11731623-santa-cruz-prepara-reformulacao-para-a-serie-b-com-12-reforcos-acertados.html"
-        },
-        {
-          "n": "Diario de Pernambuco",
-          "u": "https://www.diariodepernambuco.com.br/esportes-dp/santa-cruz/2026/12/11730557-santa-cruz-mira-reforcos-de-destaque-para-elevar-nivel-do-elenco-em-2027.html"
-        },
-        {
-          "n": "TNH1",
-          "u": "https://tnh1.com.br/noticia/nid/matheus-albino-se-despede-do-crb-em-carta-aberta-sempre-procurei-honrar-essa-camisa/"
-        }
-      ]
-    },
-    {
       "id": "barcelona-3x0-zaragoza-copa-del-rey-gabriel-jesus",
       "cat": "mundial",
       "comp": "LaLiga",
@@ -3063,37 +3044,6 @@ window.PORTAL = {
         {
           "n": "Mais Goiás",
           "u": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-esporte-clube/goias-oficializa-roger-silva-e-define-treinador-para-a-temporada-2027/"
-        }
-      ]
-    },
-    {
-      "id": "brasileirao-2027-regulamento",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-15",
-      "titulo": "Brasileirão 2027 acaba com limite de jogos para transferências e cria duas listas de inscritos",
-      "linha": "Regulamento divulgado pela CBF libera trocas entre clubes da Série A e muda os critérios de desempate; Conselho Técnico é nesta sexta (18).",
-      "numero": {
-        "v": "50",
-        "l": "jogadores inscritos por clube (30 + 20)"
-      },
-      "corpo": [
-        "A CBF divulgou o regulamento da Série A de 2027 com uma mudança importante para o mercado: deixa de existir o limite de partidas para que um jogador se transfira de um clube da elite para outro durante o campeonato. Até 2026, quem atuasse em 12 jogos por uma equipe não podia mais defender outra na mesma edição. Continua valendo, porém, a regra de que o atleta só pode jogar por até dois clubes da Série A no mesmo torneio.",
-        "Cada time poderá inscrever até 50 jogadores, divididos em duas listas: a Lista A, com até 30 atletas acima de 23 anos, e a Lista B, com até 20 abaixo dessa idade. As inscrições ficam abertas até a véspera da 30ª rodada, e as substituições na lista, limitadas a oito, até a véspera da 32ª.",
-        "O desempate também muda: depois de vitórias, saldo de gols e gols marcados, vem o confronto direto, seguido de menos cartões vermelhos, menos amarelos e sorteio. Os cartões passam a contar só para quem está relacionado na súmula. O ingresso mínimo será de R$ 40 (meia de R$ 20). Os clubes se reúnem no Conselho Técnico nesta sexta-feira (18), às 11h, na sede da CBF, no Rio."
-      ],
-      "fontes": [
-        {
-          "n": "Diário do Nordeste",
-          "u": "https://diariodonordeste.verdesmares.com.br/jogada/cbf-anuncia-mudancas-no-regulamento-do-brasileirao-2027-veja-o-que-muda-1.3812018"
-        },
-        {
-          "n": "Máquina do Esporte",
-          "u": "https://maquinadoesporte.com.br/futebol/cbf-libera-transferencias-entre-clubes-da-serie-a-e-cria-listas-de-inscricao-para-o-brasileirao-2027/"
-        },
-        {
-          "n": "NetVasco",
-          "u": "https://www.netvasco.com.br/n/398404/brasileiro-2027-tera-regulamento-diferente-sobre-transferencias-criterios-de-desempate-e-contagem-de-cartoes"
         }
       ]
     },
