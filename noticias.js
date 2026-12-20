@@ -1,6 +1,6 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-20T12:40:00-03:00",
+  "atualizado": "2026-12-20T12:15:00-03:00",
   "ticker": [
     "Bologna vira no Franchi e vence a Fiorentina por 3 a 1 na Serie A",
     "Rayo vence o Málaga por 3 a 2 e estraga a estreia de Paco López",
@@ -8616,6 +8616,8 @@ window.PORTAL = {
     "gremio-acerta-bruno-rodrigues-palmeiras-2030",
     "premier-liverpool-tottenham-gakpo",
     "f1-rafael-camara-ultrapassagem-do-ano-fia",
-    "endrick-real-madrid-fecha-porta-janeiro"
+    "endrick-real-madrid-fecha-porta-janeiro",
+    "serie-a-bologna-vira-fiorentina-1x3",
+    "laliga-rayo-vence-malaga-3x2-paco-lopez"
   ]
 };
