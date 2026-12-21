@@ -1,14 +1,14 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-20T18:25:00-03:00",
+  "atualizado": "2026-12-20T21:10:00-03:00",
   "ticker": [
-    "Arsenal vence o Manchester United por 3 a 2 e volta a abrir seis pontos na Premier League",
-    "Perugia bate o Warta por 3 a 0 e é tetracampeão mundial de clubes de vôlei",
-    "Schalke vira nos acréscimos e vence o Gladbach por 2 a 1 na Bundesliga",
-    "Bills viram sobre os Bears, vencem por 34 a 28 e garantem a divisão Leste da AFC",
-    "Real Madrid fecha a porta e não vai liberar Endrick em janeiro",
+    "Mbappé marca duas vezes e Real Madrid vence o Deportivo por 3 a 0 em Riazor",
+    "Panthers atropelam os Bengals por 45 a 20 e são bicampeões da divisão Sul da NFC",
+    "Jaguars batem os Texans e também garantem o bi da divisão Sul da AFC",
+    "Atlético de Madrid vence o Celta em Vigo e se firma em terceiro em LaLiga",
+    "Napoli empata com a Atalanta, e De Laurentiis garante: Allegri fica",
+    "Ravens e Steelers empatam por 13 a 13 na prorrogação",
     "Vikings x Lions fecha o domingo da NFL, às 22h20",
-    "Natal na NBA: Knicks x Spurs abre a rodada às 14h do dia 25",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
@@ -24,6 +24,31 @@ window.PORTAL = {
         "u": "https://www.vikings.com/news/how-to-watch-listen-to-stream-lions-week-15-2026"
       },
       "rel": "nfl-bills-viram-bears-34-28-garantem-afc-leste"
+    },
+    {
+      "d": "21/12 · 17h",
+      "t": "Athletic x Betis fecha a 17ª rodada de LaLiga",
+      "nota": [
+        "O Athletic Club recebe o Real Betis no San Mamés, em Bilbao, no último jogo da 17ª rodada do Campeonato Espanhol antes da pausa de fim de ano.",
+        "O Betis, quarto colocado com 31 pontos e um jogo a menos, pode abrir distância na briga por vaga na Champions; o Athletic, com 24, tenta encostar no pelotão de cima."
+      ],
+      "rel": "laliga-real-madrid-3x0-deportivo-mbappe-dois-gols",
+      "fonte": {
+        "n": "La Grada",
+        "u": "https://lagrada.org/laliga-26-27-jornada-17-resultados-clasificacion-cronica-resumen-partidos-valencia-espanyol-domingo/"
+      }
+    },
+    {
+      "d": "21/12 · 22h15",
+      "t": "Chiefs x Patriots no Monday Night Football",
+      "nota": [
+        "O Kansas City Chiefs recebe o New England Patriots no Arrowhead Stadium, no jogo de segunda-feira à noite que encerra a semana 15 da NFL.",
+        "Os Chiefs chegam com 9-4 e brigam por posição nos playoffs da AFC; os Patriots, com 7-6, precisam vencer para seguir vivos na disputa por wild card."
+      ],
+      "fonte": {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/schedule/_/week/15"
+      }
     },
     {
       "d": "25/12 · 14h",
@@ -77,11 +102,229 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "laliga-real-madrid-3x0-deportivo-mbappe-dois-gols",
+      "cat": "mundial",
+      "comp": "LaLiga",
+      "data": "2026-12-20",
+      "destaque": true,
+      "titulo": "Mbappé marca duas vezes, Real Madrid vence o Deportivo por 3 a 0 em Riazor e vai à pausa como vice-líder",
+      "linha": "Bellingham fecha o placar na Corunha; Barcelona termina 2026 oito pontos à frente dos merengues",
+      "placar": {
+        "a": "Deportivo",
+        "pa": "0",
+        "b": "Real Madrid",
+        "pb": "3",
+        "nota": "LaLiga · 17ª rodada · Riazor"
+      },
+      "corpo": [
+        "O Real Madrid venceu o Deportivo La Coruña por 3 a 0, neste domingo, no estádio de Riazor, e fechou a 17ª rodada do Campeonato Espanhol com 43 pontos, na segunda colocação. Kylian Mbappé abriu o placar aos 20 minutos, de pênalti, marcado após toque de mão de David Mella dentro da área, e voltou a balançar a rede aos 20 do segundo tempo. Jude Bellingham completou aos 33 da etapa final. Thibaut Courtois fez defesas importantes para manter o gol zerado.",
+        "Com o resultado, os merengues seguem oito pontos atrás do líder Barcelona, que bateu a Real Sociedad por 3 a 0 no sábado, com dois gols do brasileiro Raphinha, e soma 51. O Atlético de Madrid, que venceu o Celta em Vigo, aparece em terceiro, com 38. A rodada termina na segunda-feira, com Athletic Club x Real Betis, em Bilbao, e a liga entra na pausa de fim de ano."
+      ],
+      "fontes": [
+        {
+          "n": "El Debate",
+          "u": "https://www.eldebate.com/deportes/futbol/la-liga/20261220/asi-queda-clasificacion-liga-jornada-17-barca-paron-ocho-puntos-madrid_493809.html"
+        },
+        {
+          "n": "La Grada",
+          "u": "https://lagrada.org/laliga-26-27-jornada-17-resultados-clasificacion-cronica-resumen-partidos-valencia-espanyol-domingo/"
+        }
+      ]
+    },
+    {
+      "id": "laliga-atletico-vence-celta-2x0-vigo",
+      "cat": "mundial",
+      "comp": "LaLiga",
+      "data": "2026-12-20",
+      "titulo": "Atlético de Madrid vence o Celta em Balaídos por 2 a 0 e se firma em terceiro em LaLiga",
+      "linha": "Llorente e Hancko marcam; time de Simeone chega a 38 pontos, cinco atrás do Real Madrid",
+      "placar": {
+        "a": "Celta",
+        "pa": "0",
+        "b": "Atlético",
+        "pb": "2",
+        "nota": "LaLiga · 17ª rodada · Balaídos"
+      },
+      "corpo": [
+        "O Atlético de Madrid derrotou o Celta por 2 a 0, neste domingo, em Vigo, e chegou a 38 pontos na terceira posição do Campeonato Espanhol. Marcos Llorente abriu o placar pouco antes do intervalo, num momento em que o time da casa estava com um jogador a menos em campo, por causa do atendimento ao zagueiro Starfelt, que se machucou. O eslovaco Dávid Hancko garantiu a vitória aos 39 minutos do segundo tempo.",
+        "O Celta segue em situação delicada: com 14 pontos, ocupa o 17º lugar, logo acima da zona de rebaixamento. No mesmo domingo, o Alavés venceu o Elche por 2 a 0 e o Getafe bateu o Levante por 1 a 0, com gol de pênalti de Enes Ünal no fim, resultado que tirou os madrilenhos do Z3."
+      ],
+      "fontes": [
+        {
+          "n": "La Grada",
+          "u": "https://lagrada.org/laliga-26-27-jornada-17-resultados-clasificacion-cronica-resumen-partidos-valencia-espanyol-domingo/"
+        },
+        {
+          "n": "El Debate",
+          "u": "https://www.eldebate.com/deportes/futbol/la-liga/20261220/asi-queda-clasificacion-liga-jornada-17-barca-paron-ocho-puntos-madrid_493809.html"
+        }
+      ]
+    },
+    {
+      "id": "nfl-panthers-45x20-bengals-bicampeoes-nfc-sul",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-20",
+      "destaque": true,
+      "titulo": "Bryce Young lança quatro touchdowns, Panthers atropelam os Bengals e são bicampeões da divisão Sul da NFC",
+      "linha": "Carolina vence por 45 a 20 e garante o título da divisão pela segunda temporada seguida",
+      "placar": {
+        "a": "Panthers",
+        "pa": "45",
+        "b": "Bengals",
+        "pb": "20",
+        "nota": "NFL · semana 15 · Charlotte"
+      },
+      "corpo": [
+        "O Carolina Panthers venceu o Cincinnati Bengals por 45 a 20, neste domingo, em Charlotte, e conquistou pela segunda temporada consecutiva o título da divisão Sul da Conferência Nacional (NFC). O quarterback Bryce Young completou 23 de 31 passes para 340 jardas e quatro touchdowns. O recebedor Tetairoa McMillan foi o principal alvo, com cinco recepções, 171 jardas e dois touchdowns, e o running back Chuba Hubbard passou das 100 jardas terrestres, com mais duas anotações.",
+        "Com a vitória, Carolina chega a oito vitórias e seis derrotas. Os Bengals caem para 9-5 e veem complicar a briga pelas primeiras posições da AFC. Na mesma rodada, o Jacksonville Jaguars também garantiu o bicampeonato da divisão Sul da AFC ao bater o Houston Texans por 16 a 10."
+      ],
+      "fontes": [
+        {
+          "n": "NFL.com",
+          "u": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
+        },
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nfl/schedule/_/week/15"
+        }
+      ]
+    },
+    {
+      "id": "nfl-jaguars-16x10-texans-bicampeoes-afc-sul",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-20",
+      "titulo": "Jaguars vencem os Texans por 16 a 10 e garantem o bicampeonato da divisão Sul da AFC",
+      "linha": "Jacksonville chega a dez vitórias; Houston cai para 5-9 e fica praticamente fora da briga",
+      "placar": {
+        "a": "Jaguars",
+        "pa": "16",
+        "b": "Texans",
+        "pb": "10",
+        "nota": "NFL · semana 15 · Houston"
+      },
+      "corpo": [
+        "O Jacksonville Jaguars derrotou o Houston Texans por 16 a 10, neste domingo, fora de casa, e assegurou pela segunda temporada seguida o título da divisão Sul da Conferência Americana (AFC). Em um jogo de poucos pontos, decidido pelas defesas, Jacksonville chegou a dez vitórias e quatro derrotas e já tem vaga garantida nos playoffs como campeão de divisão.",
+        "O Houston, com cinco vitórias e nove derrotas, vê as chances de pós-temporada praticamente acabarem. Ainda no domingo, o Green Bay Packers bateu o Miami Dolphins por 28 a 7, com dois passes para touchdown e uma corrida para touchdown de Jordan Love, e o New York Giants venceu o Cleveland Browns por 21 a 13, resultado que deixa o time de Nova York perto do título da divisão Leste da NFC."
+      ],
+      "fontes": [
+        {
+          "n": "NFL.com",
+          "u": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
+        },
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nfl/schedule/_/week/15"
+        }
+      ]
+    },
+    {
+      "id": "nfl-ravens-steelers-empatam-13x13-prorrogacao",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-20",
+      "titulo": "Ravens e Steelers empatam por 13 a 13 na prorrogação, e Pittsburgh amplia recorde de temporadas sem campanha negativa",
+      "linha": "Com o empate, os Steelers chegam à 23ª temporada seguida sem terminar com mais derrotas que vitórias",
+      "placar": {
+        "a": "Steelers",
+        "pa": "13",
+        "b": "Ravens",
+        "pb": "13",
+        "nota": "NFL · semana 15 · Pittsburgh · prorrogação"
+      },
+      "corpo": [
+        "Pittsburgh Steelers e Baltimore Ravens empataram por 13 a 13, neste domingo, em Pittsburgh, depois de uma prorrogação sem pontos, em um dos clássicos mais tradicionais da divisão Norte da AFC. Empates são raros na NFL, porque só acontecem quando ninguém vence no período extra.",
+        "Com o resultado, os Steelers vão a 8-5-1 e asseguram matematicamente a 23ª temporada consecutiva sem campanha negativa, recorde da liga. Os Ravens, com 4-9-1, seguem longe da zona de classificação. Em outros jogos da tarde, o New Orleans Saints venceu o Tampa Bay Buccaneers por 32 a 20, o Tennessee Titans bateu o Indianapolis Colts por 20 a 14 e o Atlanta Falcons superou o Washington Commanders por 22 a 21."
+      ],
+      "fontes": [
+        {
+          "n": "NFL.com",
+          "u": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
+        },
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nfl/schedule/_/week/15"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-atalanta-napoli-2x2-allegri-fica",
+      "cat": "mundial",
+      "comp": "Serie A italiana",
+      "data": "2026-12-20",
+      "titulo": "Napoli cede o empate à Atalanta em Bergamo, mas De Laurentiis confirma a permanência de Allegri",
+      "linha": "Atalanta busca o 2 a 2 duas vezes; Udinese vence o Genoa e Torino bate o Cagliari na última rodada do ano",
+      "placar": {
+        "a": "Atalanta",
+        "pa": "2",
+        "b": "Napoli",
+        "pb": "2",
+        "nota": "Serie A italiana · última rodada de 2026 · Bergamo"
+      },
+      "corpo": [
+        "O Napoli esteve duas vezes à frente, mas ficou no empate por 2 a 2 com a Atalanta, neste domingo, em Bergamo, e segue sem vencer no Campeonato Italiano. O time de Massimiliano Allegri, cujo trabalho vinha sendo questionado havia semanas, ocupa apenas a parte intermediária da tabela. Logo após o jogo, o presidente Aurelio De Laurentiis encerrou as especulações em entrevista à DAZN e garantiu que o treinador continua no cargo.",
+        "Na mesma rodada, a última de 2026, a Udinese venceu o Genoa por 2 a 0 em Marassi, com os dois gols no segundo tempo, e o Torino derrotou o Cagliari por 1 a 0, com gol de pênalti de Mandragora. A Lazio de Gattuso segue na liderança, com a Inter como principal perseguidora."
+      ],
+      "fontes": [
+        {
+          "n": "ANSA",
+          "u": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/ce-solo-linter-in-scia-della-super-lazio-il-napoli-non-vince-piu_6be76246-f7f5-4cee-93b3-0e23c74da9e2.html"
+        }
+      ]
+    },
+    {
+      "id": "premier-brighton-goleia-ipswich-4x0-domingo",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-20",
+      "titulo": "Brighton goleia o Ipswich por 4 a 0; Forest vence o Everton e Sunderland empata com o Palace",
+      "linha": "Domingo da 16ª rodada da Premier League teve três jogos antes da pausa de Natal",
+      "corpo": [
+        "O Brighton aplicou 4 a 0 no Ipswich Town, neste domingo, em casa, no principal resultado do domingo da 16ª rodada do Campeonato Inglês. No mesmo dia, o Nottingham Forest venceu o Everton por 2 a 1 e o Sunderland ficou no 2 a 2 com o Crystal Palace, com um gol de Danso garantindo o ponto para os donos da casa.",
+        "A rodada também teve, no domingo, a vitória do líder Arsenal sobre o Manchester United por 3 a 2. No sábado, o Liverpool bateu o Tottenham por 2 a 1, o Manchester City venceu o Hull por 2 a 1, o Newcastle goleou o Brentford por 4 a 1 fora de casa e o Leeds fez 3 a 0 no Fulham. A próxima rodada é a do Boxing Day, no dia 26."
+      ],
+      "fontes": [
+        {
+          "n": "VAVEL — resultados da Premier League 2026/27",
+          "u": "https://www.vavel.com/en-us/data/premier-league/results/"
+        }
+      ]
+    },
+    {
+      "id": "champions-slavia-goleia-bayern-5x3-munique",
+      "cat": "mundial",
+      "comp": "Champions League",
+      "data": "2026-12-08",
+      "titulo": "Slavia Praga vence o Bayern por 5 a 3 em Munique, na maior zebra da fase de liga da Champions",
+      "linha": "Kubiak marca duas vezes; Bayern sofre cinco gols em casa na Champions pela primeira vez e fica fora do top 8",
+      "placar": {
+        "a": "Bayern",
+        "pa": "3",
+        "b": "Slavia Praga",
+        "pb": "5",
+        "nota": "Champions League · 6ª rodada da fase de liga · Allianz Arena"
+      },
+      "corpo": [
+        "O Slavia Praga protagonizou a maior surpresa da sexta rodada da fase de liga da Champions League 2026/27 ao vencer o Bayern de Munique por 5 a 3, em 8 de dezembro, na Allianz Arena. Os alemães saíram na frente, mas os tchecos viraram e foram para o intervalo vencendo por 3 a 1, com gols de David Jurásek e Oskar Kubiak. Lennart Karl e Michael Olise ainda descontaram no segundo tempo, mas Kubiak, de novo, e Mubarak Suleiman fecharam a conta para o Slavia.",
+        "Foi a primeira vez que o Bayern sofreu cinco gols em casa na história da Champions. Com apenas 8 pontos em seis jogos, o time bávaro fechou 2026 fora do grupo dos oito primeiros, que vão direto às oitavas, e precisa reagir nas duas últimas rodadas, em janeiro, para evitar os playoffs."
+      ],
+      "fontes": [
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscoreusa.com/news/soccer-champions-league-champions-league-review-slavia-stun-bayern-in-munich-mbappe-runs-the-show-at-the-emirates/Isd1hIXH/"
+        },
+        {
+          "n": "MyKhel",
+          "u": "https://www.mykhel.com/football/ucl-matchday-roundup-slavia-stun-bayern-barcelona-edge-man-city-psg-man-united-held-to-draws-461215.html"
+        }
+      ]
+    },
+    {
       "id": "premier-arsenal-3x2-manchester-united-lanterna",
       "cat": "mundial",
       "comp": "Premier League",
       "data": "2026-12-20",
-      "destaque": true,
       "titulo": "Arsenal vence o Manchester United por 3 a 2 e volta a abrir seis pontos na liderança da Premier League",
       "linha": "Tzolis, Hincapié e Havertz marcam no Emirates; Bruno Fernandes faz dois, mas o United fecha a rodada na lanterna",
       "placar": {
@@ -143,8 +386,7 @@ window.PORTAL = {
           "n": "O Tempo",
           "u": "https://www.otempo.com.br/economia/2026/12/20/perugia-confirma-favoritismo-e-e-campeao-invicto-do-mundial-de-clubes-de-volei-masculino-2026"
         }
-      ],
-      "destaque": true
+      ]
     },
     {
       "id": "bundesliga-schalke-2x1-gladbach-ayhan-acrescimos",
@@ -264,8 +506,7 @@ window.PORTAL = {
           "n": "OutKick / Fox News",
           "u": "https://www.foxnews.com/outkick-sports/bills-take-down-bears-potential-super-bowl-preview-become-first-team-afc-clinch-playoff-spot"
         }
-      ],
-      "destaque": true
+      ]
     },
     {
       "id": "nfl-seahawks-vencem-eagles-25-17",
@@ -3071,25 +3312,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "coritiba-troca-diadora-pela-macron-2027",
-      "cat": "futebol",
-      "comp": "Coritiba",
-      "data": "2026-12-14",
-      "titulo": "Coritiba acerta com a Macron e será o primeiro clube brasileiro da marca italiana em 2027",
-      "linha": "Acordo encerra a parceria com a Diadora, que fornece os uniformes do Coxa desde junho de 2024.",
-      "corpo": [
-        "O Coritiba vai trocar de fornecedora de material esportivo para a temporada 2027. O clube acertou com a italiana Macron, que assume o lugar da Diadora e passa a ter no Coxa o seu primeiro clube no futebol brasileiro. A informação foi publicada inicialmente pelo ge e confirmada por outros veículos no domingo (14).",
-        "A Diadora veste o time do Alto da Glória desde junho de 2024, quando substituiu a marca própria 1909. O contrato atual termina no fim de 2026, condição para que a mudança seja oficializada. Antes de fechar com a Macron, a diretoria também avaliou propostas da espanhola Kelme e da japonesa Mizuno, além da renovação com a fornecedora atual.",
-        "A Macron veste clubes como Crystal Palace, Wrexham, Bologna, Udinese, Alavés e Osasuna, além de mais de 20 seleções, e desde 2023 fornece os uniformes da arbitragem da CBF. A permanência na Série A e a vaga na Sul-Americana de 2027 pesaram na negociação. A data de lançamento e o modelo da nova camisa ainda não foram divulgados."
-      ],
-      "fontes": [
-        {
-          "n": "Correio",
-          "u": "https://www.correio24horas.com.br/esportes/clube-da-serie-a-troca-fornecedora-de-uniformes-e-tera-marca-inedita-no-futebol-nacional-em-2027-1226"
-        }
-      ]
-    },
-    {
       "id": "ligue-1-artilharia-lepaul-gouiri-pausa-2026-27",
       "cat": "mundial",
       "comp": "Ligue 1",
@@ -3163,33 +3385,6 @@ window.PORTAL = {
         {
           "n": "Sportschau",
           "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse"
-        }
-      ]
-    },
-    {
-      "id": "raphinha-artilheiro-laliga-2026-27-22-gols",
-      "cat": "mundial",
-      "comp": "LaLiga",
-      "data": "2026-12-14",
-      "titulo": "Raphinha chega a 22 gols e lidera com folga a artilharia de LaLiga",
-      "linha": "Brasileiro do Barcelona tem oito gols a mais que Mbappé; Barça soma 48 pontos e abre oito sobre o Real Madrid.",
-      "numero": {
-        "v": "22",
-        "l": "gols de Raphinha em LaLiga"
-      },
-      "corpo": [
-        "O brasileiro Raphinha é o grande nome do primeiro terço de LaLiga 2026/27. Segundo dados até 14 de dezembro, o atacante do Barcelona marcou 22 gols em 16 partidas, cinco deles de pênalti, e lidera a artilharia com ampla vantagem sobre Kylian Mbappé, do Real Madrid. Lamine Yamal, companheiro de Raphinha, soma 12 gols e é o líder de assistências.",
-        "O desempenho ofensivo explica a campanha do Barcelona, que tem 48 pontos em 17 jogos, com 16 vitórias e apenas uma derrota, para o Real Madrid, por 2 a 1, no Camp Nou, em 25 de outubro. O time catalão marcou 68 gols, média de quatro por partida, e abriu oito pontos sobre o Real Madrid e 13 sobre o Atlético de Madrid.",
-        "Na parte de baixo da tabela, o Málaga segue sem vencer, com apenas 5 pontos e a defesa mais vazada do campeonato. O Getafe tem o pior ataque, com oito gols."
-      ],
-      "fontes": [
-        {
-          "n": "Squawka",
-          "u": "https://www.squawka.com/pl/news/la-liga/la-liga-2026-27-jesien-w-liczbach/"
-        },
-        {
-          "n": "NBC Sports",
-          "u": "https://www.nbcsports.com/soccer/news/la-liga-2026-27-season-table-latest-standings-scoring-leaders"
         }
       ]
     },
@@ -3459,74 +3654,6 @@ window.PORTAL = {
         {
           "n": "Times Brasil",
           "u": "https://timesbrasil.com.br/esportes/mundial-de-clubes-de-volei-feminino-2026-comeca-nesta-terca-feira/"
-        }
-      ]
-    },
-    {
-      "id": "premier-arsenal-bournemouth",
-      "cat": "mundial",
-      "comp": "Premier League",
-      "data": "2026-12-13",
-      "titulo": "Arsenal goleia o Bournemouth, encerra jejum e abre seis pontos na Premier League",
-      "linha": "Ødegaard marcou duas vezes; Manchester City empatou com o Chelsea por 3 a 3.",
-      "placar": {
-        "a": "Arsenal",
-        "pa": "4",
-        "b": "Bournemouth",
-        "pb": "1",
-        "nota": "Premier League · 15ª rodada · Emirates"
-      },
-      "corpo": [
-        "O Arsenal voltou a vencer e ampliou a vantagem na liderança da Premier League. No domingo (13), os Gunners golearam o Bournemouth por 4 a 1 no Emirates Stadium, com dois gols de Martin Ødegaard e um de Kai Havertz, de pênalti. O resultado encerrou uma sequência de seis jogos sem vitória somando todas as competições.",
-        "O tropeço do Manchester City ajudou: no sábado (12), o time de Pep Guardiola ficou no 3 a 3 com o Chelsea. Com isso, o Arsenal chegou a 34 pontos, seis à frente do City. Brighton e Liverpool completam o G-4.",
-        "A 16ª rodada tem Liverpool x Tottenham no sábado (19), às 14h30 (de Brasília), e o clássico Arsenal x Manchester United no domingo (20), às 13h30."
-      ],
-      "fontes": [
-        {
-          "n": "TimesLIVE",
-          "u": "https://www.timeslive.co.za/sport/soccer/2026-12-13-odegaard-double-helps-arsenal-thrash-bournemouth-stretch-lead-to-six-points/"
-        },
-        {
-          "n": "Al Jazeera",
-          "u": "https://www.aljazeera.com/sports/2026/12/13/arsenal-end-winless-run-to-take-charge-at-the-top-of-premier-league"
-        },
-        {
-          "n": "Football Web Pages",
-          "u": "https://www.footballwebpages.co.uk/league-table/premier-league"
-        }
-      ]
-    },
-    {
-      "id": "serie-a-lazio-derby",
-      "cat": "mundial",
-      "comp": "Serie A italiana",
-      "data": "2026-12-13",
-      "titulo": "Lazio vence o clássico contra a Roma e segue invicta na liderança da Serie A",
-      "linha": "Gasperini foi expulso antes do intervalo; Napoli e Milan empataram por 1 a 1.",
-      "placar": {
-        "a": "Lazio",
-        "pa": "2",
-        "b": "Roma",
-        "pb": "1",
-        "nota": "Serie A · 15ª rodada · Olímpico de Roma"
-      },
-      "corpo": [
-        "A Lazio ganhou o dérbi da capital no domingo (13) e reforçou a liderança do Campeonato Italiano. Noslin abriu o placar logo no início, Malen empatou para a Roma, e Zaccagni, de pênalti aos 28 do segundo tempo, garantiu o 2 a 1. A Roma ainda teve um gol de Soulé anulado pelo VAR por toque de mão, e o técnico Gian Piero Gasperini foi expulso antes do intervalo.",
-        "Com 12 vitórias e três empates, a Lazio chegou a 39 pontos, cinco a mais que Inter e Milan. O Milan ficou no 1 a 1 com o Napoli no mesmo dia.",
-        "A Roma, quarta colocada com 33 pontos, recebe a Juventus no sábado (19), às 16h45 (de Brasília), pela 16ª rodada."
-      ],
-      "fontes": [
-        {
-          "n": "TSN",
-          "u": "https://www.tsn.ca/soccer/serie-a/article/unbeaten-lazio-extend-serie-a-lead-with-derby-win-as-roma-coach-sent-off-n1-50745876/"
-        },
-        {
-          "n": "Sportschau",
-          "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/italien-serie-a/ma12131248/ssc-neapel_ac-mailand/blitztabelle"
-        },
-        {
-          "n": "Juventus",
-          "u": "https://www.juventus.com/en/news/articles/serie-a-2026-27-dates-and-kick-off-times-from-matchday-13-to-19"
         }
       ]
     },
@@ -3899,40 +4026,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "laliga-barcelona-malaga",
-      "cat": "mundial",
-      "comp": "LaLiga",
-      "data": "2026-12-12",
-      "titulo": "Barcelona faz 6 a 0 no Málaga com gols de Raphinha e Gabriel Jesus e lidera por oito pontos",
-      "linha": "Real Madrid respondeu com 5 a 0 no Osasuna, com gol de Vinícius Júnior.",
-      "placar": {
-        "a": "Málaga",
-        "pa": "0",
-        "b": "Barcelona",
-        "pb": "6",
-        "nota": "LaLiga · 16ª rodada · La Rosaleda"
-      },
-      "corpo": [
-        "O Barcelona passeou em La Rosaleda no sábado (12). Os catalães venceram o Málaga por 6 a 0, com dois gols de Fermín López, dois de Gabriel Jesus, um de Raphinha, de pênalti, e um de Adeyemi. Dois brasileiros deixaram a sua marca na goleada.",
-        "No domingo (13), o Real Madrid goleou o Osasuna por 5 a 0, no Bernabéu, com gols de Mbappé, Bernardo Silva, Arda Güler, Vinícius Júnior e Carlos Espí. O Atlético de Madrid ficou no 2 a 2 com o Valencia.",
-        "O Barcelona soma 48 pontos e lidera com oito de vantagem sobre o Real Madrid. No domingo (20), às 17h (de Brasília), os merengues visitam o Deportivo La Coruña no Riazor."
-      ],
-      "fontes": [
-        {
-          "n": "LaLiga",
-          "u": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-malaga-cf-fc-barcelona-16"
-        },
-        {
-          "n": "LaLiga",
-          "u": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-ca-osasuna-16"
-        },
-        {
-          "n": "El Heraldo",
-          "u": "https://www.elheraldo.hn/deportes/tabla-posiciones-liga-espana-real-madrid-acerca-barcelona-reves-atletico-CJ32917401"
-        }
-      ]
-    },
-    {
       "id": "palmeiras-mamelodi",
       "cores": [
         "#006437",
@@ -4189,37 +4282,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "operario-gramado-estreia-2027",
-      "cat": "futebol",
-      "comp": "Operário-PR",
-      "data": "2026-12-10",
-      "titulo": "Operário troca a drenagem do Germano Krüger e prepara estreia contra o Maringá em 6 de janeiro",
-      "linha": "Fantasma abre o Paranaense 2027 em casa, às 20h, num duelo entre dois times da Série B.",
-      "numero": {
-        "v": "150 mil",
-        "l": "litros na nova cisterna do estádio"
-      },
-      "corpo": [
-        "O Estádio Germano Krüger, em Ponta Grossa, ganhou um novo sistema de drenagem em todo o gramado. A obra usou tubulações de 150 mm e uma cisterna de 150 mil litros instalada sob as arquibancadas, para melhorar o escoamento da água em dias de chuva. O elenco alvinegro se reapresentou na segunda-feira (14) para os testes físicos da pré-temporada.",
-        "A estreia no Paranaense de 2027 está marcada para quarta-feira, 6 de janeiro, às 20h, contra o Maringá, em casa. Será um encontro de dois clubes que vão disputar a Série B: o Operário permaneceu na divisão e o Maringá subiu da Série C. Na mesma rodada, Coritiba recebe o Cianorte, Athletico enfrenta o Azuriz e o Londrina visita o Foz do Iguaçu.",
-        "O estadual terá 12 clubes em dois grupos de seis, e cada um enfrenta os times da outra chave. Os quatro melhores de cada grupo avançam às quartas de final, e os quatro piores disputam playoffs contra o rebaixamento. Para 2027, o Operário, comandado por Alberto Valentim, já acertou com Raynan, Marlon, Rodrigo Rodrigues e Clinton."
-      ],
-      "fontes": [
-        {
-          "n": "A Rede",
-          "u": "https://arede.info/esporte/698751/operario-ferroviario-instala-novo-sistema-de-drenagem-no-gramado-do-estadio-germano-kruger"
-        },
-        {
-          "n": "Band",
-          "u": "https://www.band.com.br/esportes/futebol/paranaense-2027-veja-os-jogos-da-primeira-rodada-e-o-regulamento"
-        },
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
-        }
-      ]
-    },
-    {
       "id": "f1-motores-v8-2030",
       "cat": "automobilismo",
       "comp": "Fórmula 1",
@@ -4433,37 +4495,6 @@ window.PORTAL = {
         {
           "n": "Gazeta Esportiva",
           "u": "https://www.gazetaesportiva.com/mais-esportes/futsal/com-gol-no-fim-brasil-vence-alemanha-em-amistoso-de-futsal/"
-        }
-      ]
-    },
-    {
-      "id": "operario-reforcos-2027",
-      "cores": [
-        "#111111",
-        "#ffffff"
-      ],
-      "cat": "futebol",
-      "comp": "Operário-PR",
-      "data": "2026-12-09",
-      "titulo": "Operário fecha quatro reforços e volta aos treinos de olho na estreia do Paranaense",
-      "linha": "Rodrigo Rodrigues retorna ao Fantasma; o meia Marlon, campeão da Série B pelo Novorizontino, também chega para 2027.",
-      "numero": {
-        "v": "4",
-        "l": "reforços anunciados"
-      },
-      "corpo": [
-        "O Operário Ferroviário acertou, por pré-contrato, a chegada de quatro jogadores para a temporada 2027: os meio-campistas Raynan Martins, de 25 anos, ex-Figueirense, e Marlon, de 36, e os pontas Rodrigo Rodrigues, de 26, e o nigeriano Clinton, de 24, que estava no Brusque e já passou por Cianorte e Londrina.",
-        "Rodrigo Rodrigues é velho conhecido em Ponta Grossa: defendeu o clube em 2024 e 2025 e foi campeão paranaense antes de passar por Mirassol e Cuiabá. Curitibano, Marlon vem do Novorizontino, campeão da Série B de 2026, e tem passagens por Fortaleza, Ceará e Juventude.",
-        "O elenco se reapresentou nesta segunda-feira (14) para os testes físicos. Atual bicampeão estadual e 10º colocado na Série B, com 57 pontos, o Fantasma estreia no Paranaense em 6 de janeiro, contra o Maringá, no Germano Krüger, e em 2027 disputa ainda a Série B e a Copa do Brasil."
-      ],
-      "fontes": [
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
-        },
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/paranaense-2027-vai-repetir-formula-de-2026-decidem-clubes/"
         }
       ]
     },
@@ -7142,10 +7173,10 @@ window.PORTAL = {
       "cat": "mundial",
       "nome": "LaLiga 2026/27",
       "atualizado": "2026-12-20",
-      "nota": "Após Rayo 3x2 Málaga, no domingo; cinco jogos da 17ª rodada ainda por fazer",
+      "nota": "Após os jogos de domingo da 17ª rodada; Athletic x Betis, na segunda (21), fecha a rodada",
       "fonte": {
-        "n": "La Nación",
-        "u": "https://www.lanacion.com.ar/deportes/canchallena/rayo-vallecano-vencio-3-2-a-malaga-por-la-liga-de-espana-nid20122026/"
+        "n": "La Grada",
+        "u": "https://lagrada.org/laliga-26-27-jornada-17-resultados-clasificacion-cronica-resumen-partidos-valencia-espanyol-domingo/"
       },
       "grupos": [
         {
@@ -7169,16 +7200,16 @@ window.PORTAL = {
             [
               "2",
               "Real Madrid",
-              "40",
-              "17",
-              "+30"
+              "43",
+              "18",
+              "+33"
             ],
             [
               "3",
               "Atlético de Madrid",
-              "35",
-              "17",
-              "+15"
+              "38",
+              "18",
+              "+17"
             ],
             [
               "4",
@@ -7217,17 +7248,17 @@ window.PORTAL = {
             ],
             [
               "9",
+              "Alavés",
+              "24",
+              "17",
+              "+3"
+            ],
+            [
+              "10",
               "Espanyol",
               "21",
               "17",
               "+2"
-            ],
-            [
-              "10",
-              "Alavés",
-              "21",
-              "16",
-              "+1"
             ],
             [
               "11",
@@ -7247,8 +7278,8 @@ window.PORTAL = {
               "13",
               "Deportivo La Coruña",
               "19",
-              "16",
-              "-4"
+              "17",
+              "-7"
             ],
             [
               "14",
@@ -7266,31 +7297,31 @@ window.PORTAL = {
             ],
             [
               "16",
-              "Celta",
-              "14",
+              "Getafe",
               "16",
-              "-5"
+              "17",
+              "-17"
             ],
             [
               "17",
-              "Levante",
-              "13",
-              "16",
-              "-8"
+              "Celta",
+              "14",
+              "17",
+              "-7"
             ],
             [
               "18",
-              "Getafe",
+              "Levante",
               "13",
-              "16",
-              "-18"
+              "17",
+              "-9"
             ],
             [
               "19",
               "Elche",
               "12",
-              "16",
-              "-9"
+              "17",
+              "-11"
             ],
             [
               "20",
@@ -8154,11 +8185,11 @@ window.PORTAL = {
       "id": "nfl-2026",
       "cat": "nfl",
       "nome": "NFL 2026",
-      "atualizado": "2026-12-19",
-      "nota": "Temporada regular · semana 15 em andamento · após os jogos de sábado · ordem por aproveitamento",
+      "atualizado": "2026-12-20",
+      "nota": "Temporada regular · semana 15 · após os jogos de domingo das 15h (de Brasília); jogos da tarde, Vikings x Lions e Chiefs x Patriots ainda não incluídos · ordem por aproveitamento",
       "fonte": {
-        "n": "theScore",
-        "u": "https://www.thescore.com/nfl/event/140787"
+        "n": "NFL.com",
+        "u": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
       },
       "grupos": [
         {
@@ -8183,27 +8214,27 @@ window.PORTAL = {
             [
               "3",
               "Jacksonville Jaguars",
-              "9-4"
+              "10-4"
             ],
             [
               "4",
-              "Cincinnati Bengals",
-              "9-4"
-            ],
-            [
-              "5",
               "Kansas City Chiefs",
               "9-4"
             ],
             [
+              "5",
+              "Cincinnati Bengals",
+              "9-5"
+            ],
+            [
               "6",
-              "Cleveland Browns",
-              "8-5"
+              "Pittsburgh Steelers",
+              "8-5-1"
             ],
             [
               "7",
-              "Pittsburgh Steelers",
-              "8-5"
+              "Cleveland Browns",
+              "8-6"
             ],
             [
               "8",
@@ -8212,33 +8243,33 @@ window.PORTAL = {
             ],
             [
               "9",
-              "Houston Texans",
-              "5-8"
-            ],
-            [
-              "10",
               "Las Vegas Raiders",
               "5-8"
             ],
             [
+              "10",
+              "Houston Texans",
+              "5-9"
+            ],
+            [
               "11",
-              "New York Jets",
-              "4-9"
+              "Baltimore Ravens",
+              "4-9-1"
             ],
             [
               "12",
-              "Baltimore Ravens",
+              "New York Jets",
               "4-9"
             ],
             [
               "13",
               "Indianapolis Colts",
-              "4-9"
+              "4-10"
             ],
             [
               "14",
               "Tennessee Titans",
-              "2-11"
+              "3-11"
             ],
             [
               "15",
@@ -8248,7 +8279,7 @@ window.PORTAL = {
             [
               "16",
               "Miami Dolphins",
-              "1-12"
+              "1-13"
             ]
           ]
         },
@@ -8289,37 +8320,37 @@ window.PORTAL = {
             [
               "6",
               "New York Giants",
-              "7-5-1"
+              "8-5-1"
             ],
             [
               "7",
               "Carolina Panthers",
-              "7-6"
+              "8-6"
             ],
             [
               "8",
-              "Los Angeles Rams",
-              "7-6"
+              "Green Bay Packers",
+              "8-6"
             ],
             [
               "9",
-              "Green Bay Packers",
+              "Los Angeles Rams",
               "7-6"
             ],
             [
               "10",
               "Washington Commanders",
-              "6-6-1"
+              "6-7-1"
             ],
             [
               "11",
-              "Tampa Bay Buccaneers",
+              "Dallas Cowboys",
               "5-8"
             ],
             [
               "12",
-              "Dallas Cowboys",
-              "5-8"
+              "Tampa Bay Buccaneers",
+              "5-9"
             ],
             [
               "13",
@@ -8334,12 +8365,12 @@ window.PORTAL = {
             [
               "15",
               "Atlanta Falcons",
-              "3-10"
+              "4-10"
             ],
             [
               "16",
               "New Orleans Saints",
-              "3-10"
+              "4-10"
             ]
           ]
         }
@@ -8570,6 +8601,8 @@ window.PORTAL = {
     "serie-a-bologna-vira-fiorentina-1x3",
     "laliga-rayo-vence-malaga-3x2-paco-lopez",
     "premier-arsenal-3x2-manchester-united-lanterna",
-    "mundial-clubes-volei-2026-perugia-warta-final"
+    "mundial-clubes-volei-2026-perugia-warta-final",
+    "laliga-real-madrid-3x0-deportivo-mbappe-dois-gols",
+    "nfl-panthers-45x20-bengals-bicampeoes-nfc-sul"
   ]
 };
