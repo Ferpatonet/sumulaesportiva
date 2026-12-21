@@ -1,43 +1,17 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-21T12:06:00-03:00",
+  "atualizado": "2026-12-21T18:07:00-03:00",
   "ticker": [
-    "Coritiba renova com Bruno Melo e acerta empréstimo do zagueiro Vinícius Eduardo",
-    "Lions vencem os Vikings por 27 a 24 e empatam com os Bears na NFC Norte",
-    "Giannis faz 33 e Adebayo 30: Heat chega a 12 vitórias seguidas em casa",
-    "Inter confirma saída do goleiro Sergio Rochet ao fim do contrato",
-    "Freiburg vira nos acréscimos e é vice-líder da Bundesliga",
-    "Mbappé marca duas vezes e Real Madrid vence o Deportivo por 3 a 0",
+    "Tiago Nunes, campeão da Sul-Americana pelo Athletico, é o novo técnico do Tigres",
+    "Wembanyama faz 27 pontos e 12 rebotes, e Spurs chegam a 24 vitórias na NBA",
+    "Shai marca 34 e Thunder vence os Hawks em Atlanta; Curry faz 31 contra os Bucks",
+    "Operário monta elenco de 2027 com quatro reforços para o Paranaense",
     "Chiefs x Patriots fecha a semana 15 da NFL nesta segunda, às 22h15",
+    "Corinthians e Yuri Alberto encaminham saída amigável",
+    "Mbappé marca duas vezes e Real Madrid vence o Deportivo por 3 a 0",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
-    {
-      "d": "21/12 · 17h",
-      "t": "Athletic x Betis fecha a 17ª rodada de LaLiga",
-      "nota": [
-        "O Athletic Club recebe o Real Betis no San Mamés, em Bilbao, no último jogo da 17ª rodada do Campeonato Espanhol antes da pausa de fim de ano.",
-        "O Betis, quarto colocado com 31 pontos e um jogo a menos, pode abrir distância na briga por vaga na Champions; o Athletic, com 24, tenta encostar no pelotão de cima."
-      ],
-      "rel": "laliga-real-madrid-3x0-deportivo-mbappe-dois-gols",
-      "fonte": {
-        "n": "La Grada",
-        "u": "https://lagrada.org/laliga-26-27-jornada-17-resultados-clasificacion-cronica-resumen-partidos-valencia-espanyol-domingo/"
-      }
-    },
-    {
-      "d": "21/12 · 17h45",
-      "t": "Famalicão x Porto pela Liga Portugal",
-      "nota": [
-        "O FC Porto visita o Famalicão nesta segunda-feira, no fechamento da rodada da Liga Portugal antes da virada do ano. Mais cedo, às 15h45 (de Brasília), o Benfica joga fora de casa contra o Rio Ave.",
-        "Os dois jogos de segunda completam a rodada que começou no sábado com a vitória do Gil Vicente sobre o Alverca nos acréscimos."
-      ],
-      "rel": "portugal-alverca-gil-vicente",
-      "fonte": {
-        "n": "Football Web Pages",
-        "u": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
-      }
-    },
     {
       "d": "21/12 · 22h15",
       "t": "Chiefs x Patriots no Monday Night Football",
@@ -102,6 +76,91 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "tiago-nunes-tigres-clausura-2027",
+      "cat": "futebol",
+      "comp": "Athletico",
+      "data": "2026-12-20",
+      "destaque": true,
+      "titulo": "Campeão da Sul-Americana com o Athletico, Tiago Nunes é o novo técnico do Tigres, do México",
+      "linha": "Clube de Monterrey oficializa o treinador gaúcho para o Clausura 2027; estreia será em 9 de janeiro, contra o Santos Laguna",
+      "corpo": [
+        "O Tigres, um dos clubes mais tradicionais do México, anunciou no domingo (20) a contratação de Tiago Nunes como técnico do time principal para o Clausura 2027. O treinador brasileiro chegou a Monterrey no mesmo dia, e a oficialização foi reforçada pelo clube nas redes sociais nesta segunda-feira.",
+        "Tiago Nunes ganhou projeção nacional no Athletico, com quem conquistou a Copa Sul-Americana de 2018. Depois, passou por Corinthians, Grêmio e Botafogo no Brasil e trabalhou no Sporting Cristal, do Peru, na Universidad Católica, do Chile, e na LDU, do Equador, que levou à semifinal da Libertadores de 2025.",
+        "O desafio no México é recuperar um time que terminou o Apertura 2026 apenas em 15º lugar, com um dos ataques menos eficientes do torneio. O Tigres estreia no Clausura em 9 de janeiro, em casa, contra o Santos Laguna. O prazo do contrato não foi divulgado."
+      ],
+      "fontes": [
+        {
+          "n": "Infobae / EFE",
+          "u": "https://www.infobae.com/espana/agencias/2026/12/21/el-brasileno-tiago-nunes-nuevo-entrenador-del-tigres-uanl-mexicano/"
+        },
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-segunda-feira-21-de-dezembro/"
+        }
+      ]
+    },
+    {
+      "id": "nba-wembanyama-spurs-sga-thunder-curry-warriors-domingo",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-20",
+      "titulo": "Wembanyama faz duplo-duplo e Spurs chegam a 24 vitórias; Shai e Curry também decidem fora de casa",
+      "linha": "San Antonio bate os Pelicans por 109 a 96; Thunder vence os Hawks com 34 de Gilgeous-Alexander e Warriors derrubam os Bucks",
+      "placar": {
+        "a": "Pelicans",
+        "pa": "96",
+        "b": "Spurs",
+        "pb": "109",
+        "nota": "NBA · temporada regular"
+      },
+      "corpo": [
+        "O San Antonio Spurs venceu o New Orleans Pelicans por 109 a 96, no domingo, em Nova Orleans, e chegou a 24 vitórias e seis derrotas, na liderança da Divisão Sudoeste. Victor Wembanyama somou 27 pontos, 12 rebotes e quatro tocos, seu 23º duplo-duplo na temporada. Julian Champagnie (24) e Devin Vassell (21) completaram o trio de destaque; pelos Pelicans, que perderam a quarta seguida, Zion Williamson fez 17.",
+        "Em Atlanta, o Oklahoma City Thunder bateu o Hawks por 120 a 110 com 34 pontos de Shai Gilgeous-Alexander e 25 de Jared McCain, a melhor marca dele na temporada. Isaiah Hartenstein pegou 16 rebotes. Onyeka Okongwu, com 28 pontos e 10 rebotes, foi o principal nome dos donos da casa.",
+        "Em Milwaukee, o Golden State Warriors venceu o Bucks por 116 a 101, com 31 pontos de Stephen Curry e 26 de Yaxel Lendeborg. Foi a sétima derrota seguida dos Bucks, que caíram para 5 vitórias e 25 derrotas."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN — Spurs x Pelicans",
+          "u": "https://www.espn.com/nba/recap?gameId=401910155"
+        },
+        {
+          "n": "ESPN — Thunder x Hawks",
+          "u": "https://www.espn.com/nba/recap?gameId=401910154"
+        },
+        {
+          "n": "ESPN — Warriors x Bucks",
+          "u": "https://www.espn.com/nba/recap?gameId=401910157"
+        }
+      ]
+    },
+    {
+      "id": "operario-pre-temporada-2027-quatro-reforcos-saida-indio",
+      "cat": "futebol",
+      "comp": "Operário-PR",
+      "data": "2026-12-09",
+      "titulo": "Pré-temporada 2027: Operário acerta quatro reforços e se despede de Índio, recordista de jogos",
+      "linha": "Raynan, Marlon, Rodrigo Rodrigues e Clinton chegam para o Paranaense; volante deixa o clube após 249 partidas e cinco títulos",
+      "numero": {
+        "v": "249",
+        "l": "jogos de Índio pelo Operário, recorde desde a profissionalização"
+      },
+      "corpo": [
+        "O Operário começou a montar o elenco de 2027 com quatro pré-contratos anunciados em 9 de dezembro: os meio-campistas Raynan Martins, de 25 anos, que estava no Figueirense, e Marlon, de 36, campeão da Série B de 2026 pelo Novorizontino, além dos atacantes de lado Rodrigo Rodrigues, de 26, que volta ao clube depois de passar por Mirassol e Cuiabá, e o nigeriano Clinton, de 24, que defendia o Brusque e já atuou por Londrina e Cianorte.",
+        "A reformulação também tem uma despedida marcante. Em novembro, o clube anunciou a saída do volante Índio, de 34 anos, que deixa Ponta Grossa como o jogador com mais partidas pelo Fantasma desde a profissionalização: 249 jogos em duas passagens, com nove gols. Capitão, ele participou dos títulos da Série D de 2017, da Série C de 2018 e do bicampeonato paranaense de 2025 e 2026.",
+        "O Operário terminou a Série B de 2026 em 10º lugar e caiu nas oitavas da Copa do Brasil diante do Fluminense. A estreia em 2027 será no Paranaense, em 6 de janeiro, contra o Maringá, no Estádio Germano Krüger."
+      ],
+      "fontes": [
+        {
+          "n": "Bem Paraná — reforços",
+          "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
+        },
+        {
+          "n": "Bem Paraná — Índio",
+          "u": "https://www.bemparana.com.br/esportes/apos-recordes-e-titulos-indio-encerra-trajetoria-no-operario/"
+        }
+      ]
+    },
+    {
       "id": "coritiba-renova-bruno-melo-vinicius-eduardo-chapecoense",
       "cat": "futebol",
       "comp": "Coritiba",
@@ -150,30 +209,6 @@ window.PORTAL = {
         {
           "n": "Montevideo Portal",
           "u": "https://www.montevideo.com.uy/Deportes/Brasil-Inter-no-renovara-a-Rochet-y-busca-evitar-una-clausula-automatica-de-su-contrato-uc970370"
-        }
-      ]
-    },
-    {
-      "id": "relembre-marquinhos-xavier-nove-anos-selecao-futsal",
-      "cat": "futsal",
-      "comp": "Seleção de Futsal",
-      "data": "2026-08-05",
-      "destaque": false,
-      "titulo": "Relembre: Marquinhos Xavier completa nove anos no comando da seleção de futsal",
-      "linha": "Retrospectiva: técnico do título mundial de 2024 chegou à marca com 107 vitórias em 124 jogos",
-      "numero": {
-        "v": "88,6%",
-        "l": "aproveitamento de Marquinhos Xavier na seleção"
-      },
-      "corpo": [
-        "Em agosto de 2026, Marquinhos Xavier completou nove anos à frente da seleção brasileira masculina de futsal, cargo que assumiu em 2017. Na data, o balanço era de 124 partidas, 107 vitórias, 547 gols marcados e 88,6% de aproveitamento.",
-        "O ponto alto do período foi a conquista da Copa do Mundo da FIFA de 2024, no Uzbequistão. Entre os outros títulos da era Marquinhos estão as Copas Américas de 2022, 2023, 2024 e 2026, as Copas das Nações de 2022, 2023 e 2025, o Grand Prix de 2018 e a Copa Intercontinental de 2025. Na época, o time acumulava 29 jogos de invencibilidade.",
-        "O técnico se define como um embaixador da modalidade e segue no cargo no ciclo que leva à próxima Copa do Mundo, marcada para outubro de 2028."
-      ],
-      "fontes": [
-        {
-          "n": "Correio da Manhã",
-          "u": "https://www.correiodamanha.com.br/sul-fluminense/esportes/2026/08/307957-marquinhos-xavier-completa-9-anos-no-comando-da-selecao-de-futsal.html"
         }
       ]
     },
@@ -335,8 +370,7 @@ window.PORTAL = {
           "n": "La Grada",
           "u": "https://lagrada.org/laliga-26-27-jornada-17-resultados-clasificacion-cronica-resumen-partidos-valencia-espanyol-domingo/"
         }
-      ],
-      "destaque": true
+      ]
     },
     {
       "id": "laliga-atletico-vence-celta-2x0-vigo",
@@ -2368,33 +2402,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "jardine-orlando-city-ex-alvo-flamengo",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-17",
-      "titulo": "Ex-alvo do Flamengo, André Jardine é anunciado pelo Orlando City",
-      "linha": "Técnico brasileiro assina com o clube da MLS até a temporada 2029-30, depois de o Flamengo optar por Joaquín Papa.",
-      "corpo": [
-        "André Jardine tem novo destino, e não é o futebol brasileiro. O Orlando City, dos Estados Unidos, anunciou na quinta-feira (17) o treinador como seu novo comandante, com contrato válido até a temporada 2029-30 da MLS.",
-        "O nome de Jardine esteve na lista do Flamengo para substituir Leonardo Jardim, mas o clube carioca acabou acertando com o uruguaio Joaquín Papa. Segundo o Lance!, a proposta financeira do Orlando foi superior à do Flamengo, considerada baixa pelos representantes do técnico.",
-        "A ida para a MLS já vinha sendo noticiada desde o início do mês pela imprensa mexicana, que apontava um vínculo de três anos e meio. Jardine terá no elenco do Orlando o atacante francês Antoine Griezmann."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/futebol-nacional/antigo-alvo-do-flamengo-jardine-e-anunciado-por-novo-clube.html"
-        },
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-quinta-17-12.html"
-        },
-        {
-          "n": "Excelsior",
-          "u": "https://www.excelsior.com.mx/deportes/andre-jardine-sera-nuevo-entrenador-orlando-city-dirigira-griezmann"
-        }
-      ]
-    },
-    {
       "id": "corinthians-andre-napoli-contraproposta",
       "cat": "futebol",
       "comp": "Série A",
@@ -2812,25 +2819,6 @@ window.PORTAL = {
         {
           "n": "Yahoo Sports",
           "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"
-        }
-      ]
-    },
-    {
-      "id": "chapecoense-reginaldo-parede-nathan-camargo-serie-b-2027",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-16",
-      "titulo": "Chapecoense acerta trio com Reginaldo, Parede e Nathan Camargo para a Série B 2027",
-      "linha": "Lateral campeão da Sul-Americana pelo Athletico chega ao lado de dois ex-jogadores do Vila Nova.",
-      "corpo": [
-        "A Chapecoense fechou pré-contratos com três reforços para 2027, ano em que disputa o Catarinense, a Copa do Brasil e a Série B. O nome de mais experiência é o lateral-direito Reginaldo, de 33 anos, que vinha do Atlético-GO, onde foi bicampeão goiano em 2019 e 2020. No currículo, ele também tem a Copa Sul-Americana de 2018, conquistada com o Athletico.",
-        "Os outros dois chegam do Vila Nova. O volante Nathan Camargo, de 21 anos, vem emprestado pelo Red Bull Bragantino depois de disputar 34 partidas pelo time goiano em 2026, 27 delas na Série B. O atacante Guilherme Parede, de 31, teve duas passagens pelo Vila (2023 e 2025, com 70 jogos) e dividiu a última temporada entre Guarani e América-MG, somando 39 jogos, 3 gols e 4 assistências.",
-        "Segundo o clube, os exames médicos e a apresentação do trio ficaram marcados para esta sexta-feira (18), em Chapecó."
-      ],
-      "fontes": [
-        {
-          "n": "Mais Goiás",
-          "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/apos-dupla-ex-vila-bicampeao-pelo-atletico-reforca-chapecoense-para-temporada-2027/"
         }
       ]
     },
@@ -8603,6 +8591,8 @@ window.PORTAL = {
     "corinthians-yuri-alberto-acordo-saida-amigavel",
     "bundesliga-freiburg-2x1-stuttgart-hoffenheim-5x1-union",
     "coritiba-renova-bruno-melo-vinicius-eduardo-chapecoense",
-    "inter-confirma-saida-rochet-fim-de-contrato-serie-b"
+    "inter-confirma-saida-rochet-fim-de-contrato-serie-b",
+    "tiago-nunes-tigres-clausura-2027",
+    "nba-wembanyama-spurs-sga-thunder-curry-warriors-domingo"
   ]
 };
