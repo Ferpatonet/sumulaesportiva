@@ -1,11 +1,11 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-21T06:30:00-03:00",
+  "atualizado": "2026-12-21T12:06:00-03:00",
   "ticker": [
-    "Corinthians e Yuri Alberto fazem acordo, e atacante sai no início de janeiro",
+    "Coritiba renova com Bruno Melo e acerta empréstimo do zagueiro Vinícius Eduardo",
     "Lions vencem os Vikings por 27 a 24 e empatam com os Bears na NFC Norte",
     "Giannis faz 33 e Adebayo 30: Heat chega a 12 vitórias seguidas em casa",
-    "Celtics batem os Pistons e emendam nove vitórias seguidas na NBA",
+    "Inter confirma saída do goleiro Sergio Rochet ao fim do contrato",
     "Freiburg vira nos acréscimos e é vice-líder da Bundesliga",
     "Mbappé marca duas vezes e Real Madrid vence o Deportivo por 3 a 0",
     "Chiefs x Patriots fecha a semana 15 da NFL nesta segunda, às 22h15",
@@ -101,6 +101,82 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "coritiba-renova-bruno-melo-vinicius-eduardo-chapecoense",
+      "cat": "futebol",
+      "comp": "Coritiba",
+      "data": "2026-12-20",
+      "destaque": false,
+      "titulo": "Coritiba renova com Bruno Melo até o fim de 2027 e acerta empréstimo do zagueiro Vinícius Eduardo",
+      "linha": "Lateral de 34 anos vai para a quarta temporada no Alto da Glória; jovem defensor chega da Chapecoense",
+      "numero": {
+        "v": "115",
+        "l": "jogos de Bruno Melo pelo Coritiba"
+      },
+      "corpo": [
+        "O Coritiba seguiu montando o elenco de 2027 no fim de semana. O lateral-esquerdo Bruno Melo, de 34 anos, assinou a extensão do contrato até o fim da próxima temporada, e o clube também acertou a chegada do zagueiro Vinícius Eduardo, de 21 anos, emprestado pela Chapecoense até o fim de 2027.",
+        "Bruno Melo chegou ao Couto Pereira em 2024, emprestado pelo Fortaleza, e fez parte do grupo campeão da Série B de 2025. Em 2026, disputou 40 partidas, 34 delas como titular, com um gol e quatro assistências. Somando as temporadas, são 115 jogos, sete gols e nove assistências com a camisa alviverde.",
+        "A diretoria ainda negocia a renovação dos zagueiros Jacy e Tiago Cóser, com proposta de vínculo até 2029. Os acertos se somam à permanência do meia Josué e à efetivação de Guila Bossle como técnico, já confirmadas nos últimos dias."
+      ],
+      "fontes": [
+        {
+          "n": "Um Dois Esportes",
+          "u": "https://www.umdoisesportes.com.br/coritiba/coritiba-renovacao-titular-defesa-negocia-dupla-zaga/"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
+        }
+      ]
+    },
+    {
+      "id": "inter-confirma-saida-rochet-fim-de-contrato-serie-b",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-20",
+      "destaque": false,
+      "titulo": "Inter confirma que o goleiro Sergio Rochet deixa o clube ao fim do contrato",
+      "linha": "Uruguaio perdeu espaço em 2026 e não fará parte do elenco que disputa a Série B",
+      "corpo": [
+        "O Internacional confirmou no domingo (20) que o goleiro uruguaio Sergio Rochet não seguirá no clube. O contrato dele termina neste mês e não será renovado, segundo informação divulgada pela Gaúcha ZH.",
+        "Contratado junto ao Nacional, do Uruguai, Rochet perdeu a condição de titular ao longo de 2026. Em agosto, a imprensa uruguaia já relatava que ele havia caído para terceira opção, atrás de Matheus Cunha e Anthoni, e que o clube controlava as partidas do goleiro para não acionar uma cláusula de renovação automática ligada ao número de jogos no ano. Até então, ele tinha 13 partidas oficiais na temporada.",
+        "A saída faz parte da reformulação do Inter para a Série B de 2027, que já inclui a chegada do técnico Jair Ventura e as despedidas de Bruno Henrique e Thiago Maia."
+      ],
+      "fontes": [
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
+        },
+        {
+          "n": "Montevideo Portal",
+          "u": "https://www.montevideo.com.uy/Deportes/Brasil-Inter-no-renovara-a-Rochet-y-busca-evitar-una-clausula-automatica-de-su-contrato-uc970370"
+        }
+      ]
+    },
+    {
+      "id": "relembre-marquinhos-xavier-nove-anos-selecao-futsal",
+      "cat": "futsal",
+      "comp": "Seleção de Futsal",
+      "data": "2026-08-05",
+      "destaque": false,
+      "titulo": "Relembre: Marquinhos Xavier completa nove anos no comando da seleção de futsal",
+      "linha": "Retrospectiva: técnico do título mundial de 2024 chegou à marca com 107 vitórias em 124 jogos",
+      "numero": {
+        "v": "88,6%",
+        "l": "aproveitamento de Marquinhos Xavier na seleção"
+      },
+      "corpo": [
+        "Em agosto de 2026, Marquinhos Xavier completou nove anos à frente da seleção brasileira masculina de futsal, cargo que assumiu em 2017. Na data, o balanço era de 124 partidas, 107 vitórias, 547 gols marcados e 88,6% de aproveitamento.",
+        "O ponto alto do período foi a conquista da Copa do Mundo da FIFA de 2024, no Uzbequistão. Entre os outros títulos da era Marquinhos estão as Copas Américas de 2022, 2023, 2024 e 2026, as Copas das Nações de 2022, 2023 e 2025, o Grand Prix de 2018 e a Copa Intercontinental de 2025. Na época, o time acumulava 29 jogos de invencibilidade.",
+        "O técnico se define como um embaixador da modalidade e segue no cargo no ciclo que leva à próxima Copa do Mundo, marcada para outubro de 2028."
+      ],
+      "fontes": [
+        {
+          "n": "Correio da Manhã",
+          "u": "https://www.correiodamanha.com.br/sul-fluminense/esportes/2026/08/307957-marquinhos-xavier-completa-9-anos-no-comando-da-selecao-de-futsal.html"
+        }
+      ]
+    },
     {
       "id": "corinthians-yuri-alberto-acordo-saida-amigavel",
       "cat": "futebol",
@@ -2103,37 +2179,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "santos-renova-everton-cebolinha-ate-2029",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-17",
-      "titulo": "Santos renova com Everton Cebolinha até 2029 e frustra o Grêmio",
-      "linha": "Atacante de 30 anos, autor de três gols na goleada que garantiu a vaga na Libertadores, tinha contrato só até o fim de dezembro.",
-      "numero": {
-        "v": "2029",
-        "l": "fim do novo contrato de Cebolinha"
-      },
-      "corpo": [
-        "O Santos anunciou na noite de quinta-feira (17) a renovação do contrato de Everton Cebolinha por mais três temporadas, até o fim de 2029. O vínculo do atacante, de 30 anos, terminava em 31 de dezembro. Em publicação nas redes, o clube avisou que o camisa 7 \"retornará na Temporada 2027\", ano em que o time disputa a Libertadores.",
-        "Cebolinha chegou à Vila Belmiro em setembro, depois de deixar o Flamengo, e fez 11 partidas, com três gols e uma assistência. Todos os gols saíram no mesmo jogo: a vitória por 4 a 0 sobre o Botafogo, na última rodada do Brasileirão, que assegurou a vaga santista na Libertadores de 2027.",
-        "A permanência frustra o Grêmio, clube que revelou o atacante e buscava sua volta a pedido do técnico Renato Gaúcho, que declarou publicamente que gostaria de contar com ele. O Vasco também havia demonstrado interesse. A renovação faz parte da lista de prioridades do Santos para 2027, que inclui ainda tentar manter nomes como Neymar, Arthur e Coutinho."
-      ],
-      "fontes": [
-        {
-          "n": "BNews",
-          "u": "https://bnews.com.br/noticias/esporte/com-bom-humor-gigante-da-serie-a-renova-contrato-com-destaque-da-equipe-ate-o-fim-de-2029.html"
-        },
-        {
-          "n": "Imprensa 24h",
-          "u": "https://imprensa24h.com.br/santos-renova-everton-cebolinha-ate-2029-mercado-da-bola/"
-        },
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-quinta-17-12.html"
-        }
-      ]
-    },
-    {
       "id": "nba-sixers-batem-mavericks-flagg-triplo-duplo",
       "cat": "basquete",
       "comp": "NBA",
@@ -2771,29 +2816,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "maringa-renovacoes-serie-b-2027-gremio-prudente",
-      "cat": "futebol",
-      "comp": "Maringá",
-      "data": "2026-12-16",
-      "titulo": "Maringá renova com quatro campeões da Série C e marca primeiro jogo-treino de 2027",
-      "linha": "Iago Santana e Júlio Rodrigues seguem até novembro de 2027; time enfrenta o Grêmio Prudente no dia 23",
-      "corpo": [
-        "Campeão da Série C de 2026, o Maringá renovou os contratos de quatro jogadores para a estreia na Série B. O meia Iago Santana, de 27 anos, e o atacante Júlio Rodrigues, de 25, ficam até novembro de 2027. O goleiro Matheus Henrique, de 21, assinou até novembro de 2028, e o também goleiro Romário, de 25, renovou por enquanto apenas até março de 2027.",
-        "Júlio Rodrigues chegou ao clube em 2023, foi artilheiro da campanha do acesso à Série C em 2024 e, emprestado ao Uberlândia, conquistou a Série D de 2026 antes de voltar. Soma 67 jogos e nove gols pelo Maringá. Iago Santana tem 87 partidas e foi vice paranaense em 2024 e 2025. O clube já havia estendido os vínculos dos zagueiros Ronald Carvalho e Jhow Alecxsander e do goleiro Guilherme Neto, além do técnico Ivan Campanari.",
-        "O primeiro jogo-treino da pré-temporada será contra o Grêmio Prudente, de São Paulo, na quarta-feira (23), às 10h, no centro de treinamento do clube. A estreia oficial em 2027 é em 6 de janeiro, contra o Operário, em Ponta Grossa, pelo Paranaense."
-      ],
-      "fontes": [
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/maringa-acerta-com-quatro-jogadores-campeoes-brasileiros/"
-        },
-        {
-          "n": "Edson Valério",
-          "u": "https://www.edsonvalerio.com.br/noticia/28336/maringa/maringa/dogao-confirma-renovacoes-e-define-primeiro-jogo-treino.html"
-        }
-      ]
-    },
-    {
       "id": "chapecoense-reginaldo-parede-nathan-camargo-serie-b-2027",
       "cat": "futebol",
       "comp": "Série B",
@@ -3323,37 +3345,6 @@ window.PORTAL = {
         {
           "n": "Brazil Journal",
           "u": "https://braziljournal.com/o-brasileiro-da-aston-martin-no-rally-dakar"
-        }
-      ]
-    },
-    {
-      "id": "inter-jair-ventura-serie-b",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-15",
-      "titulo": "Rebaixado, Inter aposta em Jair Ventura para voltar à elite; Goiás fecha com Roger Silva",
-      "linha": "Técnico de 47 anos assina até o fim de 2027 com o Colorado, que disputa a Série B pela segunda vez na história.",
-      "numero": {
-        "v": "2027",
-        "l": "fim do contrato de Jair Ventura no Inter"
-      },
-      "corpo": [
-        "O Internacional definiu o comandante para a temporada de 2027, quando vai disputar a Série B do Campeonato Brasileiro. Na terça-feira (15), o clube gaúcho anunciou a contratação de Jair Ventura, de 47 anos, com vínculo até o fim do próximo ano. O treinador carioca tinha como último trabalho o Vitória, de onde saiu em novembro de 2025. A missão, segundo a Agência Brasil, é \"reconduzir o clube à elite do futebol brasileiro\".",
-        "No mesmo dia, o Goiás oficializou Roger Silva como técnico para 2027. Ele deixou o Atlético-GO, onde fez 24 partidas, e chega ao rival com o objetivo de levar o time esmeraldino de volta à Série A depois de quatro temporadas longe da primeira divisão.",
-        "A Série B de 2027, que começa em 20 de março, reúne quatro rebaixados da elite — Botafogo, Internacional, Remo e Chapecoense — e terá o paranaense Operário mais uma vez na disputa, além do Maringá, que subiu da Série C."
-      ],
-      "fontes": [
-        {
-          "n": "Agência Brasil / Acessa",
-          "u": "https://www.acessa.com/esporte/2026/12/346303-inter-contrata-tecnico-jair-ventura-para-campanha-na-serie-b-de-2027.html"
-        },
-        {
-          "n": "CNN Brasil / TNH1",
-          "u": "https://www.tnh1.com.br/noticia/nid/internacional-anuncia-a-contratacao-do-tecnico-jair-ventura-ex-vitoria/"
-        },
-        {
-          "n": "Mais Goiás",
-          "u": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-esporte-clube/goias-oficializa-roger-silva-e-define-treinador-para-a-temporada-2027/"
         }
       ]
     },
