@@ -1,30 +1,17 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-20T21:10:00-03:00",
+  "atualizado": "2026-12-21T06:30:00-03:00",
   "ticker": [
-    "Mbappé marca duas vezes e Real Madrid vence o Deportivo por 3 a 0 em Riazor",
-    "Panthers atropelam os Bengals por 45 a 20 e são bicampeões da divisão Sul da NFC",
-    "Jaguars batem os Texans e também garantem o bi da divisão Sul da AFC",
-    "Atlético de Madrid vence o Celta em Vigo e se firma em terceiro em LaLiga",
-    "Napoli empata com a Atalanta, e De Laurentiis garante: Allegri fica",
-    "Ravens e Steelers empatam por 13 a 13 na prorrogação",
-    "Vikings x Lions fecha o domingo da NFL, às 22h20",
+    "Corinthians e Yuri Alberto fazem acordo, e atacante sai no início de janeiro",
+    "Lions vencem os Vikings por 27 a 24 e empatam com os Bears na NFC Norte",
+    "Giannis faz 33 e Adebayo 30: Heat chega a 12 vitórias seguidas em casa",
+    "Celtics batem os Pistons e emendam nove vitórias seguidas na NBA",
+    "Freiburg vira nos acréscimos e é vice-líder da Bundesliga",
+    "Mbappé marca duas vezes e Real Madrid vence o Deportivo por 3 a 0",
+    "Chiefs x Patriots fecha a semana 15 da NFL nesta segunda, às 22h15",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
-    {
-      "d": "20/12 · 22h20",
-      "t": "Vikings x Lions — NFL, duelo de times com 10-3",
-      "nota": [
-        "Minnesota recebe Detroit no U.S. Bank Stadium, em Minneapolis, no jogo de domingo à noite da semana 15. As duas equipes chegam com 10 vitórias e 3 derrotas.",
-        "Como os Bears perderam para os Bills no sábado e caíram para 11-3, quem vencer em Minneapolis empata com Chicago na liderança da divisão Norte da NFC."
-      ],
-      "fonte": {
-        "n": "Minnesota Vikings",
-        "u": "https://www.vikings.com/news/how-to-watch-listen-to-stream-lions-week-15-2026"
-      },
-      "rel": "nfl-bills-viram-bears-34-28-garantem-afc-leste"
-    },
     {
       "d": "21/12 · 17h",
       "t": "Athletic x Betis fecha a 17ª rodada de LaLiga",
@@ -36,6 +23,19 @@ window.PORTAL = {
       "fonte": {
         "n": "La Grada",
         "u": "https://lagrada.org/laliga-26-27-jornada-17-resultados-clasificacion-cronica-resumen-partidos-valencia-espanyol-domingo/"
+      }
+    },
+    {
+      "d": "21/12 · 17h45",
+      "t": "Famalicão x Porto pela Liga Portugal",
+      "nota": [
+        "O FC Porto visita o Famalicão nesta segunda-feira, no fechamento da rodada da Liga Portugal antes da virada do ano. Mais cedo, às 15h45 (de Brasília), o Benfica joga fora de casa contra o Rio Ave.",
+        "Os dois jogos de segunda completam a rodada que começou no sábado com a vitória do Gil Vicente sobre o Alverca nos acréscimos."
+      ],
+      "rel": "portugal-alverca-gil-vicente",
+      "fonte": {
+        "n": "Football Web Pages",
+        "u": "https://www.footballwebpages.co.uk/portuguese-primeira-liga/fixtures-results/december"
       }
     },
     {
@@ -102,11 +102,141 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "corinthians-yuri-alberto-acordo-saida-amigavel",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-20",
+      "destaque": true,
+      "titulo": "Corinthians e Yuri Alberto fecham acordo, e atacante deixa o clube no início de janeiro",
+      "linha": "Depois de disputa na Justiça do Trabalho, jogador abre mão de R$ 164 milhões em valores devidos até o fim do contrato",
+      "numero": {
+        "v": "R$ 164 mi",
+        "l": "valor do qual Yuri Alberto abre mão no acordo"
+      },
+      "corpo": [
+        "O Corinthians anunciou no fim da tarde de domingo (20) um acordo para a saída amigável de Yuri Alberto. Segundo o clube, o atacante deixa o Parque São Jorge no início de janeiro e renuncia a R$ 164 milhões entre dívidas e valores que teria a receber até o fim do vínculo original, que ia até julho de 2030. O destino do jogador não foi divulgado.",
+        "O desfecho encerra uma disputa que foi parar na Justiça do Trabalho. Yuri pediu a rescisão alegando atrasos de salários de outubro e novembro, FGTS sem depósito de junho a outubro e parcelas de direito de imagem em aberto. Em 11 de dezembro, uma decisão da 77ª Vara do Trabalho de São Paulo chegou a liberar o atleta, mas o clube conseguiu derrubá-la no TRT-2 quatro dias depois.",
+        "Artilheiro do time nas últimas temporadas, Yuri fez 11 gols e deu cinco assistências em 2026. O Zenit, da Rússia, ainda detém metade dos direitos econômicos do jogador, ponto que pesava nas discussões sobre a saída."
+      ],
+      "fontes": [
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/resumo-de-domingo-veja-as-novidades-do-mercado-da-bola"
+        },
+        {
+          "n": "Times Brasil",
+          "u": "https://timesbrasil.com.br/esportes/justica-autoriza-rescisao-de-yuri-alberto-com-o-corinthians-e-determina-liberacao-do-atacante/"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/futebol-brasileirao-serie-a-corinthians-consegue-liminar-e-derruba-rescisao-do-contrato-de-yuri-alberto-na-justica/ltcvjHV0/"
+        }
+      ]
+    },
+    {
+      "id": "nfl-lions-27x24-vikings-empatam-bears-nfc-norte",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-20",
+      "destaque": true,
+      "titulo": "Defesa decide, Lions vencem os Vikings por 27 a 24 e empatam com os Bears na liderança da NFC Norte",
+      "linha": "D.J. Reed devolve interceptação para touchdown no último quarto, e Andre Cisco sela a vitória a 33 segundos do fim",
+      "placar": {
+        "a": "Lions",
+        "pa": "27",
+        "b": "Vikings",
+        "pb": "24",
+        "nota": "NFL · semana 15 · Minneapolis"
+      },
+      "corpo": [
+        "O Detroit Lions venceu o Minnesota Vikings por 27 a 24 no domingo à noite, no U.S. Bank Stadium, em Minneapolis, e chegou a 11 vitórias e 3 derrotas. O lance que virou o jogo veio no primeiro passe de Kirk Cousins no quarto período: D.J. Reed interceptou e correu 32 jardas até a end zone. A 33 segundos do fim, numa terceira descida para 9 jardas, Andre Cisco interceptou outra bola longa e garantiu o resultado.",
+        "A defesa de Detroit ainda somou sete sacks. Jahmyr Gibbs, de volta após torcer o tornozelo, correu 133 jardas e marcou dois touchdowns; Jared Goff completou 19 de 26 passes para 167 jardas, sem turnovers. Cousins acertou 35 de 44 para 262 jardas e três touchdowns, mas perdeu 60 jardas em sacks. Os Lions perderam Amon-Ra St. Brown, com lesão nas costelas, no intervalo.",
+        "Como os Bears perderam para os Bills no sábado, Detroit e Chicago dividem agora a liderança da divisão Norte da NFC, com 11-3; os dois se enfrentam em Chicago daqui a duas semanas. Os Vikings caem para 10-4. Na próxima rodada, os Lions recebem os Giants e Minnesota pega Washington em casa."
+      ],
+      "fontes": [
+        {
+          "n": "AP / ClickOnDetroit",
+          "u": "https://www.clickondetroit.com/sports/2026/12/21/lions-defense-delivers-a-27-24-victory-over-the-vikings-to-force-a-tie-for-first-with-the-bears/"
+        },
+        {
+          "n": "US News (AP)",
+          "u": "https://www.usnews.com/news/sports/articles/2026-12-20/lions-defense-delivers-a-27-24-victory-over-the-vikings-to-force-a-tie-for-first-with-the-bears"
+        },
+        {
+          "n": "Fox Sports",
+          "u": "https://www.foxsports.com/live-blog/nfl/lions-vs-vikings-live-updates-score"
+        }
+      ]
+    },
+    {
+      "id": "nba-heat-giannis-adebayo-30-pontos-kings-celtics-nove-seguidas",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-20",
+      "titulo": "Giannis e Adebayo passam dos 30 pontos, Heat vence os Kings e Celtics chegam a nove vitórias seguidas",
+      "linha": "Miami emenda 12ª vitória em casa; Tatum faz 35 contra os Pistons e Wembanyama lidera os Spurs em Nova Orleans",
+      "placar": {
+        "a": "Heat",
+        "pa": "119",
+        "b": "Kings",
+        "pb": "107",
+        "nota": "NBA · temporada regular · Miami"
+      },
+      "corpo": [
+        "O Miami Heat bateu o Sacramento Kings por 119 a 107 no domingo e chegou à 12ª vitória seguida em casa, a maior série do time como mandante desde 2012-13. Giannis Antetokounmpo fez 33 pontos, 10 rebotes, 6 assistências e 6 tocos em menos de 33 minutos, e Bam Adebayo somou 30 pontos e 15 rebotes. Foi a primeira vez desde 2011 que dois jogadores do Heat passaram de 30 pontos e 10 rebotes na mesma partida. Miami está com 19-9; os Kings, com a pior campanha da liga, caíram para 4-23.",
+        "Em Boston, Jayson Tatum anotou 35 pontos, 14 deles nos 16 finais do time, e os Celtics superaram o Detroit Pistons por 118 a 115 para chegar à nona vitória consecutiva e a 21-8, na liderança do Leste. No Oeste, o San Antonio Spurs venceu o New Orleans Pelicans por 109 a 96 com 27 pontos, 12 rebotes e 4 tocos de Victor Wembanyama e foi a 24-6.",
+        "A rodada ainda teve Warriors 116 x 101 Bucks, com 31 pontos de Stephen Curry; Suns 105 x 96 Grizzlies, com 35 de Devin Booker; e Raptors 108 x 106 Rockets, com a cesta da vitória de Collin Murray-Boyles a 28 segundos do fim, depois de Toronto estar 16 pontos atrás."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN (Heat x Kings)",
+          "u": "https://www.espn.com/nba/recap?gameId=401910153"
+        },
+        {
+          "n": "ESPN (Spurs x Pelicans)",
+          "u": "https://www.espn.com/nba/recap?gameId=401910155"
+        },
+        {
+          "n": "ESPN (Raptors x Rockets)",
+          "u": "https://www.espn.com/nba/recap?gameId=401910150"
+        }
+      ]
+    },
+    {
+      "id": "bundesliga-freiburg-2x1-stuttgart-hoffenheim-5x1-union",
+      "cat": "mundial",
+      "comp": "Bundesliga",
+      "data": "2026-12-20",
+      "titulo": "Freiburg vira no fim sobre o Stuttgart e sobe para o segundo lugar; Hoffenheim goleia o Union Berlin por 5 a 1",
+      "linha": "Goto marca nos acréscimos e deixa o Freiburg a um ponto do líder Leverkusen",
+      "placar": {
+        "a": "Freiburg",
+        "pa": "2",
+        "b": "Stuttgart",
+        "pb": "1",
+        "nota": "Bundesliga · 14ª rodada · Freiburg"
+      },
+      "corpo": [
+        "O Freiburg venceu o Stuttgart por 2 a 1 no domingo, em casa, com gol de Goto aos 49 minutos do segundo tempo. Suzuki abriu o placar aos 16 do primeiro tempo e Mittelstädt empatou logo no início da etapa final. Com 30 pontos, o Freiburg passou o Borussia Dortmund no saldo de gols e assumiu o segundo lugar, a um ponto do Bayer Leverkusen.",
+        "Em Berlim, o Hoffenheim atropelou o Union Berlin por 5 a 1. Daghim marcou duas vezes no primeiro tempo, Hložek e Coufal também deixaram os seus e Lässig fechou a conta nos acréscimos; Skarke descontou para os donos da casa, que seguem na penúltima posição. Também no domingo, o Schalke 04 bateu o Borussia Mönchengladbach por 2 a 1, com gol de Ayhan no último lance.",
+        "A rodada de sábado já tinha tido a vitória do Leverkusen sobre o Eintracht Frankfurt por 4 a 1 e o triunfo do RB Leipzig sobre o Dortmund por 2 a 0, com dois gols de Nkunku."
+      ],
+      "fontes": [
+        {
+          "n": "Football Web Pages",
+          "u": "https://www.footballwebpages.co.uk/german-bundesliga/fixtures-results/december"
+        },
+        {
+          "n": "hessenschau",
+          "u": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"
+        }
+      ]
+    },
+    {
       "id": "laliga-real-madrid-3x0-deportivo-mbappe-dois-gols",
       "cat": "mundial",
       "comp": "LaLiga",
       "data": "2026-12-20",
-      "destaque": true,
       "titulo": "Mbappé marca duas vezes, Real Madrid vence o Deportivo por 3 a 0 em Riazor e vai à pausa como vice-líder",
       "linha": "Bellingham fecha o placar na Corunha; Barcelona termina 2026 oito pontos à frente dos merengues",
       "placar": {
@@ -129,7 +259,8 @@ window.PORTAL = {
           "n": "La Grada",
           "u": "https://lagrada.org/laliga-26-27-jornada-17-resultados-clasificacion-cronica-resumen-partidos-valencia-espanyol-domingo/"
         }
-      ]
+      ],
+      "destaque": true
     },
     {
       "id": "laliga-atletico-vence-celta-2x0-vigo",
@@ -165,7 +296,6 @@ window.PORTAL = {
       "cat": "nfl",
       "comp": "NFL",
       "data": "2026-12-20",
-      "destaque": true,
       "titulo": "Bryce Young lança quatro touchdowns, Panthers atropelam os Bengals e são bicampeões da divisão Sul da NFC",
       "linha": "Carolina vence por 45 a 20 e garante o título da divisão pela segunda temporada seguida",
       "placar": {
@@ -487,9 +617,9 @@ window.PORTAL = {
       "linha": "Josh Allen lança quatro passes para touchdown, Buffalo sai de 0 a 14 e conquista a divisão Leste; Chicago perde depois de oito vitórias seguidas",
       "placar": {
         "a": "Bills",
-        "pa": 34,
+        "pa": "34",
         "b": "Bears",
-        "pb": 28,
+        "pb": "28",
         "nota": "NFL · semana 15 · Orchard Park"
       },
       "corpo": [
@@ -517,9 +647,9 @@ window.PORTAL = {
       "linha": "Sam Darnold lança dois passes para touchdown na virada por 25 a 17; Philadelphia cai para 4-10 e está eliminado",
       "placar": {
         "a": "Seahawks",
-        "pa": 25,
+        "pa": "25",
         "b": "Eagles",
-        "pb": 17,
+        "pb": "17",
         "nota": "NFL · semana 15 · Filadélfia"
       },
       "corpo": [
@@ -547,9 +677,9 @@ window.PORTAL = {
       "linha": "Manchester City bate o promovido por 2 a 1 e fica a três pontos do Arsenal, que ainda joga na rodada",
       "placar": {
         "a": "Man. City",
-        "pa": 2,
+        "pa": "2",
         "b": "Hull City",
-        "pb": 1,
+        "pb": "1",
         "nota": "Premier League · 16ª rodada"
       },
       "corpo": [
@@ -577,9 +707,9 @@ window.PORTAL = {
       "linha": "Time andaluz chega a 29 pontos; Espanyol vence o Valencia fora e Villarreal bate o Osasuna",
       "placar": {
         "a": "Sevilla",
-        "pa": 4,
+        "pa": "4",
         "b": "Racing",
-        "pb": 0,
+        "pb": "0",
         "nota": "LaLiga · 17ª rodada"
       },
       "corpo": [
@@ -607,9 +737,9 @@ window.PORTAL = {
       "linha": "Pulisic abre o placar e Nico Paz empata no segundo tempo; rossoneri ficam em terceiro, cinco pontos atrás da Inter",
       "placar": {
         "a": "Milan",
-        "pa": 1,
+        "pa": "1",
         "b": "Como",
-        "pb": 1,
+        "pb": "1",
         "nota": "Serie A italiana · 16ª rodada"
       },
       "corpo": [
@@ -637,9 +767,9 @@ window.PORTAL = {
       "linha": "Time de Munique abriu a 14ª rodada na sexta-feira e chegou a 29 pontos, em terceiro",
       "placar": {
         "a": "Bayern",
-        "pa": 2,
+        "pa": "2",
         "b": "Werder",
-        "pb": 0,
+        "pb": "0",
         "nota": "Bundesliga · 14ª rodada"
       },
       "corpo": [
@@ -694,9 +824,9 @@ window.PORTAL = {
       "linha": "Ala acerta 18 de 24 arremessos no último jogo antes de completar 20 anos; Dallas vence por 128 a 107",
       "placar": {
         "a": "Mavericks",
-        "pa": 128,
+        "pa": "128",
         "b": "Bulls",
-        "pb": 107,
+        "pb": "107",
         "nota": "NBA · temporada regular"
       },
       "corpo": [
@@ -816,9 +946,9 @@ window.PORTAL = {
       "linha": "Balanço 2026: time paranaense bateu o Brasília Pilots por 15 a 14 no Centro Politécnico da UFPR e conquistou o terceiro título nacional",
       "placar": {
         "a": "Silverhawks",
-        "pa": 15,
+        "pa": "15",
         "b": "Brasília Pilots",
-        "pb": 14,
+        "pb": "14",
         "nota": "Final da Superliga Feminina 2026 · prorrogação"
       },
       "corpo": [
@@ -2925,37 +3055,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "sao-paulo-rafael-guanaes",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-16",
-      "titulo": "São Paulo assina com Rafael Guanaes, ex-Mirassol, para comandar o time em 2027",
-      "linha": "Treinador chega com contrato de duas temporadas; apresentação deve ocorrer no início de janeiro.",
-      "numero": {
-        "v": "2",
-        "l": "temporadas de contrato"
-      },
-      "corpo": [
-        "O São Paulo definiu o técnico para a próxima temporada. Na quarta-feira (16), o clube do Morumbi formalizou o contrato com Rafael Guanaes, que deixou o Mirassol depois de um trabalho de destaque no interior paulista. O vínculo vale por duas temporadas.",
-        "A chegada de Guanaes faz parte da reformulação do departamento de futebol tricolor, que tem Cícero Souza como executivo e passa a ser comandado pela nova gestão do presidente eleito Marcelo Portugal Gouvêa. A expectativa é que o treinador seja apresentado oficialmente em 4 de janeiro de 2027, data da reapresentação do elenco e da abertura da janela de transferências.",
-        "Enquanto isso, a CBF reúne os clubes da Série A nesta sexta-feira (18), no Conselho Técnico que fecha os detalhes do Brasileirão de 2027, competição que começa em 27 de janeiro."
-      ],
-      "fontes": [
-        {
-          "n": "CartaCapital",
-          "u": "https://www.cartacapital.com.br/esporte/sao-paulo-assina-contrato-com-rafael-guanaes-para-comandar-equipe-em-2027/"
-        },
-        {
-          "n": "Gazeta Esportiva",
-          "u": "https://gazetaesportiva.com/campeonatos/brasileiro-serie-a/calendario-futebol-brasileiro-2027-cbf-datas-mudancas/"
-        },
-        {
-          "n": "CBF",
-          "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/cbf-divulga-regulamento-e-plano-geral-de-acao-do-brasileirao-serie-a-2027"
-        }
-      ]
-    },
-    {
       "id": "ceara-carlinhos-serie-b",
       "cat": "futebol",
       "comp": "Série B",
@@ -3224,36 +3323,6 @@ window.PORTAL = {
         {
           "n": "Brazil Journal",
           "u": "https://braziljournal.com/o-brasileiro-da-aston-martin-no-rally-dakar"
-        }
-      ]
-    },
-    {
-      "id": "barcelona-3x0-zaragoza-copa-del-rey-gabriel-jesus",
-      "cat": "mundial",
-      "comp": "LaLiga",
-      "data": "2026-12-15",
-      "titulo": "Gabriel Jesus marca duas vezes e Barcelona elimina o Zaragoza na Copa do Rei",
-      "linha": "Atacante brasileiro decide no primeiro tempo e Barça avança às oitavas; Cancelo dá três assistências e acaba expulso.",
-      "placar": {
-        "a": "Zaragoza",
-        "pa": "0",
-        "b": "Barcelona",
-        "pb": "3",
-        "nota": "16 avos de final da Copa do Rei"
-      },
-      "corpo": [
-        "O Barcelona não teve dificuldades para passar pelo Real Zaragoza na terça-feira (15), fora de casa, e garantiu vaga nas oitavas de final da Copa do Rei com uma vitória por 3 a 0. O destaque foi o brasileiro Gabriel Jesus, autor de dois gols: o primeiro logo aos 7 minutos e o segundo aos 42, ainda na etapa inicial. O alemão Karim Adeyemi marcou o outro, aos 12.",
-        "Os três gols saíram de assistências do lateral português João Cancelo, todos finalizados de cabeça. Cancelo, porém, não terminou a partida: foi expulso no segundo tempo, aos 66 minutos, após reclamar com a arbitragem.",
-        "O sorteio das oitavas de final da Copa do Rei está marcado para sexta-feira (18). Na mesma rodada, o Betis venceu o Zamora por 3 a 0, enquanto o Villarreal caiu nos pênaltis diante do Antequera e o Málaga foi eliminado pelo Europa."
-      ],
-      "fontes": [
-        {
-          "n": "RFEF",
-          "u": "https://rfef.es/es/noticias/ce-europa-y-antequera-cf-incendian-los-dieciseisavos-de-final-de-la-copa-del-rey"
-        },
-        {
-          "n": "Emisoras Unidas",
-          "u": "https://emisorasunidas.com/deportes/2026/12/15/resultado-zaragoza-vs-barcelona-16avos-copa-del-rey/"
         }
       ]
     },
@@ -3759,40 +3828,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "nfl-49ers-playoffs",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-12-13",
-      "titulo": "49ers batem os Rams, fecham a NFC Oeste e são os primeiros nos playoffs",
-      "linha": "San Francisco tem a melhor campanha da liga, 12-1; Bills lideram a AFC com 11-2 antes da semana 15.",
-      "placar": {
-        "a": "49ers",
-        "pa": "27",
-        "b": "Rams",
-        "pb": "12",
-        "nota": "Semana 14 · temporada regular"
-      },
-      "corpo": [
-        "O San Francisco 49ers foi o primeiro time da NFL a carimbar vaga nos playoffs da temporada 2026. A vitória por 27 a 12 sobre o Los Angeles Rams, no domingo (13), garantiu o título da divisão Oeste da NFC para a equipe, dona da melhor campanha da liga, com 12 vitórias e uma derrota.",
-        "Na mesma rodada, o Cincinnati Bengals venceu o Kansas City Chiefs por 30 a 20, o Carolina Panthers fez 52 a 35 no New Orleans Saints e o Jacksonville Jaguars bateu o Pittsburgh Steelers por 27 a 9 na segunda-feira. O quarterback Trevor Lawrence, dos Jaguars, entrou no protocolo de concussão depois do jogo.",
-        "A semana 15 começa nesta quinta-feira (17). Na AFC, o Buffalo Bills (11-2) lidera, seguido pelo Denver Broncos (10-3); na NFC, o Chicago Bears (11-2) é o segundo melhor time."
-      ],
-      "fontes": [
-        {
-          "n": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/nfl-week-15-standings-2026-103939265.html"
-        },
-        {
-          "n": "CBS Sports",
-          "u": "https://www.cbssports.com/nfl/scoreboard/"
-        },
-        {
-          "n": "Standings Today",
-          "u": "https://standingstoday.com/nfl/"
-        }
-      ]
-    },
-    {
       "id": "fraga-tri",
       "cat": "automobilismo",
       "comp": "Stock Car",
@@ -4114,36 +4149,6 @@ window.PORTAL = {
         {
           "n": "Diário do Rio",
           "u": "https://diariodorio.com/esporte/2026/12/11/brasil-conhece-grupo-da-copa-do-mundo-feminina-de-2027.html"
-        }
-      ]
-    },
-    {
-      "id": "celtics-copa-nba",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-11",
-      "titulo": "Celtics seguram Wembanyama e conquistam a Copa NBA pela primeira vez",
-      "linha": "Boston venceu o San Antonio por 94 a 84 em Indianápolis; Jayson Tatum foi eleito o MVP do torneio.",
-      "placar": {
-        "a": "Celtics",
-        "pa": "94",
-        "b": "Spurs",
-        "pb": "84",
-        "nota": "Final da Copa NBA · Hinkle Fieldhouse"
-      },
-      "corpo": [
-        "O Boston Celtics é o novo dono da Copa NBA. Na sexta-feira (11), no Hinkle Fieldhouse, em Indianápolis, o time venceu o San Antonio Spurs por 94 a 84 e levantou pela primeira vez o troféu do torneio disputado durante a temporada regular. É o quarto clube diferente a ganhar a competição.",
-        "Paul George foi o cestinha de Boston, com 22 pontos, e Jayson Tatum somou 14 pontos, 18 rebotes e 7 assistências. Tatum, que teve média de 27,9 pontos no torneio, foi escolhido o MVP. Pelo lado texano, Victor Wembanyama fez 30 pontos e terminou a campanha com 216, recorde da competição; o armador De'Aaron Fox deixou a quadra com lesão na coxa direita.",
-        "A final não entra nas estatísticas nem no retrospecto da temporada regular. Nas semifinais, os Spurs tinham batido o Memphis e os Celtics, o Atlanta."
-      ],
-      "fontes": [
-        {
-          "n": "NBA.com",
-          "u": "https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates"
-        },
-        {
-          "n": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nba/articles/celtics-beat-spurs-94-84-163221181.html"
         }
       ]
     },
@@ -7504,11 +7509,11 @@ window.PORTAL = {
       "id": "bundesliga-2026-27",
       "cat": "mundial",
       "nome": "Bundesliga 2026/27",
-      "atualizado": "2026-12-19",
-      "nota": "Após os jogos de sábado da 14ª rodada; três jogos no domingo",
+      "atualizado": "2026-12-20",
+      "nota": "Após a 14ª rodada · posições repetidas indicam empate em pontos e saldo",
       "fonte": {
-        "n": "hessenschau",
-        "u": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"
+        "n": "Football Web Pages",
+        "u": "https://www.footballwebpages.co.uk/german-bundesliga/fixtures-results/december"
       },
       "grupos": [
         {
@@ -7531,24 +7536,24 @@ window.PORTAL = {
             ],
             [
               "2",
+              "Freiburg",
+              "30",
+              "14",
+              "+15"
+            ],
+            [
+              "3",
               "Borussia Dortmund",
               "30",
               "14",
               "+10"
             ],
             [
-              "3",
+              "4",
               "Bayern de Munique",
               "29",
               "14",
               "+21"
-            ],
-            [
-              "4",
-              "Freiburg",
-              "27",
-              "13",
-              "+14"
             ],
             [
               "5",
@@ -7580,24 +7585,24 @@ window.PORTAL = {
             ],
             [
               "9",
+              "Hoffenheim",
+              "19",
+              "14",
+              "0"
+            ],
+            [
+              "9",
               "Werder Bremen",
               "19",
               "14",
               "0"
             ],
             [
-              "10",
+              "11",
               "Köln",
               "17",
               "14",
               "+2"
-            ],
-            [
-              "11",
-              "Stuttgart",
-              "17",
-              "13",
-              "-2"
             ],
             [
               "12",
@@ -7607,18 +7612,18 @@ window.PORTAL = {
               "-3"
             ],
             [
-              "13",
+              "12",
+              "Stuttgart",
+              "17",
+              "14",
+              "-3"
+            ],
+            [
+              "14",
               "Hamburgo",
               "17",
               "14",
               "-15"
-            ],
-            [
-              "14",
-              "Hoffenheim",
-              "16",
-              "13",
-              "-4"
             ],
             [
               "15",
@@ -7630,23 +7635,23 @@ window.PORTAL = {
             [
               "16",
               "Schalke 04",
-              "10",
               "13",
-              "-12"
+              "14",
+              "-11"
             ],
             [
               "17",
               "Union Berlin",
               "7",
-              "13",
-              "-21"
+              "14",
+              "-25"
             ],
             [
               "18",
               "Borussia Mönchengladbach",
               "6",
-              "13",
-              "-16"
+              "14",
+              "-17"
             ]
           ]
         }
@@ -8185,11 +8190,11 @@ window.PORTAL = {
       "id": "nfl-2026",
       "cat": "nfl",
       "nome": "NFL 2026",
-      "atualizado": "2026-12-20",
-      "nota": "Temporada regular · semana 15 · após os jogos de domingo das 15h (de Brasília); jogos da tarde, Vikings x Lions e Chiefs x Patriots ainda não incluídos · ordem por aproveitamento",
+      "atualizado": "2026-12-21",
+      "nota": "Temporada regular · semana 15 · inclui Vikings x Lions (domingo à noite); jogos do fim da tarde de domingo e Chiefs x Patriots ainda não incluídos · ordem por aproveitamento",
       "fonte": {
-        "n": "NFL.com",
-        "u": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
+        "n": "AP / ClickOnDetroit",
+        "u": "https://www.clickondetroit.com/sports/2026/12/21/lions-defense-delivers-a-27-24-victory-over-the-vikings-to-force-a-tie-for-first-with-the-bears/"
       },
       "grupos": [
         {
@@ -8305,12 +8310,12 @@ window.PORTAL = {
             [
               "3",
               "Detroit Lions",
-              "10-3"
+              "11-3"
             ],
             [
               "4",
               "Minnesota Vikings",
-              "10-3"
+              "10-4"
             ],
             [
               "5",
@@ -8603,6 +8608,8 @@ window.PORTAL = {
     "premier-arsenal-3x2-manchester-united-lanterna",
     "mundial-clubes-volei-2026-perugia-warta-final",
     "laliga-real-madrid-3x0-deportivo-mbappe-dois-gols",
-    "nfl-panthers-45x20-bengals-bicampeoes-nfc-sul"
+    "nfl-panthers-45x20-bengals-bicampeoes-nfc-sul",
+    "corinthians-yuri-alberto-acordo-saida-amigavel",
+    "bundesliga-freiburg-2x1-stuttgart-hoffenheim-5x1-union"
   ]
 };
