@@ -8601,6 +8601,8 @@ window.PORTAL = {
     "laliga-real-madrid-3x0-deportivo-mbappe-dois-gols",
     "nfl-panthers-45x20-bengals-bicampeoes-nfc-sul",
     "corinthians-yuri-alberto-acordo-saida-amigavel",
-    "bundesliga-freiburg-2x1-stuttgart-hoffenheim-5x1-union"
+    "bundesliga-freiburg-2x1-stuttgart-hoffenheim-5x1-union",
+    "coritiba-renova-bruno-melo-vinicius-eduardo-chapecoense",
+    "inter-confirma-saida-rochet-fim-de-contrato-serie-b"
   ]
 };
