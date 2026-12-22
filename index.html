@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Súmula Esportiva — notícias do esporte</title>
-<meta name="claude:search" content="Portal de notícias esportivas em português com futebol das Séries A, B e C, Seleção Brasileira, automobilismo, vôlei, basquete e futsal paranaense e nacional. O leitor filtra por modalidade, abre cada matéria com placar e fontes e vê a agenda dos próximos eventos. Visual de jornal esportivo, com faixa vermelha de manchete e letreiro de resultados.">
+<meta name="claude:search" content="Portal de notícias esportivas em português com futebol das Séries A, B e C, Seleção Brasileira, automobilismo, vôlei, basquete e futsal paranaense e nacional. O leitor filtra por modalidade, abre cada matéria com placar e fontes e vê a agenda dos próximos eventos, a classificação e os próximos jogos de cada liga. Visual de jornal esportivo, com faixa vermelha de manchete e letreiro de resultados.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -179,6 +179,19 @@ aside h2{font-size:26px}
   <p class="sub">Atualizada junto com as notícias, quatro vezes por dia.</p>
   <div class="tabs" id="clsTabs"></div>
   <div id="clsBody"></div>
+</section>
+
+<style>
+.pj .tb td:first-child{width:auto;white-space:nowrap;color:var(--red);font-family:var(--hd);font-size:17px;font-weight:700}
+.pj .tb td:nth-child(2){font-weight:600}
+.pj .tb td:nth-child(3){color:var(--mut);font-size:13px}
+.pj .tb tr.dia td{border-bottom:0;padding-top:16px;color:var(--ink);font:700 15px/1 Inter,sans-serif;text-transform:capitalize}
+</style>
+<section class="wrap cls pj" id="pj" hidden>
+  <h2>Próximos jogos</h2>
+  <p class="sub">A próxima rodada de cada liga, em horário de Brasília. Horários podem mudar; confira a fonte.</p>
+  <div class="tabs" id="pjTabs"></div>
+  <div id="pjBody"></div>
 </section>
 
 <style>
@@ -424,6 +437,29 @@ function renderCls(){
     <p class="fonte">${tb.nota ? esc(tb.nota) + " · " : ""}Atualizado em ${esc(fd(tb.atualizado))}${tb.fonte ? ` · Fonte: <a href="${esc(tb.fonte.u)}" target="_blank" rel="noopener">${esc(tb.fonte.n)}</a>` : ""}</p>`;
 }
 document.getElementById("clsTabs").addEventListener("click", e => { const b = e.target.closest("[data-tb]"); if (!b) return; tbSel = b.dataset.tb; renderCls(); });
+// ---- Próximos jogos (campo "jogos": uma entrada por liga, com grupos de rodada) ----
+const PJ = D.jogos || [];
+let pjSel = null;
+const DSEM = ["domingo","segunda","terça","quarta","quinta","sexta","sábado"];
+function diaDe(dm, ref){
+  const [d, m] = String(dm).split("/").map(Number); if (!d || !m) return dm;
+  const r = new Date(ref || Date.now()); let y = r.getFullYear(); if (m < r.getMonth() + 1 - 6) y++;
+  const dt = new Date(y, m - 1, d); return isNaN(dt) ? dm : `${DSEM[dt.getDay()]}, ${String(d).padStart(2,"0")}/${String(m).padStart(2,"0")}`;
+}
+function renderJogos(){
+  const vis = PJ.filter(x => cat === "tudo" || ((GRUPO[x.cat] || x.cat) === cat && (!sub || inSub(x.nome, cat, sub, x.cat))));
+  const box = document.getElementById("pj");
+  box.hidden = !vis.length; if (!vis.length) return;
+  if (!vis.find(x => x.id === pjSel)) pjSel = vis[0].id;
+  document.getElementById("pjTabs").innerHTML = vis.map(x => `<button data-pj="${esc(x.id)}" aria-pressed="${x.id === pjSel}">${esc(x.nome)}</button>`).join("");
+  const L = vis.find(x => x.id === pjSel);
+  document.getElementById("pjBody").innerHTML = `<div class="grp">${(L.grupos||[]).map(g => {
+    let last = ""; const rows = (g.jogos||[]).map(j => { const h = j.d !== last ? `<tr class="dia"><td colspan="3">${esc(diaDe(j.d, L.atualizado))}</td></tr>` : ""; last = j.d;
+      return h + `<tr><td>${esc(j.h || "a definir")}</td><td>${esc(j.a)} x ${esc(j.b)}</td><td>${esc(j.l || "")}</td></tr>`; }).join("");
+    return `<div>${g.nome ? `<h3>${esc(g.nome)}</h3>` : ""}<table class="tb"><thead><tr><th>Hora</th><th>Jogo</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>`; }).join("")}</div>
+    <p class="fonte">${L.nota ? esc(L.nota) + " · " : ""}Atualizado em ${esc(fd(L.atualizado))}${L.fonte ? ` · Fonte: <a href="${esc(L.fonte.u)}" target="_blank" rel="noopener">${esc(L.fonte.n)}</a>` : ""}</p>`;
+}
+document.getElementById("pjTabs").addEventListener("click", e => { const b = e.target.closest("[data-pj]"); if (!b) return; pjSel = b.dataset.pj; renderJogos(); });
 // ---- Busca dentro do site ----
 const qEl = document.getElementById("q");
 const norm = s => String(s ?? "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -436,6 +472,7 @@ function renderBusca(){
   hero.hidden = true;
   document.getElementById("dest").style.display = "none";
   document.getElementById("cls").hidden = true;
+  document.getElementById("pj").hidden = true;
   nav.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", "false"));
   subEl.hidden = true;
   const res = IDX.filter(x => ws.every(w => x.all.includes(w)))
@@ -504,7 +541,7 @@ document.body.addEventListener("click", e => {
 document.getElementById("list").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.dataset.ag) { e.preventDefault(); openAg(+e.target.dataset.ag); } });
 
 const _render = render;
-render = function(){ if (buscando()) return renderBusca(); hero.hidden = false; _render(); renderCls(); };
+render = function(){ if (buscando()) return renderBusca(); hero.hidden = false; _render(); renderCls(); renderJogos(); };
 render();
 }
 </script>

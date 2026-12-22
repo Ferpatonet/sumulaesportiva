@@ -8556,6 +8556,757 @@ window.PORTAL = {
       ]
     }
   ],
+  "jogos": [
+    {
+      "id": "paranaense-2027-jogos",
+      "cat": "futebol",
+      "nome": "Paranaense 2027",
+      "atualizado": "2026-12-22",
+      "nota": "Tabela divulgada pela FPF",
+      "fonte": {
+        "n": "UmDois Esportes",
+        "u": "https://www.umdoisesportes.com.br/campeonatos/paranaense/campeonato-paranaense-tem-horarios-e-datas-da-1a-rodada-confirmadas-veja-a-tabela/"
+      },
+      "grupos": [
+        {
+          "nome": "1ª rodada",
+          "jogos": [
+            {
+              "d": "03/01",
+              "h": "11h",
+              "a": "São Joseense",
+              "b": "Cascavel",
+              "l": "Vila Olímpica do Boqueirão"
+            },
+            {
+              "d": "03/01",
+              "h": "16h",
+              "a": "Paraná Clube",
+              "b": "Paranavaí",
+              "l": "Vila Capanema"
+            },
+            {
+              "d": "04/01",
+              "h": "20h",
+              "a": "Coritiba",
+              "b": "Cianorte",
+              "l": "Vila Capanema"
+            },
+            {
+              "d": "05/01",
+              "h": "20h",
+              "a": "Athletico",
+              "b": "Azuriz",
+              "l": "Arena da Baixada"
+            },
+            {
+              "d": "06/01",
+              "h": "19h",
+              "a": "Foz do Iguaçu",
+              "b": "Londrina",
+              "l": "Estádio ABC"
+            },
+            {
+              "d": "06/01",
+              "h": "20h30",
+              "a": "Operário",
+              "b": "Maringá",
+              "l": "Germano Krüger"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "champions-2026-27-jogos",
+      "cat": "mundial",
+      "nome": "Champions League 2026/27",
+      "atualizado": "2026-12-22",
+      "nota": "Fase de liga · horários a confirmar pela UEFA",
+      "fonte": {
+        "n": "Football Web Pages",
+        "u": "https://www.footballwebpages.co.uk/uefa-champions-league/20270119"
+      },
+      "grupos": [
+        {
+          "nome": "7ª rodada",
+          "jogos": [
+            {
+              "d": "19/01",
+              "h": "14h45",
+              "a": "Bodø/Glimt",
+              "b": "Atlético de Madrid"
+            },
+            {
+              "d": "19/01",
+              "h": "14h45",
+              "a": "Galatasaray",
+              "b": "Feyenoord"
+            },
+            {
+              "d": "19/01",
+              "h": "17h",
+              "a": "AEK Atenas",
+              "b": "Roma"
+            },
+            {
+              "d": "19/01",
+              "h": "17h",
+              "a": "Aston Villa",
+              "b": "Borussia Dortmund"
+            },
+            {
+              "d": "19/01",
+              "h": "17h",
+              "a": "Inter de Milão",
+              "b": "Liverpool"
+            },
+            {
+              "d": "19/01",
+              "h": "17h",
+              "a": "Porto",
+              "b": "Slavia Praga"
+            },
+            {
+              "d": "19/01",
+              "h": "17h",
+              "a": "Lille",
+              "b": "Slovan Bratislava"
+            },
+            {
+              "d": "19/01",
+              "h": "17h",
+              "a": "Real Madrid",
+              "b": "LASK"
+            },
+            {
+              "d": "19/01",
+              "h": "17h",
+              "a": "Stuttgart",
+              "b": "Club Brugge"
+            },
+            {
+              "d": "20/01",
+              "h": "14h45",
+              "a": "Fenerbahçe",
+              "b": "Villarreal"
+            },
+            {
+              "d": "20/01",
+              "h": "14h45",
+              "a": "Sabah",
+              "b": "Napoli"
+            },
+            {
+              "d": "20/01",
+              "h": "17h",
+              "a": "Como",
+              "b": "PSG"
+            },
+            {
+              "d": "20/01",
+              "h": "17h",
+              "a": "Lens",
+              "b": "Manchester City"
+            },
+            {
+              "d": "20/01",
+              "h": "17h",
+              "a": "Manchester United",
+              "b": "Bayern de Munique"
+            },
+            {
+              "d": "20/01",
+              "h": "17h",
+              "a": "RB Leipzig",
+              "b": "Shakhtar Donetsk"
+            },
+            {
+              "d": "20/01",
+              "h": "17h",
+              "a": "Real Betis",
+              "b": "Arsenal"
+            },
+            {
+              "d": "20/01",
+              "h": "17h",
+              "a": "Sporting",
+              "b": "Barcelona"
+            },
+            {
+              "d": "20/01",
+              "h": "17h",
+              "a": "Viking",
+              "b": "PSV"
+            }
+          ]
+        },
+        {
+          "nome": "8ª rodada (jogos simultâneos)",
+          "jogos": [
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "Arsenal",
+              "b": "Sabah"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "Atlético de Madrid",
+              "b": "Fenerbahçe"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "Barcelona",
+              "b": "Como"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "Bayern de Munique",
+              "b": "Real Betis"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "Borussia Dortmund",
+              "b": "AEK Atenas"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "Club Brugge",
+              "b": "Bodø/Glimt"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "Feyenoord",
+              "b": "RB Leipzig"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "LASK",
+              "b": "Porto"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "Liverpool",
+              "b": "Lens"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "Manchester City",
+              "b": "Sporting"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "Napoli",
+              "b": "Viking"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "PSV",
+              "b": "Stuttgart"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "PSG",
+              "b": "Galatasaray"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "Roma",
+              "b": "Lille"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "Shakhtar Donetsk",
+              "b": "Real Madrid"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "Slavia Praga",
+              "b": "Aston Villa"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "Slovan Bratislava",
+              "b": "Inter de Milão"
+            },
+            {
+              "d": "27/01",
+              "h": "17h",
+              "a": "Villarreal",
+              "b": "Manchester United"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "premier-league-2026-27-jogos",
+      "cat": "mundial",
+      "nome": "Premier League 2026/27",
+      "atualizado": "2026-12-22",
+      "nota": "Rodada do Boxing Day",
+      "fonte": {
+        "n": "Premier League",
+        "u": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+      },
+      "grupos": [
+        {
+          "nome": "17ª rodada",
+          "jogos": [
+            {
+              "d": "26/12",
+              "h": "9h30",
+              "a": "Aston Villa",
+              "b": "Leeds"
+            },
+            {
+              "d": "26/12",
+              "h": "12h",
+              "a": "Everton",
+              "b": "Sunderland"
+            },
+            {
+              "d": "26/12",
+              "h": "12h",
+              "a": "Fulham",
+              "b": "Brighton"
+            },
+            {
+              "d": "26/12",
+              "h": "12h",
+              "a": "Ipswich",
+              "b": "Brentford"
+            },
+            {
+              "d": "26/12",
+              "h": "12h",
+              "a": "Tottenham",
+              "b": "Bournemouth"
+            },
+            {
+              "d": "26/12",
+              "h": "14h30",
+              "a": "Hull",
+              "b": "Liverpool"
+            },
+            {
+              "d": "26/12",
+              "h": "17h",
+              "a": "Newcastle",
+              "b": "Manchester City"
+            },
+            {
+              "d": "27/12",
+              "h": "11h",
+              "a": "Coventry",
+              "b": "Chelsea"
+            },
+            {
+              "d": "27/12",
+              "h": "13h30",
+              "a": "Manchester United",
+              "b": "Nottingham Forest"
+            },
+            {
+              "d": "27/12",
+              "h": "16h",
+              "a": "Crystal Palace",
+              "b": "Arsenal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laliga-2026-27-jogos",
+      "cat": "mundial",
+      "nome": "LaLiga 2026/27",
+      "atualizado": "2026-12-22",
+      "nota": "Primeira rodada de 2027",
+      "fonte": {
+        "n": "LaLiga",
+        "u": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-getafe-cf-18"
+      },
+      "grupos": [
+        {
+          "nome": "18ª rodada",
+          "jogos": [
+            {
+              "d": "02/01",
+              "h": "9h",
+              "a": "Rayo Vallecano",
+              "b": "Atlético de Madrid"
+            },
+            {
+              "d": "02/01",
+              "h": "11h15",
+              "a": "Levante",
+              "b": "Valencia"
+            },
+            {
+              "d": "02/01",
+              "h": "14h30",
+              "a": "Real Sociedad",
+              "b": "Osasuna"
+            },
+            {
+              "d": "02/01",
+              "h": "17h",
+              "a": "Espanyol",
+              "b": "Barcelona"
+            },
+            {
+              "d": "03/01",
+              "h": "9h",
+              "a": "Villarreal",
+              "b": "Sevilla"
+            },
+            {
+              "d": "03/01",
+              "h": "12h15",
+              "a": "Real Madrid",
+              "b": "Getafe"
+            },
+            {
+              "d": "03/01",
+              "h": "14h30",
+              "a": "Málaga",
+              "b": "Elche"
+            },
+            {
+              "d": "03/01",
+              "h": "14h30",
+              "a": "Racing Santander",
+              "b": "Athletic Bilbao"
+            },
+            {
+              "d": "03/01",
+              "h": "17h",
+              "a": "Celta",
+              "b": "Deportivo La Coruña"
+            },
+            {
+              "d": "04/01",
+              "h": "16h",
+              "a": "Real Betis",
+              "b": "Alavés"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "serie-a-italiana-2026-27-jogos",
+      "cat": "mundial",
+      "nome": "Serie A italiana 2026/27",
+      "atualizado": "2026-12-22",
+      "nota": "Primeira rodada de 2027",
+      "fonte": {
+        "n": "Sky Sport Italia",
+        "u": "https://sport.sky.it/calcio/serie-a/calendario"
+      },
+      "grupos": [
+        {
+          "nome": "17ª rodada",
+          "jogos": [
+            {
+              "d": "02/01",
+              "h": "8h30",
+              "a": "Cagliari",
+              "b": "Genoa"
+            },
+            {
+              "d": "02/01",
+              "h": "11h",
+              "a": "Fiorentina",
+              "b": "Lazio"
+            },
+            {
+              "d": "02/01",
+              "h": "11h",
+              "a": "Torino",
+              "b": "Venezia"
+            },
+            {
+              "d": "02/01",
+              "h": "14h",
+              "a": "Roma",
+              "b": "Frosinone"
+            },
+            {
+              "d": "02/01",
+              "h": "16h45",
+              "a": "Monza",
+              "b": "Milan"
+            },
+            {
+              "d": "03/01",
+              "h": "8h30",
+              "a": "Inter de Milão",
+              "b": "Sassuolo"
+            },
+            {
+              "d": "03/01",
+              "h": "11h",
+              "a": "Como",
+              "b": "Lecce"
+            },
+            {
+              "d": "03/01",
+              "h": "11h",
+              "a": "Udinese",
+              "b": "Atalanta"
+            },
+            {
+              "d": "03/01",
+              "h": "14h",
+              "a": "Parma",
+              "b": "Napoli"
+            },
+            {
+              "d": "03/01",
+              "h": "16h45",
+              "a": "Bologna",
+              "b": "Juventus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bundesliga-2026-27-jogos",
+      "cat": "mundial",
+      "nome": "Bundesliga 2026/27",
+      "atualizado": "2026-12-22",
+      "nota": "Volta da pausa de inverno",
+      "fonte": {
+        "n": "Anstoßzeiten",
+        "u": "https://anstosszeiten.de/bundesliga/spieltag-15/"
+      },
+      "grupos": [
+        {
+          "nome": "15ª rodada",
+          "jogos": [
+            {
+              "d": "08/01",
+              "h": "16h30",
+              "a": "Borussia Dortmund",
+              "b": "Mainz"
+            },
+            {
+              "d": "09/01",
+              "h": "11h30",
+              "a": "Stuttgart",
+              "b": "Augsburg"
+            },
+            {
+              "d": "09/01",
+              "h": "11h30",
+              "a": "Hoffenheim",
+              "b": "Elversberg"
+            },
+            {
+              "d": "09/01",
+              "h": "11h30",
+              "a": "Eintracht Frankfurt",
+              "b": "Schalke 04"
+            },
+            {
+              "d": "09/01",
+              "h": "11h30",
+              "a": "Colônia",
+              "b": "Freiburg"
+            },
+            {
+              "d": "09/01",
+              "h": "11h30",
+              "a": "Paderborn",
+              "b": "RB Leipzig"
+            },
+            {
+              "d": "09/01",
+              "h": "14h30",
+              "a": "Borussia Mönchengladbach",
+              "b": "Bayern de Munique"
+            },
+            {
+              "d": "10/01",
+              "h": "11h30",
+              "a": "Werder Bremen",
+              "b": "Union Berlin"
+            },
+            {
+              "d": "10/01",
+              "h": "13h30",
+              "a": "Hamburgo",
+              "b": "Bayer Leverkusen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ligue-1-2026-27-jogos",
+      "cat": "mundial",
+      "nome": "Ligue 1 2026/27",
+      "atualizado": "2026-12-22",
+      "nota": "Volta da pausa · horários divulgados pela LFP em outubro, sujeitos a mudança",
+      "fonte": {
+        "n": "Ligue 1",
+        "u": "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+      },
+      "grupos": [
+        {
+          "nome": "15ª rodada",
+          "jogos": [
+            {
+              "d": "02/01",
+              "h": "13h",
+              "a": "Brest",
+              "b": "Olympique de Marselha"
+            },
+            {
+              "d": "02/01",
+              "h": "17h",
+              "a": "Monaco",
+              "b": "Nice"
+            },
+            {
+              "d": "02/01",
+              "h": "17h",
+              "a": "Troyes",
+              "b": "Rennes"
+            },
+            {
+              "d": "02/01",
+              "h": "17h",
+              "a": "Toulouse",
+              "b": "Angers"
+            },
+            {
+              "d": "02/01",
+              "h": "17h",
+              "a": "Lorient",
+              "b": "Auxerre"
+            },
+            {
+              "d": "02/01",
+              "h": "17h",
+              "a": "Paris FC",
+              "b": "Le Havre"
+            },
+            {
+              "d": "03/01",
+              "h": "11h",
+              "a": "Le Mans",
+              "b": "Lyon"
+            },
+            {
+              "d": "03/01",
+              "h": "13h15",
+              "a": "Lille",
+              "b": "Strasbourg"
+            },
+            {
+              "d": "03/01",
+              "h": "16h45",
+              "a": "Lens",
+              "b": "PSG"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liga-portugal-2026-27-jogos",
+      "cat": "mundial",
+      "nome": "Liga Portugal 2026/27",
+      "atualizado": "2026-12-22",
+      "nota": "Inclui o clássico Benfica x Sporting",
+      "fonte": {
+        "n": "Flashscore",
+        "u": "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-benfica-sporting-joga-se-a-29-de-dezembro/Gbw1sTpA/"
+      },
+      "grupos": [
+        {
+          "nome": "16ª rodada",
+          "jogos": [
+            {
+              "d": "27/12",
+              "h": "12h30",
+              "a": "Santa Clara",
+              "b": "Estrela da Amadora"
+            },
+            {
+              "d": "28/12",
+              "h": "15h",
+              "a": "Marítimo",
+              "b": "Braga"
+            },
+            {
+              "d": "28/12",
+              "h": "15h45",
+              "a": "Gil Vicente",
+              "b": "Arouca"
+            },
+            {
+              "d": "28/12",
+              "h": "17h45",
+              "a": "Porto",
+              "b": "Nacional"
+            },
+            {
+              "d": "29/12",
+              "h": "15h45",
+              "a": "Casa Pia",
+              "b": "Famalicão"
+            },
+            {
+              "d": "29/12",
+              "h": "17h45",
+              "a": "Benfica",
+              "b": "Sporting"
+            },
+            {
+              "d": "30/12",
+              "h": "17h15",
+              "a": "Estoril",
+              "b": "Alverca"
+            },
+            {
+              "d": "03/01",
+              "h": "12h30",
+              "a": "Moreirense",
+              "b": "Académico de Viseu"
+            },
+            {
+              "d": "03/01",
+              "h": "17h30",
+              "a": "Vitória de Guimarães",
+              "b": "Rio Ave"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "postados": [
     "pato-futsal",
     "operario-reforcos-2027",
