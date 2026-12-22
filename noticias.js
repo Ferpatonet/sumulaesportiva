@@ -1,29 +1,17 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-21T21:40:00-03:00",
+  "atualizado": "2026-12-22T06:40:00-03:00",
   "ticker": [
-    "Alysson marca duas vezes e Aston Villa vence o Chelsea por 2 a 0 em Stamford Bridge",
-    "Porto bate o Famalicão por 4 a 3 e passa o Natal na liderança em Portugal",
-    "Grêmio acerta a contratação do centroavante João Klauss, do LA Galaxy",
-    "Chiefs x Patriots fecha a semana 15 da NFL nesta segunda, às 22h15",
-    "Tiago Nunes, campeão da Sul-Americana pelo Athletico, é o novo técnico do Tigres",
-    "Operário monta elenco de 2027 com quatro reforços para o Paranaense",
+    "Neymar renova com o Santos até o fim de 2027 e vai jogar a Libertadores",
+    "Patriots batem os Chiefs por 23 a 20 com TD de Hunter Henry a 8 segundos do fim",
+    "Doncic faz 39 e Lakers vencem Pacers por 109 a 108: cinco vitórias seguidas",
+    "Bahia e Inter chegam a acordo pela venda do volante Bruno Gomes",
+    "Alysson marca duas vezes e Aston Villa vence o Chelsea em Stamford Bridge",
     "Natal na NBA: Knicks x Spurs abre a rodada de cinco jogos na sexta",
+    "Boxing Day: Newcastle x Manchester City fecha a rodada de sábado na Premier",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
-    {
-      "d": "21/12 · 22h15",
-      "t": "Chiefs x Patriots no Monday Night Football",
-      "nota": [
-        "O Kansas City Chiefs recebe o New England Patriots no Arrowhead Stadium, no jogo de segunda-feira à noite que encerra a semana 15 da NFL.",
-        "Os Chiefs chegam com 9-4 e brigam por posição nos playoffs da AFC; os Patriots, com 7-6, precisam vencer para seguir vivos na disputa por wild card."
-      ],
-      "fonte": {
-        "n": "ESPN",
-        "u": "https://www.espn.com/nfl/schedule/_/week/15"
-      }
-    },
     {
       "d": "25/12 · 14h",
       "t": "Knicks x Spurs abre a rodada de Natal da NBA",
@@ -47,6 +35,19 @@ window.PORTAL = {
       "fonte": {
         "n": "Band",
         "u": "https://www.band.com.br/esportes/futebol/premier-league-tera-sete-jogos-especiais-no-boxing-day-de-2026"
+      }
+    },
+    {
+      "d": "27/12 · 18h25",
+      "t": "Chiefs x 49ers na semana 16 da NFL",
+      "nota": [
+        "Depois da derrota para os Patriots, o Kansas City Chiefs (9-5) recebe o San Francisco 49ers, que lidera a NFC com 13-1, no domingo, 27 de dezembro.",
+        "O jogo está marcado para 16h25 no horário de Nova York, 18h25 em Brasília. Os Chiefs perderam três dos últimos quatro jogos e já não alcançam o Denver Broncos na divisão Oeste da AFC."
+      ],
+      "rel": "nfl-patriots-23x20-chiefs-devito-hunter-henry",
+      "fonte": {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf"
       }
     },
     {
@@ -75,6 +76,126 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "neymar-renova-santos-ate-2027-libertadores",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-21",
+      "destaque": true,
+      "titulo": "Neymar renova com o Santos até o fim de 2027 e vai disputar a Libertadores pelo clube",
+      "linha": "Anúncio saiu nas redes do Peixe na segunda-feira; valores do novo contrato não foram divulgados",
+      "numero": {
+        "v": "2027",
+        "l": "Neymar fica no Santos até 31 de dezembro"
+      },
+      "corpo": [
+        "O Santos anunciou na noite desta segunda-feira (21) a renovação do contrato de Neymar até 31 de dezembro de 2027. A confirmação veio pelas redes sociais do clube, com a mensagem \"O Príncipe fica\". O Santos não revelou os valores do acordo.",
+        "Com a renovação, o camisa 10 vai jogar a Copa Libertadores de 2027 pelo clube em que foi revelado — o Santos garantiu a volta ao torneio continental pela campanha no Brasileirão de 2026. Na temporada que terminou, Neymar teve 22 participações diretas em gols em 33 partidas, segundo o SBT News.",
+        "Somando as duas passagens pela Vila Belmiro, o atacante tem 162 gols em 291 jogos e ocupa o nono lugar na lista de maiores artilheiros da história do clube."
+      ],
+      "fontes": [
+        {
+          "n": "SBT News",
+          "u": "https://sbtnews.sbt.com.br/noticia/esportes/neymar-renova-com-o-santos-ate-dezembro-de-2027"
+        },
+        {
+          "n": "Esporte News Mundo / Tribuna do Sertão",
+          "u": "https://www.tribunadosertao.com.br/esportes/2026/12/21/1050650-neymar-renova-com-o-santos-ate-2027-e-disputara-a-libertadores"
+        },
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/resumo-de-segunda-veja-as-novidades-do-mercado-da-bola"
+        }
+      ]
+    },
+    {
+      "id": "nfl-patriots-23x20-chiefs-devito-hunter-henry",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-21",
+      "destaque": true,
+      "titulo": "DeVito acha Hunter Henry a 8 segundos do fim, e Patriots surpreendem os Chiefs em Kansas City",
+      "linha": "Vitória por 23 a 20 deixa New England com 8-6 e na sétima vaga da AFC; Chiefs perdem a chance de alcançar os Broncos",
+      "placar": {
+        "a": "Patriots",
+        "pa": "23",
+        "b": "Chiefs",
+        "pb": "20",
+        "nota": "NFL · semana 15 · Monday Night Football · Arrowhead Stadium"
+      },
+      "corpo": [
+        "O New England Patriots venceu o Kansas City Chiefs por 23 a 20, na noite desta segunda-feira, no Arrowhead Stadium, no jogo que fechou a semana 15 da NFL. Reserva de Drake Maye, que está fora por lesão na fíbula, o quarterback Tommy DeVito comandou a campanha decisiva e lançou para o tight end Hunter Henry anotar o touchdown da vitória, de 9 jardas, com apenas 8 segundos no relógio.",
+        "A jogada nasceu de uma aposta frustrada dos Chiefs: com cerca de 1min34 restando, Kansas City tentou converter uma quarta descida para uma jarda e parou na defesa, num passe de Patrick Mahomes para Travis Kelce desviado pelo linebacker Darius Muasau. DeVito terminou com 23 de 36 passes, 255 jardas, dois touchdowns e nenhuma interceptação. Mahomes completou só 13 de 27, para 109 jardas; o running back Kenneth Walker III anotou os dois touchdowns dos Chiefs.",
+        "Com a vitória, os Patriots chegam a 8-6 e ocupam a sétima vaga da AFC pelo critério de desempate com os Browns. Os Chiefs caem para 9-5, perderam três dos últimos quatro jogos e deram adeus à briga pelo título da divisão Oeste com o Denver Broncos (11-3). Kelce, mesmo na derrota, virou o primeiro jogador da história da liga com 800 jardas recebidas em 13 temporadas seguidas."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf"
+        },
+        {
+          "n": "NBC Boston",
+          "u": "https://www.nbcboston.com/news/sports/nfl/chiefs-patriots-score-devito-mahomes-kelce-walker/4067083/"
+        }
+      ]
+    },
+    {
+      "id": "nba-lakers-109x108-pacers-doncic-39-laravia",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-21",
+      "titulo": "De volta após lesão, Doncic faz 39 pontos e Lakers vencem Pacers por um ponto",
+      "linha": "Roubada de bola de Jake LaRavia no último lance garante a quinta vitória seguida de Los Angeles",
+      "placar": {
+        "a": "Lakers",
+        "pa": "109",
+        "b": "Pacers",
+        "pb": "108",
+        "nota": "NBA · temporada regular · Crypto.com Arena"
+      },
+      "corpo": [
+        "O Los Angeles Lakers venceu o Indiana Pacers por 109 a 108, nesta segunda-feira, na Crypto.com Arena. Luka Doncic, que havia desfalcado o time no sábado por uma contusão na panturrilha direita, voltou com 39 pontos, sete assistências e seis rebotes. Walker Kessler somou 17 pontos e 20 rebotes, e Austin Reaves anotou 16.",
+        "O jogo foi decidido no último lance. Com os Lakers um ponto à frente, o time cometeu violação de 24 segundos a 5s7 do fim; os Pacers pediram tempo e buscaram Andrew Nembhard, mas Jake LaRavia tirou a bola e segurou a vitória. Antes, uma sequência de 9 a 0 após o retorno de Doncic à quadra, no último quarto, havia virado o placar.",
+        "Foi a quinta vitória seguida dos Lakers, que chegaram a 23-6. Os Pacers ficaram com 12-17. Los Angeles recebe o Denver Nuggets na quarta-feira e enfrenta o Philadelphia 76ers no dia de Natal."
+      ],
+      "fontes": [
+        {
+          "n": "Los Angeles Times / Yahoo Sports",
+          "u": "https://sports.yahoo.com/nba/articles/luka-doncic-lakers-edge-pacers-055439190.html"
+        },
+        {
+          "n": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nba/articles/jake-laravia-gets-another-lakers-055946705.html"
+        }
+      ]
+    },
+    {
+      "id": "bahia-inter-acordo-bruno-gomes",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-21",
+      "titulo": "Bahia e Inter chegam a acordo pela venda do volante Bruno Gomes",
+      "linha": "Negócio, de pouco mais de R$ 23 milhões segundo a Band, depende de exames e assinatura",
+      "corpo": [
+        "O Internacional aceitou negociar o volante Bruno Gomes com o Bahia. Segundo a Band, os clubes chegaram a um acordo nesta segunda-feira (21), e falta apenas a realização de exames médicos e a assinatura do contrato. O Colorado deve receber pouco mais de R$ 23 milhões.",
+        "A proposta do Bahia, apoiada pelo técnico Rogério Ceni, havia sido formalizada na semana passada, no valor de cerca de R$ 24 milhões por 100% dos direitos, de acordo com o NC News. Aos 25 anos, Bruno Gomes fez 50 jogos pelo Inter em 2026 e atuou como volante, lateral e até zagueiro. Ele tinha contrato até dezembro de 2027.",
+        "Revelado pelo Vasco, o jogador deve render ao clube carioca cerca de R$ 1,2 milhão pelo mecanismo de solidariedade. O Inter, rebaixado para a Série B, vem reformulando o elenco para 2027."
+      ],
+      "fontes": [
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/resumo-de-segunda-veja-as-novidades-do-mercado-da-bola"
+        },
+        {
+          "n": "NC News",
+          "u": "https://ncnews.com.br/2026/12/18/bahia-oferece-r-24-mi-bruno-gomes-inter-aceita-vender/"
+        },
+        {
+          "n": "NetVasco",
+          "u": "https://www.netvasco.com.br/n/398527/bahia-oferece-r-24-milhoes-ao-inter-pelo-cria-bruno-gomes-vasco-tera-direito-a-r-12-milhao-em-caso-de-acerto"
+        }
+      ]
+    },
     {
       "id": "premier-aston-villa-vence-chelsea-2x0-alysson",
       "cat": "mundial",
@@ -281,7 +402,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Série A",
       "data": "2026-12-20",
-      "destaque": true,
       "titulo": "Corinthians e Yuri Alberto fecham acordo, e atacante deixa o clube no início de janeiro",
       "linha": "Depois de disputa na Justiça do Trabalho, jogador abre mão de R$ 164 milhões em valores devidos até o fim do contrato",
       "numero": {
@@ -313,7 +433,6 @@ window.PORTAL = {
       "cat": "nfl",
       "comp": "NFL",
       "data": "2026-12-20",
-      "destaque": true,
       "titulo": "Defesa decide, Lions vencem os Vikings por 27 a 24 e empatam com os Bears na liderança da NFC Norte",
       "linha": "D.J. Reed devolve interceptação para touchdown no último quarto, e Andre Cisco sela a vitória a 33 segundos do fim",
       "placar": {
@@ -2337,40 +2456,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "nfl-49ers-vencem-chargers-13-1",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-12-17",
-      "titulo": "Purdy lança três touchdowns e 49ers chegam a 13-1 com vitória sobre os Chargers",
-      "linha": "San Francisco vence por 31 a 21 em Los Angeles, mantém a ponta da NFC e segue na briga pela folga na primeira rodada dos playoffs.",
-      "placar": {
-        "a": "Chargers",
-        "pa": "21",
-        "b": "49ers",
-        "pb": "31",
-        "nota": "Semana 15 · Thursday Night Football"
-      },
-      "corpo": [
-        "O San Francisco 49ers abriu a semana 15 da NFL com mais uma vitória. Na noite de quinta-feira (17), no SoFi Stadium, o time bateu o Los Angeles Chargers por 31 a 21 e chegou a 13 vitórias e uma derrota, campanha que só aparece pela terceira vez na história da franquia a esta altura da temporada.",
-        "Brock Purdy comandou o ataque com 24 passes completos em 33 tentativas, 327 jardas, três touchdowns e uma interceptação. O recebedor Mike Evans somou 106 jardas em cinco recepções, e o time de San Francisco terminou com 434 jardas contra 319 do adversário. Do lado dos Chargers, Justin Herbert lançou para 291 jardas e dois touchdowns, mas a equipe converteu só uma de 13 terceiras descidas.",
-        "Já classificados e campeões da NFC Oeste, os 49ers mantêm um jogo de vantagem sobre o Chicago Bears na liderança da conferência, de olho na folga da primeira rodada dos playoffs. Os Chargers, eliminados desde o início do mês, caem para 2-12. O próximo Thursday Night Football, na véspera de Natal, é Houston Texans x Philadelphia Eagles."
-      ],
-      "fontes": [
-        {
-          "n": "theScore",
-          "u": "https://www.thescore.com/nfl/event/140785"
-        },
-        {
-          "n": "ABC7 / ESPN",
-          "u": "https://abc7news.com/post/49ers-chase-first-round-bye-chargers-try-spring-thursday-night-spoiler/20169036/"
-        },
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nfl/schedule/tnf"
-        }
-      ]
-    },
-    {
       "id": "benfica-tondela-taca-de-portugal-pavlidis",
       "cat": "mundial",
       "comp": "Liga Portugal",
@@ -2435,56 +2520,6 @@ window.PORTAL = {
         {
           "n": "Sports Mole",
           "u": "https://sportsmole.co.uk/football/fleetwood-town/league-cup/preview/fleetwood-vs-everton-prediction-team-news-lineups_611227.html"
-        }
-      ]
-    },
-    {
-      "id": "corinthians-andre-napoli-contraproposta",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-17",
-      "titulo": "Napoli recua na oferta por André, e Corinthians faz contraproposta",
-      "linha": "Clube italiano havia oferecido 15 milhões de euros pelo volante de 20 anos; mercado da Série A também mexe com Vasco, Grêmio e Santos.",
-      "corpo": [
-        "A negociação do volante André, de 20 anos, com o Napoli ganhou um novo capítulo nesta quinta-feira (17). De acordo com o Lance!, o clube italiano recuou da oferta inicial de 15 milhões de euros (cerca de R$ 93 milhões), e o Corinthians respondeu com uma contraproposta, à espera de retorno.",
-        "No início do mês, o Corinthians já havia recusado investidas do próprio Napoli e do Olympiacos, da Grécia, que ofereceu 11 milhões de euros pelo jogador, uma das revelações do clube.",
-        "O mercado da Série A teve outras movimentações no dia: o Vasco recebeu do Mirassol proposta de empréstimo do atacante argentino Spinelli até dezembro de 2027, o Grêmio deve perder Cristian Pavón, que recusou renovar com salário menor e está perto do Talleres, e o Santos confirmou a permanência de Cuca no comando."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-quinta-17-12.html"
-        },
-        {
-          "n": "Revista Oeste",
-          "u": "https://revistaoeste.com/esporte/mercado-bola-corinthians-andre-propostas-2027/"
-        }
-      ]
-    },
-    {
-      "id": "flamengo-joaquin-papa",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-17",
-      "titulo": "Joaquín Papa desembarca no Rio e começa a planejar o Flamengo de 2027",
-      "linha": "Uruguaio de 40 anos, contratado até dezembro de 2028 para substituir Leonardo Jardim, tem reuniões no Ninho do Urubu nesta sexta e no sábado.",
-      "corpo": [
-        "O novo técnico do Flamengo já está no Rio de Janeiro. O uruguaio Joaquín Papa, de 40 anos, desembarcou no Galeão na quinta-feira (17), sem dar entrevistas, e tem reuniões marcadas no Ninho do Urubu nesta sexta (18) e no sábado (19) com o coordenador técnico Eduardo Barroca. A apresentação oficial ainda não tem data.",
-        "Anunciado no dia 11, Papa assinou contrato até dezembro de 2028 e chega para o lugar de Leonardo Jardim, que deixou o bicampeão brasileiro ao fim da temporada. Ele vem de um 2026 vitorioso no Independiente del Valle, do Equador, com os títulos do campeonato nacional, da Copa do Equador e da Supercopa do país.",
-        "Entre os primeiros temas da nova comissão está o lateral uruguaio Viña, que volta ao clube depois de o Cruzeiro não exercer a opção de compra. Também na quinta-feira, André Jardine, outro nome que esteve na lista do Flamengo, foi anunciado pelo Orlando City, dos Estados Unidos."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/flamengo/joaquin-papa-desembarca-no-rio-de-janeiro-para-iniciar-trabalhos-no-flamengo.html"
-        },
-        {
-          "n": "SBT News",
-          "u": "https://sbtnews.sbt.com.br/noticia/brasil/flamengo-anuncia-joaquin-papa-como-novo-tecnico"
-        },
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/futebol-nacional/vina-nao-fica-no-cruzeiro-e-voltara-ao-flamengo-em-2027.html"
         }
       ]
     },
@@ -2825,37 +2860,6 @@ window.PORTAL = {
         {
           "n": "Web Vôlei",
           "u": "https://webvolei.com.br/mundial-iranianos-eliminam-o-ziraat-e-estao-na-semi/"
-        }
-      ]
-    },
-    {
-      "id": "nfl-quadro-playoffs-antes-semana-15-aj-brown",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-12-17",
-      "titulo": "NFL: 49ers e Bills lideram as conferências na reta final; A.J. Brown está fora da temporada regular",
-      "linha": "Antes da semana 15, só os 49ers têm algo garantido; Patriots perdem o recebedor e brigam por vaga.",
-      "numero": {
-        "v": "12-1",
-        "l": "campanha dos 49ers, melhor da liga"
-      },
-      "corpo": [
-        "A NFL entra na semana 15 com San Francisco 49ers (12-1) e Buffalo Bills (11-2) nas primeiras posições da NFC e da AFC. Os 49ers são, até aqui, o único time com algo assegurado: o título da NFC Oeste. Pela projeção da NBC Sports/Pro Football Talk, os sete classificados hoje na AFC seriam Bills, Broncos (10-3), Jaguars (9-4), Bengals (9-4), Chiefs (9-4), Browns (8-5) e Steelers (8-5); na NFC, 49ers, Bears (11-2), Giants (7-5-1), Panthers (7-6), Lions (10-3), Vikings (10-3) e Seahawks (8-5). Bills, Jaguars, Broncos, Panthers, Bears, Lions e Vikings podem confirmar vaga já nesta rodada.",
-        "Na parte de baixo, Chargers e Titans (2-11) e Dolphins (1-12) estão eliminados na AFC, e Cardinals, Falcons e Saints, na NFC. Os Dolphins passaram a ocupar a primeira posição do Draft de 2027 depois da vitória dos Chargers sobre os Raiders por 41 a 18. A semana começa nesta quinta-feira (17), com 49ers x Chargers, e tem no sábado (19) o duelo entre Bears e Bills e, no domingo à noite, Lions x Vikings.",
-        "O New England Patriots (7-6) sofreu uma baixa importante: o recebedor A.J. Brown, que voltou à lista de lesionados por um estiramento na coxa, não joga mais na temporada regular e só poderia retornar nos playoffs. Contratado em troca de escolhas de Draft, ele fez apenas quatro jogos pelo time, com 11 recepções para 128 jardas. Também na lista de desfalques recentes estão o quarterback Trevor Lawrence, dos Jaguars, que entrou no protocolo de concussão após a vitória sobre os Steelers na segunda-feira, e o tight end Colston Loveland, dos Bears, com entorse no joelho."
-      ],
-      "fontes": [
-        {
-          "n": "NBC Sports / Pro Football Talk",
-          "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15"
-        },
-        {
-          "n": "NBC Sports Boston",
-          "u": "https://www.nbcsportsboston.com/nfl/new-england-patriots/aj-brown-regular-season-over-treveyon-henderson-activated-injured-reserve/820069/"
-        },
-        {
-          "n": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"
         }
       ]
     },
@@ -8175,11 +8179,11 @@ window.PORTAL = {
       "id": "nfl-2026",
       "cat": "nfl",
       "nome": "NFL 2026",
-      "atualizado": "2026-12-21",
-      "nota": "Temporada regular · semana 15 · inclui Vikings x Lions (domingo à noite); jogos do fim da tarde de domingo e Chiefs x Patriots ainda não incluídos · ordem por aproveitamento",
+      "atualizado": "2026-12-22",
+      "nota": "Temporada regular · semana 15 completa, com Chiefs x Patriots (segunda) · ordem por aproveitamento; Patriots à frente dos Browns no desempate",
       "fonte": {
-        "n": "AP / ClickOnDetroit",
-        "u": "https://www.clickondetroit.com/sports/2026/12/21/lions-defense-delivers-a-27-24-victory-over-the-vikings-to-force-a-tie-for-first-with-the-bears/"
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf"
       },
       "grupos": [
         {
@@ -8199,7 +8203,7 @@ window.PORTAL = {
             [
               "2",
               "Denver Broncos",
-              "10-3"
+              "11-3"
             ],
             [
               "3",
@@ -8209,7 +8213,7 @@ window.PORTAL = {
             [
               "4",
               "Kansas City Chiefs",
-              "9-4"
+              "9-5"
             ],
             [
               "5",
@@ -8223,13 +8227,13 @@ window.PORTAL = {
             ],
             [
               "7",
-              "Cleveland Browns",
+              "New England Patriots",
               "8-6"
             ],
             [
               "8",
-              "New England Patriots",
-              "7-6"
+              "Cleveland Browns",
+              "8-6"
             ],
             [
               "9",
@@ -8601,6 +8605,8 @@ window.PORTAL = {
     "tiago-nunes-tigres-clausura-2027",
     "nba-wembanyama-spurs-sga-thunder-curry-warriors-domingo",
     "gremio-acerta-joao-klauss-la-galaxy-2027",
-    "premier-aston-villa-vence-chelsea-2x0-alysson"
+    "premier-aston-villa-vence-chelsea-2x0-alysson",
+    "neymar-renova-santos-ate-2027-libertadores",
+    "nfl-patriots-23x20-chiefs-devito-hunter-henry"
   ]
 };
