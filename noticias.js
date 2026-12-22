@@ -1,12 +1,12 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-22T12:40:00-03:00",
+  "atualizado": "2026-12-22T18:05:00-03:00",
   "ticker": [
+    "Novorizontino oficializa o meia Eduardo para a estreia na Série A",
+    "Sport anuncia Fábio Matias como técnico para a Série B de 2027",
+    "Guarani reforça a defesa e o meio para a Série C",
     "Neymar renova com o Santos até o fim de 2027 e vai jogar a Libertadores",
-    "Sam Merrill faz 26 e Cavaliers batem os Knicks por 107 a 100",
     "Richarlison encaminha saída do Tottenham para o Trabzonspor",
-    "São Bernardo anuncia Alef Manga para a Série B de 2027",
-    "Bortoleto acelera protótipo LMP3 nas férias em Interlagos",
     "Natal na NBA: Knicks x Spurs abre a rodada de cinco jogos na sexta",
     "Natal na NFL: Packers x Bears abre a rodada às 15h de sexta",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
@@ -88,6 +88,83 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "novorizontino-oficializa-eduardo-ex-mirassol-serie-a-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-22",
+      "destaque": false,
+      "titulo": "Novorizontino oficializa o meia Eduardo, ex-Mirassol, para a estreia na Série A",
+      "linha": "Aos 37 anos, meio-campista assina até dezembro de 2027 e é o sétimo reforço do campeão da Série B",
+      "numero": {
+        "v": "11",
+        "l": "gols de Eduardo pelo Mirassol em 2026"
+      },
+      "corpo": [
+        "O Grêmio Novorizontino oficializou nesta terça-feira (22) a contratação do meio-campista Eduardo, de 37 anos, que defendeu o Mirassol em 2026. O contrato vale até dezembro de 2027, temporada em que o clube do interior paulista vai disputar a Série A do Campeonato Brasileiro pela primeira vez na história.",
+        "Eduardo teve um ano produtivo no Mirassol: marcou oito gols no Brasileirão, dois na Libertadores e um no Campeonato Paulista. Ex-Botafogo, ele é o sétimo reforço anunciado pelo Novorizontino, campeão da Série B de 2026, para a temporada de estreia na elite."
+      ],
+      "fontes": [
+        {
+          "n": "Futebol Interior",
+          "u": "https://www.futebolinterior.com.br/novorizontino-oficializa-contratacao-de-meia-ex-mirassol/"
+        },
+        {
+          "n": "Terra",
+          "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/novorizontino-anuncia-setimo-reforco-para-serie-a-2027-veja-lista,58d2871dd7b3a542a2da24872329ca6eugfbbnkx.html"
+        }
+      ]
+    },
+    {
+      "id": "sport-oficializa-fabio-matias-tecnico-serie-b-2027",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-22",
+      "destaque": false,
+      "titulo": "Sport oficializa Fábio Matias como técnico para a Série B de 2027",
+      "linha": "Treinador de 49 anos, que comandou o CRB no segundo semestre, assina até o fim da próxima temporada",
+      "corpo": [
+        "O Sport anunciou nesta terça-feira (22) Fábio Matias como novo técnico para 2027. O treinador, de 49 anos, assinou contrato até o fim da próxima temporada e chega do CRB, clube que assumiu em julho de 2026 no lugar de Eduardo Barroca e dirigiu na reta final da Série B.",
+        "O Leão não conseguiu o acesso em 2026 e segue na Série B no ano que vem, divisão que também terá Náutico e Santa Cruz — será a primeira vez em 22 anos que os três grandes do Recife jogam a mesma divisão nacional. Fábio Matias já trabalhou no futebol paranaense, à frente do Coritiba."
+      ],
+      "fontes": [
+        {
+          "n": "Futebol Interior",
+          "u": "https://www.futebolinterior.com.br/sport-oficializado-fabio-mathias-2027/"
+        },
+        {
+          "n": "Folha de Pernambuco",
+          "u": "https://www.folhape.com.br/esportes/trio-de-ferro-voltara-a-disputar-mesma-divisao-apos-22-anos/523064/"
+        },
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/coritiba/coritiba-anuncia-fabio-matias-como-novo-tecnico-e-confirma-estreia-neste-domingo/"
+        }
+      ]
+    },
+    {
+      "id": "guarani-anuncia-ericson-vinicius-balieiro-serie-c-2027",
+      "cat": "futebol",
+      "comp": "Série C",
+      "data": "2026-12-22",
+      "destaque": false,
+      "titulo": "Guarani anuncia zagueiro Ericson e volante Vinicius Balieiro para a Série C",
+      "linha": "Dupla de 27 anos chega do Botafogo-SP e da Chapecoense com contrato até o fim do torneio nacional",
+      "corpo": [
+        "O Guarani apresentou nesta terça-feira (22) dois reforços para a temporada 2027: o zagueiro Ericson e o volante Vinicius Balieiro, ambos de 27 anos. Os dois assinaram contrato até o encerramento da Série C do Campeonato Brasileiro, competição que o Bugre volta a disputar no próximo ano.",
+        "Formado nas categorias de base do Grêmio, Ericson passou as últimas cinco temporadas no Botafogo-SP, onde fez mais de 100 partidas. Vinicius Balieiro defendeu a Chapecoense nos dois últimos anos e tem passagens por Ituano e Santos. A Série C de 2027 terá 24 clubes, entre eles o paranaense Londrina."
+      ],
+      "fontes": [
+        {
+          "n": "VTV News",
+          "u": "https://vtvnews.com.br/noticias/esportes/guarani-anuncia-ericson-e-vinicius-balieiro-cc/"
+        },
+        {
+          "n": "Tribuna de Jundiaí",
+          "u": "https://tribunadejundiai.com.br/mais/esportes/brasileirao-serie-c-2027-lista-dos-24-clubes-foi-definida-veja-todos/"
+        }
+      ]
+    },
     {
       "id": "nba-cavaliers-107x100-knicks-merrill-26",
       "cat": "basquete",
@@ -173,29 +250,6 @@ window.PORTAL = {
         {
           "n": "Lance!",
           "u": "https://www.lance.com.br/formula-1/gabriel-bortoleto-aproveita-ferias-no-autodromo-de-interlagos.html"
-        }
-      ]
-    },
-    {
-      "id": "operario-anuncia-raynan-marlon-rodrigo-rodrigues-clinton-2027",
-      "cat": "futebol",
-      "comp": "Operário-PR",
-      "data": "2026-12-09",
-      "titulo": "Operário anuncia quatro reforços e traz de volta Rodrigo Rodrigues para 2027",
-      "linha": "Volante Raynan Martins, meia Marlon, campeão da Série B pelo Novorizontino, e o nigeriano Clinton também chegam",
-      "corpo": [
-        "O Operário Ferroviário anunciou um pacote de quatro reforços para a temporada 2027. Chegam o volante Raynan Martins, de 25 anos, que estava no Figueirense; o meia Marlon, de 36, curitibano que conquistou a Série B de 2026 pelo Novorizontino; o atacante Rodrigo Rodrigues, de 26, de volta a Ponta Grossa depois de passagens por Mirassol e Cuiabá; e o atacante nigeriano Clinton, de 24, que defendeu o Brusque e já atuou por Cianorte, Londrina e clubes de Portugal.",
-        "Rodrigo Rodrigues conhece bem a casa: jogou pelo Fantasma em 2024 e 2025 e foi campeão paranaense. O elenco se reapresentou no dia 14 para a pré-temporada.",
-        "O primeiro compromisso de 2027 é a estreia no Paranaense, em 6 de janeiro, contra o Maringá, no Germano Krüger. O Operário, bicampeão estadual, terminou a Série B de 2026 em 10º lugar, com 57 pontos."
-      ],
-      "fontes": [
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
-        },
-        {
-          "n": "UmDois Esportes",
-          "u": "https://www.umdoisesportes.com.br/campeonatos/paranaense/campeonato-paranaense-tem-horarios-e-datas-da-1a-rodada-confirmadas-veja-a-tabela/"
         }
       ]
     },
@@ -1335,29 +1389,6 @@ window.PORTAL = {
         {
           "n": "Lance!",
           "u": "https://www.lance.com.br/sao-paulo/sao-paulo-gustavo-santana-recebe-proposta-de-clube-italiano-e-define-futuro.html"
-        }
-      ]
-    },
-    {
-      "id": "palmeiras-jefte-suspenso-doping-dois-anos",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-18",
-      "titulo": "Lateral Jefté, do Palmeiras, é suspenso por dois anos por doping",
-      "linha": "Tribunal antidopagem não aceitou a tese de ingestão acidental de furosemida; clube já havia suspendido contrato e salários",
-      "numero": {
-        "v": "2",
-        "l": "anos de suspensão aplicados a Jefté"
-      },
-      "corpo": [
-        "O lateral-esquerdo Jefté, de 22 anos, foi condenado a dois anos de suspensão pelo Tribunal de Justiça Desportiva Antidopagem (TJD-AD) depois de testar positivo para furosemida, substância diurética proibida. A defesa alegou ingestão acidental, mas o tribunal considerou que a tese não foi comprovada.",
-        "O Palmeiras já tinha suspendido o contrato e o pagamento de salários do jogador em outubro. Jefté chegou ao clube em agosto de 2025, contratado por 6 milhões de euros, com vínculo até julho de 2030.",
-        "O lateral não entra em campo desde junho, quando passou por uma cirurgia no joelho. Com a punição, ele fica afastado das competições oficiais por todo o período definido pelo tribunal."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/palmeiras/jefte-do-palmeiras-e-condenado-por-doping-e-recebe-suspensao-de-dois-anos.html"
         }
       ]
     },
@@ -2888,33 +2919,6 @@ window.PORTAL = {
         {
           "n": "Band",
           "u": "https://www.band.com.br/esportes/futebol/paranaense-2027-veja-os-jogos-da-primeira-rodada-e-o-regulamento"
-        }
-      ]
-    },
-    {
-      "id": "botafogo-pezzolano-serie-b-2027-sem-tecnico",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-17",
-      "titulo": "Botafogo negocia com Pezzolano; Série B 2027 ainda tem três clubes sem técnico",
-      "linha": "Rebaixado, o clube carioca quer fechar treinador e diretor de futebol até o Natal; Sport e Athletic também buscam comandante.",
-      "corpo": [
-        "Rebaixado no Brasileirão, o Botafogo abriu negociações com o uruguaio Paulo Pezzolano para comandar a equipe na Série B de 2027, segundo a Rádio Bandeirantes. O clube também avalia o executivo Pedro Martins, que deixou o Fortaleza no início de dezembro, para a direção de futebol. Os dois trabalharam juntos na reestruturação do Cruzeiro, campeão da Série B em 2022, e a intenção é concluir as contratações até o Natal.",
-        "Pezzolano, de 43 anos, foi demitido pelo Internacional em setembro, após 46 jogos, e tem passagens por Valladolid (Espanha) e Watford (Inglaterra). O Botafogo está sem técnico desde 7 de dezembro, quando Tite deixou o cargo depois de 11 partidas, com duas vitórias, dois empates e sete derrotas; a diretoria disse buscar um nome com experiência em Série B e histórico de acesso.",
-        "Além do Botafogo, Sport e Athletic são os únicos clubes da Série B 2027 que ainda não anunciaram treinador. Entre os que já definiram, estão o Operário-PR, com Alberto Valentim, o Maringá, com Ivan Campanari, o Santa Cruz, com Zé Ricardo, e o Ceará, com Alex de Souza."
-      ],
-      "fontes": [
-        {
-          "n": "Band",
-          "u": "https://www.band.com.br/esportes/futebol/times/botafogo/botafogo-esta-entre-os-3-times-da-serie-b-sem-tecnico-mas-ja-definiu-alvo"
-        },
-        {
-          "n": "Super Rádio Tupi",
-          "u": "https://www.tupi.fm/esportes/botafogo/botafogo-pezzolano-pedro-martins-tecnico-diretor-2027/"
-        },
-        {
-          "n": "Super Rádio Tupi",
-          "u": "https://www.tupi.fm/esportes/botafogo-novo-tecnico-serie-b-2027-nomes-cotados/"
         }
       ]
     },
@@ -9337,6 +9341,8 @@ window.PORTAL = {
     "neymar-renova-santos-ate-2027-libertadores",
     "nfl-patriots-23x20-chiefs-devito-hunter-henry",
     "bortoleto-ferias-interlagos-lmp3-eurocup3",
-    "richarlison-acordo-trabzonspor-tottenham"
+    "richarlison-acordo-trabzonspor-tottenham",
+    "novorizontino-oficializa-eduardo-ex-mirassol-serie-a-2027",
+    "sport-oficializa-fabio-matias-tecnico-serie-b-2027"
   ]
 };
