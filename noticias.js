@@ -1,14 +1,14 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-22T06:40:00-03:00",
+  "atualizado": "2026-12-22T12:40:00-03:00",
   "ticker": [
     "Neymar renova com o Santos até o fim de 2027 e vai jogar a Libertadores",
-    "Patriots batem os Chiefs por 23 a 20 com TD de Hunter Henry a 8 segundos do fim",
-    "Doncic faz 39 e Lakers vencem Pacers por 109 a 108: cinco vitórias seguidas",
-    "Bahia e Inter chegam a acordo pela venda do volante Bruno Gomes",
-    "Alysson marca duas vezes e Aston Villa vence o Chelsea em Stamford Bridge",
+    "Sam Merrill faz 26 e Cavaliers batem os Knicks por 107 a 100",
+    "Richarlison encaminha saída do Tottenham para o Trabzonspor",
+    "São Bernardo anuncia Alef Manga para a Série B de 2027",
+    "Bortoleto acelera protótipo LMP3 nas férias em Interlagos",
     "Natal na NBA: Knicks x Spurs abre a rodada de cinco jogos na sexta",
-    "Boxing Day: Newcastle x Manchester City fecha a rodada de sábado na Premier",
+    "Natal na NFL: Packers x Bears abre a rodada às 15h de sexta",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
@@ -22,6 +22,18 @@ window.PORTAL = {
       "fonte": {
         "n": "CBS Sports",
         "u": "https://cbssports.com/nba/news/2026-nba-christmas-day-schedule-rankings"
+      }
+    },
+    {
+      "d": "25/12 · 15h",
+      "t": "Packers x Bears abre o Natal da NFL",
+      "nota": [
+        "A NFL tem três jogos no dia de Natal. O primeiro é Green Bay Packers x Chicago Bears, em Chicago, às 15h (de Brasília), com transmissão da Netflix. Depois vêm Bills x Broncos (18h30) e Rams x Seahawks (22h15)."
+      ],
+      "rel": "nfl-lions-27x24-vikings-empatam-bears-nfc-norte",
+      "fonte": {
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/schedule/_/week/16"
       }
     },
     {
@@ -76,6 +88,144 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "nba-cavaliers-107x100-knicks-merrill-26",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-21",
+      "titulo": "Sam Merrill acerta oito bolas de três e Cavaliers derrotam os Knicks em Cleveland",
+      "linha": "Sem Jalen Brunson, Nova York fica para trás desde o início e perde por 107 a 100",
+      "placar": {
+        "a": "Cavaliers",
+        "pa": "107",
+        "b": "Knicks",
+        "pb": "100",
+        "nota": "NBA · temporada regular · Cleveland"
+      },
+      "corpo": [
+        "O Cleveland Cavaliers venceu o New York Knicks por 107 a 100 na noite desta segunda-feira, em casa. O destaque foi o ala Sam Merrill, que fez 26 pontos, sua melhor marca na temporada, com oito cestas de três. Evan Mobley somou 22 pontos e 12 rebotes, e Donovan Mitchell anotou 18.",
+        "Cleveland liderou o placar do começo ao fim. Uma sequência de 13 pontos seguidos abriu 21 a 7 ainda no primeiro quarto, e a vantagem chegou a 16 pontos (93 a 77) no último período. Os Knicks, sem o armador Jalen Brunson, poupado por dores no punho esquerdo, reagiram no fim, mas não passaram de uma diferença de um dígito. Karl-Anthony Towns teve 22 pontos e 19 rebotes.",
+        "Com o resultado, os Cavaliers chegaram a 13 vitórias e 17 derrotas e ocupam a 8ª posição do Leste. Os Knicks caíram para 15-14, em 7º."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nba/recap/_/gameId/401910160"
+        },
+        {
+          "n": "ESPN — classificação",
+          "u": "https://www.espn.com/nba/standings"
+        }
+      ]
+    },
+    {
+      "id": "richarlison-acordo-trabzonspor-tottenham",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-21",
+      "titulo": "Richarlison encaminha saída do Tottenham para o Trabzonspor, da Turquia",
+      "linha": "Imprensa inglesa fala em acordo verbal e exames médicos nesta semana; negociação com o Vasco não avançou",
+      "corpo": [
+        "O atacante Richarlison está perto de deixar o Tottenham rumo ao Trabzonspor, da Turquia. Segundo a Sky Sports, o clube inglês aceitou uma proposta de 10 milhões de euros fixos, mais 2 milhões em bônus e 20% de uma futura venda. O jornalista Tom Barclay informou que já existe acordo verbal e que os exames médicos estão previstos para esta semana, com a assinatura do contrato logo depois.",
+        "Até a noite de segunda-feira (21), nenhum dos clubes havia feito anúncio oficial. O brasileiro chegou a ser procurado pelo Vasco, mas a conversa terminou sem consenso interno no clube carioca, segundo o Lance!."
+      ],
+      "fontes": [
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-segunda-feira-21-de-dezembro/"
+        },
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/futebol-internacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-segunda-feira-21-12.html"
+        }
+      ]
+    },
+    {
+      "id": "sao-bernardo-anuncia-alef-manga-serie-b-2027",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-21",
+      "titulo": "São Bernardo anuncia o atacante Alef Manga para o Paulistão e a Série B de 2027",
+      "linha": "Jogador deixa o Remo e reforça o time do ABC na estreia na segunda divisão nacional",
+      "corpo": [
+        "O São Bernardo FC anunciou nesta segunda-feira (21) a contratação do atacante Alef Manga, que estava no Remo. O jogador vai defender o clube do ABC paulista no Campeonato Paulista e na Série B do Brasileiro em 2027.",
+        "Duração do contrato e valores não foram divulgados. A contratação faz parte da montagem do elenco para a temporada em que o São Bernardo disputa a segunda divisão nacional, a mesma competição de Operário, Londrina e outros clubes do Sul."
+      ],
+      "fontes": [
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/resumo-de-segunda-veja-as-novidades-do-mercado-da-bola"
+        }
+      ]
+    },
+    {
+      "id": "bortoleto-ferias-interlagos-lmp3-eurocup3",
+      "cat": "automobilismo",
+      "comp": "Fórmula 1",
+      "data": "2026-12-21",
+      "titulo": "Nas férias, Bortoleto acelera protótipo e monoposto em Interlagos",
+      "linha": "Piloto da Audi andou com um Eurocup-3 e um Ligier LMP3 antes da pré-temporada de 2027",
+      "corpo": [
+        "Gabriel Bortoleto aproveitou a folga de fim de ano para voltar à pista. Nesta segunda-feira (21), o piloto da Audi na Fórmula 1 guiou um monoposto da Eurocup-3 e um protótipo Ligier LMP3, de endurance, no Autódromo de Interlagos, em São Paulo. Gaetano di Mauro, da Stock Car, e Francesco di Mauro, ex-treinador de Bortoleto, acompanharam a atividade.",
+        "O próximo compromisso oficial do brasileiro é a pré-temporada da F1, em fevereiro de 2027. A primeira corrida do ano está marcada para 14 de março, num calendário de 24 GPs e dez corridas sprint."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/formula-1/gabriel-bortoleto-aproveita-ferias-no-autodromo-de-interlagos.html"
+        }
+      ]
+    },
+    {
+      "id": "operario-anuncia-raynan-marlon-rodrigo-rodrigues-clinton-2027",
+      "cat": "futebol",
+      "comp": "Operário-PR",
+      "data": "2026-12-09",
+      "titulo": "Operário anuncia quatro reforços e traz de volta Rodrigo Rodrigues para 2027",
+      "linha": "Volante Raynan Martins, meia Marlon, campeão da Série B pelo Novorizontino, e o nigeriano Clinton também chegam",
+      "corpo": [
+        "O Operário Ferroviário anunciou um pacote de quatro reforços para a temporada 2027. Chegam o volante Raynan Martins, de 25 anos, que estava no Figueirense; o meia Marlon, de 36, curitibano que conquistou a Série B de 2026 pelo Novorizontino; o atacante Rodrigo Rodrigues, de 26, de volta a Ponta Grossa depois de passagens por Mirassol e Cuiabá; e o atacante nigeriano Clinton, de 24, que defendeu o Brusque e já atuou por Cianorte, Londrina e clubes de Portugal.",
+        "Rodrigo Rodrigues conhece bem a casa: jogou pelo Fantasma em 2024 e 2025 e foi campeão paranaense. O elenco se reapresentou no dia 14 para a pré-temporada.",
+        "O primeiro compromisso de 2027 é a estreia no Paranaense, em 6 de janeiro, contra o Maringá, no Germano Krüger. O Operário, bicampeão estadual, terminou a Série B de 2026 em 10º lugar, com 57 pontos."
+      ],
+      "fontes": [
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
+        },
+        {
+          "n": "UmDois Esportes",
+          "u": "https://www.umdoisesportes.com.br/campeonatos/paranaense/campeonato-paranaense-tem-horarios-e-datas-da-1a-rodada-confirmadas-veja-a-tabela/"
+        }
+      ]
+    },
+    {
+      "id": "relembre-fabinho-arapoti-artilheiro-copa-das-nacoes-futsal",
+      "cat": "futsal",
+      "comp": "Seleção de Futsal",
+      "data": "2026-10-18",
+      "titulo": "Relembre: paranaense de Arapoti, Fabinho foi artilheiro do Brasil no tri da Copa das Nações",
+      "linha": "Pivô do Palma marcou duas vezes na final contra o Afeganistão, em São José dos Pinhais",
+      "numero": {
+        "v": "6 x 0",
+        "l": "Brasil na final contra o Afeganistão"
+      },
+      "corpo": [
+        "Retrospectiva: no dia 18 de outubro, a seleção brasileira de futsal goleou o Afeganistão por 6 a 0, no Ginásio Max Rosenmann, em São José dos Pinhais, e conquistou pela terceira vez a Copa das Nações. O pivô Fabinho, nascido em Arapoti, nos Campos Gerais, abriu o placar e fez também o segundo gol. Leandro Lino, Cléber, Serginho e Rufinho completaram a goleada.",
+        "Com três gols no torneio, Fabinho dividiu a artilharia com Leandro Lino e Cléber. O Brasil, comandado por Marquinhos Xavier, foi campeão invicto, com vitória por 3 a 0 sobre o Japão na semifinal.",
+        "Fabinho começou a se destacar no Joinville e, desde 2023, defende o Palma, da Espanha, onde soma três títulos seguidos da Champions League de futsal. Em 2025, foi eleito o melhor jogador do mundo pelo Jako Futsal Awards."
+      ],
+      "fontes": [
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/paranaense-e-campeao-e-artilheiro-pela-selecao-brasileira-de-futsal/"
+        },
+        {
+          "n": "ABC do ABC",
+          "u": "https://www.abcdoabc.com.br/brasil-goleia-afeganistao-copa-nacoes-futsal/"
+        }
+      ]
+    },
     {
       "id": "neymar-renova-santos-ate-2027-libertadores",
       "cat": "futebol",
@@ -2864,54 +3014,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "bundesliga-artilharia-schick-fullkrug-2026-27",
-      "cat": "mundial",
-      "comp": "Bundesliga",
-      "data": "2026-12-16",
-      "titulo": "Sem Kane, Schick lidera a corrida pela artilharia da Bundesliga; Füllkrug é o segundo",
-      "linha": "Atacante do Leverkusen marcou em 11 dos 13 jogos e tem 13 gols, recorde do clube nesta altura do campeonato.",
-      "corpo": [
-        "Com Harry Kane fora por lesão de longa duração, a disputa pela artilharia do Campeonato Alemão 2026/27 ficou aberta. Depois de 13 rodadas, quem lidera é o tcheco Patrik Schick, do Bayer Leverkusen: ele balançou a rede em 11 das 13 partidas e soma 13 gols, a melhor marca de um jogador do clube nesse ponto de uma temporada.",
-        "O alemão Niclas Füllkrug, emprestado ao Werder Bremen desde o meio do ano, tem 11 gols desde o retorno. Logo atrás aparecem Younes Ebnoutalib, do Eintracht Frankfurt, e Phillip Tietz, do Mainz, com 8 cada; Igor Matanović, do Freiburg, também está na briga. Ebnoutalib fez três gols na estreia da liga e marcou outros cinco na Copa da Alemanha, incluindo um hat-trick contra o Borussia Dortmund.",
-        "Füllkrug foi o último artilheiro da Bundesliga que não se chamava Kane: dividiu o prêmio com Nkunku em 2022/23, com 16 gols. Schick já foi vice-artilheiro duas vezes, em 2021/22 e 2024/25."
-      ],
-      "fontes": [
-        {
-          "n": "Bundesliga",
-          "u": "https://www.bundesliga.com/en/bundesliga/news/ebnoutalib-matanovic-tietz-in-top-scorers-race-2026-27-40425"
-        }
-      ]
-    },
-    {
-      "id": "nba-tatum-celtics-oitava-vitoria-seguida",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-16",
-      "titulo": "Tatum acerta bola de três decisiva e Celtics chegam a oito vitórias seguidas",
-      "linha": "Campeão da Copa NBA bate os Wizards por 119 a 114 e segue no topo do Leste; noite teve 13 jogos.",
-      "placar": {
-        "a": "Celtics",
-        "pa": "119",
-        "b": "Wizards",
-        "pb": "114",
-        "nota": "NBA · temporada regular"
-      },
-      "corpo": [
-        "O Boston Celtics ampliou para oito a sequência de vitórias na NBA nesta quarta-feira (16) ao vencer o Washington Wizards por 119 a 114. Jayson Tatum, eleito o melhor jogador da Copa NBA no fim de semana, marcou 36 pontos e acertou a bola de três que colocou Boston à frente a 22,7 segundos do fim. Pelos Wizards, Anthony Davis fez 31 pontos e pegou 19 rebotes, e o calouro AJ Dybantsa somou 19.",
-        "Com o resultado, os Celtics chegaram a 19 vitórias e 8 derrotas e seguem na liderança da Conferência Leste. Na mesma noite, o San Antonio Spurs, melhor campanha da liga, venceu o Toronto Raptors por 106 a 93 com 26 pontos e 16 rebotes de Victor Wembanyama, e o New York Knicks ganhou do New Orleans Pelicans por 114 a 113, com 25 pontos e 12 assistências de Jalen Brunson."
-      ],
-      "fontes": [
-        {
-          "n": "CBS Sports",
-          "u": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261216_WAS@BOS/"
-        },
-        {
-          "n": "CBS Sports",
-          "u": "https://www.cbssports.com/nba/scoreboard/20261216/"
-        }
-      ]
-    },
-    {
       "id": "boschilia-proposta-china-saida-operario",
       "cat": "futebol",
       "comp": "Operário-PR",
@@ -3416,37 +3518,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "balanco-premier-league-2026-27-arsenal-lider-15-rodadas",
-      "cat": "mundial",
-      "comp": "Premier League",
-      "data": "2026-12-14",
-      "titulo": "Balanço: Arsenal abre seis pontos na liderança da Premier League após 15 rodadas",
-      "linha": "Gunners somam 34 pontos; Manchester United está na zona de rebaixamento e promovidos Hull e Coventry surpreendem em lados opostos.",
-      "numero": {
-        "v": "6",
-        "l": "pontos de vantagem do Arsenal"
-      },
-      "corpo": [
-        "Depois de 15 das 38 rodadas, o Arsenal lidera a Premier League 2026/27 com 34 pontos, seis à frente do Manchester City, que tem 28. Brighton (27), Liverpool (26) e Brentford (25) completam o pelotão de cima. O Brighton tem o melhor saldo de gols da competição até aqui, com +17.",
-        "Entre os recém-promovidos, o Hull City aparece em 6º lugar, com 24 pontos, enquanto o Coventry City, com 15, ocupa a 15ª posição. Na parte de baixo, a situação mais chamativa é a do Manchester United: 19º colocado, com apenas 11 pontos, ao lado do lanterna Crystal Palace. Ipswich Town, 18º com 12 pontos, fecha a zona de rebaixamento.",
-        "O campeonato tem rodada no fim de semana, antes da maratona de fim de ano. O principal jogo é justamente Arsenal x Manchester United, no domingo (20), no Emirates."
-      ],
-      "fontes": [
-        {
-          "n": "VAVEL",
-          "u": "https://www.vavel.com/en/data/premier-league/standings/"
-        },
-        {
-          "n": "theScore",
-          "u": "https://www.thescore.com/epl/news/3685077/man-city-thrash-bradford-to-reach-league-cup-semifinals"
-        },
-        {
-          "n": "Sportschau",
-          "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/se121880/2026-2027/spiele-und-ergebnisse"
-        }
-      ]
-    },
-    {
       "id": "balanco-serie-a-2026-27-lazio-gattuso-invicta-lider",
       "cat": "mundial",
       "comp": "Serie A italiana",
@@ -3620,37 +3691,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "balanco-bundesliga-2026-27-dortmund-lider-bayern-quarto",
-      "cat": "mundial",
-      "comp": "Bundesliga",
-      "data": "2026-12-13",
-      "titulo": "Balanço: Dortmund de Kovac lidera a Bundesliga e Bayern é só o quarto",
-      "linha": "Após 13 rodadas, BVB tem 30 pontos; Leverkusen e Freiburg vêm logo atrás, e o Bayern tem quatro a menos.",
-      "numero": {
-        "v": "30",
-        "l": "pontos do Dortmund em 13 rodadas"
-      },
-      "corpo": [
-        "O Borussia Dortmund chega à reta final de 2026 na liderança da Bundesliga. Comandado por Niko Kovac, o time soma 30 pontos em 13 rodadas, depois de vencer o Augsburg por 4 a 2 na última rodada, com gols de Fábio Silva, Nmecha e Guirassy, além de um contra. O Bayer Leverkusen é o segundo, com 28, e o Freiburg, o terceiro, com 27.",
-        "O Bayern de Munique, que perdeu para o Hoffenheim no último fim de semana, aparece em quarto, com 26 pontos, apesar de ter o melhor saldo do campeonato (+19). O RB Leipzig, com 22, fecha o G5. Na parte de baixo, o Borussia Mönchengladbach é o lanterna, com apenas 6 pontos, atrás do Union Berlin, com 7.",
-        "A 14ª rodada, a última antes da pausa de inverno, começa na sexta-feira (18), com Bayern x Werder Bremen. O destaque é RB Leipzig x Dortmund, no sábado (19)."
-      ],
-      "fontes": [
-        {
-          "n": "Sportschau",
-          "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/se121877/2026-2027/tabelle"
-        },
-        {
-          "n": "Flashscore",
-          "u": "https://www.flashscore.de/news/borussia-dortmund-bleibt-spitzenreiter-starker-moore-entzaubert-rb-leipzig/8AkQY6KF/"
-        },
-        {
-          "n": "Hessenschau",
-          "u": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"
-        }
-      ]
-    },
-    {
       "id": "balanco-ligue-1-2026-27-psg-oito-pontos-copa-da-franca",
       "cat": "mundial",
       "comp": "Ligue 1",
@@ -3712,40 +3752,6 @@ window.PORTAL = {
         {
           "n": "Times Brasil",
           "u": "https://timesbrasil.com.br/esportes/mundial-de-clubes-de-volei-feminino-2026-comeca-nesta-terca-feira/"
-        }
-      ]
-    },
-    {
-      "id": "bundesliga-hoffenheim-bayern",
-      "cat": "mundial",
-      "comp": "Bundesliga",
-      "data": "2026-12-13",
-      "titulo": "Bayern perde pela primeira vez na Bundesliga e cai para o quarto lugar; Dortmund lidera",
-      "linha": "Hoffenheim venceu por 3 a 1 e encerrou série de 32 jogos sem derrota do Bayern fora de casa.",
-      "placar": {
-        "a": "Hoffenheim",
-        "pa": "3",
-        "b": "Bayern",
-        "pb": "1",
-        "nota": "Bundesliga · 13ª rodada · Sinsheim"
-      },
-      "corpo": [
-        "O Bayern de Munique sofreu a primeira derrota no Campeonato Alemão de 2026/27. No domingo (13), em Sinsheim, o Hoffenheim venceu por 3 a 1, com dois gols de Hlozek e um de Asllani; Nathaniel Brown marcou para os bávaros. O time de Munique, que não contou com Kane, Musiala, Olise e Kimmich, viu terminar uma série de 32 partidas sem perder como visitante.",
-        "Quem aproveitou foi o Borussia Dortmund. No sábado (12), o time aurinegro fez 4 a 2 no Augsburg, com os quatro gols saindo de jogadas de bola parada, e assumiu a ponta com 30 pontos. O Bayer Leverkusen é o segundo, com 28, e o Bayern caiu para o quarto lugar, quatro pontos atrás do líder.",
-        "A 14ª rodada, a última antes da pausa de inverno, tem Bayern x Werder Bremen na sexta-feira (18) e RB Leipzig x Borussia Dortmund no sábado (19), às 14h30 (de Brasília)."
-      ],
-      "fontes": [
-        {
-          "n": "FC Bayern",
-          "u": "https://fcbayern.com/en/news/matchreports/2026/12/match-report-bundesliga-tsg-hoffenheim-v-fc-bayern-131226"
-        },
-        {
-          "n": "Stuttgarter Zeitung",
-          "u": "https://www.stuttgarter-zeitung.de/sport/fussball-bundesliga-13-bei-hoffenheim-fc-bayern-kassiert-erste-saisonniederlage-79852583.html"
-        },
-        {
-          "n": "Volksstimme",
-          "u": "https://www.volksstimme.de/panorama/bvb-schlagt-augsburg-und-sichert-tabellenfuhrung-4373026"
         }
       ]
     },
@@ -6099,35 +6105,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "relembre-nfl-maracana-ravens-cowboys",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-09-27",
-      "titulo": "Relembre: Ravens vencem Cowboys no último lance e NFL leva o maior público do ano ao Maracanã",
-      "linha": "Field goal de 56 jardas de Tyler Loop decidiu o primeiro jogo da liga no Rio, diante de 72.792 torcedores.",
-      "placar": {
-        "a": "Ravens",
-        "pa": "34",
-        "b": "Cowboys",
-        "pb": "31",
-        "nota": "NFL · semana 3 · Maracanã"
-      },
-      "corpo": [
-        "O terceiro jogo de temporada regular da NFL no Brasil, e o primeiro no Rio de Janeiro, terminou com vitória do Baltimore Ravens sobre o Dallas Cowboys por 34 a 31, em 27 de setembro, no Maracanã. O duelo teve três trocas de liderança. Dallas empatou com um field goal a cerca de sete segundos do fim, e Tyler Loop respondeu com um chute de 56 jardas no último lance para dar a vitória a Baltimore. Derrick Henry anotou dois touchdowns corridos pelos Ravens.",
-        "O público de 72.792 pessoas ocupou cerca de 94% da capacidade do estádio e superou em 311 torcedores o de Flamengo x Cruzeiro pela Libertadores (72.481), tornando-se o maior do Maracanã em 2026. Antes do Rio, a liga já havia levado partidas a São Paulo em 2024 e 2025."
-      ],
-      "fontes": [
-        {
-          "n": "Times Brasil",
-          "u": "https://timesbrasil.com.br/esportes/nfl-supera-flamengo-leva-727-mil-torcedores-ao-maracana-e-estabelece-maior-publico-do-estadio-em-2026/"
-        },
-        {
-          "n": "Gazeta Esportiva",
-          "u": "https://www.gazetaesportiva.com/?p=3863074"
-        }
-      ]
-    },
-    {
       "id": "balanco-2026-copa-mundo-basquete-feminino-eua-brasil-fora",
       "cat": "basquete",
       "comp": "FIBA",
@@ -8374,11 +8351,11 @@ window.PORTAL = {
       "id": "nba-2026-27",
       "cat": "basquete",
       "nome": "NBA 2026/27",
-      "atualizado": "2026-12-19",
-      "nota": "Temporada regular · após os jogos de sexta-feira (18/12) · ordem por aproveitamento",
+      "atualizado": "2026-12-22",
+      "nota": "Temporada regular · após os jogos de segunda-feira (21/12) · ordem por aproveitamento",
       "fonte": {
         "n": "ESPN",
-        "u": "https://www.espn.com/nba/table"
+        "u": "https://www.espn.com/nba/standings"
       },
       "grupos": [
         {
@@ -8393,77 +8370,77 @@ window.PORTAL = {
             [
               "1",
               "Boston Celtics",
-              "20-8"
+              "21-8"
             ],
             [
               "2",
-              "Philadelphia 76ers",
-              "19-9"
+              "Miami Heat",
+              "20-9"
             ],
             [
               "3",
-              "Miami Heat",
-              "18-9"
+              "Philadelphia 76ers",
+              "19-10"
             ],
             [
               "4",
               "Atlanta Hawks",
-              "16-10"
+              "17-11"
             ],
             [
               "5",
               "Detroit Pistons",
-              "16-11"
+              "16-12"
             ],
             [
               "6",
               "Orlando Magic",
-              "14-12"
+              "15-13"
             ],
             [
               "7",
               "New York Knicks",
-              "15-13"
+              "15-14"
             ],
             [
               "8",
-              "Chicago Bulls",
-              "12-15"
+              "Cleveland Cavaliers",
+              "13-17"
             ],
             [
               "9",
               "Toronto Raptors",
-              "11-16"
+              "12-16"
             ],
             [
               "10",
-              "Indiana Pacers",
-              "11-16"
+              "Chicago Bulls",
+              "12-17"
             ],
             [
               "11",
-              "Cleveland Cavaliers",
-              "11-17"
+              "Indiana Pacers",
+              "12-17"
             ],
             [
               "12",
-              "Washington Wizards",
-              "10-18"
+              "Brooklyn Nets",
+              "11-18"
             ],
             [
               "13",
               "Charlotte Hornets",
-              "9-17"
+              "10-18"
             ],
             [
               "14",
-              "Brooklyn Nets",
-              "9-18"
+              "Washington Wizards",
+              "10-19"
             ],
             [
               "15",
               "Milwaukee Bucks",
-              "5-24"
+              "5-26"
             ]
           ]
         },
@@ -8479,77 +8456,77 @@ window.PORTAL = {
             [
               "1",
               "San Antonio Spurs",
-              "23-6"
+              "25-6"
             ],
             [
               "2",
               "Los Angeles Lakers",
-              "21-6"
+              "23-6"
             ],
             [
               "3",
               "Houston Rockets",
-              "21-7"
+              "21-8"
             ],
             [
               "4",
               "Minnesota Timberwolves",
-              "20-9"
+              "20-10"
             ],
             [
               "5",
               "Memphis Grizzlies",
-              "19-10"
+              "20-11"
             ],
             [
               "6",
-              "Portland Trail Blazers",
+              "Dallas Mavericks",
               "16-11"
             ],
             [
               "7",
-              "Dallas Mavericks",
-              "15-11"
+              "Portland Trail Blazers",
+              "17-12"
             ],
             [
               "8",
               "Denver Nuggets",
-              "14-11"
+              "15-12"
             ],
             [
               "9",
               "Oklahoma City Thunder",
-              "14-13"
+              "15-13"
             ],
             [
               "10",
               "Golden State Warriors",
-              "14-13"
+              "15-13"
             ],
             [
               "11",
               "Phoenix Suns",
-              "13-14"
+              "15-14"
             ],
             [
               "12",
               "New Orleans Pelicans",
-              "8-21"
+              "8-23"
             ],
             [
               "13",
               "Utah Jazz",
-              "7-22"
+              "7-23"
             ],
             [
               "14",
               "LA Clippers",
-              "5-21"
+              "5-23"
             ],
             [
               "15",
               "Sacramento Kings",
-              "4-22"
+              "4-24"
             ]
           ]
         }
@@ -9358,6 +9335,8 @@ window.PORTAL = {
     "gremio-acerta-joao-klauss-la-galaxy-2027",
     "premier-aston-villa-vence-chelsea-2x0-alysson",
     "neymar-renova-santos-ate-2027-libertadores",
-    "nfl-patriots-23x20-chiefs-devito-hunter-henry"
+    "nfl-patriots-23x20-chiefs-devito-hunter-henry",
+    "bortoleto-ferias-interlagos-lmp3-eurocup3",
+    "richarlison-acordo-trabzonspor-tottenham"
   ]
 };
