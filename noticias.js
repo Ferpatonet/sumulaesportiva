@@ -1,14 +1,14 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-21T18:07:00-03:00",
+  "atualizado": "2026-12-21T21:40:00-03:00",
   "ticker": [
-    "Tiago Nunes, campeão da Sul-Americana pelo Athletico, é o novo técnico do Tigres",
-    "Wembanyama faz 27 pontos e 12 rebotes, e Spurs chegam a 24 vitórias na NBA",
-    "Shai marca 34 e Thunder vence os Hawks em Atlanta; Curry faz 31 contra os Bucks",
-    "Operário monta elenco de 2027 com quatro reforços para o Paranaense",
+    "Alysson marca duas vezes e Aston Villa vence o Chelsea por 2 a 0 em Stamford Bridge",
+    "Porto bate o Famalicão por 4 a 3 e passa o Natal na liderança em Portugal",
+    "Grêmio acerta a contratação do centroavante João Klauss, do LA Galaxy",
     "Chiefs x Patriots fecha a semana 15 da NFL nesta segunda, às 22h15",
-    "Corinthians e Yuri Alberto encaminham saída amigável",
-    "Mbappé marca duas vezes e Real Madrid vence o Deportivo por 3 a 0",
+    "Tiago Nunes, campeão da Sul-Americana pelo Athletico, é o novo técnico do Tigres",
+    "Operário monta elenco de 2027 com quatro reforços para o Paranaense",
+    "Natal na NBA: Knicks x Spurs abre a rodada de cinco jogos na sexta",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
@@ -76,6 +76,97 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "premier-aston-villa-vence-chelsea-2x0-alysson",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-21",
+      "titulo": "Com dois gols do brasileiro Alysson, Aston Villa vence o Chelsea em Stamford Bridge e entra no G-7",
+      "linha": "Villa chega a 25 pontos e sobe para o sétimo lugar; Chelsea cai para a décima posição",
+      "placar": {
+        "a": "Chelsea",
+        "pa": "0",
+        "b": "Aston Villa",
+        "pb": "2",
+        "nota": "Premier League · 16ª rodada · Stamford Bridge"
+      },
+      "corpo": [
+        "O Aston Villa venceu o Chelsea por 2 a 0, nesta segunda-feira, em Stamford Bridge, no jogo que fechou a 16ª rodada do Campeonato Inglês. O atacante brasileiro Alysson, revelado pelo Grêmio, foi o nome da noite ao marcar os dois gols do time de Unai Emery ainda no primeiro tempo, de acordo com a NBC Sports e a VAVEL — o primeiro de cabeça, aos 9 minutos, e o segundo aos 37, ambos em jogadas de Johan Manzambi.",
+        "Com a vitória fora de casa, o Villa chegou a 25 pontos e saltou para a sétima colocação, empatado em pontos com Brentford e Newcastle. O Chelsea, que começou a rodada em nono, ficou com 23 pontos e caiu para o décimo lugar, longe da briga pelas vagas na Champions.",
+        "A Premier League volta já no sábado, 26 de dezembro, com a rodada do Boxing Day. O Arsenal lidera com 37 pontos, seis à frente do Manchester City."
+      ],
+      "fontes": [
+        {
+          "n": "VAVEL",
+          "u": "https://www.vavel.com/en/football/2026/12/21/premier-league/1284828-chelsea-0-2-aston-villa-the-blues-slump-to-defeat-at-home.html"
+        },
+        {
+          "n": "NBC Sports",
+          "u": "https://www.nbcsports.com/soccer/live/chelsea-vs-aston%20villa-live-updates-score-goals-highlights-stats-2026-december-21"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com/news/soccer-premier-league-aston-villa-leapfrog-stuttering-chelsea-into-top-half-with-stamford-bridge-upset/MHvgqXwI"
+        }
+      ]
+    },
+    {
+      "id": "portugal-famalicao-3x4-porto-rosario-pepe-natal-lider",
+      "cat": "mundial",
+      "comp": "Liga Portugal",
+      "data": "2026-12-21",
+      "titulo": "Porto vence o Famalicão por 4 a 3 em jogo maluco e passa o Natal na liderança da Liga Portugal",
+      "linha": "Samu marca dois, Aranda faz hat-trick para o Famalicão e Rosario decide com chute de fora após passe de Pepê",
+      "placar": {
+        "a": "Famalicão",
+        "pa": "3",
+        "b": "Porto",
+        "pb": "4",
+        "nota": "Liga Portugal · 15ª rodada · Vila Nova de Famalicão"
+      },
+      "corpo": [
+        "O Porto venceu o Famalicão por 4 a 3, nesta segunda-feira, fora de casa, pela 15ª rodada do Campeonato Português, e vai passar o Natal na ponta da tabela. O time de Francesco Farioli foi para o intervalo ganhando por 3 a 1, com dois gols de Samu — o segundo de bicicleta — e um de Borja Sainz nos acréscimos do primeiro tempo.",
+        "Na volta do intervalo, o espanhol Óscar Aranda, que já tinha descontado aos 26 minutos, marcou mais duas vezes em dez minutos, completou o hat-trick e empatou o jogo em 3 a 3. O desempate veio aos 66, num chute de longa distância do volante Pablo Rosario, que recebeu passe do brasileiro Pepê.",
+        "Com o resultado, o Porto chegou a 43 pontos, três à frente do Benfica, que também venceu na rodada ao bater o Rio Ave fora de casa, e 13 à frente do Sporting, que ainda tem jogo a fazer. O Famalicão segue no meio da tabela, com 17 pontos."
+      ],
+      "fontes": [
+        {
+          "n": "Maisfutebol",
+          "u": "https://maisfutebol.iol.pt/fc-porto/famalicao/famalicao-fc-porto-3-4-cronica"
+        },
+        {
+          "n": "Observador",
+          "u": "https://observador.pt/liveblogs/famalicao-fc-porto-dragao-quer-passar-natal-na-lideranca-isolada-do-campeonato/"
+        },
+        {
+          "n": "Brasileirão",
+          "u": "https://www.brasileirao.com.br/famalicao-porto-pos-jogo-gols"
+        }
+      ]
+    },
+    {
+      "id": "gremio-acerta-joao-klauss-la-galaxy-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-21",
+      "titulo": "Grêmio acerta a contratação do centroavante João Klauss, do LA Galaxy, para 2027",
+      "linha": "Catarinense de 29 anos fez 11 gols pelo time americano em 2026 e chega para disputar posição com Braithwaite",
+      "corpo": [
+        "O Grêmio acertou a contratação do centroavante João Klauss para a temporada de 2027, segundo o Portal do Gremista, com informações da GZH. O atacante de 29 anos, nascido em Criciúma (SC), defendia o Los Angeles Galaxy, dos Estados Unidos, onde marcou 11 gols e deu duas assistências em 23 partidas neste ano. Para fechar o retorno ao Brasil, ele aceitou reduzir o salário.",
+        "Klauss passou pelas categorias de base de Internacional, Juventude e do próprio Grêmio, mas nunca atuou pelo time profissional tricolor. Em 2017 foi para o Hoffenheim, da Alemanha, e depois rodou por HJK (Finlândia), LASK (Áustria), Standard Liège e Sint-Truiden (Bélgica), antes de ir para a MLS.",
+        "Aprovado por Renato Portaluppi, que renovou como técnico até o fim de 2027, o centroavante chega para ocupar a vaga deixada por Carlos Vinícius e disputar posição com o dinamarquês Martin Braithwaite. Duração do contrato e valores não foram divulgados."
+      ],
+      "fontes": [
+        {
+          "n": "Portal do Gremista",
+          "u": "https://portaldogremista.com.br/joao-klauss-e-do-gremio/"
+        },
+        {
+          "n": "Jornal do Comércio",
+          "u": "https://www.jornaldocomercio.com/esportes/2026/12/1274117-renato-portaluppi-renova-como-tecnico-do-gremio-ate-o-fim-de-2027.html"
+        }
+      ]
+    },
+    {
       "id": "tiago-nunes-tigres-clausura-2027",
       "cat": "futebol",
       "comp": "Athletico",
@@ -130,33 +221,6 @@ window.PORTAL = {
         {
           "n": "ESPN — Warriors x Bucks",
           "u": "https://www.espn.com/nba/recap?gameId=401910157"
-        }
-      ]
-    },
-    {
-      "id": "operario-pre-temporada-2027-quatro-reforcos-saida-indio",
-      "cat": "futebol",
-      "comp": "Operário-PR",
-      "data": "2026-12-09",
-      "titulo": "Pré-temporada 2027: Operário acerta quatro reforços e se despede de Índio, recordista de jogos",
-      "linha": "Raynan, Marlon, Rodrigo Rodrigues e Clinton chegam para o Paranaense; volante deixa o clube após 249 partidas e cinco títulos",
-      "numero": {
-        "v": "249",
-        "l": "jogos de Índio pelo Operário, recorde desde a profissionalização"
-      },
-      "corpo": [
-        "O Operário começou a montar o elenco de 2027 com quatro pré-contratos anunciados em 9 de dezembro: os meio-campistas Raynan Martins, de 25 anos, que estava no Figueirense, e Marlon, de 36, campeão da Série B de 2026 pelo Novorizontino, além dos atacantes de lado Rodrigo Rodrigues, de 26, que volta ao clube depois de passar por Mirassol e Cuiabá, e o nigeriano Clinton, de 24, que defendia o Brusque e já atuou por Londrina e Cianorte.",
-        "A reformulação também tem uma despedida marcante. Em novembro, o clube anunciou a saída do volante Índio, de 34 anos, que deixa Ponta Grossa como o jogador com mais partidas pelo Fantasma desde a profissionalização: 249 jogos em duas passagens, com nove gols. Capitão, ele participou dos títulos da Série D de 2017, da Série C de 2018 e do bicampeonato paranaense de 2025 e 2026.",
-        "O Operário terminou a Série B de 2026 em 10º lugar e caiu nas oitavas da Copa do Brasil diante do Fluminense. A estreia em 2027 será no Paranaense, em 6 de janeiro, contra o Maringá, no Estádio Germano Krüger."
-      ],
-      "fontes": [
-        {
-          "n": "Bem Paraná — reforços",
-          "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
-        },
-        {
-          "n": "Bem Paraná — Índio",
-          "u": "https://www.bemparana.com.br/esportes/apos-recordes-e-titulos-indio-encerra-trajetoria-no-operario/"
         }
       ]
     },
@@ -2273,33 +2337,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "nfl-trevor-lawrence-protocolo-concussao-quinn-ewers-texans",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-12-17",
-      "titulo": "Trevor Lawrence segue no protocolo de concussão, e Jaguars podem ter Quinn Ewers contra os Texans",
-      "linha": "Líder da AFC Sul, Jacksonville decide a divisão no domingo em Houston e pode ter estreia de reserva como titular",
-      "corpo": [
-        "O quarterback Trevor Lawrence continua no protocolo de concussão da NFL e virou dúvida para o jogo do Jacksonville Jaguars contra o Houston Texans, no domingo (20), às 15h de Brasília, em Houston. Lawrence jogou todos os snaps da vitória por 27 a 9 sobre o Pittsburgh Steelers na segunda-feira, mas relatou sintomas no vestiário depois da partida. Segundo o técnico Liam Coen, ele provavelmente se machucou numa corrida no terceiro quarto, quando foi derrubado por T.J. Watt.",
-        "Coen classificou o prazo como apertado e disse que o jogador vem melhorando dia a dia e participa das reuniões de preparação. Na quinta-feira (17), porém, os Jaguars listaram Lawrence como ausente do treino. Para jogar, ele precisa cumprir todas as etapas do protocolo e ser liberado por um neurologista independente. Se não for liberado, o titular será Quinn Ewers, contratado do Miami Dolphins em agosto, que faria sua primeira partida como titular pelo Jacksonville. Na temporada de estreia, pelos Dolphins, ele foi titular em três jogos.",
-        "Com 9 vitórias e 4 derrotas, o Jacksonville lidera a AFC Sul e garante o título da divisão com vitória ou empate em Houston. O adversário venceu o primeiro duelo do ano, por 34 a 31, na semana 6. Lawrence soma 3.167 jardas, 23 touchdowns e 11 interceptações em 2026. A incerteza já mexeu nas apostas: o Jacksonville, que chegou a ser favorito, passou a aparecer como azarão."
-      ],
-      "fontes": [
-        {
-          "n": "Covers",
-          "u": "https://www.covers.com/nfl/when-will-trevor-lawrence-return-2026"
-        },
-        {
-          "n": "Sports Illustrated",
-          "u": "https://www.si.com/betting/trevor-lawrence-injury-update-impacts-jaguars-vs-texans-odds-for-nfl-week-15-2026"
-        },
-        {
-          "n": "FantasyFootballers",
-          "u": "https://www.thefantasyfootballers.com/news/653533/trevor-lawrence-progressing-through-protocol/"
-        }
-      ]
-    },
-    {
       "id": "nfl-49ers-vencem-chargers-13-1",
       "cat": "nfl",
       "comp": "NFL",
@@ -3061,37 +3098,6 @@ window.PORTAL = {
         {
           "n": "uxscoreboard",
           "u": "https://uxscoreboard.com/nba/scores/2026-12-16"
-        }
-      ]
-    },
-    {
-      "id": "ceara-carlinhos-serie-b",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-16",
-      "titulo": "Ceará anuncia o atacante Carlinhos, oitavo reforço para a Série B de 2027",
-      "linha": "Ex-Flamengo e Corinthians, centroavante de 29 anos estava no Athletic-MG.",
-      "numero": {
-        "v": "8",
-        "l": "reforços do Ceará para 2027"
-      },
-      "corpo": [
-        "O Ceará segue montando o elenco para a disputa da Série B de 2027. Na noite de quarta-feira (16), o clube alvinegro anunciou a contratação do centroavante Carlinhos, de 29 anos, revelado pelo Flamengo e com passagem pelo Corinthians. Ele estava no Athletic, de Minas Gerais, e é a oitava contratação do Vozão para a próxima temporada.",
-        "A Série B de 2027 terá quatro clubes que caíram da elite — Botafogo, Internacional, Remo e Chapecoense — e quatro que subiram da Série C: Maringá, Ferroviária, Santa Cruz e Inter de Limeira. O paranaense Operário segue na competição, ao lado de Atlético-GO, Athletic, Botafogo-SP, Ceará, CRB, Criciúma, Cuiabá, Goiás, Náutico, São Bernardo e Sport.",
-        "Pelo calendário da CBF, a Série B começa em 20 de março e vai até 27 de novembro de 2027, com jogos de playoff de acesso nos dias 23 e 27 de novembro."
-      ],
-      "fontes": [
-        {
-          "n": "Diário do Nordeste",
-          "u": "https://diariodonordeste.verdesmares.com.br/jogada/ceara-anuncia-carlinhos-ex-flamengo-e-corinthians-para-a-temporada-2027-1.3812509"
-        },
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17588215/serie-b-quais-20-clubes-disputarao-a-segunda-divisao-brasileira-na-proxima-temporada"
-        },
-        {
-          "n": "Gazeta Esportiva",
-          "u": "https://gazetaesportiva.com/campeonatos/brasileiro-serie-a/calendario-futebol-brasileiro-2027-cbf-datas-mudancas/"
         }
       ]
     },
@@ -6990,11 +6996,11 @@ window.PORTAL = {
       "id": "premier-league-2026-27",
       "cat": "mundial",
       "nome": "Premier League 2026/27",
-      "atualizado": "2026-12-19",
-      "nota": "Após os jogos de sábado da 16ª rodada; dez clubes ainda jogam no domingo e na segunda",
+      "atualizado": "2026-12-21",
+      "nota": "Após a 16ª rodada completa, encerrada com Chelsea 0x2 Aston Villa",
       "fonte": {
-        "n": "Football Web Pages",
-        "u": "https://www.footballwebpages.co.uk/league-table/premier-league"
+        "n": "VAVEL",
+        "u": "https://www.vavel.com/en/football/2026/12/21/premier-league/1284828-chelsea-0-2-aston-villa-the-blues-slump-to-defeat-at-home.html"
       },
       "grupos": [
         {
@@ -7011,9 +7017,9 @@ window.PORTAL = {
             [
               "1",
               "Arsenal",
-              "34",
-              "15",
-              "+13"
+              "37",
+              "16",
+              "+14"
             ],
             [
               "2",
@@ -7024,17 +7030,17 @@ window.PORTAL = {
             ],
             [
               "3",
+              "Brighton",
+              "30",
+              "16",
+              "+21"
+            ],
+            [
+              "4",
               "Liverpool",
               "29",
               "16",
               "+7"
-            ],
-            [
-              "4",
-              "Brighton",
-              "27",
-              "15",
-              "+17"
             ],
             [
               "5",
@@ -7052,38 +7058,38 @@ window.PORTAL = {
             ],
             [
               "7",
+              "Aston Villa",
+              "25",
+              "16",
+              "+6"
+            ],
+            [
+              "8",
               "Newcastle",
               "25",
               "16",
               "+4"
             ],
             [
-              "8",
+              "9",
               "Hull City",
               "24",
               "16",
               "+6"
             ],
             [
-              "9",
+              "10",
               "Chelsea",
               "23",
-              "15",
-              "+3"
+              "16",
+              "+1"
             ],
             [
-              "10",
+              "11",
               "Bournemouth",
               "23",
               "16",
               "0"
-            ],
-            [
-              "11",
-              "Aston Villa",
-              "22",
-              "15",
-              "+4"
             ],
             [
               "12",
@@ -7094,59 +7100,59 @@ window.PORTAL = {
             ],
             [
               "13",
-              "Everton",
+              "Nottingham Forest",
               "18",
-              "15",
+              "16",
               "-4"
             ],
             [
               "14",
+              "Everton",
+              "18",
+              "16",
+              "-5"
+            ],
+            [
+              "15",
               "Coventry City",
               "16",
               "16",
               "-17"
             ],
             [
-              "15",
-              "Nottingham Forest",
-              "15",
-              "15",
-              "-5"
+              "16",
+              "Sunderland",
+              "14",
+              "16",
+              "-11"
             ],
             [
-              "16",
+              "17",
               "Fulham",
               "13",
               "16",
               "-8"
             ],
             [
-              "17",
-              "Sunderland",
-              "13",
-              "15",
-              "-11"
-            ],
-            [
               "18",
-              "Ipswich Town",
+              "Crystal Palace",
               "12",
-              "15",
-              "-13"
+              "16",
+              "-16"
             ],
             [
               "19",
-              "Manchester United",
-              "11",
-              "15",
-              "-13"
+              "Ipswich Town",
+              "12",
+              "16",
+              "-17"
             ],
             [
               "20",
-              "Crystal Palace",
+              "Manchester United",
               "11",
-              "15",
-              "-16"
+              "16",
+              "-14"
             ]
           ]
         }
@@ -7792,11 +7798,11 @@ window.PORTAL = {
       "id": "liga-portugal-2026-27",
       "cat": "mundial",
       "nome": "Liga Portugal 2026/27",
-      "atualizado": "2026-12-19",
-      "nota": "Após os jogos de sábado da 15ª rodada; Porto, Benfica e Sporting jogam entre segunda e terça",
+      "atualizado": "2026-12-21",
+      "nota": "15ª rodada em andamento: após Famalicão 3x4 Porto e Rio Ave 2x5 Benfica; Sporting e outros ainda jogam",
       "fonte": {
-        "n": "Sportschau",
-        "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/portugal-primeira-liga/ma12223960/sl-benfica_sporting-cp/blitztabelle"
+        "n": "Maisfutebol",
+        "u": "https://maisfutebol.iol.pt/fc-porto/famalicao/famalicao-fc-porto-3-4-cronica"
       },
       "grupos": [
         {
@@ -7813,16 +7819,16 @@ window.PORTAL = {
             [
               "1",
               "Porto",
-              "40",
-              "14",
-              "+25"
+              "43",
+              "15",
+              "+26"
             ],
             [
               "2",
               "Benfica",
-              "37",
-              "14",
-              "+29"
+              "40",
+              "15",
+              "+32"
             ],
             [
               "3",
@@ -7877,8 +7883,8 @@ window.PORTAL = {
               "10",
               "Famalicão",
               "17",
-              "14",
-              "-1"
+              "15",
+              "-2"
             ],
             [
               "11",
@@ -7912,8 +7918,8 @@ window.PORTAL = {
               "15",
               "Rio Ave",
               "12",
-              "14",
-              "-14"
+              "15",
+              "-17"
             ],
             [
               "16",
@@ -8593,6 +8599,8 @@ window.PORTAL = {
     "coritiba-renova-bruno-melo-vinicius-eduardo-chapecoense",
     "inter-confirma-saida-rochet-fim-de-contrato-serie-b",
     "tiago-nunes-tigres-clausura-2027",
-    "nba-wembanyama-spurs-sga-thunder-curry-warriors-domingo"
+    "nba-wembanyama-spurs-sga-thunder-curry-warriors-domingo",
+    "gremio-acerta-joao-klauss-la-galaxy-2027",
+    "premier-aston-villa-vence-chelsea-2x0-alysson"
   ]
 };
