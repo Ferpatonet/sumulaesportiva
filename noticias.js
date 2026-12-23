@@ -1,12 +1,12 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-23T12:30:00-03:00",
+  "atualizado": "2026-12-23T18:25:00-03:00",
   "ticker": [
-    "Botafogo anuncia o uruguaio Paulo Pezzolano como técnico para a Série B de 2027",
+    "Operário acerta com o meia Gegê, ex-Goiás, para 2027",
+    "F1 2027 não terá o número 1: campeão Antonelli fica com o 12",
+    "Botafogo anuncia o uruguaio Paulo Pezzolano para a Série B de 2027",
+    "Copa do Brasil de futsal 2027 terá finais em 12 e 19 de setembro",
     "Rafael Câmara é capa da lista Forbes Under 30 Brasil 2026",
-    "Pai de Bortoleto: primeiro ano na F4 europeia custou R$ 4,3 milhões",
-    "Quickley faz 40, mas Wizards batem os Raptors; Pistons vencem o Thunder fora",
-    "Jaguars perdem o tackle Cole Van Lanen até o fim da temporada regular",
     "Lazio bate a Inter e é campeã da Supercopa da Itália",
     "Natal na NBA e na NFL: rodadas especiais na sexta-feira",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
@@ -84,10 +84,118 @@ window.PORTAL = {
         "n": "UmDois Esportes",
         "u": "https://www.umdoisesportes.com.br/campeonatos/paranaense/campeonato-paranaense-tem-horarios-e-datas-da-1a-rodada-confirmadas-veja-a-tabela/"
       },
-      "rel": "paranaense-2027-primeira-rodada-datas-horarios"
+      "rel": "operario-acerta-gege-ex-goias-serie-b-2027"
     }
   ],
   "noticias": [
+    {
+      "id": "operario-acerta-gege-ex-goias-serie-b-2027",
+      "cat": "futebol",
+      "comp": "Operário-PR",
+      "data": "2026-12-22",
+      "destaque": false,
+      "titulo": "Operário acerta com o meia Gegê, ex-Goiás, para a temporada de 2027",
+      "linha": "Meia de 32 anos chega para o lugar de Boschilia e terá contrato até o fim da Série B; anúncio oficial ainda não foi feito",
+      "numero": {
+        "v": "35",
+        "l": "jogos de Gegê pelo Goiás em 2026, com 3 gols e 1 assistência"
+      },
+      "corpo": [
+        "O Operário encaminhou mais um reforço para 2027. O meia Gegê, de 32 anos, que defendeu o Goiás nesta temporada, acertou com o clube de Ponta Grossa e deve assinar contrato válido até o fim da Série B do ano que vem. Segundo o portal TNH1, a oficialização por parte do Fantasma deve sair nos próximos dias.",
+        "Gegê chega para ocupar a vaga deixada por Boschilia, que trocou o Operário pelo Nantong Zhiyun, da China. Pelo Goiás, o meia disputou 35 partidas em 2026, com três gols e uma assistência. Antes, passou duas temporadas no CRB, onde somou 106 jogos, e tem no currículo clubes como Vitória, Londrina, Avaí, ABC e o Adana Demirspor, da Turquia. Em Ponta Grossa, vai reencontrar o técnico Alberto Valentim, com quem trabalhou no Avaí em 2019.",
+        "O meia se junta aos quatro reforços apresentados no início de dezembro: o meia Marlon, campeão da Série B com o Novorizontino, o volante Raynan, ex-Figueirense, o atacante Rodrigo Rodrigues, que volta ao clube depois de passar por Mirassol e Cuiabá, e o nigeriano Clinton, que estava no Brusque. A estreia do Operário em 2027 será no dia 6 de janeiro, contra o Maringá, no Germano Krüger, pela primeira rodada do Paranaense."
+      ],
+      "fontes": [
+        {
+          "n": "TNH1",
+          "u": "https://www.tnh1.com.br/noticia/nid/ex-crb-e-botafogo-assina-com-o-operario-pr-ate-o-fim-da-serie-b-de-2027/"
+        },
+        {
+          "n": "Futebol Interior",
+          "u": "https://www.futebolinterior.com.br/operario-pr-contrata-gege/"
+        },
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
+        }
+      ]
+    },
+    {
+      "id": "f1-2027-lista-inscritos-sem-numero-1-antonelli-12",
+      "cat": "automobilismo",
+      "comp": "Fórmula 1",
+      "data": "2026-12-23",
+      "destaque": false,
+      "titulo": "Lista de inscritos da F1 2027 não terá o número 1 pela primeira vez desde 2021",
+      "linha": "Campeão de 2026, Kimi Antonelli mantém o 12 na Mercedes; Norris volta ao 4 e Rafael Câmara troca o 51 pelo 50",
+      "numero": {
+        "v": "12",
+        "l": "o número que o campeão Kimi Antonelli vai manter em 2027"
+      },
+      "corpo": [
+        "A lista oficial de inscritos da Fórmula 1 para 2027, divulgada pela FIA, confirmou que nenhum carro vai usar o número 1 na próxima temporada, algo que não acontece desde 2021. O motivo é a escolha do italiano Kimi Antonelli: campeão mundial de 2026 pela Mercedes, título garantido no GP do México, ele preferiu manter o 12 que usa desde a estreia. Pelas regras, o 1 é reservado ao campeão e não pode ser usado por outro piloto.",
+        "Lando Norris, que correu com o número 1 em 2026 depois de ser campeão em 2025, volta ao 4 na McLaren. Max Verstappen, que usou o 1 entre 2022 e 2025, segue com a numeração própria. Entre os brasileiros, Rafael Câmara, titular da Haas a partir de 2027, aparece com o 50 em vez do 51 anunciado inicialmente.",
+        "A temporada de 2026 terminou com Antonelli em primeiro, com 442 pontos, à frente de Verstappen (341), George Russell (294), Norris (284) e Lewis Hamilton (283). O campeonato de 2027 começa em março."
+      ],
+      "fontes": [
+        {
+          "n": "F1Mania",
+          "u": "https://f1mania.net/f1/f1-numero-1-ficara-fora-do-grid-pela-primeira-vez-desde-2021"
+        },
+        {
+          "n": "TVP Sport",
+          "u": "https://www.tvp.info/97149994/formula-1-fia-opublikowala-liste-zgloszen-f1-na-sezon-2027-alpine-zmienia-nazwe-na-gucci-racing-antonelli-pozostaje-przy-numerze-12-a-norris-wraca-do-czworki"
+        }
+      ]
+    },
+    {
+      "id": "calendario-2027-copa-do-brasil-futsal-finais-setembro",
+      "cat": "futsal",
+      "comp": "Copa do Brasil de Futsal",
+      "data": "2026-12-18",
+      "destaque": false,
+      "titulo": "Calendário 2027: Copa do Brasil de futsal começa em março e tem finais em 12 e 19 de setembro",
+      "linha": "CBFS divulga o planejamento do ano com mais de 30 competições; torneio feminino decide o título em outubro",
+      "corpo": [
+        "A Confederação Brasileira de Futsal (CBFS) divulgou o calendário de 2027, com mais de 30 competições. Na Copa do Brasil masculina, a primeira fase está marcada de 7 a 21 de março, e as finais, em jogos de ida e volta, ficam para 12 e 19 de setembro. As datas são prazos-limite, e as partidas podem ser antecipadas.",
+        "A Copa do Brasil feminina terá a primeira fase de 9 a 23 de maio e a decisão em 24 e 31 de outubro. No masculino, o calendário também prevê a Copa dos Campeões de 16 a 20 de fevereiro, a Supercopa de 29 de março a 4 de abril e o Campeonato Brasileiro, com fase classificatória de 5 de abril a 20 de junho e finais em 3 e 10 de outubro.",
+        "Na edição de 2026, o título ficou com o Joinville, que derrotou o Minas nos dois jogos da final. As datas da CBFS convivem com as da Liga Nacional: a LNF 2027 começa em 19 de março e termina em 12 de dezembro."
+      ],
+      "fontes": [
+        {
+          "n": "LNF",
+          "u": "https://lnfoficial.com.br/noticias/cbfs-calendario-2027"
+        },
+        {
+          "n": "LNF",
+          "u": "https://lnfoficial.com.br/noticias/lnf-divulga-calendario-de-2027-com-antecedencia-inedita/"
+        }
+      ]
+    },
+    {
+      "id": "copa-do-brasil-futsal-joinville-minas-supercopa-2027",
+      "cat": "futsal",
+      "comp": "Copa do Brasil de Futsal",
+      "data": "2026-12-16",
+      "destaque": false,
+      "titulo": "Finalistas da Copa do Brasil de futsal, Joinville e Minas já estão garantidos na Supercopa 2027",
+      "linha": "Torneio passa de seis para oito clubes e será de 29 de março a 4 de abril; Campo Mourão briga pela última vaga",
+      "corpo": [
+        "Campeão e vice da Copa do Brasil de futsal de 2026, Joinville e Minas já têm lugar na Supercopa de 2027. A CBFS confirmou que o torneio será disputado de 29 de março a 4 de abril, em sede ainda a definir, e que passará de seis para oito participantes, divididos em dois grupos de quatro. Os dois melhores de cada chave avançam ao mata-mata, com semifinal e final em jogo único. O campeão representa o Brasil na Libertadores de futsal.",
+        "Além da dupla, estão classificados o Magnus, campeão da LNF e maior vencedor da Supercopa, com quatro títulos; o Atlético Piauiense, campeão da Taça Brasil; o Traipu, vice do Campeonato Brasileiro; a Chapecoense, terceira do Brasileiro; e o Atlântico, terceiro da LNF, que herdou a vaga porque o Joinville já estava garantido pela Copa do Brasil.",
+        "A oitava vaga sai da Copa dos Campeões Regionais, em fevereiro. Entre os candidatos está o Campo Mourão, do Paraná, campeão da Copa Sul."
+      ],
+      "fontes": [
+        {
+          "n": "LNF",
+          "u": "https://lnfoficial.com.br/noticias/supercopa-2027-sera-de-29-de-marco-a-4-de-abril-com-magnus-atlantico-joinville-e-minas-ja-classificados"
+        },
+        {
+          "n": "LNF",
+          "u": "https://lnfoficial.com.br/noticias/cbfs-calendario-2027"
+        }
+      ]
+    },
     {
       "id": "botafogo-anuncia-pezzolano-tecnico-serie-b-2027",
       "cat": "futebol",
@@ -2823,30 +2931,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "f1-2027-lancamentos-testes-bahrein",
-      "cat": "automobilismo",
-      "comp": "Fórmula 1",
-      "data": "2026-12-17",
-      "titulo": "F1 2027: Williams e Ferrari marcam lançamentos, e pré-temporada será no Bahrein",
-      "linha": "Equipes apresentam pinturas em evento em Milão em 18 de fevereiro; temporada abre em 14 de março, com Bortoleto e Rafael Câmara no grid.",
-      "corpo": [
-        "A pré-temporada de 2027 da Fórmula 1 começa a ganhar datas. Até agora, só duas equipes confirmaram o lançamento dos carros: a Williams apresenta o FW50 em 8 de fevereiro, e a Ferrari mostra o SF-27 em 17 de fevereiro. As demais, incluindo Audi e Haas, ainda não divulgaram datas. As pinturas da temporada devem aparecer no F1 Live Milão, marcado para 18 de fevereiro, na Unipol Dome.",
-        "Os testes coletivos serão no circuito de Sakhir, no Bahrein, de 24 a 27 de fevereiro. A temporada abre no mesmo local, com o GP do Bahrein entre 12 e 14 de março, em fim de semana com corrida sprint. O GP de São Paulo de 2027 está marcado para 5 a 7 de novembro, também com sprint.",
-        "O Brasil terá dois pilotos no grid: Gabriel Bortoleto, que segue na Audi ao lado de Nico Hülkenberg, e Rafael Câmara, contratado pela Haas para correr com Oliver Bearman."
-      ],
-      "fontes": [
-        {
-          "n": "PlanetF1",
-          "u": "https://www.planetf1.com/news/f1-2027-car-launch-milan-event-pre-season-testing-bahrain"
-        },
-        {
-          "n": "Band",
-          "u": "https://www.band.com.br/esportes/velocidade/formula-1/f1-2027-comeca-em-marco-veja-calendario-testes-e-grid-completo"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "selecao-flag-football-convocada-dezembro",
       "cat": "nfl",
       "comp": "Seleção Brasileira de Flag Football",
@@ -3370,65 +3454,6 @@ window.PORTAL = {
         {
           "n": "RacingNews365",
           "u": "https://racingnews365.com/formula-2-champion-alex-dunne-lands-full-time-seat-for-2027-season"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "ferrari-confirma-sf-27-lancamento-apos-saida-vasseur",
-      "cat": "automobilismo",
-      "comp": "Fórmula 1",
-      "data": "2026-12-16",
-      "titulo": "Ferrari confirma nome e data de lançamento do SF-27 dois dias após saída de Vasseur",
-      "linha": "Carro de 2027 será apresentado em Maranello em 17 de fevereiro; CEO Benedetto Vigna comanda a equipe interinamente.",
-      "corpo": [
-        "A Ferrari confirmou na quarta-feira (16) que seu carro para a temporada 2027 da Fórmula 1 se chamará SF-27 e será apresentado em 17 de fevereiro, em evento próprio em Maranello. O anúncio foi feito pelo CEO Benedetto Vigna durante o tradicional almoço de fim de ano da equipe. No dia seguinte à apresentação, a escuderia também participará do evento de lançamento da temporada organizado pela F1 em Milão.",
-        "A confirmação veio dois dias depois de Fred Vasseur deixar o comando da equipe, com efeito imediato, na segunda-feira (14). O francês, que chefiava a Ferrari desde 2023, alegou razões pessoais. Vigna assumiu o time de forma interina, e a Ferrari diz que avaliará nomes internos e externos para definir o novo chefe antes do início do Mundial de 2027.",
-        "Em 2026, primeiro ano do novo regulamento, a Ferrari terminou como vice-campeã de construtores, 191 pontos atrás da Mercedes, com duas vitórias. Lewis Hamilton foi o quinto colocado entre os pilotos, e Charles Leclerc, o sexto."
-      ],
-      "fontes": [
-        {
-          "n": "RacingNews365",
-          "u": "https://racingnews365.com/ferrari-confirm-2027-f1-launch-date-and-car-name"
-        },
-        {
-          "n": "IstoÉ",
-          "u": "https://istoe.com.br/ferrari-confirma-saida-vasseur-formula-1-2026"
-        },
-        {
-          "n": "PlanetF1",
-          "u": "https://www.planetf1.com/news/fred-vasseur-quits-ferrari"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "spurs-wembanyama-sequencia",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-16",
-      "titulo": "Wembanyama brilha em duas noites seguidas e Spurs chegam a seis vitórias consecutivas",
-      "linha": "Francês fez 39 pontos em Cleveland e, um dia depois, somou 26 pontos, 16 rebotes e oito tocos em Toronto.",
-      "placar": {
-        "a": "Spurs",
-        "pa": "106",
-        "b": "Raptors",
-        "pb": "93",
-        "nota": "NBA · temporada regular · Toronto"
-      },
-      "corpo": [
-        "O San Antonio Spurs segue embalado na temporada da NBA. Na noite de terça-feira, a equipe venceu o Cleveland Cavaliers fora de casa por 117 a 113, com 39 pontos e 12 rebotes de Victor Wembanyama — 19 deles no último quarto. Stephon Castle contribuiu com 23 pontos e 14 assistências, e o time quebrou uma série de sete derrotas seguidas para os Cavs, que vinham desde dezembro de 2022.",
-        "Na quarta-feira (16), sem descanso, os Spurs bateram o Toronto Raptors por 106 a 93, também como visitantes. Wembanyama terminou com 26 pontos, 16 rebotes e oito bloqueios, igualando sua melhor marca de tocos na temporada. Castle anotou 21 pontos e Dylan Harper, 17. Pelo lado canadense, Jakob Poeltl fez 24, e Scottie Barnes deixou a quadra no terceiro quarto com dores no joelho direito.",
-        "Foi a sexta vitória seguida de San Antonio, que tem a melhor campanha da liga até aqui."
-      ],
-      "fontes": [
-        {
-          "n": "WJOX",
-          "u": "https://www.joxfm.com/2026/12/16/victor-wembanyamas-26-points-16-rebounds-propel-spurs-past-raptors/"
-        },
-        {
-          "n": "Blog de Basket",
-          "u": "https://www.blogdebasket.com/en/2026/12/16/wembanyama-delivers-another-exhibition-with-39-points-and-leads-the-spurs-to-their-fifth"
         }
       ],
       "destaque": false
@@ -4449,38 +4474,6 @@ window.PORTAL = {
         {
           "n": "NetVasco",
           "u": "https://www.netvasco.com.br/n/398242/copa-do-brasil-2027-tera-sorteio-exclusivo-para-a-fase-semifinal"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "f1-motores-v8-2030",
-      "cat": "automobilismo",
-      "comp": "Fórmula 1",
-      "data": "2026-12-10",
-      "titulo": "FIA confirma: Fórmula 1 volta a usar motores V8 a partir de 2030",
-      "linha": "Conselho Mundial aprovou motores 2.1 turbo com combustível sustentável e menos energia elétrica.",
-      "numero": {
-        "v": "2030",
-        "l": "ano da volta dos V8"
-      },
-      "corpo": [
-        "O Conselho Mundial de Automobilismo da FIA, reunido em Xangai na quinta-feira (10), ratificou a volta dos motores V8 à Fórmula 1 a partir de 2030. As unidades terão 2,1 litros, turbo, funcionarão com combustível sustentável e terão massa mínima de 150 kg. A parte elétrica cai para cerca de 100 kW, com outros 100 kW disponíveis no modo de ultrapassagem.",
-        "A proposta já tinha recebido apoio unânime da Comissão da F1 em 16 de novembro e dos fabricantes de motores dois dias depois. O regulamento técnico detalhado dos motores será levado ao Conselho em junho de 2027, e as regras de chassi devem ficar prontas até o fim daquele ano.",
-        "Enquanto isso, a categoria se prepara para 2027, que terá dois brasileiros no grid: Gabriel Bortoleto segue na Audi e Rafael Câmara estreia como titular da Haas. A pré-temporada começa com testes no Bahrein entre 24 e 27 de fevereiro."
-      ],
-      "fontes": [
-        {
-          "n": "Al Jazeera",
-          "u": "https://www.aljazeera.com/sports/2026/12/10/fia-confirms-formula-one-return-of-v8-engines-for-2030"
-        },
-        {
-          "n": "Motorsport.com",
-          "u": "https://motorsport.com/f1/news/f1s-return-to-v8-engines-in-2030-confirmed/10881988/"
-        },
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/formula-1/com-rafa-camara-e-gabriel-bortoleto-grid-da-f1-2027-e-definido.html"
         }
       ],
       "destaque": false
@@ -9496,8 +9489,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "operario-reforcos-2027",
-    "psg-bi-intercontinental",
     "copa-feminina-2027-sorteio",
     "flamengo-joaquin-papa",
     "jorginho-suspenso-doping",
@@ -9555,6 +9546,8 @@ window.PORTAL = {
     "lazio-vence-inter-2x1-supercoppa-italiana-isaksen",
     "nba-aprova-las-vegas-time-expansao",
     "botafogo-anuncia-pezzolano-tecnico-serie-b-2027",
-    "f1-rafael-camara-capa-forbes-under-30-2026"
+    "f1-rafael-camara-capa-forbes-under-30-2026",
+    "operario-acerta-gege-ex-goias-serie-b-2027",
+    "f1-2027-lista-inscritos-sem-numero-1-antonelli-12"
   ]
 };
