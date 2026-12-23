@@ -1,6 +1,6 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-23T18:25:00-03:00",
+  "atualizado": "2026-12-23T18:05:00-03:00",
   "ticker": [
     "Operário acerta com o meia Gegê, ex-Goiás, para 2027",
     "F1 2027 não terá o número 1: campeão Antonelli fica com o 12",
