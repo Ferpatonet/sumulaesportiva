@@ -1,11 +1,11 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-22T21:45:00-03:00",
+  "atualizado": "2026-12-23T06:45:00-03:00",
   "ticker": [
+    "Lazio bate a Inter por 2 a 1 em San Siro e é campeã da Supercopa da Itália",
+    "NBA aprova por unanimidade time de expansão em Las Vegas para 2029/30",
+    "Bahia encaminha o zagueiro Wagner Leonardo, do Grêmio, a custo zero",
     "Odair Hellmann recebe propostas do exterior, e Athletico tenta segurar o técnico",
-    "Novorizontino oficializa Eduardo e Neto Moura para a estreia na Série A",
-    "Vila Nova compra Breno Bora e empresta dois volantes ao Náutico",
-    "Sport anuncia Fábio Matias como técnico para a Série B de 2027",
     "Neymar renova com o Santos até o fim de 2027 e vai jogar a Libertadores",
     "Natal na NBA: Knicks x Spurs abre a rodada de cinco jogos na sexta",
     "Natal na NFL: Packers x Bears abre a rodada às 15h de sexta",
@@ -89,11 +89,99 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "lazio-vence-inter-2x1-supercoppa-italiana-isaksen",
+      "cat": "mundial",
+      "comp": "Serie A italiana",
+      "data": "2026-12-22",
+      "destaque": true,
+      "titulo": "Lazio bate a Inter em San Siro e conquista a Supercopa da Itália com dois gols de Isaksen",
+      "linha": "Time de Gattuso vence por 2 a 1 na final única em Milão e chega ao sexto título da competição",
+      "placar": {
+        "a": "Inter",
+        "pa": "1",
+        "b": "Lazio",
+        "pb": "2",
+        "nota": "Final da Supercopa da Itália · San Siro, Milão"
+      },
+      "corpo": [
+        "A Lazio é campeã da Supercopa da Itália de 2026. Na noite desta terça-feira (22), em jogo único disputado no estádio San Siro, em Milão, o time comandado por Gennaro Gattuso venceu a Inter de Milão, atual campeã italiana, por 2 a 1. O dinamarquês Gustav Isaksen foi o nome da decisão: abriu o placar aos 29 minutos do primeiro tempo e ampliou aos 11 da etapa final. O ala inglês Djed Spence descontou para a Inter aos 31 minutos do segundo tempo, mas os donos da casa não conseguiram buscar o empate.",
+        "A Inter, de Cristian Chivu, foi a campo com Lautaro Martínez e Marcus Thuram no ataque e mexeu no time ao longo da partida, com as entradas de Calhanoglu, Bonny e Esposito, sem sucesso. Não houve expulsões; o árbitro Guida mostrou quatro cartões amarelos, dois para cada lado.",
+        "É a sexta Supercopa da história da Lazio, que havia levantado o troféu pela última vez em 2019, quando bateu a Juventus por 3 a 1. A Juventus continua como maior vencedora, com nove títulos, seguida por Inter e Milan, com oito cada. A Inter perdeu a chance de igualar a marca da Juve."
+      ],
+      "fontes": [
+        {
+          "n": "LaPresse",
+          "u": "https://www.lapresse.it/calcio/2026/12/22/la-lazio-batte-linter-e-vince-la-supercoppa-italiana/"
+        },
+        {
+          "n": "Sky Sport Italia",
+          "u": "https://sport.sky.it/calcio/serie-a/2026/12/22/inter-lazio-supercoppa-risultato-gol"
+        },
+        {
+          "n": "Sky Sport Italia (albo d'oro)",
+          "u": "https://sport.sky.it/calcio/serie-a/2026/12/22/supercoppa-italiana-albo-d-oro"
+        }
+      ]
+    },
+    {
+      "id": "nba-aprova-las-vegas-time-expansao",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-22",
+      "destaque": true,
+      "titulo": "NBA aprova por unanimidade a criação de um time em Las Vegas",
+      "linha": "Franquia do casal Nancy e Bill Laurie deve estrear na temporada 2029/30; Seattle segue em negociação",
+      "numero": {
+        "v": "US$ 10,5 bi",
+        "l": "taxa de entrada da nova franquia, segundo a ESPN"
+      },
+      "corpo": [
+        "Las Vegas vai ganhar um time na NBA. O conselho de proprietários da liga aprovou nesta terça-feira (22), por unanimidade, a franquia de expansão na cidade americana, que terá como donos a empresária Nancy Walton Laurie, herdeira do Walmart, e o marido, Bill Laurie. Segundo fontes ouvidas pela ESPN, o grupo pagará US$ 10,5 bilhões pela vaga e ainda se comprometeu a investir outros US$ 2,5 bilhões na construção de uma arena nova, projetada especificamente para o basquete.",
+        "A previsão é que o novo time entre em quadra na temporada 2029/30. Seattle também deve receber uma franquia, mas as conversas para fechar a compra, com valor estimado em US$ 8 bilhões, continuam, e a intenção da liga é votar o caso no início de 2027. Com as duas cidades, a NBA passará a ter 32 equipes."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team"
+        },
+        {
+          "n": "A Bola",
+          "u": "https://www.abola.pt/noticias/e-oficial-las-vegas-entrou-para-a-nba-2026122301452986353"
+        }
+      ]
+    },
+    {
+      "id": "bahia-encaminha-wagner-leonardo-gremio-custo-zero",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-22",
+      "titulo": "Bahia está perto de contratar o zagueiro Wagner Leonardo, do Grêmio, sem pagar transferência",
+      "linha": "Ex-capitão do Vitória deve rescindir com o clube gaúcho e chegar a pedido de Rogério Ceni",
+      "corpo": [
+        "O Bahia está próximo de fechar a contratação do zagueiro Wagner Leonardo, de 27 anos, que pertence ao Grêmio. Segundo o jornal A Tarde e o site Bahia Notícias, as conversas estão em estágio avançado e o defensor deve deixar o clube gaúcho por meio de uma rescisão de contrato, o que permitiria ao Tricolor baiano contratá-lo sem pagar pelos direitos econômicos. O vínculo dele com o Grêmio ia até dezembro de 2028. O negócio ainda não foi anunciado oficialmente.",
+        "Canhoto, Wagner Leonardo seria a principal opção pelo lado esquerdo da zaga para o técnico Rogério Ceni, que pediu a contratação. O Bahia já havia demonstrado interesse no jogador em 2025. Em 2026, ele disputou apenas 11 partidas pelo Grêmio no Brasileirão, nove como titular.",
+        "O zagueiro é conhecido em Salvador: foi capitão do Vitória, rival do Bahia, entre 2023 e 2025, com 97 jogos e 11 gols. Em fevereiro de 2025, o Grêmio pagou cerca de US$ 4,5 milhões para tirá-lo do Barradão, e o Vitória manteve 20% dos direitos. O Bahia também negocia com o Internacional a compra do volante Bruno Gomes."
+      ],
+      "fontes": [
+        {
+          "n": "A Tarde",
+          "u": "https://atarde.com.br/esportes/ecbahia/bahia-esta-proximo-de-fechar-contratacao-de-wagner-leonardo-1413430"
+        },
+        {
+          "n": "Bahia Notícias",
+          "u": "https://www.bahianoticias.com.br/esportes/bahia/34392-bahia-avanca-por-contratacao-de-wagner-leonardo-ex-capitao-do-vitoria-e-zagueiro-do-gremio"
+        },
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-terca-feira-22-de-dezembro/"
+        }
+      ]
+    },
+    {
       "id": "athletico-odair-hellmann-propostas-exterior-luan-candido",
       "cat": "futebol",
       "comp": "Athletico",
       "data": "2026-12-22",
-      "destaque": true,
       "titulo": "Odair Hellmann recebe propostas do exterior, e Athletico tenta segurar o técnico da volta à Libertadores",
       "linha": "Clubes da Rússia e dos Emirados Árabes procuram o treinador; enquanto isso, o Furacão encaminha o zagueiro Luan Cândido",
       "numero": {
@@ -354,7 +442,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Série A",
       "data": "2026-12-21",
-      "destaque": true,
       "titulo": "Neymar renova com o Santos até o fim de 2027 e vai disputar a Libertadores pelo clube",
       "linha": "Anúncio saiu nas redes do Peixe na segunda-feira; valores do novo contrato não foram divulgados",
       "numero": {
@@ -379,14 +466,14 @@ window.PORTAL = {
           "n": "Band",
           "u": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/resumo-de-segunda-veja-as-novidades-do-mercado-da-bola"
         }
-      ]
+      ],
+      "destaque": true
     },
     {
       "id": "nfl-patriots-23x20-chiefs-devito-hunter-henry",
       "cat": "nfl",
       "comp": "NFL",
       "data": "2026-12-21",
-      "destaque": true,
       "titulo": "DeVito acha Hunter Henry a 8 segundos do fim, e Patriots surpreendem os Chiefs em Kansas City",
       "linha": "Vitória por 23 a 20 deixa New England com 8-6 e na sétima vaga da AFC; Chiefs perdem a chance de alcançar os Broncos",
       "placar": {
@@ -3159,30 +3246,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "boschilia-proposta-china-saida-operario",
-      "cat": "futebol",
-      "comp": "Operário-PR",
-      "data": "2026-12-16",
-      "titulo": "Boschilia não se reapresenta e encaminha saída do Operário rumo à China",
-      "linha": "Meia de 30 anos tem contrato até o fim de 2027, mas negocia liberação após sua melhor temporada.",
-      "corpo": [
-        "O meia Gabriel Boschilia, de 30 anos, não deve seguir no Operário em 2027, segundo o UmDois Esportes. Com contrato até o fim do próximo ano, ele não se reapresentou para a pré-temporada, alegando questões pessoais, e conta com a boa relação com a diretoria para negociar a liberação. O destino mais provável, de acordo com a publicação, é o Nantong Zhiyun, recém-promovido à elite chinesa, cuja oferta salarial agradou ao jogador; a decisão deve sair apenas no início de janeiro.",
-        "Em 2026, Boschilia viveu a melhor temporada da carreira, com 16 gols e seis assistências em 45 jogos. Desde que chegou a Ponta Grossa, em agosto de 2024, soma 116 partidas, 35 gols e 14 assistências, além de dois títulos paranaenses. Ainda segundo o portal, Athletico e Coritiba receberam a oferta do meia, mas não demonstraram interesse.",
-        "O elenco do Fantasma se reapresentou na segunda-feira (14) para os testes físicos. A estreia na temporada será contra o Maringá, pelo Paranaense, em janeiro, no Germano Krüger. Em 2027 o clube disputa também a Série B e a Copa do Brasil."
-      ],
-      "fontes": [
-        {
-          "n": "UmDois Esportes",
-          "u": "https://www.umdoisesportes.com.br/futebol-paranaense/boschilia-tem-oferta-do-futebol-chines-e-se-aproxima-de-saida-do-operario/"
-        },
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "fiorentina-elimina-napoli-penaltis-coppa-italia-de-gea",
       "cat": "mundial",
       "comp": "Serie A italiana",
@@ -3652,34 +3715,6 @@ window.PORTAL = {
         {
           "n": "Flashscore",
           "u": "https://www.flashscore.com.br/noticias/proximos-amistosos-do-brasil-cbf-negocia-com-6-selecoes-europeias/naejijce/"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "balanco-serie-a-2026-27-lazio-gattuso-invicta-lider",
-      "cat": "mundial",
-      "comp": "Serie A italiana",
-      "data": "2026-12-14",
-      "titulo": "Balanço: Lazio de Gattuso lidera a Serie A invicta e com cinco pontos de vantagem",
-      "linha": "Após 15 rodadas, biancocelesti somam 39 pontos; Napoli é apenas o 10º e Frosinone surpreende em 6º.",
-      "numero": {
-        "v": "39",
-        "l": "pontos da Lazio em 15 rodadas"
-      },
-      "corpo": [
-        "A Lazio é a líder isolada da Serie A italiana 2026/27 depois de 15 rodadas. O time treinado por Gennaro Gattuso soma 39 pontos, segue invicto no campeonato e tem cinco pontos de vantagem sobre Inter e Milan, ambos com 34. A Roma, derrotada no clássico, é a quarta colocada, com 33 pontos e o melhor saldo da liga (+27).",
-        "O Como, com 32 pontos, completa a parte de cima, e o Frosinone aparece em 6º lugar, com 27. Entre os grandes, a Juventus está em 7º, com 24 pontos, e o Napoli ocupa apenas a 10ª posição, com 20 — o time de Allegri ainda foi eliminado da Copa da Itália pela Fiorentina nesta semana.",
-        "Na briga contra o rebaixamento, a Udinese é a lanterna, com 9 pontos. Parma e Venezia, com 11, completam a zona de queda."
-      ],
-      "fontes": [
-        {
-          "n": "Sky Sport Italia",
-          "u": "https://sport.sky.it/calcio/serie-a/classifica"
-        },
-        {
-          "n": "Il Foglio",
-          "u": "https://www.ilfoglio.it/en/sport/2026/12/14/news/la-lazio-non-puo-piu-nascondersi--416565"
         }
       ],
       "destaque": false
@@ -4959,38 +4994,6 @@ window.PORTAL = {
         {
           "n": "ICL Notícias",
           "u": "https://iclnoticias.com.br/palmeiras-vence-o-gremio-e-conquista-o-penta"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "antonelli-campeao",
-      "cat": "automobilismo",
-      "comp": "Fórmula 1",
-      "data": "2026-12-06",
-      "titulo": "Antonelli fecha 2026 como o campeão mais jovem da F1; Verstappen vence em Abu Dhabi",
-      "linha": "O italiano da Mercedes terminou com 442 pontos, e a equipe alemã retomou o título de construtores.",
-      "numero": {
-        "v": "442",
-        "l": "pontos de Kimi Antonelli"
-      },
-      "corpo": [
-        "A temporada da nova era de regulamento da Fórmula 1 terminou no domingo (6), em Yas Marina, com vitória de Max Verstappen. Largando em quarto, o holandês passou Oscar Piastri na penúltima volta e completou o pódio com o australiano e o campeão Kimi Antonelli.",
-        "O título de Antonelli já estava decidido desde o GP do México. O piloto da Mercedes fechou o ano com 442 pontos, 101 a mais que Verstappen, vice com 341, e a Mercedes somou 734 pontos para levar também o Mundial de Construtores.",
-        "Entre os brasileiros, Gabriel Bortoleto abandonou depois de uma boa largada e Rafael Câmara terminou em 15º. A organização anunciou ainda que o GP de Abu Dhabi segue no calendário até 2040. A temporada 2027 começa em 14 de março, no Bahrein."
-      ],
-      "fontes": [
-        {
-          "n": "Band",
-          "u": "https://www.band.com.br/esportes/velocidade/formula-1/veja-como-ficou-o-campeonato-da-f1-2026-apos-o-gp-de-abu-dhabi"
-        },
-        {
-          "n": "O Povo",
-          "u": "https://mais.opovo.com.br/jornal/farol/2026/12/07/verstappen-vence-gp-de-abu-dhabi-ultima-etapa-do-mundial-de-f1-2026.html"
-        },
-        {
-          "n": "ABC do ABC",
-          "u": "https://abcdoabc.com.br/gp-de-abu-dhabi-verstappen-e-renova-ate-2040/"
         }
       ],
       "destaque": false
