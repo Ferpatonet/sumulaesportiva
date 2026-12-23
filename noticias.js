@@ -9580,6 +9580,8 @@ window.PORTAL = {
     "novorizontino-oficializa-eduardo-ex-mirassol-serie-a-2027",
     "sport-oficializa-fabio-matias-tecnico-serie-b-2027",
     "athletico-odair-hellmann-propostas-exterior-luan-candido",
-    "vila-nova-compra-breno-bora-empresta-volantes-nautico"
+    "vila-nova-compra-breno-bora-empresta-volantes-nautico",
+    "lazio-vence-inter-2x1-supercoppa-italiana-isaksen",
+    "nba-aprova-las-vegas-time-expansao"
   ]
 };
