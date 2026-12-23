@@ -1,14 +1,14 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-23T06:45:00-03:00",
+  "atualizado": "2026-12-23T12:30:00-03:00",
   "ticker": [
-    "Lazio bate a Inter por 2 a 1 em San Siro e é campeã da Supercopa da Itália",
-    "NBA aprova por unanimidade time de expansão em Las Vegas para 2029/30",
-    "Bahia encaminha o zagueiro Wagner Leonardo, do Grêmio, a custo zero",
-    "Odair Hellmann recebe propostas do exterior, e Athletico tenta segurar o técnico",
-    "Neymar renova com o Santos até o fim de 2027 e vai jogar a Libertadores",
-    "Natal na NBA: Knicks x Spurs abre a rodada de cinco jogos na sexta",
-    "Natal na NFL: Packers x Bears abre a rodada às 15h de sexta",
+    "Botafogo anuncia o uruguaio Paulo Pezzolano como técnico para a Série B de 2027",
+    "Rafael Câmara é capa da lista Forbes Under 30 Brasil 2026",
+    "Pai de Bortoleto: primeiro ano na F4 europeia custou R$ 4,3 milhões",
+    "Quickley faz 40, mas Wizards batem os Raptors; Pistons vencem o Thunder fora",
+    "Jaguars perdem o tackle Cole Van Lanen até o fim da temporada regular",
+    "Lazio bate a Inter e é campeã da Supercopa da Itália",
+    "Natal na NBA e na NFL: rodadas especiais na sexta-feira",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
@@ -89,11 +89,196 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "botafogo-anuncia-pezzolano-tecnico-serie-b-2027",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-23",
+      "destaque": true,
+      "titulo": "Botafogo anuncia o uruguaio Paulo Pezzolano como técnico para a Série B de 2027",
+      "linha": "Treinador campeão da Série B de 2022 com o Cruzeiro assina até dezembro de 2027 e substitui Tite após o rebaixamento",
+      "numero": {
+        "v": "43",
+        "l": "pontos e 17º lugar: a campanha de 2026 que levou o Botafogo à Série B"
+      },
+      "corpo": [
+        "O Botafogo já tem comando para tentar voltar à elite. Nesta quarta-feira (23), o clube carioca oficializou o uruguaio Paulo Pezzolano, de 43 anos, como treinador para a temporada de 2027. Segundo o Lance!, o contrato vai até dezembro de 2027 e será renovado automaticamente por mais uma temporada em caso de acesso. Pezzolano chega com o auxiliar Andrés Rodales, o preparador físico Gonzalo Alvarez e o analista de desempenho Manuel Ramas.",
+        "Rebaixado depois de terminar o Brasileirão de 2026 em 17º lugar, com 43 pontos, o Botafogo vai disputar a Série B pela quarta vez em sua história. Pezzolano substitui Tite, que deixou o cargo após a queda, com 11 jogos à frente do time. O uruguaio estava sem clube desde setembro, quando foi demitido do Internacional com 17 vitórias, 12 empates e 15 derrotas em 44 partidas.",
+        "O currículo do novo técnico tem experiência justamente em acessos: levou o Torque à primeira divisão uruguaia em 2017, conquistou a Série B de 2022 com o Cruzeiro, com 78 pontos e sete rodadas de antecedência, e subiu o Real Valladolid para LaLiga na temporada 2023/24. Ele também passou por Liverpool (Uruguai), Pachuca (México) e Watford (Inglaterra)."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/botafogo/botafogo-anuncia-paulo-pezzolano-como-novo-tecnico-para-2027.html"
+        },
+        {
+          "n": "Placar",
+          "u": "https://placar.com.br/mercado-da-bola/botafogo-anuncia-paulo-pezzolano-como-treinador-para-2027/"
+        }
+      ]
+    },
+    {
+      "id": "f1-rafael-camara-capa-forbes-under-30-2026",
+      "cat": "automobilismo",
+      "comp": "Fórmula 1",
+      "data": "2026-12-22",
+      "destaque": true,
+      "titulo": "Rafael Câmara é capa da lista Forbes Under 30 Brasil 2026",
+      "linha": "Piloto recifense de 21 anos, titular da Haas em 2027, lidera os atletas entre os 90 jovens destacados pela revista",
+      "numero": {
+        "v": "21",
+        "l": "anos do pernambucano que estreia como titular da Haas em 2027"
+      },
+      "corpo": [
+        "O pernambucano Rafael Câmara está na capa da edição 2026 da lista Forbes Under 30 Brasil, divulgada nesta terça-feira (22). A seleção reúne 90 brasileiros com menos de 30 anos, distribuídos em 15 áreas, e o piloto de 21 anos aparece como principal nome entre os atletas. Nascido no Recife, ele é apontado como o primeiro nordestino a chegar à Fórmula 1.",
+        "Câmara foi confirmado em outubro como piloto titular da Haas para 2027 e ganhou espaço na equipe ainda nesta temporada: correu as quatro últimas etapas de 2026, a começar pelo GP de São Paulo, em Interlagos, e passando por Las Vegas, Catar e Abu Dhabi. Para isso, abriu mão das rodadas finais da Fórmula 2, categoria que liderava, porque as datas coincidiam com as da F1.",
+        "Entre os esportistas destacados pela revista também estão a taekwondista Maria Clara Pacheco, a ginasta Maria Eduarda Arakaki, o esquiador paralímpico Cristian Ribera, o skimboarder Lucas Fink e a velocista paralímpica Maria Clara Araújo."
+      ],
+      "fontes": [
+        {
+          "n": "Mix Vale",
+          "u": "https://www.mixvale.com.br/2026/12/23/rafael-camara-lidera-atletas-na-forbes-under-30-de-2026/"
+        },
+        {
+          "n": "Região News / Correio do Estado",
+          "u": "https://www.regiaonews.com.br/brasil/haas-confirma-rafa-nas-ultimas-corridas-de-2026-e-brasileiro-abre-mao-de-titulo-da-f2"
+        }
+      ]
+    },
+    {
+      "id": "bortoleto-pai-custo-f4-europa-stock-car-binotto",
+      "cat": "automobilismo",
+      "comp": "Fórmula 1",
+      "data": "2026-12-23",
+      "titulo": "Pai de Bortoleto revela que o primeiro ano na Europa custou R$ 4,3 milhões",
+      "linha": "Lincoln Oliveira, CEO da Vicar, diz que eventual participação do filho na Stock Car depende da Audi",
+      "numero": {
+        "v": "€ 750 mil",
+        "l": "custo do 1º ano de Bortoleto na F4 europeia"
+      },
+      "corpo": [
+        "Lincoln Oliveira, pai de Gabriel Bortoleto e CEO da Vicar, promotora da Stock Car, contou que o primeiro ano do filho na Fórmula 4 europeia custou cerca de 750 mil euros, algo em torno de R$ 4,3 milhões. Para comparar, ele citou que uma temporada na F4 Brasil sai hoje por aproximadamente 200 mil dólares (cerca de R$ 1 milhão). \"Foi um absurdo\", resumiu, sobre o valor gasto na Europa.",
+        "A entrevista veio depois de o piloto da Audi aproveitar as férias para acelerar em Interlagos na terça-feira (22): Bortoleto guiou um carro da Eurocup-3, um protótipo Ligier LMP3 e também um Stock Car. Sobre uma participação na categoria brasileira, Oliveira disse que nada está definido e que a decisão passa por Mattia Binotto, chefe do projeto da Audi na F1.",
+        "Em 2026, Bortoleto somou 15 pontos para a equipe, um a mais que o companheiro Nico Hülkenberg, com três oitavos lugares como melhores resultados (Grã-Bretanha, Bélgica e Cidade do México). A pré-temporada de 2027 está marcada para fevereiro, e o campeonato começa em março, no Bahrein."
+      ],
+      "fontes": [
+        {
+          "n": "TV Sim Brasil",
+          "u": "https://tvsimbrasil.com.br/sp/sao-paulo/automobilismo/noticia/2026/12/23/pai-bortoleto-revela-custo-formula-4-europa"
+        },
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/formula-1/gabriel-bortoleto-aproveita-ferias-no-autodromo-de-interlagos.html"
+        }
+      ]
+    },
+    {
+      "id": "nba-quickley-40-pontos-wizards-vencem-raptors-pistons-thunder",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-22",
+      "titulo": "Quickley iguala recorde com 40 pontos, mas Wizards batem os Raptors; Pistons vencem o Thunder fora",
+      "linha": "AJ Dybantsa e Kyshawn George fazem 23 cada em Washington; em Oklahoma City, Detroit derruba os donos da casa por 127 a 117",
+      "placar": {
+        "a": "Wizards",
+        "pa": "109",
+        "b": "Raptors",
+        "pb": "102",
+        "nota": "NBA · Capital One Arena, Washington"
+      },
+      "corpo": [
+        "O Washington Wizards venceu o Toronto Raptors por 109 a 102 na noite desta terça-feira (22), em casa, apesar da atuação de Immanuel Quickley. O armador do Toronto marcou 40 pontos, igualando o melhor jogo da carreira, e converteu os 16 lances livres que tentou. Do lado de Washington, AJ Dybantsa e Kyshawn George anotaram 23 pontos cada, Anthony Davis teve 15 pontos e 16 rebotes, e Trae Young contribuiu com 12 pontos e 11 assistências.",
+        "O Wizards acertou 53% dos arremessos de quadra, contra 37% do adversário, e virou o jogo no último quarto, que venceu por 31 a 19. Com o resultado, Washington chegou a 11 vitórias e 19 derrotas, e Toronto, que vinha de dois triunfos seguidos e segue sem Kawhi Leonard e Scottie Barnes, caiu para 12-17.",
+        "Na mesma noite, o Detroit Pistons foi a Oklahoma City e venceu o Thunder por 127 a 117, apesar dos 31 pontos de Shai Gilgeous-Alexander, e o Dallas Mavericks bateu o Golden State Warriors por 128 a 118 em San Francisco."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nba/recap?gameId=401910169"
+        },
+        {
+          "n": "NBA.com",
+          "u": "https://www.nba.com/game/det-vs-okc-0022600421"
+        },
+        {
+          "n": "ESPN (Mavericks x Warriors)",
+          "u": "https://www.espn.com/nba/game/_/gameId/401910171/mavericks-warriors"
+        }
+      ]
+    },
+    {
+      "id": "nfl-jaguars-perdem-van-lanen-vikings-slayton",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-22",
+      "titulo": "Jaguars perdem o tackle esquerdo Cole Van Lanen para o resto da temporada regular",
+      "linha": "Titular fraturou o tornozelo na vitória que garantiu o bicampeonato da AFC South; Vikings contratam o recebedor Darius Slayton",
+      "corpo": [
+        "O Jacksonville Jaguars pagou caro pela vitória por 16 a 10 sobre o Houston Texans, que garantiu o título da AFC South pela segunda temporada seguida, algo inédito na história da franquia. O tackle esquerdo titular Cole Van Lanen fraturou o tornozelo direito, vai passar por cirurgia e está fora do restante da temporada regular, segundo o técnico Liam Coen. Um retorno nos playoffs não foi descartado.",
+        "É mais um desfalque na posição: Anton Harrison e Walker Little, outros dois tackles esquerdos do elenco, já haviam sofrido lesões no joelho que encerraram suas temporadas. Wyatt Milum deve assumir a função, e o tackle direito Daniel Faalele, que também saiu com dor no tornozelo, deve estar disponível para o jogo de domingo, contra o Dallas Cowboys.",
+        "Ainda na terça-feira (22), o Minnesota Vikings (10-4) acertou a contratação do recebedor Darius Slayton, e o Philadelphia Eagles (4-10) confirmou Tanner McKee como titular no jogo de quinta contra o Houston, já que Joe Milton III sofreu uma entorse alta no tornozelo."
+      ],
+      "fontes": [
+        {
+          "n": "Yahoo Sports / Heavy",
+          "u": "https://sports.yahoo.com/nfl/articles/jaguars-brutal-injury-news-clinching-003300957.html"
+        },
+        {
+          "n": "NFL.com",
+          "u": "https://nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-22"
+        }
+      ]
+    },
+    {
+      "id": "serie-b-santa-cruz-ricardo-graca-crb-breno-riquelme",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-21",
+      "titulo": "Santa Cruz contrata o campeão olímpico Ricardo Graça, e CRB anuncia Breno e Riquelme para a Série B",
+      "linha": "Tricolor pernambucano volta à segunda divisão após nove anos; time alagoano ficou a dois pontos do acesso em 2026",
+      "corpo": [
+        "Dois clubes nordestinos da Série B de 2027 reforçaram o elenco nos últimos dias. O Santa Cruz, que volta à segunda divisão depois de ter disputado a competição pela última vez em 2017, anunciou o zagueiro Ricardo Graça, revelado pelo Vasco e integrante do grupo campeão olímpico em Tóquio. Ele estava havia quatro temporadas no Júbilo Iwata, do Japão.",
+        "O Tricolor do Arruda também confirmou o goleiro Matheus Albino, o atacante André Bava, os laterais Igor Inocêncio e Guilherme Sityá e os meio-campistas Kauan Lindes e Fernandinho. Além da Série B, o clube terá em 2027 o Campeonato Pernambucano e a Copa do Brasil.",
+        "Já o CRB anunciou no domingo (21) o volante Breno, de 26 anos, com passagens por Botafogo, Goiás e Ceará e campeão da Copa Santa Catarina de 2025 pelo Figueirense, e o lateral-esquerdo Riquelme, formado no Vasco e com passagens por Sport e Panserraikos, da Grécia. O time alagoano terminou a Série B de 2026 com 59 pontos, a dois do G-6."
+      ],
+      "fontes": [
+        {
+          "n": "Itatiaia (Santa Cruz)",
+          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-nordeste/santa-cruz/clube-da-serie-b-anuncia-contratacao-de-campeao-olimpico-e-mais-reforcos/"
+        },
+        {
+          "n": "Itatiaia (CRB)",
+          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-nordeste/crb/clube-da-serie-b-anuncia-contratacoes-de-campeao-por-vasco-e-ex-botafogo-para-2027/"
+        }
+      ]
+    },
+    {
+      "id": "lnf-pato-apresenta-fixo-ernani-2027-sao-jose-reforcos",
+      "cat": "futsal",
+      "comp": "LNF",
+      "data": "2026-12-18",
+      "titulo": "Pato apresenta o fixo Ernani, campeão de tudo em 2026, como primeiro reforço para a LNF de 2027",
+      "linha": "Jogador vem do Atlético Piauiense; rebaixado para a LNF Silver, São José já soma quatro contratações",
+      "corpo": [
+        "O Pato Futsal apresentou na sexta-feira (18), em Pato Branco, o fixo Ernani Ricardo, primeiro reforço do clube paranaense para a temporada de 2027 da Liga Nacional de Futsal. Ele vai vestir a camisa 4. Em 2026, Ernani defendeu o Atlético Piauiense e ganhou Taça Brasil, Campeonato Brasileiro, Piauiense, Metropolitano e Copa dos Campeões.",
+        "Formado em Três Rios (RJ) e nas categorias de base do Vasco, o fixo já atuou por Joaçaba, Cascavel, Joinville e Atlético Piauiense no Brasil, além de Meta Catania (Itália), Zaragoza (Espanha) e Kuwait SC. No currículo, tem títulos de Libertadores, Liga Nacional, Paranaense, Catarinense e Supercopa do Brasil. O Pato também já confirmou renovações para 2027, entre elas a do goleiro Tércio.",
+        "Outro clube que se mexe é o São José, rebaixado da LNF em 2026 e que jogará a LNF Silver em 2027 sob o comando de Everton Oliveira. O time paulista anunciou o goleiro Gabriel, os alas Juan e Leanderson e o pivô João Vitor."
+      ],
+      "fontes": [
+        {
+          "n": "Portal de Lauro / LNF (Pato)",
+          "u": "https://portaldelauro.com.br/pato-apresenta-o-fixo-ernani-primeiro-reforco-para-2027-lnf/"
+        },
+        {
+          "n": "Portal de Lauro / LNF (São José)",
+          "u": "https://portaldelauro.com.br/sao-jose-chega-a-quatro-reforcos-para-2027-com-os-alas-juan-e-leanderson-e-o-pivo-joao-vitor-lnf/"
+        }
+      ]
+    },
+    {
       "id": "lazio-vence-inter-2x1-supercoppa-italiana-isaksen",
       "cat": "mundial",
       "comp": "Serie A italiana",
       "data": "2026-12-22",
-      "destaque": true,
       "titulo": "Lazio bate a Inter em San Siro e conquista a Supercopa da Itália com dois gols de Isaksen",
       "linha": "Time de Gattuso vence por 2 a 1 na final única em Milão e chega ao sexto título da competição",
       "placar": {
@@ -121,14 +306,14 @@ window.PORTAL = {
           "n": "Sky Sport Italia (albo d'oro)",
           "u": "https://sport.sky.it/calcio/serie-a/2026/12/22/supercoppa-italiana-albo-d-oro"
         }
-      ]
+      ],
+      "destaque": true
     },
     {
       "id": "nba-aprova-las-vegas-time-expansao",
       "cat": "basquete",
       "comp": "NBA",
       "data": "2026-12-22",
-      "destaque": true,
       "titulo": "NBA aprova por unanimidade a criação de um time em Las Vegas",
       "linha": "Franquia do casal Nancy e Bill Laurie deve estrear na temporada 2029/30; Seattle segue em negociação",
       "numero": {
@@ -466,8 +651,7 @@ window.PORTAL = {
           "n": "Band",
           "u": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/resumo-de-segunda-veja-as-novidades-do-mercado-da-bola"
         }
-      ],
-      "destaque": true
+      ]
     },
     {
       "id": "nfl-patriots-23x20-chiefs-devito-hunter-henry",
@@ -1961,30 +2145,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "remo-tito-atletico-go-goias-jean-lucas",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-18",
-      "titulo": "Remo encaminha o zagueiro Tito, do Atlético-GO, depois de perder Jean Lucas para o Goiás",
-      "linha": "Defensor já está em Belém para exames; meia ex-Avaí escolheu proposta de duas temporadas do time goiano",
-      "corpo": [
-        "O Remo encaminhou a contratação do zagueiro Tito, que defendeu o Atlético-GO em 2026. Segundo o Diário do Pará, o jogador, de 1,84 m, já estava no Baenão na quinta-feira (18) e deve ser anunciado para 2027 se passar pelos exames físicos e médicos. Formado no CSA, ele passou por Flamengo-PI e Maringá, onde entrou na seleção do Paranaense, antes de ser comprado pelo Atlético-GO em janeiro de 2026, com contrato até novembro de 2028. Na temporada, fez 37 jogos oficiais, 22 deles na Série B.",
-        "Se o acerto for confirmado, Tito vai disputar posição com Matheus Felipe e Alan Empereur, que chegou há pouco tempo, na defesa remista para a Série B de 2027. Ele também pode atuar como volante.",
-        "No meio-campo, o Remo perdeu uma disputa para o Goiás, outro clube da Série B. O time goiano anunciou na quinta-feira (17) o meia Jean Lucas, de 31 anos, que fez 56 jogos, oito gols e 12 assistências pelo Avaí, rebaixado à Série C. Segundo O Liberal, a oferta de contrato por duas temporadas pesou na escolha do jogador, revelado pelo Coritiba e com passagens por Paraná, Joinville e Operário-PR."
-      ],
-      "fontes": [
-        {
-          "n": "Diário do Pará",
-          "u": "https://diariodopara.com.br/bola/remo-encaminha-contratacao-de-zagueiro-que-disputou-a-serie-b-pelo-atletico-go"
-        },
-        {
-          "n": "O Liberal",
-          "u": "https://oliberal.com/esportes/remo/goias-vence-concorrencia-com-o-remo-e-anuncia-contratacao-de-meia-saiba-mais-1.1205282"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "ancelotti-reavalia-futuro-selecao-atritos-cbf",
       "cat": "selecao",
       "comp": "Seleção Brasileira",
@@ -2175,61 +2335,6 @@ window.PORTAL = {
         {
           "n": "Itatiaia",
           "u": "https://www.itatiaia.com.br/esportes/futebol/mercado-da-bola/sem-acerto-com-atletico-rodrigo-caetano-ganha-projeto-e-vira-prioridade-no-botafogo/"
-        },
-        {
-          "n": "Flashscore",
-          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "fluminense-oficializa-marcao-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-18",
-      "titulo": "Fluminense oficializa Marcão como técnico para 2027",
-      "linha": "Presidente Mattheus Montenegro diz que o contrato não tem prazo; time terminou o Brasileirão em 4º e vai direto à fase de grupos da Libertadores.",
-      "numero": {
-        "v": "63",
-        "l": "pontos no Brasileirão 2026"
-      },
-      "corpo": [
-        "O Fluminense confirmou Marcão como técnico efetivo para a temporada de 2027. O anúncio foi feito na sexta-feira (18) pelo presidente Mattheus Montenegro, em entrevista coletiva. Marcão, que comandava o time de forma interina e já integrava a comissão permanente como auxiliar, terá um contrato que, nas palavras do dirigente, \"não tem prazo\". Caso haja troca no comando no futuro, ele volta à função de auxiliar.",
-        "Sob Marcão, o Tricolor terminou o Brasileirão em quarto lugar, com 63 pontos, e garantiu vaga direta na fase de grupos da Libertadores de 2027. O time também chegou à semifinal da Libertadores de 2026. No Brasileirão, o aproveitamento do treinador nesta passagem foi de 56%.",
-        "A permanência dele já vinha sendo tratada internamente desde o início do mês; agora, o clube tornou a decisão oficial."
-      ],
-      "fontes": [
-        {
-          "n": "Itatiaia",
-          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-carioca/fluminense/fluminense-anuncia-oficialmente-marcao-como-tecnico-efetivado/"
-        },
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/fluminense/marcao-e-efetivado-e-seguira-no-comando-do-fluminense-em-2027.html"
-        },
-        {
-          "n": "Flashscore",
-          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "gremio-liberado-inscrever-jogadores",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-18",
-      "titulo": "Grêmio quita dívidas com clubes paulistas e é liberado para inscrever reforços",
-      "linha": "Pagamentos a Capivariano e Votuporanguense derrubam o transfer ban; clube negocia com João Klauss, do LA Galaxy.",
-      "corpo": [
-        "O Grêmio está liberado para registrar novos jogadores. O clube quitou as dívidas com Capivariano e Votuporanguense, enviou os comprovantes em 11 de dezembro, e uma decisão da presidência do STJD, de 17 de dezembro, suspendeu a proibição de inscrições. A liberação foi publicada na sexta-feira (18).",
-        "Com o caminho aberto, o Tricolor acelera o mercado. Segundo a imprensa gaúcha, está perto de acertar com o atacante João Klauss, do LA Galaxy, e tenta o empréstimo do zagueiro Bruno Rodrigues, do Palmeiras. O atacante Cristian Pavón deve deixar o clube rumo ao Talleres, da Argentina."
-      ],
-      "fontes": [
-        {
-          "n": "Itatiaia",
-          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-sul/gremio/gremio-paga-clubes-paulistas-e-esta-liberado-para-inscrever-novos-jogadores/"
         },
         {
           "n": "Flashscore",
@@ -2922,41 +3027,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "real-madrid-avila-copa-do-rei-vini-endrick",
-      "cat": "mundial",
-      "comp": "LaLiga",
-      "data": "2026-12-17",
-      "titulo": "Vini Jr. marca, Endrick dá assistência e Real Madrid avança na Copa do Rei",
-      "linha": "Merengues vencem o Real Ávila, da quarta divisão, por 3 a 1; depois do jogo, Endrick diz que quer sair para ter minutos.",
-      "placar": {
-        "a": "Real Ávila",
-        "pa": "1",
-        "b": "Real Madrid",
-        "pb": "3",
-        "nota": "Copa do Rei · 16 avos de final · em Ávila"
-      },
-      "corpo": [
-        "O Real Madrid confirmou o favoritismo nesta quinta-feira (17) e passou pelo Real Ávila, time da quarta divisão espanhola, por 3 a 1, no Estádio Adolfo Suárez, pelos 16 avos de final da Copa do Rei. Dumfries, Carlos Espí e Vinícius Júnior marcaram para os visitantes. O gol dos donos da casa saiu de pênalti cometido por Éder Militão: a bola bateu nas costas do goleiro Lunin antes de entrar.",
-        "Capitão da equipe na partida, Vini chegou a quatro jogos com gol nas últimas seis partidas. Endrick começou como titular pela direita, apenas sua segunda vez no time inicial na temporada, e deu a assistência para o gol de Espí, a primeira dele no ano. Na zona mista, o atacante brasileiro foi direto: disse que quer sair para ter minutos e jogar. A imprensa espanhola fala em interesse do Milan.",
-        "O sorteio das oitavas de final da Copa do Rei será nesta sexta-feira (18), com jogos entre 5 e 7 de janeiro. Antes disso, o Real Madrid, vice-líder de LaLiga, visita o Deportivo no domingo (20). Na quarta-feira (16), o Atlético de Madrid também avançou ao golear o Arosa por 5 a 0, com quatro gols de Arnau Ortiz."
-      ],
-      "fontes": [
-        {
-          "n": "Flashscore",
-          "u": "https://www.flashscore.com.br/noticias/vini-jr-marca-e-real-madrid-despacha-time-da-4-divisao-na-copa-do-rei/feq0bQLG/"
-        },
-        {
-          "n": "Flashscore",
-          "u": "https://www.flashscore.com.br/noticias/endrick-avisa-real-madrid-quero-sair/CUhyUWTi/"
-        },
-        {
-          "n": "RFEF",
-          "u": "https://rfef.es/es/noticias/navidades-adelantadas-con-los-dieciseisavos-de-copa"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "mundial-volei-renata-eliminado-semifinais-definidas",
       "cat": "volei",
       "comp": "Mundial de Vôlei",
@@ -3281,41 +3351,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "liverpool-city-semifinal-copa-da-liga-inglesa-2026",
-      "cat": "mundial",
-      "comp": "Premier League",
-      "data": "2026-12-16",
-      "titulo": "Liverpool e Manchester City avançam às semifinais da Copa da Liga Inglesa",
-      "linha": "Reds batem o Bournemouth por 4 a 2 em Anfield; City goleia o Bradford por 5 a 0; Crystal Palace também se classifica.",
-      "placar": {
-        "a": "Liverpool",
-        "pa": "4",
-        "b": "Bournemouth",
-        "pb": "2",
-        "nota": "Quartas de final da Copa da Liga Inglesa"
-      },
-      "corpo": [
-        "O Liverpool garantiu vaga nas semifinais da Copa da Liga Inglesa ao vencer o Bournemouth por 4 a 2 na quarta-feira (16), em Anfield. James McConnell abriu o placar aos 36 minutos, no primeiro gol da carreira profissional, e Victor Muñoz marcou duas vezes, aos 40 e aos 50. Trey Nyoni ampliou aos 58. Diakité e Adli descontaram para o Bournemouth, que perdeu todas as sete quartas de final de copas importantes que já disputou.",
-        "Na terça-feira (15), o Manchester City atropelou o Bradford City, da terceira divisão, por 5 a 0 no Etihad. O time visitante ficou com um a menos desde os 7 minutos, após a expulsão de Matthew Pennington. Nico O'Reilly, Rico Lewis, Rayan Aït-Nouri e Rayan Cherki marcaram, e Gillesphey fez contra. Com Haaland poupado, o City busca o 10º título da competição, o que igualaria o recorde.",
-        "O Crystal Palace também avançou, ao bater o Sunderland por 1 a 0 na quarta-feira. A última vaga sai do duelo entre Fleetwood Town e Everton. As semifinais são disputadas em jogos de ida e volta."
-      ],
-      "fontes": [
-        {
-          "n": "Sky Sports",
-          "u": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050"
-        },
-        {
-          "n": "theScore",
-          "u": "https://www.thescore.com/epl/news/3685077/man-city-thrash-bradford-to-reach-league-cup-semifinals"
-        },
-        {
-          "n": "Football Web Pages",
-          "u": "https://www.footballwebpages.co.uk/efl-cup/20261216"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "alex-dunne-campeao-f2-indycar-dale-coyne-2027",
       "cat": "automobilismo",
       "comp": "IndyCar",
@@ -3363,69 +3398,6 @@ window.PORTAL = {
         {
           "n": "PlanetF1",
           "u": "https://www.planetf1.com/news/fred-vasseur-quits-ferrari"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "nba-doncic-42-lakers-vencem-wolves",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-16",
-      "titulo": "Doncic faz 42, Lakers vencem em Minnesota e seguem na cola dos Spurs no Oeste",
-      "linha": "Na rodada de 13 jogos da quarta-feira, Booker marcou 40 pelos Suns e Tatum anotou 36 na vitória dos Celtics, líderes do Leste.",
-      "placar": {
-        "a": "Lakers",
-        "pa": "121",
-        "b": "Timberwolves",
-        "pb": "118",
-        "nota": "NBA · temporada regular · Minneapolis"
-      },
-      "corpo": [
-        "Luka Doncic foi o cestinha da noite de quarta-feira (16) na NBA: o esloveno marcou 42 pontos na vitória do Los Angeles Lakers sobre o Minnesota Timberwolves por 121 a 118, fora de casa. Com o resultado, os Lakers chegaram a 20 vitórias e 6 derrotas e seguem em segundo no Oeste, atrás do San Antonio Spurs (23-5), que venceu o Toronto Raptors por 106 a 93 em Toronto, com 26 pontos de Victor Wembanyama. Os Timberwolves caíram para 20-8.",
-        "Outras atuações chamaram atenção. Devin Booker anotou 40 pontos no triunfo do Phoenix Suns sobre o Detroit Pistons por 120 a 108, em Detroit. Jayson Tatum fez 36 na vitória do Boston Celtics sobre o Washington Wizards por 119 a 114, e o time de Boston manteve a liderança do Leste, com 19-8. Cooper Flagg marcou 35 pontos para o Dallas Mavericks, que bateu o Brooklyn Nets por 124 a 118, e o New York Knicks venceu o New Orleans Pelicans por apenas um ponto, 114 a 113, apesar dos 28 de Zion Williamson.",
-        "Na mesma rodada, o Cleveland Cavaliers fez 130 a 112 no Orlando Magic, com 26 de James Harden; o Oklahoma City Thunder bateu o Sacramento Kings por 113 a 102, com 27 de Shai Gilgeous-Alexander; o Houston Rockets venceu o Milwaukee Bucks por 122 a 111; e o Indiana Pacers atropelou o Golden State Warriors por 129 a 106, com 33 de Kelly Oubre. Completaram a noite Bulls 131 x 96 Jazz, Hornets 109 x 86 Clippers e Grizzlies 113 x 106 Heat."
-      ],
-      "fontes": [
-        {
-          "n": "Basketball Reference",
-          "u": "https://www.basketball-reference.com/boxscores/index.cgi?month=12&day=16&year=2026"
-        },
-        {
-          "n": "uxscoreboard",
-          "u": "https://uxscoreboard.com/nba/scores/2026-12-16"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "athletico-teran-vitoria",
-      "cat": "futebol",
-      "comp": "Athletico",
-      "data": "2026-12-16",
-      "titulo": "Athletico perde o zagueiro Terán para o Vitória e empresta Léo Pelé ao Mirassol",
-      "linha": "Colombiano assinou pré-contrato com o clube baiano; Furacão também montou elenco de aspirantes para o Paranaense 2027.",
-      "numero": {
-        "v": "2",
-        "l": "zagueiros a menos para 2027"
-      },
-      "corpo": [
-        "O Athletico vai começar 2027 com duas baixas na defesa. O colombiano Carlos Terán, de 26 anos, cujo contrato com o Furacão termina no fim de 2026, acertou com o Vitória. O clube baiano confirmou o acordo na segunda-feira (14), em pré-contrato, e o jogador chega sem custo de transferência para repor a saída do lateral Luan Cândido. Terán disputou 29 partidas pelo Athletico, 18 delas nesta temporada.",
-        "Outro zagueiro que deixa o CT do Caju é Léo Pelé, de 30 anos. O técnico do Mirassol, Mozart Santos, confirmou na terça-feira (15) o empréstimo do defensor até o fim de 2027. Léo Pelé tem contrato com o Athletico até dezembro de 2028 e entrou em campo sete vezes em 2026.",
-        "Enquanto isso, o clube divulgou um grupo de 22 atletas de aspirantes, comandado pela comissão do sub-20 e reforçado por sete jogadores do elenco principal, para iniciar a preparação para o Campeonato Paranaense de 2027. Também na terça, a equipe sub-17 ficou com o vice da Supercopa do Brasil da categoria ao perder a final para o Corinthians por 2 a 0, em São Paulo."
-      ],
-      "fontes": [
-        {
-          "n": "Bahia Notícias",
-          "u": "https://www.bahianoticias.com.br/esportes/vitoria/31915-vitoria-acerta-contratacoes-de-teran-e-richard-para-a-proxima-temporada"
-        },
-        {
-          "n": "Muita Informação",
-          "u": "https://muitainformacao.com.br/esporte/vitoria-contrata-zagueiro-carlos-teran-ex-athletico-pr-ate-2027/"
-        },
-        {
-          "n": "Blog do Lago",
-          "u": "https://blogdolago.com.br/boletim-do-futebol-16-de-dezembro-de-2026/"
         }
       ],
       "destaque": false
@@ -9524,7 +9496,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "pato-futsal",
     "operario-reforcos-2027",
     "psg-bi-intercontinental",
     "copa-feminina-2027-sorteio",
@@ -9582,6 +9553,8 @@ window.PORTAL = {
     "athletico-odair-hellmann-propostas-exterior-luan-candido",
     "vila-nova-compra-breno-bora-empresta-volantes-nautico",
     "lazio-vence-inter-2x1-supercoppa-italiana-isaksen",
-    "nba-aprova-las-vegas-time-expansao"
+    "nba-aprova-las-vegas-time-expansao",
+    "botafogo-anuncia-pezzolano-tecnico-serie-b-2027",
+    "f1-rafael-camara-capa-forbes-under-30-2026"
   ]
 };
