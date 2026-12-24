@@ -1,12 +1,12 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-23T18:05:00-03:00",
+  "atualizado": "2026-12-23T21:25:00-03:00",
   "ticker": [
+    "Pai de Bortoleto revela custo de R$ 4,3 milhões do 1º ano na Europa",
+    "Vasco acerta com quatro reforços para a elite do futsal em 2027",
     "Operário acerta com o meia Gegê, ex-Goiás, para 2027",
     "F1 2027 não terá o número 1: campeão Antonelli fica com o 12",
     "Botafogo anuncia o uruguaio Paulo Pezzolano para a Série B de 2027",
-    "Copa do Brasil de futsal 2027 terá finais em 12 e 19 de setembro",
-    "Rafael Câmara é capa da lista Forbes Under 30 Brasil 2026",
     "Lazio bate a Inter e é campeã da Supercopa da Itália",
     "Natal na NBA e na NFL: rodadas especiais na sexta-feira",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
@@ -88,6 +88,33 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "futsal-vasco-acerta-eka-ruan-bruno-rafael-joao-neto-lnf-2027",
+      "cat": "futsal",
+      "comp": "LNF",
+      "data": "2026-12-21",
+      "titulo": "Campeão da LNF Silver, Vasco acerta com quatro reforços para estrear na elite do futsal em 2027",
+      "linha": "Trio vem do Jaraguá, incluindo o pivô Eka, de 44 anos; goleiro João Neto também chega a São Januário",
+      "numero": {
+        "v": "4",
+        "l": "reforços do Vasco para a Liga Gold 2027"
+      },
+      "corpo": [
+        "O Vasco começou a montar o elenco de futsal para a temporada 2027, a primeira depois do acesso à divisão principal da Liga Nacional. O clube carioca, campeão da LNF Silver, acertou com o pivô Eka, os alas Ruan e Bruno Rafael e o goleiro João Neto, apontado como o melhor da posição na Silver, segundo publicações do Minuto Futsal reproduzidas pelo NetVasco nesta segunda-feira (21).",
+        "Três dos reforços saem do Jaraguá, que confirmou a saída de oito jogadores. Eka, de 44 anos, foi formado no clube catarinense em 2000, voltou em 2021 e desde então terminou todas as temporadas como artilheiro da equipe; em 2026 marcou 21 gols em 37 jogos. Ruan, de 28 anos, fez 14 gols e deu 15 assistências na última temporada, e Bruno Rafael, de 39, somou 7 gols e 4 assistências.",
+        "Os detalhes de contrato não foram divulgados. O Vasco foi o primeiro campeão da LNF Silver ao decidir o título com o Chopinzinho, do Paraná; os dois finalistas já tinham garantido vaga na elite da Liga Nacional em 2027."
+      ],
+      "fontes": [
+        {
+          "n": "NetVasco / Minuto Futsal",
+          "u": "https://www.netvasco.com.br/n/398769/futsal-vasco-acerta-com-ruan-bruno-eka-e-joao-neto-para-a-temporada-2027"
+        },
+        {
+          "n": "NetVasco / JDV",
+          "u": "https://www.netvasco.com.br/n/398147/futsal-eka-ruan-e-bruno-rafael-deixam-o-jaragua-e-acertam-com-o-vasco"
+        }
+      ]
+    },
     {
       "id": "operario-acerta-gege-ex-goias-serie-b-2027",
       "cat": "futebol",
@@ -2395,30 +2422,6 @@ window.PORTAL = {
         {
           "n": "Um Dois Esportes",
           "u": "https://www.umdoisesportes.com.br/athletico/athletico-procura-zagueiro-atletico-mg-acerto-primeira-contratacao-2027/"
-        },
-        {
-          "n": "Flashscore",
-          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "inter-nao-renova-bruno-henrique-thiago-maia",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-18",
-      "titulo": "Inter não renovará com Bruno Henrique e Thiago Maia para a Série B",
-      "linha": "Vice de futebol confirma saída dos dois volantes, cujos contratos terminam em 31 de dezembro.",
-      "corpo": [
-        "O Internacional confirmou que os volantes Bruno Henrique e Thiago Maia não terão os contratos renovados. O anúncio foi feito na sexta-feira (18) pelo vice-presidente de futebol, Alexandre Chaves Barcellos, em entrevista coletiva. Os dois vínculos terminam em 31 de dezembro, e os jogadores ficam livres para negociar com outros clubes.",
-        "Rebaixado, o Inter faz uma reformulação no elenco para disputar a Série B, o Gauchão e a Copa do Brasil sob o comando de Jair Ventura. Segundo Barcellos, cada caso de fim de contrato é avaliado individualmente e algumas conversas ainda estão em andamento.",
-        "No mercado, o clube gaúcho ofereceu R$ 24 milhões pelo volante Bruno Gomes e abriu conversas pelo lateral Tadeu, do Goiás, negócio que depende da retirada de punições da Fifa que impedem o registro de novos atletas."
-      ],
-      "fontes": [
-        {
-          "n": "Itatiaia",
-          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-sul/internacional/em-reformulacao-internacional-tera-duas-saidas-no-elenco-por-fins-de-contrato/"
         },
         {
           "n": "Flashscore",
@@ -9489,7 +9492,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "copa-feminina-2027-sorteio",
     "flamengo-joaquin-papa",
     "jorginho-suspenso-doping",
     "fraga-tri",
@@ -9548,6 +9550,7 @@ window.PORTAL = {
     "botafogo-anuncia-pezzolano-tecnico-serie-b-2027",
     "f1-rafael-camara-capa-forbes-under-30-2026",
     "operario-acerta-gege-ex-goias-serie-b-2027",
-    "f1-2027-lista-inscritos-sem-numero-1-antonelli-12"
+    "f1-2027-lista-inscritos-sem-numero-1-antonelli-12",
+    "bortoleto-pai-custo-f4-europa-stock-car-binotto"
   ]
 };
