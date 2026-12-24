@@ -1,13 +1,13 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-23T21:25:00-03:00",
+  "atualizado": "2026-12-24T06:20:00-03:00",
   "ticker": [
-    "Pai de Bortoleto revela custo de R$ 4,3 milhões do 1º ano na Europa",
-    "Vasco acerta com quatro reforços para a elite do futsal em 2027",
-    "Operário acerta com o meia Gegê, ex-Goiás, para 2027",
-    "F1 2027 não terá o número 1: campeão Antonelli fica com o 12",
+    "Harden entra no top 10 de assistências da história da NBA",
+    "Cascavel Futsal anuncia o pivô Guilherme para 2027",
+    "Vila Nova traz o centroavante Kaká, autor de 21 gols em 2026",
+    "Ceará corre para derrubar quatro transfer bans até o dia 30",
     "Botafogo anuncia o uruguaio Paulo Pezzolano para a Série B de 2027",
-    "Lazio bate a Inter e é campeã da Supercopa da Itália",
+    "F1 2027 não terá o número 1: campeão Antonelli fica com o 12",
     "Natal na NBA e na NFL: rodadas especiais na sexta-feira",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
@@ -89,6 +89,114 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "nba-harden-top-10-assistencias-cavaliers-vencem-wizards",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-23",
+      "destaque": true,
+      "titulo": "Harden entra no top 10 de assistências da história, e Cavaliers vencem os Wizards",
+      "linha": "Armador fez 26 pontos e 11 passes no 125 a 112; na mesma noite, Hornets atropelaram o Magic e Jazz bateram os Knicks",
+      "placar": {
+        "a": "Wizards",
+        "pa": "112",
+        "b": "Cavaliers",
+        "pb": "125",
+        "nota": "NBA · 23/12 · em Washington"
+      },
+      "corpo": [
+        "James Harden ganhou mais uma marca para a carreira nesta quarta-feira (23). Na vitória do Cleveland Cavaliers por 125 a 112 sobre o Washington Wizards, fora de casa, o armador anotou 26 pontos e distribuiu 11 assistências. A quinta delas o levou ao 10º lugar na lista de assistências de todos os tempos da NBA, e ele passa a figurar entre os dez maiores da história tanto em pontos quanto em passes para cesta.",
+        "Donovan Mitchell somou 21 pontos, Jarrett Allen teve 19 pontos e 11 rebotes e Evan Mobley contribuiu com 14 pontos e 10 rebotes. Os Cavaliers acertaram 54,2% dos arremessos, melhor aproveitamento da equipe na temporada, e venceram o terceiro jogo seguido pela primeira vez desde o fim de outubro, chegando a 14 vitórias e 17 derrotas. Pelos Wizards (11-20), Kyshawn George marcou 26 pontos, Trae Young 19 e o calouro AJ Dybantsa 18; sem Anthony Davis, o time tem uma vitória em cinco jogos.",
+        "Na mesma noite, o Charlotte Hornets venceu o Orlando Magic por 129 a 114, em Orlando, com 35 pontos de Brandon Miller — 26 deles no segundo tempo — e 23 de Naz Reid, que acertou seis bolas de três. Foi a sexta vitória dos Hornets em sete jogos, mesmo sem três titulares. Em Salt Lake City, o Utah Jazz derrotou o New York Knicks por 127 a 114. A NBA volta na sexta-feira (25) com a tradicional rodada de Natal, de cinco jogos."
+      ],
+      "fontes": [
+        {
+          "n": "CBS Sports / AP",
+          "u": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261223_CLE@WAS/"
+        },
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nba/recap?gameId=401910173"
+        },
+        {
+          "n": "NBA.com",
+          "u": "https://www.nba.com/watch/video/game-recap-jazz-127-knicks-114-dec-23?plsrc=nba&collection=2026-27-game-recaps"
+        }
+      ]
+    },
+    {
+      "id": "cascavel-futsal-anuncia-pivo-guilherme-sport-serie-ouro-2027",
+      "cat": "futsal",
+      "comp": "Paranaense Série Ouro",
+      "data": "2026-12-23",
+      "titulo": "Cascavel Futsal anuncia o pivô Guilherme, ex-Sport, para a temporada 2027",
+      "linha": "Jogador de 22 anos chega para reforçar o ataque da Serpente, que mantém a política de contratações econômicas",
+      "numero": {
+        "v": "13",
+        "l": "jogadores no elenco do Cascavel Futsal para 2027"
+      },
+      "corpo": [
+        "O Cascavel Futsal anunciou nesta quarta-feira (23) a contratação do pivô Guilherme, de 22 anos, que defendeu o Sport Recife na temporada 2026. A diretoria o apresentou como o sexto reforço para 2027, ano em que o clube volta a disputar a Série Ouro do Campeonato Paranaense.",
+        "Com a chegada, o elenco chega a 13 atletas. Sete permanecem de 2026, entre eles Carlão, Zequinha, Samuel, Pedro Beraldo, os goleiros Nicolas e Ayran e o ala Kaio Dantas, artilheiro da equipe com 18 gols. Entre os novos nomes já confirmados estão o goleiro Gustavo Pagliari (ex-Tubarão), o fixo Jaboatão, João Melges (ex-Dois Vizinhos), Juninho (ex-Juventude-MS) e os pivôs Ari (ex-Itaipulândia) e Saymon (ex-Santa Catarina).",
+        "Segundo a Gazeta do Paraná, a expectativa é de que o técnico Banana siga no comando, mas a renovação ainda não foi oficializada. O clube mantém a linha de montar o elenco com investimento contido."
+      ],
+      "fontes": [
+        {
+          "n": "Gazeta do Paraná",
+          "u": "https://gazetadoparana.com.br/esportes/guilherme-e-o-sexto-reforco-do-cascavel-futsal-para-a-temporada-de-2027"
+        }
+      ]
+    },
+    {
+      "id": "vila-nova-anuncia-centroavante-kaka-21-gols-serie-a-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-21",
+      "titulo": "Vila Nova anuncia o centroavante Kaká, autor de 21 gols em 2026, para a Série A",
+      "linha": "Atacante paraibano de 22 anos passou por quatro clubes na temporada e foi artilheiro da Segunda Divisão da Paraíba",
+      "numero": {
+        "v": "21",
+        "l": "gols de Kaká em 35 jogos na temporada 2026"
+      },
+      "corpo": [
+        "O Vila Nova, um dos clubes que estreiam na Série A em 2027, anunciou a contratação do centroavante Kaká, de 22 anos. Nascido em Emas, no sertão da Paraíba, e revelado pelo Nacional de Patos, Kayslan Alves da Silva chega a Goiânia depois de uma temporada de muitos gols nas divisões menores do futebol brasileiro.",
+        "Pelas contas do próprio jogador, foram 21 gols e 5 assistências em 35 partidas em 2026. O melhor momento foi no Santa Rita, onde marcou 17 vezes em 12 jogos, terminou como artilheiro da Segunda Divisão paraibana e ajudou o time a subir como vice-campeão. Ele também jogou por Camboriú, semifinalista do Catarinense, Sampaio Corrêa e Nacional de Patos, na Copa Paraíba.",
+        "O tempo de contrato não foi divulgado. Antes, Kaká havia passado pelas categorias de base de Desportivo Brasil, Sertãozinho e Santo André."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/vila-nova/apos-marcar-21-gols-na-temporada-atacante-e-anunciado-por-clube-da-serie-a.html"
+        }
+      ]
+    },
+    {
+      "id": "ceara-quatro-transfer-bans-resolver-ate-30-serie-b-2027",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-22",
+      "titulo": "Ceará corre para derrubar quatro transfer bans e registrar reforços antes da estreia",
+      "linha": "Gerente Fred Gomes diz que meta é resolver tudo até o dia 30; time estreia no Cearense em 5 de janeiro",
+      "numero": {
+        "v": "4",
+        "l": "transfer bans abertos contra o Ceará"
+      },
+      "corpo": [
+        "O Ceará tem quatro punições da Fifa que impedem o registro de novos jogadores, os chamados transfer bans, e trabalha para resolvê-las antes da virada do ano. O gerente de futebol Fred Gomes afirmou nesta terça-feira (22) que o objetivo é encerrar as pendências até o dia 30 de dezembro, para poder inscrever os reforços a partir de 4 de janeiro.",
+        "Uma das negociações envolve o Santos e a compra dos direitos do meia Vinicius Zanocelo, dívida de cerca de R$ 2,6 milhões que pode ser repassada ao Mirassol. Segundo o dirigente, a questão precisa ser fechada ainda neste ano para que os atletas possam ser registrados.",
+        "O Ceará já anunciou dez reforços para 2027, temporada em que disputa o Campeonato Cearense, a Copa do Nordeste, a Copa do Brasil e a Série B. A estreia será contra o Horizonte, em 5 de janeiro, às 21h, com o técnico Alex de Souza no comando."
+      ],
+      "fontes": [
+        {
+          "n": "O Povo",
+          "u": "https://www.opovo.com.br/esportes/futebol/times/ceara/2026/12/22/vamos-resolver-ate-dia-30-diz-fred-gomes-sobre-transfer-bans-do-ceara.html"
+        },
+        {
+          "n": "O Povo",
+          "u": "https://www.opovo.com.br/esportes/futebol/times/ceara/2026/12/21/ceara-chega-a-marca-de-dez-reforcos-contratados-para-2027-veja-nomes.html"
+        }
+      ]
+    },
+    {
       "id": "futsal-vasco-acerta-eka-ruan-bruno-rafael-joao-neto-lnf-2027",
       "cat": "futsal",
       "comp": "LNF",
@@ -152,7 +260,7 @@ window.PORTAL = {
       "cat": "automobilismo",
       "comp": "Fórmula 1",
       "data": "2026-12-23",
-      "destaque": false,
+      "destaque": true,
       "titulo": "Lista de inscritos da F1 2027 não terá o número 1 pela primeira vez desde 2021",
       "linha": "Campeão de 2026, Kimi Antonelli mantém o 12 na Mercedes; Norris volta ao 4 e Rafael Câmara troca o 51 pelo 50",
       "numero": {
@@ -228,7 +336,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Série B",
       "data": "2026-12-23",
-      "destaque": true,
       "titulo": "Botafogo anuncia o uruguaio Paulo Pezzolano como técnico para a Série B de 2027",
       "linha": "Treinador campeão da Série B de 2022 com o Cruzeiro assina até dezembro de 2027 e substitui Tite após o rebaixamento",
       "numero": {
@@ -249,14 +356,14 @@ window.PORTAL = {
           "n": "Placar",
           "u": "https://placar.com.br/mercado-da-bola/botafogo-anuncia-paulo-pezzolano-como-treinador-para-2027/"
         }
-      ]
+      ],
+      "destaque": true
     },
     {
       "id": "f1-rafael-camara-capa-forbes-under-30-2026",
       "cat": "automobilismo",
       "comp": "Fórmula 1",
       "data": "2026-12-22",
-      "destaque": true,
       "titulo": "Rafael Câmara é capa da lista Forbes Under 30 Brasil 2026",
       "linha": "Piloto recifense de 21 anos, titular da Haas em 2027, lidera os atletas entre os 90 jovens destacados pela revista",
       "numero": {
@@ -441,8 +548,7 @@ window.PORTAL = {
           "n": "Sky Sport Italia (albo d'oro)",
           "u": "https://sport.sky.it/calcio/serie-a/2026/12/22/supercoppa-italiana-albo-d-oro"
         }
-      ],
-      "destaque": true
+      ]
     },
     {
       "id": "nba-aprova-las-vegas-time-expansao",
@@ -2431,53 +2537,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "botafogo-rodrigo-caetano-prioridade",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-18",
-      "titulo": "Sem acerto com o Atlético-MG, Rodrigo Caetano vira prioridade do Botafogo",
-      "linha": "Dirigente deixa a CBF e recebe do clube rebaixado a oferta de um projeto com autonomia total.",
-      "corpo": [
-        "De saída da CBF, onde era diretor de seleções, Rodrigo Caetano virou a prioridade do Botafogo para comandar o futebol em 2027. O dirigente teve uma primeira reunião virtual com o CEO do Atlético-MG, Pedro Daniel, mas as conversas não avançaram, segundo o próprio clube mineiro.",
-        "O Botafogo, que disputará a Série B, fez contato na sexta-feira (18) e, por meio do investidor Gabriel de Alba, ofereceu um projeto com autonomia total. Até a publicação das reportagens, Caetano ainda não tinha dado resposta.",
-        "O Atlético-MG trabalha com outros nomes e deve extinguir o cargo de vice-presidente de futebol ocupado por Paulo Bracks."
-      ],
-      "fontes": [
-        {
-          "n": "Itatiaia",
-          "u": "https://www.itatiaia.com.br/esportes/futebol/mercado-da-bola/sem-acerto-com-atletico-rodrigo-caetano-ganha-projeto-e-vira-prioridade-no-botafogo/"
-        },
-        {
-          "n": "Flashscore",
-          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "sao-paulo-negocia-zagueiro-patrick-novorizontino",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-18",
-      "titulo": "São Paulo negocia com o Novorizontino pelo zagueiro Patrick",
-      "linha": "Defensor de 27 anos tem contrato até 2029 e também interessa ao Vasco; saída de Arboleda está encaminhada.",
-      "corpo": [
-        "O São Paulo abriu negociação com o Novorizontino pela contratação do zagueiro Patrick, de 27 anos. O jogador tem contrato com o clube do interior paulista até dezembro de 2029 e disputou 46 partidas em 2026, com um gol e duas assistências, na campanha do título da Série B e do vice no Paulista. O Vasco também consultou a situação do defensor.",
-        "Segundo o mercado acompanhado pelo Flashscore, o Tricolor já fez proposta oficial, e a saída do equatoriano Arboleda está acertada. Os valores não foram divulgados. O departamento de futebol agora é conduzido pelo executivo Cícero Souza, que deixou a CBF, e pelo técnico Rafael Guanaes, com a meta de reduzir a folha salarial."
-      ],
-      "fontes": [
-        {
-          "n": "Itatiaia",
-          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/sao-paulo-tem-interesse-e-negocia-contratacao-de-zagueiro-de-clube-paulista/"
-        },
-        {
-          "n": "Flashscore",
-          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "ceara-anuncia-marlon-kaique-rocha",
       "cat": "futebol",
       "comp": "Série B",
@@ -2953,61 +3012,6 @@ window.PORTAL = {
         {
           "n": "Correio da Manhã",
           "u": "https://www.correiodamanha.com.br/esporte/esportes/2026/12/344603-selecao-brasileira-feminina-de-flag-football-e-convocada-com-atleta-premiada-pelo-cob.html"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "petraglia-assume-presidencia-futebol-forte-uniao",
-      "cat": "futebol",
-      "comp": "Athletico",
-      "data": "2026-12-17",
-      "titulo": "Presidente do Athletico, Petraglia assume o comando da Futebol Forte União",
-      "linha": "Dirigente rubro-negro terá mandato até o fim de 2027 no bloco de clubes, no lugar de Alessandro Barcellos, que deixa a presidência do Internacional.",
-      "corpo": [
-        "Mario Celso Petraglia, presidente do Athletico, assumiu na quinta-feira (17) a presidência da Futebol Forte União (FFU), bloco de clubes criado para contestar a divisão das receitas de transmissão do futebol brasileiro. O mandato vai até o fim de 2027. Ele ocupa o lugar de Alessandro Barcellos, que encerra a passagem pela presidência do Internacional em janeiro, depois de seu grupo político perder a eleição do clube gaúcho para Roberto Melo.",
-        "A nova diretoria da FFU tem ainda Juninho, do Mirassol, como diretor financeiro, e Adson Batista, presidente do Atlético-GO. O comitê condominial do bloco será presidido por Fábio Pizzamiglio, do Juventude, e reúne também representantes de Vasco, Cuiabá, Fluminense e dos investidores. A escolha de Petraglia já havia sido antecipada pela Máquina do Esporte na quarta-feira (16).",
-        "Crítico histórico do modelo de cotas de TV, o dirigente participou das articulações que deram origem ao bloco. Sua chegada ao cargo ocorre enquanto a CBF tenta aproximar a FFU da Libra, o outro grupo de clubes, e enquanto os direitos de transmissão seguem em disputa na Justiça e no Cade. Entre 2019 e 2024, o Athletico foi o único clube da Série A a recusar o pay-per-view da Globo."
-      ],
-      "fontes": [
-        {
-          "n": "UmDois Esportes",
-          "u": "https://www.umdoisesportes.com.br/athletico/presidente-athletico-mario-celso-petraglia-comando-ffu/"
-        },
-        {
-          "n": "Máquina do Esporte",
-          "u": "https://maquinadoesporte.com.br/analise/exclusivo-mario-celso-petraglia-do-athletico-pr-devera-ser-o-novo-diretor-presidente-do-ffu/"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "nba-sixers-batem-mavericks-flagg-triplo-duplo",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-17",
-      "titulo": "Maxey e Embiid somam 61 pontos, e Sixers estragam o primeiro triplo-duplo de Cooper Flagg",
-      "linha": "Philadelphia vence o Dallas por 111 a 108 em casa e chega a 19 vitórias, colado no líder Boston",
-      "placar": {
-        "a": "Philadelphia 76ers",
-        "pa": "111",
-        "b": "Dallas Mavericks",
-        "pb": "108",
-        "nota": "NBA · temporada regular · 17/12"
-      },
-      "corpo": [
-        "O Philadelphia 76ers venceu o Dallas Mavericks por 111 a 108 na noite de quinta-feira (17), na Xfinity Mobile Arena, diante de 21.297 torcedores, num dos três jogos da rodada da NBA. Tyrese Maxey foi o cestinha, com 31 pontos, e Joel Embiid anotou 30. LeBron James contribuiu com 21 e VJ Edgecombe, com 16. O jogo ficou equilibrado até o fim: o Dallas venceu dois dos quatro quartos e o último terminou empatado em 23 a 23.",
-        "Pelo Dallas, Cooper Flagg registrou o primeiro triplo-duplo da carreira, com 19 pontos, 13 rebotes e 13 assistências, mas também cometeu dez desperdícios de bola. Santi Aldama foi o principal pontuador dos visitantes, com 23. Os Sixers tiveram de volta Jaylen Brown e Dean Wade, que estavam fora havia oito jogos por lesões na coxa, e entraram em quadra com o quinteto titular completo pela primeira vez desde 10 de novembro.",
-        "Com a vitória, o Philadelphia chegou a 19-9 e segue em segundo no Leste, meio jogo atrás do Boston Celtics (19-8). O Dallas caiu para 15-11 e passou a ocupar a sétima posição do Oeste. Depois do jogo, Embiid, citado em rumores de troca, afirmou que não será negociado. Os Mavericks recebem o Chicago Bulls no sábado, e os Sixers visitam o Charlotte Hornets na segunda-feira."
-      ],
-      "fontes": [
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nba/recap?gameId=401910131"
-        },
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nba/recap?gameId=401910130"
         }
       ],
       "destaque": false
@@ -9492,8 +9496,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "flamengo-joaquin-papa",
-    "jorginho-suspenso-doping",
     "fraga-tri",
     "athletico-teran-vitoria",
     "brasileirao-2027-regulamento",
@@ -9551,6 +9553,8 @@ window.PORTAL = {
     "f1-rafael-camara-capa-forbes-under-30-2026",
     "operario-acerta-gege-ex-goias-serie-b-2027",
     "f1-2027-lista-inscritos-sem-numero-1-antonelli-12",
-    "bortoleto-pai-custo-f4-europa-stock-car-binotto"
+    "bortoleto-pai-custo-f4-europa-stock-car-binotto",
+    "cascavel-futsal-anuncia-pivo-guilherme-sport-serie-ouro-2027",
+    "nba-harden-top-10-assistencias-cavaliers-vencem-wizards"
   ]
 };
