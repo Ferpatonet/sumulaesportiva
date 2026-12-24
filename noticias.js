@@ -1,11 +1,11 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-24T12:03:18-03:00",
+  "atualizado": "2026-12-24T18:06:57-03:00",
   "ticker": [
+    "Murray faz 39, Nuggets atropelam os Lakers e Doncic vira dúvida para o Natal",
+    "Atlético-MG anuncia Cadu Santoro, ex-Bahia, como diretor de futebol",
+    "Anthony Edwards mira volta aos Timberwolves em janeiro",
     "Bulls aplicam 143 a 110 no Heat e quebram invencibilidade em Miami",
-    "Flagg faz 29, e Mavericks vencem Warriors sem Curry",
-    "Mirassol traz Mozart de volta para a Série A 2027",
-    "América-RN contrata técnico ex-Pato para a LNF 2027",
     "Botafogo anuncia o uruguaio Paulo Pezzolano para a Série B de 2027",
     "F1 2027 não terá o número 1: campeão Antonelli fica com o 12",
     "Natal na NBA e na NFL: rodadas especiais na sexta-feira",
@@ -18,7 +18,7 @@ window.PORTAL = {
       "nota": [
         "A NBA tem cinco jogos no dia de Natal. O primeiro é New York Knicks x San Antonio Spurs, às 14h (de Brasília); depois vêm Celtics x Heat (16h30), Lakers x 76ers (19h), Timberwolves x Thunder (22h) e Warriors x Nuggets (0h30 de sábado)."
       ],
-      "rel": "nba-flagg-48-pontos-mavericks-bulls",
+      "rel": "nba-nuggets-132x110-lakers-murray-39-doncic-lesao-coxa",
       "fonte": {
         "n": "CBS Sports",
         "u": "https://cbssports.com/nba/news/2026-nba-christmas-day-schedule-rankings"
@@ -89,11 +89,102 @@ window.PORTAL = {
   ],
   "noticias": [
     {
-      "id": "nba-bulls-143x110-heat-hield-25-banco-93",
+      "id": "nba-nuggets-132x110-lakers-murray-39-doncic-lesao-coxa",
       "cat": "basquete",
       "comp": "NBA",
       "data": "2026-12-23",
       "destaque": true,
+      "titulo": "Murray faz 39, Nuggets atropelam os Lakers por 132 a 110 e Doncic sai machucado",
+      "linha": "Esloveno sofreu contusão no quadríceps direito no terceiro quarto e virou dúvida para o jogo de Natal contra os 76ers",
+      "placar": {
+        "a": "Nuggets",
+        "pa": "132",
+        "b": "Lakers",
+        "pb": "110",
+        "nota": "NBA · temporada regular · Los Angeles"
+      },
+      "corpo": [
+        "O Denver Nuggets impôs aos Lakers a derrota mais elástica da temporada na noite de quarta-feira (23), em Los Angeles: 132 a 110. Jamal Murray foi o principal nome da partida, com 39 pontos, num jogo em que Denver acertou 22 bolas de três.",
+        "O resultado ficou ainda mais pesado para os donos da casa por causa de Luka Doncic. O esloveno se chocou joelho com joelho com Rui Hachimura a pouco mais de seis minutos do fim do terceiro quarto, sentiu uma contusão no quadríceps direito e não voltou. Ele deixou a quadra com 24 pontos e 8 assistências em 24 minutos.",
+        "Segundo a imprensa americana, Doncic é tratado como dúvida e será avaliado na hora do jogo de Natal, contra o Philadelphia 76ers, na sexta-feira (25), às 19h (de Brasília). Nesta temporada, os Lakers venceram quatro dos cinco jogos que fizeram sem o esloveno."
+      ],
+      "fontes": [
+        {
+          "n": "CBS Sports",
+          "u": "https://www.cbssports.com/nba/news/jamal-murray-scores-39-as-nuggets-sink-22-3s-to-rout-lakers/"
+        },
+        {
+          "n": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-exits-with-quad-injury-as-lakers-take-worst-loss-of-season-to-nuggets-053249763.html"
+        },
+        {
+          "n": "Last Word on Sports",
+          "u": "https://lastwordonsports.com/basketball/2026/12/24/luka-doncic-injury/"
+        }
+      ]
+    },
+    {
+      "id": "atletico-mg-anuncia-cadu-santoro-diretor-ex-bahia",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-24",
+      "destaque": false,
+      "titulo": "Atlético-MG anuncia Cadu Santoro, ex-Bahia, como novo diretor de futebol",
+      "linha": "Dirigente de 40 anos, que passou 13 anos no Grupo City, assina por quatro temporadas e substitui Paulo Bracks",
+      "corpo": [
+        "O Atlético-MG oficializou nesta quinta-feira (24) a contratação de Cadu Santoro como diretor de futebol. O dirigente chega com contrato de quatro anos e ocupa a vaga aberta com a saída de Paulo Bracks, no início de dezembro. Antes de fechar com Santoro, o clube mineiro chegou a conversar com Rodrigo Caetano, mas a negociação não avançou.",
+        "Santoro, de 40 anos, deixa o Bahia, onde comandava o futebol desde dezembro de 2022. No período, o clube baiano levou o Baiano e a Copa do Nordeste em 2025 e terminou o Brasileirão em quinto lugar em 2026. Antes disso, ele trabalhou por mais de uma década no Grupo City, onde chegou a diretor de scouting e recrutamento para a América Latina.",
+        "No mesmo dia, o Galo anunciou Felipe Rabelo, ex-Red Bull Bragantino e campeão da Sul-Americana de 2018 e da Copa do Brasil de 2019 com o Athletico, para um cargo novo: gestor executivo de saúde e performance, que reúne departamento médico, fisioterapia, fisiologia e preparação física."
+      ],
+      "fontes": [
+        {
+          "n": "Brasileirão.com.br",
+          "u": "https://www.brasileirao.com.br/atletico-mg-cadu-santoro-diretor-futebol"
+        },
+        {
+          "n": "No Ataque",
+          "u": "https://noataque.com.br/futebol/brasileirao-serie-a/time/atletico-mg/noticia/2026/12/24/qual-o-tempo-do-contrato-de-cadu-santoro-com-o-atletico/"
+        },
+        {
+          "n": "No Ataque",
+          "u": "https://noataque.com.br/futebol/time/atletico-mg/noticia/2026/12/24/atletico-anuncia-campeao-continental-para-cargo-inedito-no-clube/"
+        }
+      ]
+    },
+    {
+      "id": "nba-anthony-edwards-retorno-janeiro-timberwolves",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-24",
+      "destaque": false,
+      "titulo": "Anthony Edwards mira volta aos Timberwolves entre meados e o fim de janeiro",
+      "linha": "Astro operou o joelho direito em outubro; Minnesota é quarto no Oeste mesmo sem ele",
+      "numero": {
+        "v": "21-10",
+        "l": "campanha dos Timberwolves"
+      },
+      "corpo": [
+        "Anthony Edwards tem prazo para voltar. Segundo o jornalista Shams Charania, da ESPN, o astro do Minnesota Timberwolves planeja retornar às quadras entre a metade e o fim de janeiro. Ele passou por uma artroscopia no joelho direito no fim de outubro, depois de sentir inchaço e incômodo, e a previsão inicial era de cerca de dois meses de recuperação.",
+        "Mesmo sem seu principal jogador, Minnesota soma 21 vitórias e 10 derrotas e ocupa o quarto lugar da Conferência Oeste. Antes de parar, Edwards havia marcado 47 pontos contra o Cleveland.",
+        "O time ainda deve ganhar outro reforço: o armador Donte DiVincenzo, que rompeu o tendão de Aquiles na temporada passada, está previsto para estrear em 2026/27 no jogo de Natal contra o Oklahoma City Thunder."
+      ],
+      "fontes": [
+        {
+          "n": "Yahoo Sports / ClutchPoints",
+          "u": "https://sports.yahoo.com/nba/articles/timberwolves-superstar-anthony-edwards-could-203609633.html"
+        },
+        {
+          "n": "CBS Sports",
+          "u": "https://cbssports.com/nba/news/2026-nba-christmas-day-schedule-rankings"
+        }
+      ]
+    },
+    {
+      "id": "nba-bulls-143x110-heat-hield-25-banco-93",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-23",
+      "destaque": false,
       "titulo": "Bulls atropelam o Heat por 143 a 110 e encerram série de 13 vitórias em casa do time de Giannis",
       "linha": "Buddy Hield fez 25 pontos em 18 minutos, e o banco de Chicago somou 93 pontos em Miami",
       "placar": {
@@ -163,24 +254,6 @@ window.PORTAL = {
         {
           "n": "Portal N10",
           "u": "https://portaln10.com.br/esporte/futebol/america-futsal-crystiano-roberto-tecnico-2027-renovacao-betinho-361210/"
-        }
-      ]
-    },
-    {
-      "id": "mirassol-acerta-volta-de-mozart-tecnico-serie-a-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-09",
-      "titulo": "Mirassol traz Mozart de volta para comandar o time na Série A de 2027",
-      "linha": "Técnico que levou o clube ao primeiro acesso à elite substitui Rafael Guanaes e terá seu primeiro trabalho na Série A",
-      "corpo": [
-        "O Mirassol já tem treinador para 2027: Mozart está de volta ao clube do interior paulista no lugar de Rafael Guanaes, cujo ciclo terminou com o fim da temporada. Será a primeira experiência do técnico na Série A do Brasileirão. Em sua primeira passagem, Mozart dirigiu o Mirassol em 83 partidas, com 37 vitórias, 24 empates e 22 derrotas, e foi o responsável pelo vice-campeonato da Série B de 2024, que deu ao clube o inédito acesso à elite, com a melhor defesa da competição (26 gols sofridos).",
-        "Depois de deixar o Mirassol, o treinador conseguiu o acesso com o Coritiba em 2025 e, em 2026, trabalhou no Ceará e no Goiás. O Mirassol abre 2027 pelo Paulistão, com estreia diante do São Paulo, no Morumbi, e também disputa Copa do Brasil e Brasileirão. Duração e valores do contrato não foram divulgados."
-      ],
-      "fontes": [
-        {
-          "n": "Gazeta Esportiva",
-          "u": "https://www.gazetaesportiva.com/times/mirassol/mirassol-acerta-retorno-de-mozart-para-2027/"
         }
       ]
     },
@@ -1197,41 +1270,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "nba-wembanyama-spurs-sga-thunder-curry-warriors-domingo",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-20",
-      "titulo": "Wembanyama faz duplo-duplo e Spurs chegam a 24 vitórias; Shai e Curry também decidem fora de casa",
-      "linha": "San Antonio bate os Pelicans por 109 a 96; Thunder vence os Hawks com 34 de Gilgeous-Alexander e Warriors derrubam os Bucks",
-      "placar": {
-        "a": "Pelicans",
-        "pa": "96",
-        "b": "Spurs",
-        "pb": "109",
-        "nota": "NBA · temporada regular"
-      },
-      "corpo": [
-        "O San Antonio Spurs venceu o New Orleans Pelicans por 109 a 96, no domingo, em Nova Orleans, e chegou a 24 vitórias e seis derrotas, na liderança da Divisão Sudoeste. Victor Wembanyama somou 27 pontos, 12 rebotes e quatro tocos, seu 23º duplo-duplo na temporada. Julian Champagnie (24) e Devin Vassell (21) completaram o trio de destaque; pelos Pelicans, que perderam a quarta seguida, Zion Williamson fez 17.",
-        "Em Atlanta, o Oklahoma City Thunder bateu o Hawks por 120 a 110 com 34 pontos de Shai Gilgeous-Alexander e 25 de Jared McCain, a melhor marca dele na temporada. Isaiah Hartenstein pegou 16 rebotes. Onyeka Okongwu, com 28 pontos e 10 rebotes, foi o principal nome dos donos da casa.",
-        "Em Milwaukee, o Golden State Warriors venceu o Bucks por 116 a 101, com 31 pontos de Stephen Curry e 26 de Yaxel Lendeborg. Foi a sétima derrota seguida dos Bucks, que caíram para 5 vitórias e 25 derrotas."
-      ],
-      "fontes": [
-        {
-          "n": "ESPN — Spurs x Pelicans",
-          "u": "https://www.espn.com/nba/recap?gameId=401910155"
-        },
-        {
-          "n": "ESPN — Thunder x Hawks",
-          "u": "https://www.espn.com/nba/recap?gameId=401910154"
-        },
-        {
-          "n": "ESPN — Warriors x Bucks",
-          "u": "https://www.espn.com/nba/recap?gameId=401910157"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "coritiba-renova-bruno-melo-vinicius-eduardo-chapecoense",
       "cat": "futebol",
       "comp": "Coritiba",
@@ -2014,37 +2052,6 @@ window.PORTAL = {
         {
           "n": "Flashscore",
           "u": "https://www.flashscore.com.br/noticias/futebol-laliga-mourinho-fecha-as-portas-para-esperancas-de-saida-de-endrick/AmJCN2QH/"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "nba-flagg-48-pontos-mavericks-bulls",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-19",
-      "titulo": "Cooper Flagg faz 48 pontos, recorde dele na temporada, e Mavericks atropelam os Bulls",
-      "linha": "Ala acerta 18 de 24 arremessos no último jogo antes de completar 20 anos; Dallas vence por 128 a 107",
-      "placar": {
-        "a": "Mavericks",
-        "pa": "128",
-        "b": "Bulls",
-        "pb": "107",
-        "nota": "NBA · temporada regular"
-      },
-      "corpo": [
-        "Cooper Flagg teve a melhor noite da temporada e comandou a vitória do Dallas Mavericks sobre o Chicago Bulls por 128 a 107, no sábado. O ala marcou 48 pontos, com 18 acertos em 24 arremessos, e ainda distribuiu oito assistências, no último jogo dele antes de deixar a adolescência.",
-        "Pelos Bulls, Tre Jones foi o cestinha, com 23 pontos. Chicago vinha de vitória sobre o San Antonio Spurs na sexta-feira, mas não conseguiu conter o ala de Dallas.",
-        "Na mesma noite, o Los Angeles Lakers venceu o Denver Nuggets por 114 a 106, fora de casa, com 27 pontos de Austin Reaves, o Atlanta Hawks bateu o Orlando Magic por 99 a 91 e o Portland Trail Blazers superou o Charlotte Hornets por 119 a 108 na prorrogação, com 31 pontos de Ja Morant."
-      ],
-      "fontes": [
-        {
-          "n": "Fox Sports",
-          "u": "https://www.foxsports.com/nba/chicago-bulls-vs-dallas-mavericks-dec-19-2026-game-boxscore-106914"
-        },
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nba/boxscore/_/gameId/401910148"
         }
       ],
       "destaque": false
@@ -9478,8 +9485,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "brasileirao-2027-regulamento",
-    "sao-paulo-rafael-guanaes",
     "daytona-2027-brasileiros",
     "inter-jair-ventura-serie-b",
     "nfl-49ers-playoffs",
@@ -9537,6 +9542,8 @@ window.PORTAL = {
     "cascavel-futsal-anuncia-pivo-guilherme-sport-serie-ouro-2027",
     "nba-harden-top-10-assistencias-cavaliers-vencem-wizards",
     "nba-bulls-143x110-heat-hield-25-banco-93",
-    "america-rn-futsal-crystiano-roberto-tecnico-2027-lnf"
+    "america-rn-futsal-crystiano-roberto-tecnico-2027-lnf",
+    "atletico-mg-anuncia-cadu-santoro-diretor-ex-bahia",
+    "nba-nuggets-132x110-lakers-murray-39-doncic-lesao-coxa"
   ]
 };
