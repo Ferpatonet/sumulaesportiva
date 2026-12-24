@@ -1,11 +1,11 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-24T06:20:00-03:00",
+  "atualizado": "2026-12-24T12:03:18-03:00",
   "ticker": [
-    "Harden entra no top 10 de assistências da história da NBA",
-    "Cascavel Futsal anuncia o pivô Guilherme para 2027",
-    "Vila Nova traz o centroavante Kaká, autor de 21 gols em 2026",
-    "Ceará corre para derrubar quatro transfer bans até o dia 30",
+    "Bulls aplicam 143 a 110 no Heat e quebram invencibilidade em Miami",
+    "Flagg faz 29, e Mavericks vencem Warriors sem Curry",
+    "Mirassol traz Mozart de volta para a Série A 2027",
+    "América-RN contrata técnico ex-Pato para a LNF 2027",
     "Botafogo anuncia o uruguaio Paulo Pezzolano para a Série B de 2027",
     "F1 2027 não terá o número 1: campeão Antonelli fica com o 12",
     "Natal na NBA e na NFL: rodadas especiais na sexta-feira",
@@ -89,11 +89,106 @@ window.PORTAL = {
   ],
   "noticias": [
     {
-      "id": "nba-harden-top-10-assistencias-cavaliers-vencem-wizards",
+      "id": "nba-bulls-143x110-heat-hield-25-banco-93",
       "cat": "basquete",
       "comp": "NBA",
       "data": "2026-12-23",
       "destaque": true,
+      "titulo": "Bulls atropelam o Heat por 143 a 110 e encerram série de 13 vitórias em casa do time de Giannis",
+      "linha": "Buddy Hield fez 25 pontos em 18 minutos, e o banco de Chicago somou 93 pontos em Miami",
+      "placar": {
+        "a": "Bulls",
+        "pa": "143",
+        "b": "Heat",
+        "pb": "110",
+        "nota": "NBA · 23/12 · em Miami"
+      },
+      "corpo": [
+        "O Chicago Bulls aplicou uma das maiores surpresas da rodada desta quarta-feira (23) ao vencer o Miami Heat por 143 a 110, fora de casa. O resultado acabou com a sequência de 13 vitórias seguidas do Heat diante da própria torcida. O jogo estava empatado em 68 a 68 no começo do terceiro quarto, quando Chicago disparou com uma corrida de 51 a 17 em pouco mais de 11 minutos e chegou a abrir 34 pontos de frente. Miami ficou na liderança por menos de quatro minutos em toda a partida.",
+        "Saindo do banco, Buddy Hield foi o cestinha com 25 pontos em apenas 18 minutos, incluindo seis pontos em 11 segundos na abertura do último quarto. Tre Jones anotou 15, Leonard Miller 14, e Matas Buzelis, Isaac Okoro e Norman Powell marcaram 12 cada. Os reservas dos Bulls somaram 93 pontos, contra 41 dos reservas do Heat. Pelo lado de Miami, Giannis Antetokounmpo fez 28 pontos e 9 rebotes, e Klay Thompson contribuiu com 14.",
+        "Com a vitória, Chicago empatou a série da temporada contra o Heat em 1 a 1. Na mesma noite, o Atlanta Hawks venceu o Detroit Pistons por 129 a 102. Os dois times voltam à quadra depois do Natal: o Heat visita o Boston Celtics, e os Bulls recebem os Pistons no sábado (26)."
+      ],
+      "fontes": [
+        {
+          "n": "CBS Sports / AP",
+          "u": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261223_CHI@MIA/"
+        },
+        {
+          "n": "NBA.com",
+          "u": "https://www.nba.com/watch/video/game-recap-bulls-143-heat-110-dec-23"
+        },
+        {
+          "n": "The Basketball Scores",
+          "u": "https://thebasketballscores.com/en/nba/2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "nba-mavericks-128x118-warriors-flagg-29-podziemski",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-22",
+      "titulo": "Flagg faz 29 pontos, e Mavericks vencem Warriors sem Curry em San Francisco",
+      "linha": "Dallas ganhou por 128 a 118 e soma cinco vitórias nos últimos seis jogos; Podziemski fez 29 pelo Golden State",
+      "placar": {
+        "a": "Mavericks",
+        "pa": "128",
+        "b": "Warriors",
+        "pb": "118",
+        "nota": "NBA · 22/12 · em San Francisco"
+      },
+      "corpo": [
+        "O Dallas Mavericks venceu o Golden State Warriors por 128 a 118 na noite de terça-feira (22), no Chase Center, e chegou à quinta vitória em seis partidas. Cooper Flagg, que vinha de 48 pontos contra o Chicago Bulls, liderou o time com 29 pontos, 7 rebotes e 7 assistências, acertando 9 de 17 arremessos. Max Christie saiu do banco para anotar 22 pontos, Zaccharie Risacher marcou 20 e Caleb Martin fez 16, sua melhor marca na temporada.",
+        "Os Warriors jogaram sem Stephen Curry, poupado por uma inflamação no cotovelo direito, e também sem Draymond Green e Al Horford, que descansaram. Brandin Podziemski aproveitou o espaço e fez 29 pontos e 11 assistências, recordes pessoais na temporada. Golden State usou sua 16ª formação titular diferente no campeonato. Dallas segue sem Kyrie Irving, que perdeu o terceiro jogo seguido por causa do joelho esquerdo."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN / AP",
+          "u": "https://africa.espn.com/nba/recap/_/gameId/401910171"
+        }
+      ]
+    },
+    {
+      "id": "america-rn-futsal-crystiano-roberto-tecnico-2027-lnf",
+      "cat": "futsal",
+      "comp": "LNF",
+      "data": "2026-12-21",
+      "titulo": "América-RN aposta em técnico com carreira no Paraná para a Liga Nacional de Futsal 2027",
+      "linha": "Crystiano Roberto, ex-Pato e Coronel Futsal, assume o time potiguar; pivô Betinho, de 44 anos, renova",
+      "corpo": [
+        "O América-RN definiu o comando do futsal para 2027. A Liga Nacional de Futsal anunciou na segunda-feira (21) a chegada de Crystiano Roberto, que substitui Roberto Pereira. O treinador tem cerca de dez anos de carreira como técnico e auxiliar, a maior parte no Paraná: passou por Coronel Futsal, Pato, ACEL Chopinzinho e Apucarana, além do ADS Sapezal, de Mato Grosso. Com o Pato, foi vice-campeão da Taça Brasil adulta em 2023, e no currículo tem títulos da Superliga do Paraná, do Campeonato Paranaense e dos Jogos Abertos do Paraná.",
+        "O clube também renovou com três jogadores que somaram 70 gols em 2026: o pivô Betinho, de 44 anos, artilheiro da equipe com 31 gols, o ala Cimar (19) e o pivô Mateus Kauan (20). O América fechou a temporada com o título potiguar, conquistado em 29 de novembro com vitória por 4 a 1 sobre o Apodi, em Natal, depois de ter vencido a ida por 2 a 0; na campanha estadual foram 15 vitórias em 16 jogos."
+      ],
+      "fontes": [
+        {
+          "n": "Portal N10",
+          "u": "https://portaln10.com.br/esporte/futebol/america-futsal-crystiano-roberto-tecnico-2027-renovacao-betinho-361210/"
+        }
+      ]
+    },
+    {
+      "id": "mirassol-acerta-volta-de-mozart-tecnico-serie-a-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-09",
+      "titulo": "Mirassol traz Mozart de volta para comandar o time na Série A de 2027",
+      "linha": "Técnico que levou o clube ao primeiro acesso à elite substitui Rafael Guanaes e terá seu primeiro trabalho na Série A",
+      "corpo": [
+        "O Mirassol já tem treinador para 2027: Mozart está de volta ao clube do interior paulista no lugar de Rafael Guanaes, cujo ciclo terminou com o fim da temporada. Será a primeira experiência do técnico na Série A do Brasileirão. Em sua primeira passagem, Mozart dirigiu o Mirassol em 83 partidas, com 37 vitórias, 24 empates e 22 derrotas, e foi o responsável pelo vice-campeonato da Série B de 2024, que deu ao clube o inédito acesso à elite, com a melhor defesa da competição (26 gols sofridos).",
+        "Depois de deixar o Mirassol, o treinador conseguiu o acesso com o Coritiba em 2025 e, em 2026, trabalhou no Ceará e no Goiás. O Mirassol abre 2027 pelo Paulistão, com estreia diante do São Paulo, no Morumbi, e também disputa Copa do Brasil e Brasileirão. Duração e valores do contrato não foram divulgados."
+      ],
+      "fontes": [
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://www.gazetaesportiva.com/times/mirassol/mirassol-acerta-retorno-de-mozart-para-2027/"
+        }
+      ]
+    },
+    {
+      "id": "nba-harden-top-10-assistencias-cavaliers-vencem-wizards",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-23",
       "titulo": "Harden entra no top 10 de assistências da história, e Cavaliers vencem os Wizards",
       "linha": "Armador fez 26 pontos e 11 passes no 125 a 112; na mesma noite, Hornets atropelaram o Magic e Jazz bateram os Knicks",
       "placar": {
@@ -1987,26 +2082,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "sao-paulo-gustavo-santana-recusa-udinese",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-19",
-      "titulo": "Gustavo Santana recusa sondagem da Udinese e decide ficar no São Paulo em 2027",
-      "linha": "Jovem atacante, que chegou por empréstimo e teve os direitos comprados, nem levou a proposta italiana à diretoria",
-      "corpo": [
-        "O atacante Gustavo Santana, do São Paulo, recebeu uma sondagem e uma proposta da Udinese, da Itália, mas decidiu permanecer no clube paulista na próxima temporada. Segundo o Lance!, o jogador avaliou que continuar no Morumbi é o melhor caminho para a carreira neste momento e preferiu nem encaminhar a oferta à diretoria. O valor não foi divulgado.",
-        "Santana chegou ao São Paulo por empréstimo no começo de 2026 e depois teve os direitos econômicos comprados pelo clube. Ambidestro, pode jogar como centroavante ou como segundo atacante.",
-        "O jogador ficou conhecido na Copinha de 2026, quando marcou três gols em um mesmo jogo diante do Operário-PR. Agora, a meta do atacante é ganhar mais espaço no elenco profissional em 2027."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/sao-paulo/sao-paulo-gustavo-santana-recebe-proposta-de-clube-italiano-e-define-futuro.html"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "relembre-silverhawks-tricampeas-superliga-feminina-2026",
       "cat": "nfl",
       "comp": "BFA",
@@ -2413,41 +2488,6 @@ window.PORTAL = {
         {
           "n": "Super Rádio Tupi",
           "u": "https://www.tupi.fm/esportes/selecao-brasileira/selecao-brasileira-ancelotti-cbf-prazo-copa-america-2028/"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "nba-wizards-knicks-brunson-bulls-spurs-suggs-45",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-18",
-      "titulo": "Brunson erra lances livres e Wizards batem os Knicks; Bulls encerram série dos Spurs",
-      "linha": "Jalen Suggs faz 45 pontos, recorde da carreira, na vitória do Magic sobre os Nets no Brooklyn",
-      "placar": {
-        "a": "Wizards",
-        "pa": "108",
-        "b": "Knicks",
-        "pb": "105",
-        "nota": "NBA · temporada regular"
-      },
-      "corpo": [
-        "O Washington Wizards venceu o New York Knicks por 108 a 105 na noite de sexta-feira (18), em Washington, num fim de jogo decidido na linha de lance livre. Com o time da casa vencendo por 104 a 101, Jalen Brunson sofreu falta num arremesso de três e converteu só um dos três lances livres; depois, a 9,5 segundos do fim, errou mais dois. Kyshawn George fez dois lances livres a 2,2 segundos do final e ainda bloqueou a última tentativa de Brunson, que terminou com 28 pontos. Karl-Anthony Towns somou 23 pontos e 15 rebotes; pelos Wizards, George, AJ Dybantsa e Alex Sarr marcaram 18 cada.",
-        "Em San Antonio, o Chicago Bulls venceu o Spurs por 111 a 107 e encerrou a sequência de seis vitórias do time texano, apesar dos 28 pontos, 13 rebotes e 5 tocos de Victor Wembanyama. No Brooklyn, Jalen Suggs anotou 45 pontos, a maior marca da carreira, na vitória do Orlando Magic sobre os Nets por 101 a 97.",
-        "Na mesma noite, o Toronto Raptors bateu o Golden State Warriors por 115 a 112, com 30 pontos de Immanuel Quickley, e o Charlotte Hornets surpreendeu o Oklahoma City Thunder por 121 a 109; Shai Gilgeous-Alexander acertou só 5 de 21 arremessos."
-      ],
-      "fontes": [
-        {
-          "n": "ESPN (AP)",
-          "u": "https://www.espn.com.au/nba/recap?gameId=401910135"
-        },
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nba/recap?gameId=401910139"
-        },
-        {
-          "n": "CBNC",
-          "u": "https://cbnc.com/saturday-morning-nba-recap-december-19-2026/"
         }
       ],
       "destaque": false
@@ -3012,37 +3052,6 @@ window.PORTAL = {
         {
           "n": "Correio da Manhã",
           "u": "https://www.correiodamanha.com.br/esporte/esportes/2026/12/344603-selecao-brasileira-feminina-de-flag-football-e-convocada-com-atleta-premiada-pelo-cob.html"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "nba-hawks-viram-19-pontos-nuggets-blazers-pacers",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-17",
-      "titulo": "Hawks tiram diferença de 19 pontos e vencem os Nuggets em Denver; Blazers encerram jejum",
-      "linha": "Alexander-Walker faz 32 contra 33 de Murray e 29 de Jokic; Portland bate o Indiana fora de casa",
-      "placar": {
-        "a": "Denver Nuggets",
-        "pa": "115",
-        "b": "Atlanta Hawks",
-        "pb": "122",
-        "nota": "NBA · temporada regular · 17/12"
-      },
-      "corpo": [
-        "O Atlanta Hawks buscou uma virada de 19 pontos e venceu o Denver Nuggets por 122 a 115 na quinta-feira (17), na Ball Arena. Nickeil Alexander-Walker foi o destaque, com 32 pontos, e o novato Kingston Flemings somou 19. DeMar DeRozan, saindo do banco, fez 12. Atrás por 36 a 22 no primeiro quarto, o Atlanta venceu os três períodos seguintes. Pelo Denver, Jamal Murray marcou 33 pontos e deu 10 assistências, e Nikola Jokic teve 29 pontos, 10 rebotes e 9 assistências, mas igualou seu recorde negativo de dez desperdícios.",
-        "Os Nuggets cometeram 18 erros de ataque no total e jogaram sem os reforços recebidos na troca que levou Aaron Gordon e Zeke Nnaji ao LA Clippers, fechada na véspera. O Atlanta, que não teve CJ McCollum, lesionado na panturrilha, chegou a 16-10 e é o quarto do Leste. O Denver caiu para 14-11 e é o oitavo do Oeste.",
-        "No outro jogo da noite, o Portland Trail Blazers venceu o Indiana Pacers por 108 a 100, em Indianápolis, e acabou com uma série de quatro derrotas. Deni Avdija fez 22 pontos e 10 rebotes, Ja Morant somou 21 pontos e 13 assistências, e Toumani Camara acertou seis bolas de três. Os Pacers, sem Tyrese Haliburton, com problema na coxa, acertaram só 10 de 35 arremessos de longa distância e caíram para 11-16. O Portland, com 16-11, subiu para sexto no Oeste."
-      ],
-      "fontes": [
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nba/recap?gameId=401910132"
-        },
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nba/recap?gameId=401910130"
         }
       ],
       "destaque": false
@@ -6460,33 +6469,6 @@ window.PORTAL = {
         }
       ],
       "destaque": false
-    },
-    {
-      "id": "copa-do-brasil-futsal-campeoes-minas-campanha",
-      "cat": "futsal",
-      "comp": "Copa do Brasil de Futsal",
-      "data": "2026-08-27",
-      "titulo": "Relembre: a campanha inédita do Minas e os últimos campeões da Copa do Brasil de futsal",
-      "linha": "Joinville entrou para uma lista que tem Corinthians e Atlântico como maiores vencedores, com dois títulos cada.",
-      "corpo": [
-        "Até cair diante do Joinville na final de 2026, o Minas Tênis Clube fez a melhor campanha de sua história na Copa do Brasil de futsal. O time mineiro eliminou o Vasco nos pênaltis, em Belo Horizonte, nas oitavas de final; passou pelo Fidas Futsal, do Distrito Federal, nas quartas; e, na semifinal, goleou o Bregafó por 7 a 2 em Breves (PA) antes de empatar por 4 a 4 em casa, em 11 de agosto, para garantir a vaga inédita na decisão.",
-        "Com o título de 2026, o Joinville se juntou a uma lista de campeões que tem Corinthians e Atlântico como maiores vencedores, com duas conquistas cada, além de Horizonte, Magnus, Ceará, Pato e Dois Vizinhos. Nos anos recentes, o Pato ganhou pela primeira vez em 2022, ao bater o Jijoca por 1 a 0 na prorrogação, em Cruz (CE), e o Atlântico, de Erechim (RS), venceu o Fortaleza nos dois jogos da final de 2024 (4 a 3 e 3 a 2)."
-      ],
-      "fontes": [
-        {
-          "n": "Itatiaia",
-          "u": "https://www.itatiaia.com.br/esportes/futsal/minas-empata-com-bregafo-mas-vai-a-final-inedita-da-copa-brasil-de-futsal/"
-        },
-        {
-          "n": "Itatiaia",
-          "u": "https://www.itatiaia.com.br/esportes/futsal/joinville-volta-a-golear-minas-e-e-campeao-da-copa-do-brasil-de-futsal/"
-        },
-        {
-          "n": "Diário do Nordeste",
-          "u": "https://diariodonordeste.verdesmares.com.br/jogada/fortaleza-x-atlantico-erechim-rs-na-final-da-copa-do-brasil-de-futsal-veja-horario-e-onde-assistir-1.3563411"
-        }
-      ],
-      "destaque": false
     }
   ],
   "tabelas": [
@@ -9496,8 +9478,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "fraga-tri",
-    "athletico-teran-vitoria",
     "brasileirao-2027-regulamento",
     "sao-paulo-rafael-guanaes",
     "daytona-2027-brasileiros",
@@ -9555,6 +9535,8 @@ window.PORTAL = {
     "f1-2027-lista-inscritos-sem-numero-1-antonelli-12",
     "bortoleto-pai-custo-f4-europa-stock-car-binotto",
     "cascavel-futsal-anuncia-pivo-guilherme-sport-serie-ouro-2027",
-    "nba-harden-top-10-assistencias-cavaliers-vencem-wizards"
+    "nba-harden-top-10-assistencias-cavaliers-vencem-wizards",
+    "nba-bulls-143x110-heat-hield-25-banco-93",
+    "america-rn-futsal-crystiano-roberto-tecnico-2027-lnf"
   ]
 };
