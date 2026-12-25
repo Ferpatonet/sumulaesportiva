@@ -1,11 +1,11 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-24T18:06:57-03:00",
+  "atualizado": "2026-12-24T21:30:00-03:00",
   "ticker": [
+    "América-MG anuncia o atacante Lucca, bicampeão brasileiro, para a Série C",
     "Murray faz 39, Nuggets atropelam os Lakers e Doncic vira dúvida para o Natal",
     "Atlético-MG anuncia Cadu Santoro, ex-Bahia, como diretor de futebol",
     "Anthony Edwards mira volta aos Timberwolves em janeiro",
-    "Bulls aplicam 143 a 110 no Heat e quebram invencibilidade em Miami",
     "Botafogo anuncia o uruguaio Paulo Pezzolano para a Série B de 2027",
     "F1 2027 não terá o número 1: campeão Antonelli fica com o 12",
     "Natal na NBA e na NFL: rodadas especiais na sexta-feira",
@@ -89,6 +89,34 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "america-mg-anuncia-lucca-ex-cruzeiro-serie-c-2027",
+      "cat": "futebol",
+      "comp": "Série C",
+      "data": "2026-12-24",
+      "destaque": false,
+      "titulo": "América-MG anuncia o atacante Lucca, bicampeão brasileiro, para a Série C de 2027",
+      "linha": "Aos 36 anos, ex-Cruzeiro e Corinthians assina até 31 de outubro e é o décimo reforço do Coelho para a temporada",
+      "numero": {
+        "v": "10",
+        "l": "reforços do América para 2027"
+      },
+      "corpo": [
+        "O América-MG anunciou na manhã desta quinta-feira (24), véspera de Natal, a contratação do atacante Lucca, de 36 anos. O acordo vale até 31 de outubro de 2027 e cobre a temporada em que o Coelho disputa o Campeonato Mineiro, a Copa do Brasil e a Série C do Brasileiro. Com ele, o clube chega a dez reforços para o próximo ano.",
+        "Revelado pelo Criciúma, Lucca tem dois títulos do Brasileirão no currículo: em 2013, emprestado ao Cruzeiro, e em 2015, pelo Corinthians. Também passou por Ponte Preta, Internacional, Bahia, Fluminense e pelo futebol do Catar e da Tailândia. Antes de chegar a Belo Horizonte, defendeu o Novorizontino em 2024 e 2025 e o Guarani em 2026.",
+        "O primeiro compromisso oficial do América em 2027 está marcado para 6 de janeiro, às 19h, contra o Pouso Alegre, no Manduzão, pelo Campeonato Mineiro."
+      ],
+      "fontes": [
+        {
+          "n": "O Tempo",
+          "u": "https://www.otempo.com.br/sports/america/2026/12/24/atacante-campeao-brasileiro-pelo-cruzeiro-e-anunciado-pelo-america"
+        },
+        {
+          "n": "FotMob",
+          "u": "https://www.fotmob.com/pt-PT/players/268055/lucca"
+        }
+      ]
+    },
+    {
       "id": "nba-nuggets-132x110-lakers-murray-39-doncic-lesao-coxa",
       "cat": "basquete",
       "comp": "NBA",
@@ -106,7 +134,8 @@ window.PORTAL = {
       "corpo": [
         "O Denver Nuggets impôs aos Lakers a derrota mais elástica da temporada na noite de quarta-feira (23), em Los Angeles: 132 a 110. Jamal Murray foi o principal nome da partida, com 39 pontos, num jogo em que Denver acertou 22 bolas de três.",
         "O resultado ficou ainda mais pesado para os donos da casa por causa de Luka Doncic. O esloveno se chocou joelho com joelho com Rui Hachimura a pouco mais de seis minutos do fim do terceiro quarto, sentiu uma contusão no quadríceps direito e não voltou. Ele deixou a quadra com 24 pontos e 8 assistências em 24 minutos.",
-        "Segundo a imprensa americana, Doncic é tratado como dúvida e será avaliado na hora do jogo de Natal, contra o Philadelphia 76ers, na sexta-feira (25), às 19h (de Brasília). Nesta temporada, os Lakers venceram quatro dos cinco jogos que fizeram sem o esloveno."
+        "Segundo a imprensa americana, Doncic é tratado como dúvida e será avaliado na hora do jogo de Natal, contra o Philadelphia 76ers, na sexta-feira (25), às 19h (de Brasília). Nesta temporada, os Lakers venceram quatro dos cinco jogos que fizeram sem o esloveno.",
+        "Na quinta-feira (24), a lesão foi descrita como uma contusão no quadríceps direito, causada por um choque de joelhos com Rui Hachimura no terceiro quarto. Segundo a imprensa americana, não há previsão de exames de imagem, e o esloveno seria reavaliado pelo departamento médico antes da rodada de Natal."
       ],
       "fontes": [
         {
@@ -120,6 +149,10 @@ window.PORTAL = {
         {
           "n": "Last Word on Sports",
           "u": "https://lastwordonsports.com/basketball/2026/12/24/luka-doncic-injury/"
+        },
+        {
+          "n": "Dunkest",
+          "u": "https://www.dunkest.com/en/nba/news/253094/luka-doncic-injury-nba-christmas-day-at-risk"
         }
       ]
     },
@@ -2111,30 +2144,6 @@ window.PORTAL = {
         {
           "n": "Correio da Manhã",
           "u": "https://www.correiodamanha.com.br/esporte/esportes/2026/10/327905-curitiba-silverhawks-vira-sobre-brasilia-pilots-na-prorrogacao-e-e-tricampeao-brasileiro-da-superliga-feminina-de-fa.html"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "gremio-acerta-bruno-rodrigues-palmeiras-2030",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-19",
-      "titulo": "Grêmio chega a acordo com o Palmeiras e encaminha a contratação do atacante Bruno Rodrigues",
-      "linha": "Jogador de 29 anos assina até dezembro de 2030, sem custo de transferência; anúncio oficial deve sair no início da semana",
-      "numero": {
-        "v": "2030",
-        "l": "fim do contrato de Bruno Rodrigues com o Grêmio"
-      },
-      "corpo": [
-        "O Grêmio acertou com o Palmeiras a chegada do atacante Bruno Rodrigues, de 29 anos, para a temporada 2027. Segundo a imprensa gaúcha, o jogador aceitou a proposta salarial do clube, os documentos estão sendo trocados entre as partes e o anúncio oficial é esperado para o começo da próxima semana. O vínculo vai até dezembro de 2030.",
-        "O Tricolor não pagará taxa de transferência e assumirá integralmente o salário do atacante. Os direitos econômicos ficarão divididos entre Grêmio e Palmeiras, com 40% para cada um, e Tombense, com os 20% restantes. Bruno Rodrigues tinha contrato com o clube paulista até o fim de 2028.",
-        "Em 2026, ele defendeu o Cruzeiro por empréstimo e somou 36 jogos, com três gols e cinco assistências. O atacante é mais um nome na reformulação gremista para o próximo ano, depois de o clube quitar dívidas e ser liberado para registrar reforços."
-      ],
-      "fontes": [
-        {
-          "n": "Portal do Gremista",
-          "u": "https://portaldogremista.com.br/gremio-acerta-contratacao-bruno-rodrigues-palmeiras/"
         }
       ],
       "destaque": false
@@ -9485,8 +9494,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "daytona-2027-brasileiros",
-    "inter-jair-ventura-serie-b",
     "nfl-49ers-playoffs",
     "paranaense-2027-primeira-rodada-datas-horarios",
     "stock-car-divulga-calendario-2027-chapeco-abertura",
@@ -9544,6 +9551,8 @@ window.PORTAL = {
     "nba-bulls-143x110-heat-hield-25-banco-93",
     "america-rn-futsal-crystiano-roberto-tecnico-2027-lnf",
     "atletico-mg-anuncia-cadu-santoro-diretor-ex-bahia",
-    "nba-nuggets-132x110-lakers-murray-39-doncic-lesao-coxa"
+    "nba-nuggets-132x110-lakers-murray-39-doncic-lesao-coxa",
+    "america-mg-anuncia-lucca-ex-cruzeiro-serie-c-2027",
+    "nba-anthony-edwards-retorno-janeiro-timberwolves"
   ]
 };
