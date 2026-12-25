@@ -1,14 +1,14 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-24T21:30:00-03:00",
+  "atualizado": "2026-12-25T06:20:00-03:00",
   "ticker": [
-    "América-MG anuncia o atacante Lucca, bicampeão brasileiro, para a Série C",
-    "Murray faz 39, Nuggets atropelam os Lakers e Doncic vira dúvida para o Natal",
-    "Atlético-MG anuncia Cadu Santoro, ex-Bahia, como diretor de futebol",
-    "Anthony Edwards mira volta aos Timberwolves em janeiro",
+    "Trabzonspor oficializa Richarlison, que deixa o Tottenham em janeiro",
+    "Atlético-MG cria cargo de saúde e performance e traz Felipe Rabelo",
+    "Guarani repatria Júnior Todinho e chega a sete reforços para a Série C",
+    "Natal na NBA: Knicks x Spurs abre a rodada às 14h",
+    "Packers x Bears abre os três jogos de Natal da NFL",
     "Botafogo anuncia o uruguaio Paulo Pezzolano para a Série B de 2027",
-    "F1 2027 não terá o número 1: campeão Antonelli fica com o 12",
-    "Natal na NBA e na NFL: rodadas especiais na sexta-feira",
+    "Boxing Day: Premier League tem rodada cheia neste sábado",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
@@ -89,6 +89,82 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "richarlison-acordo-trabzonspor-tottenham",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-24",
+      "titulo": "Trabzonspor oficializa Richarlison, que deixa o Tottenham após quatro temporadas e meia",
+      "linha": "Atacante da Seleção vai para a Turquia a partir de 1º de janeiro e terá Salah e Fabinho como companheiros",
+      "corpo": [
+        "O Trabzonspor anunciou na quinta-feira (24) a contratação do atacante Richarlison, que estava sem espaço no Tottenham. A transferência passa a valer em 1º de janeiro, quando abre a janela de inverno. O clube turco não divulgou a duração do contrato; segundo o Estadão, o negócio gira em torno de 10 milhões de euros, enquanto outros veículos falam em 8 milhões fixos mais bônus.",
+        "Richarlison chegou ao Tottenham em julho de 2022, vindo do Everton, e deixa o clube inglês com 134 jogos e 32 gols. Nesta temporada, ficou fora dos planos do técnico Roberto De Zerbi. O Vasco chegou a procurar o atacante, mas a conversa não avançou.",
+        "Na Turquia, ele reencontra dois ex-jogadores do Liverpool: o egípcio Mohamed Salah e o brasileiro Fabinho. O Trabzonspor é o terceiro colocado do Campeonato Turco, com 34 pontos, cinco a menos que o líder Galatasaray."
+      ],
+      "fontes": [
+        {
+          "n": "A Gazeta (Estadão Conteúdo)",
+          "u": "https://www.agazeta.com.br/trabzonspor-anuncia-a-contratacao-do-atacante-capixaba-richarlison-1226"
+        },
+        {
+          "n": "O Fluminense",
+          "u": "https://ofluminense.com.br/atletico-mg-felipe-rabelo-saude-performance-dezembro-2026/"
+        },
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-segunda-feira-21-de-dezembro/"
+        }
+      ],
+      "destaque": true
+    },
+    {
+      "id": "atletico-mg-anuncia-felipe-rabelo-saude-performance-ex-athletico",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-24",
+      "destaque": false,
+      "titulo": "Atlético-MG cria cargo de saúde e performance e anuncia Felipe Rabelo, campeão pelo Athletico",
+      "linha": "Preparador com passagens por Bragantino e Valladolid vai coordenar médicos, fisioterapia, fisiologia e preparação física",
+      "corpo": [
+        "Poucas horas depois de apresentar Cadu Santoro como diretor de futebol, o Atlético-MG anunciou na quinta-feira (24) mais um nome para a nova estrutura da SAF: Felipe Rabelo assume o cargo inédito de gestor executivo de saúde e performance. A função reúne sob o mesmo comando os departamentos médico, de fisioterapia, de fisiologia e de preparação física.",
+        "Rabelo tem mais de 15 anos de carreira. Trabalhou no Red Bull Bragantino entre 2023 e 2025, cuidando da performance do time profissional e da base, e esteve no Athletico nas conquistas da Copa Sul-Americana de 2018 e da Copa do Brasil de 2019. Também passou pelo Real Valladolid, da Espanha, na temporada 2021/22, que terminou com o acesso à primeira divisão.",
+        "Formado em Ciências do Esporte pela UEL, onde também fez mestrado em fisiologia do exercício, ele já deu aulas em cursos de preparação física da CBF e da Conmebol. O clube não informou a duração do contrato."
+      ],
+      "fontes": [
+        {
+          "n": "No Ataque",
+          "u": "https://noataque.com.br/futebol/time/atletico-mg/noticia/2026/12/24/atletico-anuncia-campeao-continental-para-cargo-inedito-no-clube/"
+        },
+        {
+          "n": "O Fluminense",
+          "u": "https://ofluminense.com.br/atletico-mg-felipe-rabelo-saude-performance-dezembro-2026/"
+        }
+      ]
+    },
+    {
+      "id": "guarani-anuncia-junior-todinho-terceira-passagem-serie-c-2027",
+      "cat": "futebol",
+      "comp": "Série C",
+      "data": "2026-12-24",
+      "destaque": false,
+      "titulo": "Guarani traz Júnior Todinho de volta e chega a sete reforços para a Série C",
+      "linha": "Atacante de 33 anos inicia a terceira passagem pelo Bugre, com contrato até o fim do Brasileiro",
+      "corpo": [
+        "O Guarani oficializou na quinta-feira (24) a volta do atacante Júnior Todinho, de 33 anos, para sua terceira passagem pelo clube de Campinas. Ele assinou em definitivo até o término da Série C de 2027 e é o sétimo reforço anunciado para a próxima temporada. Na última, defendeu o Náutico, com quatro gols em 28 jogos.",
+        "Todinho chegou ao Bugre pela primeira vez em 2020 e voltou em 2021, depois de uma temporada no Juventude. Somando as duas passagens, fez 47 partidas, 12 gols e quatro assistências pelo clube. Antes dele, o Guarani já havia anunciado o zagueiro Ericson, os laterais Kevyn e Ruan Teixeira, os volantes Thiaguinho e Vinicius Balieiro e o meia Emerson Vagalume.",
+        "A estreia do time em 2027 será no Paulistão, contra o Santos, fora de casa, no domingo, 10 de janeiro, às 16h."
+      ],
+      "fontes": [
+        {
+          "n": "Jornal Opinião (com informações do ge)",
+          "u": "https://jornalopiniao.net/guarani-anuncia-retorno-de-atacante-e-chega-a-sete-contratacoes-oficializadas-para-2027/"
+        },
+        {
+          "n": "Tribuna de Jundiaí",
+          "u": "https://tribunadejundiai.com.br/mais/esportes/brasileirao-serie-c-2027-lista-dos-24-clubes-foi-definida-veja-todos/"
+        }
+      ]
+    },
+    {
       "id": "america-mg-anuncia-lucca-ex-cruzeiro-serie-c-2027",
       "cat": "futebol",
       "comp": "Série C",
@@ -121,7 +197,7 @@ window.PORTAL = {
       "cat": "basquete",
       "comp": "NBA",
       "data": "2026-12-23",
-      "destaque": true,
+      "destaque": false,
       "titulo": "Murray faz 39, Nuggets atropelam os Lakers por 132 a 110 e Doncic sai machucado",
       "linha": "Esloveno sofreu contusão no quadríceps direito no terceiro quarto e virou dúvida para o jogo de Natal contra os 76ers",
       "placar": {
@@ -976,29 +1052,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "richarlison-acordo-trabzonspor-tottenham",
-      "cat": "mundial",
-      "comp": "Premier League",
-      "data": "2026-12-21",
-      "titulo": "Richarlison encaminha saída do Tottenham para o Trabzonspor, da Turquia",
-      "linha": "Imprensa inglesa fala em acordo verbal e exames médicos nesta semana; negociação com o Vasco não avançou",
-      "corpo": [
-        "O atacante Richarlison está perto de deixar o Tottenham rumo ao Trabzonspor, da Turquia. Segundo a Sky Sports, o clube inglês aceitou uma proposta de 10 milhões de euros fixos, mais 2 milhões em bônus e 20% de uma futura venda. O jornalista Tom Barclay informou que já existe acordo verbal e que os exames médicos estão previstos para esta semana, com a assinatura do contrato logo depois.",
-        "Até a noite de segunda-feira (21), nenhum dos clubes havia feito anúncio oficial. O brasileiro chegou a ser procurado pelo Vasco, mas a conversa terminou sem consenso interno no clube carioca, segundo o Lance!."
-      ],
-      "fontes": [
-        {
-          "n": "Gazeta Esportiva",
-          "u": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-segunda-feira-21-de-dezembro/"
-        },
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/futebol-internacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-segunda-feira-21-12.html"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "sao-bernardo-anuncia-alef-manga-serie-b-2027",
       "cat": "futebol",
       "comp": "Série B",
@@ -1035,6 +1088,26 @@ window.PORTAL = {
         }
       ],
       "destaque": false
+    },
+    {
+      "id": "operario-anuncia-raynan-marlon-rodrigo-rodrigues-clinton-2027",
+      "cat": "futebol",
+      "comp": "Operário-PR",
+      "data": "2026-12-09",
+      "destaque": false,
+      "titulo": "Operário anuncia Raynan, Marlon, Rodrigo Rodrigues e Clinton como primeiros reforços de 2027",
+      "linha": "Quarteto assinou pré-contrato para o Paranaense; Rodrigo Rodrigues volta ao Fantasma, campeão estadual com o clube",
+      "corpo": [
+        "O Operário Ferroviário divulgou em 9 de dezembro suas quatro primeiras contratações para a temporada 2027, todas com pré-contrato assinado: o volante Raynan Martins, de 25 anos, que estava no Figueirense; o meia Marlon, de 36, campeão da Série B pelo Novorizontino; o atacante Rodrigo Rodrigues, de 26; e o atacante nigeriano Clinton, de 24, que vinha do Brusque.",
+        "Rodrigo Rodrigues é velho conhecido da torcida: defendeu o Fantasma em 2024 e 2025 e ganhou o Paranaense pelo clube antes de passar por Mirassol e Cuiabá. Marlon, nascido em Curitiba, tem passagens por Fortaleza, Ceará e Juventude. Clinton já jogou no Paraná, por Cianorte e Londrina, e em Portugal, por Vitória de Guimarães e Tondela.",
+        "O Operário terminou a Série B de 2026 em 10º lugar e chegou às oitavas de final da Copa do Brasil. A estreia no Paranaense de 2027 será contra o Maringá, em 6 de janeiro, em Ponta Grossa."
+      ],
+      "fontes": [
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
+        }
+      ]
     },
     {
       "id": "relembre-fabinho-arapoti-artilheiro-copa-das-nacoes-futsal",
@@ -1417,41 +1490,6 @@ window.PORTAL = {
         {
           "n": "Fox Sports",
           "u": "https://www.foxsports.com/live-blog/nfl/lions-vs-vikings-live-updates-score"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "nba-heat-giannis-adebayo-30-pontos-kings-celtics-nove-seguidas",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-20",
-      "titulo": "Giannis e Adebayo passam dos 30 pontos, Heat vence os Kings e Celtics chegam a nove vitórias seguidas",
-      "linha": "Miami emenda 12ª vitória em casa; Tatum faz 35 contra os Pistons e Wembanyama lidera os Spurs em Nova Orleans",
-      "placar": {
-        "a": "Heat",
-        "pa": "119",
-        "b": "Kings",
-        "pb": "107",
-        "nota": "NBA · temporada regular · Miami"
-      },
-      "corpo": [
-        "O Miami Heat bateu o Sacramento Kings por 119 a 107 no domingo e chegou à 12ª vitória seguida em casa, a maior série do time como mandante desde 2012-13. Giannis Antetokounmpo fez 33 pontos, 10 rebotes, 6 assistências e 6 tocos em menos de 33 minutos, e Bam Adebayo somou 30 pontos e 15 rebotes. Foi a primeira vez desde 2011 que dois jogadores do Heat passaram de 30 pontos e 10 rebotes na mesma partida. Miami está com 19-9; os Kings, com a pior campanha da liga, caíram para 4-23.",
-        "Em Boston, Jayson Tatum anotou 35 pontos, 14 deles nos 16 finais do time, e os Celtics superaram o Detroit Pistons por 118 a 115 para chegar à nona vitória consecutiva e a 21-8, na liderança do Leste. No Oeste, o San Antonio Spurs venceu o New Orleans Pelicans por 109 a 96 com 27 pontos, 12 rebotes e 4 tocos de Victor Wembanyama e foi a 24-6.",
-        "A rodada ainda teve Warriors 116 x 101 Bucks, com 31 pontos de Stephen Curry; Suns 105 x 96 Grizzlies, com 35 de Devin Booker; e Raptors 108 x 106 Rockets, com a cesta da vitória de Collin Murray-Boyles a 28 segundos do fim, depois de Toronto estar 16 pontos atrás."
-      ],
-      "fontes": [
-        {
-          "n": "ESPN (Heat x Kings)",
-          "u": "https://www.espn.com/nba/recap?gameId=401910153"
-        },
-        {
-          "n": "ESPN (Spurs x Pelicans)",
-          "u": "https://www.espn.com/nba/recap?gameId=401910155"
-        },
-        {
-          "n": "ESPN (Raptors x Rockets)",
-          "u": "https://www.espn.com/nba/recap?gameId=401910150"
         }
       ],
       "destaque": false
@@ -2425,34 +2463,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "palmeiras-acerta-lucas-barbosa-bragantino-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-19",
-      "titulo": "Palmeiras acerta a compra de Lucas Barbosa, do Bragantino, por R$ 45 milhões",
-      "linha": "Meia-atacante canhoto teve 19 participações diretas em gols em 2026; clube paulista fica com 80% dos direitos",
-      "numero": {
-        "v": "R$ 45 mi",
-        "l": "por 80% dos direitos de Lucas Barbosa"
-      },
-      "corpo": [
-        "O Palmeiras acertou neste sábado (19) a contratação de Lucas Barbosa, do Red Bull Bragantino, para a temporada de 2027, segundo o Lance!. Pelo acordo, o clube alviverde vai desembolsar R$ 45 milhões por 80% dos direitos econômicos do jogador, e um atleta revelado na base palmeirense também entra na negociação. A duração do contrato não foi divulgada.",
-        "Canhoto, Lucas Barbosa atua como meia-atacante, mas também pode jogar pelos lados do campo, no meio ou na lateral esquerda. Em 2026, foram 40 partidas, 9 gols e 10 assistências pelo Bragantino, que o tirou do Juventude em 2025 e tinha contrato com ele até dezembro de 2029. Pelo clube de Bragança Paulista, ele soma 16 gols e 13 assistências em 90 jogos.",
-        "Até a quinta-feira, o Bragantino tinha sondagens de um clube da MLS e de outro da Turquia, e o Cruzeiro também havia demonstrado interesse. A janela de transferências no Brasil abre em 4 de janeiro e vai até 2 de março de 2027."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-deste-sabado-19-12.html"
-        },
-        {
-          "n": "SpaceMoney",
-          "u": "https://www.spacemoney.com.br/esportes/lucas-barbosa-palmeiras-bragantino-venda/"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "sport-acerta-fabio-matias-crb-multa",
       "cat": "futebol",
       "comp": "Série B",
@@ -2588,33 +2598,6 @@ window.PORTAL = {
         {
           "n": "Flashscore",
           "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "ceara-anuncia-marlon-kaique-rocha",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-18",
-      "titulo": "Ceará anuncia Marlon e Kaique Rocha e chega a dez reforços para a Série B",
-      "linha": "Time de Alex tem três jogadores vindos de clubes paranaenses entre as contratações para 2027.",
-      "numero": {
-        "v": "10",
-        "l": "reforços para 2027"
-      },
-      "corpo": [
-        "O Ceará, agora treinado por Alex, ídolo do Coritiba, anunciou mais duas contratações para 2027: o lateral-esquerdo Marlon, de 32 anos, que estava no Remo e teve longa passagem pelo América-MG, e o zagueiro Kaique Rocha, revelado pelo Santos, com passagem pelo Athletico e vínculo com o Casa Pia, de Portugal.",
-        "Com os dois, o Vozão chega a dez reforços para a Série B. A lista inclui Nicolas Careca, Igor Bohn, Berto (ex-Operário), Lucas Marques (ex-Londrina), Matheus Miranda, Rodrigo Ferreira, Carlinhos e Luan Polli. O Athletico mantém 40% dos direitos econômicos de Kaique Rocha."
-      ],
-      "fontes": [
-        {
-          "n": "Itatiaia",
-          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-nordeste/ceara-sc/cria-do-santos-e-ex-america-clube-da-serie-b-anuncia-mais-duas-contratacoes/"
-        },
-        {
-          "n": "Um Dois Esportes",
-          "u": "https://www.umdoisesportes.com.br/futebol/clube-alex-serie-b-pacote-reforcos-atacantes-ex-coritiba-operario/"
         }
       ],
       "destaque": false
@@ -9494,8 +9477,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "nfl-49ers-playoffs",
-    "paranaense-2027-primeira-rodada-datas-horarios",
     "stock-car-divulga-calendario-2027-chapeco-abertura",
     "real-madrid-avila-copa-do-rei-vini-endrick",
     "mundial-volei-renata-eliminado-semifinais-definidas",
@@ -9553,6 +9534,8 @@ window.PORTAL = {
     "atletico-mg-anuncia-cadu-santoro-diretor-ex-bahia",
     "nba-nuggets-132x110-lakers-murray-39-doncic-lesao-coxa",
     "america-mg-anuncia-lucca-ex-cruzeiro-serie-c-2027",
-    "nba-anthony-edwards-retorno-janeiro-timberwolves"
+    "nba-anthony-edwards-retorno-janeiro-timberwolves",
+    "atletico-mg-anuncia-felipe-rabelo-saude-performance-ex-athletico",
+    "guarani-anuncia-junior-todinho-terceira-passagem-serie-c-2027"
   ]
 };
