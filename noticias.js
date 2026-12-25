@@ -1,39 +1,27 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-25T12:05:00-03:00",
+  "atualizado": "2026-12-25T18:30:00-03:00",
   "ticker": [
+    "Wembanyama faz 41, e Spurs batem os Knicks por 93 a 91 no Natal",
+    "Mirassol encaminha o lateral Nicolas, que rescindiu com o Goiás",
+    "Natal da NFL: Bears recebem os Packers e podem garantir vaga nos playoffs",
     "Supercopa 2027: Flamengo e Palmeiras decidem em Brasília em 24/1",
     "Athletico abre conversa com o Palmeiras por Felipe Anderson",
-    "Palmeiras encaminha Lucas Barbosa, do Bragantino, por cinco anos",
-    "Natal na NBA: Knicks x Spurs abre a rodada às 14h",
-    "Packers x Bears abre os três jogos de Natal da NFL",
     "Boxing Day: City visita o Newcastle e pode encostar no Arsenal",
     "Trabzonspor oficializa Richarlison, que deixa o Tottenham em janeiro",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
     {
-      "d": "25/12 · 14h",
-      "t": "Knicks x Spurs abre a rodada de Natal da NBA",
+      "d": "25/12 · 19h",
+      "t": "Lakers x 76ers segue a noite de Natal da NBA",
       "nota": [
-        "A NBA tem cinco jogos no dia de Natal. O primeiro é New York Knicks x San Antonio Spurs, às 14h (de Brasília); depois vêm Celtics x Heat (16h30), Lakers x 76ers (19h), Timberwolves x Thunder (22h) e Warriors x Nuggets (0h30 de sábado)."
+        "Depois de Knicks x Spurs e Celtics x Heat, a rodada de Natal da NBA continua com Los Angeles Lakers x Philadelphia 76ers, às 19h (de Brasília). Ainda há Timberwolves x Thunder, às 22h, e Warriors x Nuggets, à 0h30 de sábado."
       ],
-      "rel": "nba-nuggets-132x110-lakers-murray-39-doncic-lesao-coxa",
+      "rel": "nba-spurs-93x91-knicks-natal-wembanyama-41",
       "fonte": {
         "n": "CBS Sports",
         "u": "https://cbssports.com/nba/news/2026-nba-christmas-day-schedule-rankings"
-      }
-    },
-    {
-      "d": "25/12 · 15h",
-      "t": "Packers x Bears abre o Natal da NFL",
-      "nota": [
-        "A NFL tem três jogos no dia de Natal. O primeiro é Green Bay Packers x Chicago Bears, em Chicago, às 15h (de Brasília), com transmissão da Netflix. Depois vêm Bills x Broncos (18h30) e Rams x Seahawks (22h15)."
-      ],
-      "rel": "nfl-lions-27x24-vikings-empatam-bears-nfc-norte",
-      "fonte": {
-        "n": "ESPN",
-        "u": "https://www.espn.com/nfl/schedule/_/week/16"
       }
     },
     {
@@ -98,22 +86,67 @@ window.PORTAL = {
         "n": "Correio Braziliense",
         "u": "https://www.correiobraziliense.com.br/esportes/2026/12/7558499-supercopa-cbf-confirma-data-e-local-da-final-entre-flamengo-e-palmeiras.html"
       }
-    },
-    {
-      "d": "24/01 · 16h",
-      "t": "Supercopa: Flamengo x Palmeiras em Brasília",
-      "nota": [
-        "Campeão brasileiro de 2026, o Flamengo enfrenta o Palmeiras, campeão da Copa do Brasil, na decisão da Supercopa do Brasil de 2027. O jogo é único e vale o primeiro título nacional da temporada.",
-        "A partida será no domingo, 24 de janeiro, às 16h (de Brasília), no Estádio Mané Garrincha, em Brasília, onde os dois clubes já decidiram a Supercopa em 2021 e 2023."
-      ],
-      "rel": "supercopa-2027-flamengo-palmeiras-mane-garrincha-24-janeiro",
-      "fonte": {
-        "n": "Correio Braziliense",
-        "u": "https://www.correiobraziliense.com.br/esportes/2026/12/7558499-supercopa-cbf-confirma-data-e-local-da-final-entre-flamengo-e-palmeiras.html"
-      }
     }
   ],
   "noticias": [
+    {
+      "id": "nba-spurs-93x91-knicks-natal-wembanyama-41",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-25",
+      "destaque": true,
+      "titulo": "Wembanyama faz 41 pontos, e Spurs vencem os Knicks por 93 a 91 no Natal, na revanche da final da NBA",
+      "linha": "Francês decidiu no fim com cesta de três e falta de Towns; San Antonio chega a 27-6 e lidera o Oeste",
+      "placar": {
+        "a": "Spurs",
+        "pa": "93",
+        "b": "Knicks",
+        "pb": "91",
+        "nota": "NBA · 25/12 · Madison Square Garden"
+      },
+      "corpo": [
+        "O San Antonio Spurs abriu a rodada de Natal da NBA com vitória por 93 a 91 sobre o New York Knicks, nesta sexta-feira (25), no Madison Square Garden. Foi o primeiro encontro entre os dois times desde a final da última temporada, quando os Knicks ficaram com o título em cinco jogos. Victor Wembanyama foi o nome do jogo, com 41 pontos e 13 rebotes, aproveitando 19 dos 22 lances livres que cobrou.",
+        "San Antonio chegou a abrir 16 pontos de vantagem e foi para o intervalo ganhando por 54 a 42, mas os Knicks reagiram e empataram em 79 a 79 no último quarto. A cerca de um minuto do fim, Wembanyama acertou uma bola de três sofrendo a sexta falta de Karl-Anthony Towns, que foi excluído, e converteu o lance livre para colocar o placar em 85 a 80. Jalen Brunson liderou Nova York com 32 pontos, Josh Hart fez 17 pontos e 10 rebotes, e Towns terminou com 15 pontos e 11 rebotes. Mesmo vencendo, os Spurs tiveram aproveitamento baixo: 33,7% nos arremessos e 11 de 40 de três.",
+        "Com o resultado, os Spurs chegam a 27 vitórias e 6 derrotas e seguem na liderança da Conferência Oeste. Os Knicks perderam o quarto jogo seguido e ficam com 15-16. No domingo (27), San Antonio recebe o Atlanta Hawks, e Nova York encara o Brooklyn Nets em casa."
+      ],
+      "fontes": [
+        {
+          "n": "AP / News4JAX",
+          "u": "https://www.news4jax.com/sports/2026/12/25/wembanyama-has-41-points-and-13-rebounds-to-lead-spurs-past-knicks-in-christmas-nba-finals-rematch/"
+        },
+        {
+          "n": "Diario de Pernambuco / Estadão Conteúdo",
+          "u": "https://www.diariodepernambuco.com.br/esportes-dp/basquete/2026/12/11732482-wembanyama-decide-e-spurs-vencem-revanche-contra-os-knicks-na-rodada-de-natal-da-nba.html"
+        },
+        {
+          "n": "NBA.com",
+          "u": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
+        }
+      ]
+    },
+    {
+      "id": "mirassol-acordo-verbal-lateral-nicolas-ex-goias-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-25",
+      "destaque": false,
+      "titulo": "Mirassol encaminha a contratação do lateral-esquerdo Nicolas, que rescindiu com o Goiás",
+      "linha": "Jogador de 29 anos tem acordo verbal com o time paulista para 2027 e deve ser anunciado nos próximos dias",
+      "corpo": [
+        "O Mirassol, que disputa a Série A em 2027, tem acordo verbal com o lateral-esquerdo Nicolas, de 29 anos, segundo o portal Mais Goiás. O jogador deixou o Goiás depois de obter a rescisão do contrato na Câmara Nacional de Resolução de Disputas (CNRD), por causa de salários atrasados. O Atlético-GO chegou a ser apontado como possível destino, mas o lateral preferiu o clube do interior paulista. O vínculo previsto é de uma temporada, com possibilidade de renovação se metas forem atingidas, e a oficialização deve sair nos próximos dias.",
+        "Nicolas chegou ao Goiás no fim de 2025, vindo do América-MG, depois de duas tentativas frustradas do clube de contratá-lo em anos anteriores. Antes, ele havia passado pelo Ceará. Em 2026, fez 47 jogos, com 3 gols e 3 assistências, e foi campeão goiano invicto com o time esmeraldino. No total, somou 92 partidas, 4 gols e 9 assistências pelo Goiás."
+      ],
+      "fontes": [
+        {
+          "n": "Mais Goiás",
+          "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/cogitado-atletico-deixar-goias-lateral-acertar-clube-serie-a/"
+        },
+        {
+          "n": "O Hoje",
+          "u": "https://ohoje.com/2025/12/03/nicolas-finalmente-chega-ao-goias/"
+        }
+      ]
+    },
     {
       "id": "athletico-sonda-felipe-anderson-palmeiras-2027",
       "cat": "futebol",
@@ -667,7 +700,7 @@ window.PORTAL = {
       "cat": "automobilismo",
       "comp": "Fórmula 1",
       "data": "2026-12-23",
-      "destaque": true,
+      "destaque": false,
       "titulo": "Lista de inscritos da F1 2027 não terá o número 1 pela primeira vez desde 2021",
       "linha": "Campeão de 2026, Kimi Antonelli mantém o 12 na Mercedes; Norris volta ao 4 e Rafael Câmara troca o 51 pelo 50",
       "numero": {
@@ -1218,26 +1251,6 @@ window.PORTAL = {
         }
       ],
       "destaque": false
-    },
-    {
-      "id": "operario-anuncia-raynan-marlon-rodrigo-rodrigues-clinton-2027",
-      "cat": "futebol",
-      "comp": "Operário-PR",
-      "data": "2026-12-09",
-      "destaque": false,
-      "titulo": "Operário anuncia Raynan, Marlon, Rodrigo Rodrigues e Clinton como primeiros reforços de 2027",
-      "linha": "Quarteto assinou pré-contrato para o Paranaense; Rodrigo Rodrigues volta ao Fantasma, campeão estadual com o clube",
-      "corpo": [
-        "O Operário Ferroviário divulgou em 9 de dezembro suas quatro primeiras contratações para a temporada 2027, todas com pré-contrato assinado: o volante Raynan Martins, de 25 anos, que estava no Figueirense; o meia Marlon, de 36, campeão da Série B pelo Novorizontino; o atacante Rodrigo Rodrigues, de 26; e o atacante nigeriano Clinton, de 24, que vinha do Brusque.",
-        "Rodrigo Rodrigues é velho conhecido da torcida: defendeu o Fantasma em 2024 e 2025 e ganhou o Paranaense pelo clube antes de passar por Mirassol e Cuiabá. Marlon, nascido em Curitiba, tem passagens por Fortaleza, Ceará e Juventude. Clinton já jogou no Paraná, por Cianorte e Londrina, e em Portugal, por Vitória de Guimarães e Tondela.",
-        "O Operário terminou a Série B de 2026 em 10º lugar e chegou às oitavas de final da Copa do Brasil. A estreia no Paranaense de 2027 será contra o Maringá, em 6 de janeiro, em Ponta Grossa."
-      ],
-      "fontes": [
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
-        }
-      ]
     },
     {
       "id": "relembre-fabinho-arapoti-artilheiro-copa-das-nacoes-futsal",
@@ -3379,34 +3392,6 @@ window.PORTAL = {
         {
           "n": "Al Aire Libre",
           "u": "https://www.alairelibre.cl/futbol/copa-libertadores/sorteo-fase-previa-libertadores-everton-coquimbo/"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "paranaense-2027-primeira-rodada-datas-horarios",
-      "cat": "futebol",
-      "comp": "Paranaense",
-      "data": "2026-12-17",
-      "titulo": "FPF confirma datas e horários da 1ª rodada do Paranaense 2027",
-      "linha": "Estadual abre em 3 de janeiro, com São Joseense x Cascavel; Operário estreia contra o Maringá no dia 6.",
-      "corpo": [
-        "A Federação Paranaense de Futebol divulgou nesta quinta-feira (17) a programação completa da primeira rodada do Campeonato Paranaense 2027. A abertura ficou para o domingo, 3 de janeiro, às 11h, com São Joseense x Cascavel na Vila Olímpica do Boqueirão. No mesmo dia, às 16h, o Paraná Clube recebe o Paranavaí na Vila Capanema.",
-        "O Coritiba estreia na segunda-feira (4), às 20h, contra o Cianorte, também na Vila Capanema: o gramado do Couto Pereira está em reforma, e o clube negociou o uso do estádio do Paraná. O Athletico recebe o Azuriz na terça (5), às 20h, na Arena da Baixada. A rodada termina na quarta (6), com Foz do Iguaçu x Londrina, às 19h, no Estádio ABC, e o atual bicampeão Operário contra o Maringá, às 20h30, no Germano Krüger.",
-        "O Estadual repete a fórmula de 2026: 12 clubes divididos em dois grupos de seis, com cada time enfrentando os adversários do outro grupo. Os quatro melhores de cada chave vão às quartas de final, e as quartas, as semifinais e a final são em ida e volta. Os quatro piores disputam playoffs contra o rebaixamento, e os dois perdedores caem para a Segunda Divisão."
-      ],
-      "fontes": [
-        {
-          "n": "UmDois Esportes",
-          "u": "https://www.umdoisesportes.com.br/campeonatos/paranaense/campeonato-paranaense-tem-horarios-e-datas-da-1a-rodada-confirmadas-veja-a-tabela/"
-        },
-        {
-          "n": "UmDois Esportes",
-          "u": "https://www.umdoisesportes.com.br/futebol-paranaense/coritiba-negocia-aluguel-vila-capanema-parana-clube/"
-        },
-        {
-          "n": "Band",
-          "u": "https://www.band.com.br/esportes/futebol/paranaense-2027-veja-os-jogos-da-primeira-rodada-e-o-regulamento"
         }
       ],
       "destaque": false
@@ -9487,8 +9472,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "mundial-volei-renata-eliminado-semifinais-definidas",
-    "jardine-orlando-city-ex-alvo-flamengo",
     "nfl-49ers-vencem-chargers-13-1",
     "coritiba-troca-diadora-pela-macron-2027",
     "nfl-semana-15-bears-bills-lions-vikings",
@@ -9546,6 +9529,8 @@ window.PORTAL = {
     "atletico-mg-anuncia-felipe-rabelo-saude-performance-ex-athletico",
     "guarani-anuncia-junior-todinho-terceira-passagem-serie-c-2027",
     "athletico-sonda-felipe-anderson-palmeiras-2027",
-    "supercopa-2027-flamengo-palmeiras-mane-garrincha-24-janeiro"
+    "supercopa-2027-flamengo-palmeiras-mane-garrincha-24-janeiro",
+    "nba-spurs-93x91-knicks-natal-wembanyama-41",
+    "mirassol-acordo-verbal-lateral-nicolas-ex-goias-2027"
   ]
 };
