@@ -1,6 +1,6 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-25T12:45:00-03:00",
+  "atualizado": "2026-12-25T12:05:00-03:00",
   "ticker": [
     "Supercopa 2027: Flamengo e Palmeiras decidem em Brasília em 24/1",
     "Athletico abre conversa com o Palmeiras por Felipe Anderson",
@@ -85,6 +85,19 @@ window.PORTAL = {
         "u": "https://www.umdoisesportes.com.br/campeonatos/paranaense/campeonato-paranaense-tem-horarios-e-datas-da-1a-rodada-confirmadas-veja-a-tabela/"
       },
       "rel": "operario-acerta-gege-ex-goias-serie-b-2027"
+    },
+    {
+      "d": "24/01 · 16h",
+      "t": "Supercopa: Flamengo x Palmeiras em Brasília",
+      "nota": [
+        "Campeão brasileiro de 2026, o Flamengo enfrenta o Palmeiras, campeão da Copa do Brasil, na decisão da Supercopa do Brasil de 2027. O jogo é único e vale o primeiro título nacional da temporada.",
+        "A partida será no domingo, 24 de janeiro, às 16h (de Brasília), no Estádio Mané Garrincha, em Brasília, onde os dois clubes já decidiram a Supercopa em 2021 e 2023."
+      ],
+      "rel": "supercopa-2027-flamengo-palmeiras-mane-garrincha-24-janeiro",
+      "fonte": {
+        "n": "Correio Braziliense",
+        "u": "https://www.correiobraziliense.com.br/esportes/2026/12/7558499-supercopa-cbf-confirma-data-e-local-da-final-entre-flamengo-e-palmeiras.html"
+      }
     },
     {
       "d": "24/01 · 16h",
@@ -9474,8 +9487,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "stock-car-divulga-calendario-2027-chapeco-abertura",
-    "real-madrid-avila-copa-do-rei-vini-endrick",
     "mundial-volei-renata-eliminado-semifinais-definidas",
     "jardine-orlando-city-ex-alvo-flamengo",
     "nfl-49ers-vencem-chargers-13-1",
@@ -9533,6 +9544,8 @@ window.PORTAL = {
     "america-mg-anuncia-lucca-ex-cruzeiro-serie-c-2027",
     "nba-anthony-edwards-retorno-janeiro-timberwolves",
     "atletico-mg-anuncia-felipe-rabelo-saude-performance-ex-athletico",
-    "guarani-anuncia-junior-todinho-terceira-passagem-serie-c-2027"
+    "guarani-anuncia-junior-todinho-terceira-passagem-serie-c-2027",
+    "athletico-sonda-felipe-anderson-palmeiras-2027",
+    "supercopa-2027-flamengo-palmeiras-mane-garrincha-24-janeiro"
   ]
 };
