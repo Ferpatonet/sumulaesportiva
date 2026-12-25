@@ -1,14 +1,14 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-25T06:20:00-03:00",
+  "atualizado": "2026-12-25T12:45:00-03:00",
   "ticker": [
-    "Trabzonspor oficializa Richarlison, que deixa o Tottenham em janeiro",
-    "Atlético-MG cria cargo de saúde e performance e traz Felipe Rabelo",
-    "Guarani repatria Júnior Todinho e chega a sete reforços para a Série C",
+    "Supercopa 2027: Flamengo e Palmeiras decidem em Brasília em 24/1",
+    "Athletico abre conversa com o Palmeiras por Felipe Anderson",
+    "Palmeiras encaminha Lucas Barbosa, do Bragantino, por cinco anos",
     "Natal na NBA: Knicks x Spurs abre a rodada às 14h",
     "Packers x Bears abre os três jogos de Natal da NFL",
-    "Botafogo anuncia o uruguaio Paulo Pezzolano para a Série B de 2027",
-    "Boxing Day: Premier League tem rodada cheia neste sábado",
+    "Boxing Day: City visita o Newcastle e pode encostar no Arsenal",
+    "Trabzonspor oficializa Richarlison, que deixa o Tottenham em janeiro",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
@@ -43,7 +43,7 @@ window.PORTAL = {
         "Vice-líder, seis pontos atrás do Arsenal, o Manchester City fecha o dia 26 de dezembro visitando o Newcastle, no St James' Park. É o último dos sete jogos que a Premier League marcou para o Boxing Day, que volta a ter rodada cheia nesta temporada.",
         "O jogo começa às 20h no horário britânico, 17h em Brasília."
       ],
-      "rel": "premier-arsenal-3x2-manchester-united-lanterna",
+      "rel": "premier-boxing-day-2026-sete-jogos-city-newcastle",
       "fonte": {
         "n": "Band",
         "u": "https://www.band.com.br/esportes/futebol/premier-league-tera-sete-jogos-especiais-no-boxing-day-de-2026"
@@ -85,9 +85,126 @@ window.PORTAL = {
         "u": "https://www.umdoisesportes.com.br/campeonatos/paranaense/campeonato-paranaense-tem-horarios-e-datas-da-1a-rodada-confirmadas-veja-a-tabela/"
       },
       "rel": "operario-acerta-gege-ex-goias-serie-b-2027"
+    },
+    {
+      "d": "24/01 · 16h",
+      "t": "Supercopa: Flamengo x Palmeiras em Brasília",
+      "nota": [
+        "Campeão brasileiro de 2026, o Flamengo enfrenta o Palmeiras, campeão da Copa do Brasil, na decisão da Supercopa do Brasil de 2027. O jogo é único e vale o primeiro título nacional da temporada.",
+        "A partida será no domingo, 24 de janeiro, às 16h (de Brasília), no Estádio Mané Garrincha, em Brasília, onde os dois clubes já decidiram a Supercopa em 2021 e 2023."
+      ],
+      "rel": "supercopa-2027-flamengo-palmeiras-mane-garrincha-24-janeiro",
+      "fonte": {
+        "n": "Correio Braziliense",
+        "u": "https://www.correiobraziliense.com.br/esportes/2026/12/7558499-supercopa-cbf-confirma-data-e-local-da-final-entre-flamengo-e-palmeiras.html"
+      }
     }
   ],
   "noticias": [
+    {
+      "id": "athletico-sonda-felipe-anderson-palmeiras-2027",
+      "cat": "futebol",
+      "comp": "Athletico",
+      "data": "2026-12-22",
+      "titulo": "Athletico abre conversa com o Palmeiras por Felipe Anderson",
+      "linha": "Meia de 33 anos tem contrato até o fim de 2027, está fora dos planos no Allianz e também foi sondado por outros quatro clubes",
+      "corpo": [
+        "O Athletico procurou o Palmeiras para saber das condições de uma transferência do meia Felipe Anderson, de 33 anos. O interesse foi revelado pelo site Nosso Palestra e, segundo o UOL, as conversas avançaram nos últimos dias. Não há acordo fechado nem anúncio de nenhum dos clubes.",
+        "Felipe Anderson tem contrato com o Palmeiras até 31 de dezembro de 2027, mas não está nos planos da comissão técnica para a próxima temporada, e o clube paulista busca um destino para ele já na próxima janela. A preferência palmeirense é por uma venda, sem descartar usar o jogador em troca por atletas de outras posições. Pelo Palmeiras, ele soma 124 jogos, 11 gols e 11 assistências; em 2026 foram 49 partidas e cinco gols.",
+        "O salário é o principal obstáculo: de acordo com o UmDois Esportes, os valores estão hoje fora do alcance do Furacão, que só viabilizaria o negócio com o meia livre ou num empréstimo em que o Palmeiras arcasse com a maior parte dos vencimentos. Atlético-MG, Fluminense, Grêmio e Santos também perguntaram pelo jogador, sem avançar."
+      ],
+      "fontes": [
+        {
+          "n": "UmDois Esportes",
+          "u": "https://www.umdoisesportes.com.br/athletico/athletico-negocia-vilao-palmeiras-mundial-de-clubes/"
+        },
+        {
+          "n": "ABC do ABC",
+          "u": "https://abcdoabc.com.br/palmeiras-busca-destino-para-felipe-anderson/"
+        },
+        {
+          "n": "Revista Oeste",
+          "u": "https://revistaoeste.com/esporte/noticias-do-palmeiras-hoje-23-12-2026/"
+        }
+      ]
+    },
+    {
+      "id": "supercopa-2027-flamengo-palmeiras-mane-garrincha-24-janeiro",
+      "cat": "futebol",
+      "comp": "Copa do Brasil",
+      "data": "2026-12-22",
+      "titulo": "Supercopa 2027: Flamengo e Palmeiras decidem em Brasília no dia 24 de janeiro",
+      "linha": "CBF confirma o Mané Garrincha como palco do duelo entre o campeão brasileiro e o campeão da Copa do Brasil, às 16h",
+      "corpo": [
+        "A CBF confirmou na terça-feira (22) a data, o horário e o local da Supercopa do Brasil de 2027. Flamengo, campeão do Brasileirão de 2026, e Palmeiras, campeão da Copa do Brasil, fazem jogo único no domingo, 24 de janeiro, às 16h (de Brasília), no Estádio Mané Garrincha, em Brasília.",
+        "O estádio é conhecido do Palmeiras: foi lá que o time venceu o Grêmio por 2 a 1 na final da Copa do Brasil, no início de dezembro. Os dois clubes já decidiram a Supercopa em Brasília em outras duas ocasiões: em 2021, o Flamengo ganhou nos pênaltis (6 a 5) depois de empate por 2 a 2, e em 2023 o Palmeiras levou a melhor por 4 a 3.",
+        "A decisão abre o calendário nacional dos dois clubes, que voltam a campo pelo Brasileirão de 2027 poucos dias depois, nos dias 27 e 28 de janeiro. A CBF ainda não divulgou informações sobre a venda de ingressos."
+      ],
+      "fontes": [
+        {
+          "n": "Correio Braziliense",
+          "u": "https://www.correiobraziliense.com.br/esportes/2026/12/7558499-supercopa-cbf-confirma-data-e-local-da-final-entre-flamengo-e-palmeiras.html"
+        },
+        {
+          "n": "CNN Brasil",
+          "u": "https://www.cnnbrasil.com.br/esportes/futebol/supercopa-rei-2027-flamengo-e-palmeiras-jogam-em-brasilia/"
+        }
+      ]
+    },
+    {
+      "id": "palmeiras-lucas-barbosa-exames-cinco-anos-bragantino",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-22",
+      "titulo": "Palmeiras encaminha Lucas Barbosa, do Bragantino, como primeiro reforço de 2027",
+      "linha": "Atacante passou nos exames médicos e deve assinar por cinco temporadas; negócio ainda não foi oficializado",
+      "corpo": [
+        "O atacante Lucas Barbosa, do Red Bull Bragantino, está perto de ser anunciado como o primeiro reforço do Palmeiras para 2027. Segundo a Itatiaia, ele já passou pelos exames médicos e vai assinar contrato de cinco temporadas, até 2031. Até a noite de quarta-feira (23), os clubes ainda não haviam oficializado a transferência.",
+        "Os valores divulgados variam: a Itatiaia fala em cerca de 7 milhões de euros pagos ao Bragantino, enquanto a Band cita 8 milhões de euros. De acordo com a imprensa, o negócio também envolve a ida de Erick Belé para o clube de Bragança Paulista.",
+        "Na terça-feira (22), Lucas Barbosa publicou nas redes sociais uma foto ao lado de Ademir da Guia, ídolo palmeirense, com a legenda \"Prazer em te conhecer, ídolo\". Vice-campeão brasileiro em 2026, o Palmeiras estreia na temporada contra o Capivariano, pelo Paulistão, e no dia 24 de janeiro decide a Supercopa contra o Flamengo."
+      ],
+      "fontes": [
+        {
+          "n": "Itatiaia",
+          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/palmeiras/perto-de-ser-anunciado-como-reforco-lucas-barbosa-posa-com-idolo-do-palmeiras/"
+        },
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/nacional/brasil/palmeiras-acerta-lucas-barbosa-por-8-mi-e-renova-com-lomba-e-bertinato"
+        },
+        {
+          "n": "Revista Oeste",
+          "u": "https://revistaoeste.com/esporte/noticias-do-palmeiras-hoje-23-12-2026/"
+        }
+      ]
+    },
+    {
+      "id": "premier-boxing-day-2026-sete-jogos-city-newcastle",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-25",
+      "titulo": "Boxing Day: Premier League tem sete jogos e City pode encostar no Arsenal",
+      "linha": "Líder com 37 pontos, o Arsenal só joga no domingo, contra o Crystal Palace; vice, o City visita o Newcastle às 17h",
+      "numero": {
+        "v": "7",
+        "l": "jogos da Premier League no Boxing Day"
+      },
+      "corpo": [
+        "A Premier League volta a ter rodada cheia no dia 26 de dezembro. São sete jogos neste sábado: Aston Villa x Leeds abre o dia às 9h30 (de Brasília); às 12h, jogam Everton x Sunderland, Fulham x Brighton, Ipswich x Brentford e Tottenham x Bournemouth; às 14h30, o Hull City recebe o Liverpool; e às 17h o Manchester City visita o Newcastle, no St James' Park.",
+        "O Arsenal, líder com 37 pontos em 16 jogos, fica fora do Boxing Day pelo quarto ano seguido: o duelo com o Crystal Palace foi remarcado para domingo (27), às 16h. Assim, o City, segundo colocado com 31 pontos, pode reduzir a diferença para três pontos se vencer em Newcastle. Brighton (30) e Liverpool (29) completam o G-4.",
+        "No domingo também jogam Coventry x Chelsea (11h) e Manchester United x Nottingham Forest (13h30). O United, lanterna com 11 pontos, tenta sair do fundo da tabela."
+      ],
+      "fontes": [
+        {
+          "n": "101 Great Goals",
+          "u": "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/"
+        },
+        {
+          "n": "Daily Cannon",
+          "u": "https://dailycannon.com/2026/09/arsenal-fixture-changes-no-boxing-day/"
+        }
+      ]
+    },
     {
       "id": "richarlison-acordo-trabzonspor-tottenham",
       "cat": "mundial",
@@ -3091,41 +3208,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "everton-goleia-fleetwood-copa-da-liga-semifinal",
-      "cat": "mundial",
-      "comp": "Premier League",
-      "data": "2026-12-17",
-      "titulo": "Everton goleia o Fleetwood, algoz do Arsenal, e completa as semifinais da Copa da Liga Inglesa",
-      "linha": "Time da Premier League vence por 4 a 0 fora de casa e acaba com a campanha da zebra da quarta divisão.",
-      "placar": {
-        "a": "Fleetwood",
-        "pa": "0",
-        "b": "Everton",
-        "pb": "4",
-        "nota": "Copa da Liga Inglesa · quartas de final"
-      },
-      "corpo": [
-        "A campanha surpreendente do Fleetwood Town na Copa da Liga Inglesa terminou na quinta-feira (17). Jogando no Highbury Stadium, o time que ocupa o nono lugar da League Two, a quarta divisão do país, perdeu por 4 a 0 para o Everton e ficou fora das semifinais.",
-        "O Fleetwood havia chegado às quartas eliminando, entre outros, o Sheffield United e o Arsenal, este nos pênaltis, depois de empate por 1 a 1. Contra o Everton, que não contou com o dinamarquês Norgaard, operado no tendão de Aquiles, não houve espaço para nova surpresa.",
-        "O Everton se junta a Liverpool, Manchester City e Crystal Palace, que avançaram na quarta-feira (16): o Liverpool venceu o Bournemouth por 4 a 2, o City goleou o Bradford por 5 a 0 e o Palace bateu o Sunderland por 1 a 0."
-      ],
-      "fontes": [
-        {
-          "n": "Football Web Pages",
-          "u": "https://www.footballwebpages.co.uk/efl-cup/20261217"
-        },
-        {
-          "n": "Football Web Pages",
-          "u": "https://www.footballwebpages.co.uk/efl-cup/20261216"
-        },
-        {
-          "n": "Sports Mole",
-          "u": "https://sportsmole.co.uk/football/fleetwood-town/league-cup/preview/fleetwood-vs-everton-prediction-team-news-lineups_611227.html"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "mundial-volei-renata-eliminado-semifinais-definidas",
       "cat": "volei",
       "comp": "Mundial de Vôlei",
@@ -4979,40 +5061,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "vasco-lnf-silver",
-      "cores": [
-        "#111111",
-        "#ffffff"
-      ],
-      "cat": "futsal",
-      "comp": "LNF Silver",
-      "data": "2026-12-06",
-      "titulo": "Vasco empata com o Chopinzinho e é o primeiro campeão da LNF Silver",
-      "linha": "Os dois finalistas já tinham garantido vaga na elite da Liga Nacional de Futsal em 2027.",
-      "placar": {
-        "a": "Vasco",
-        "pa": "4",
-        "b": "Chopinzinho",
-        "pb": "4",
-        "nota": "Final (volta) · Cabo Frio"
-      },
-      "corpo": [
-        "Com a vantagem do 4 a 2 conquistado no Paraná, o Vasco só precisava empatar em casa — e foi o que fez: 4 a 4 contra a ACEL Chopinzinho no domingo (6), em Cabo Frio, para ficar com a taça da primeira edição da LNF Silver, a segunda divisão da Liga Nacional.",
-        "O título encerra um jejum de 26 anos do Vasco sem conquista nacional no futsal. A competição teve 16 equipes, e os dois finalistas sobem juntos para a LNF de 2027 — boa notícia para o futsal paranaense, que ganha mais um representante na elite."
-      ],
-      "fontes": [
-        {
-          "n": "NetVasco",
-          "u": "https://www.netvasco.com.br/n/397876/futsal-vasco-empata-com-o-chopinzinho-por-4-a-4-e-e-campeao-da-lnf-silver"
-        },
-        {
-          "n": "NetVasco",
-          "u": "https://netvasco.com.br/n/397846/futsal-vasco-decide-a-lnf-silver-contra-o-chopinzinho-neste-domingo-as-14h-em-cabo-frio-com-xsports-e-youtube"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "relembre-campeoes-serie-ouro-cascavel-pato-quinto-titulo",
       "cat": "futsal",
       "comp": "Paranaense Série Ouro",
@@ -5454,30 +5502,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "londrina-alison-silva-reforcos-serie-c-2027",
-      "cat": "futebol",
-      "comp": "Série C",
-      "data": "2026-11-26",
-      "titulo": "Londrina monta elenco para a Série C 2027 e anuncia Alison Silva",
-      "linha": "Meia de 29 anos é o terceiro reforço do Tubarão, que perdeu 21 jogadores após o rebaixamento.",
-      "corpo": [
-        "O Londrina anunciou o meia Alison Silva, de 29 anos, como terceiro reforço para 2027, com contrato até dezembro. Antes dele, o clube já havia confirmado o lateral Breno Santos, de 28 anos, que fez 29 jogos pelo Caxias em 2026, e o atacante Romarinho, de 32, autor de cinco gols em 26 partidas pela Inter de Limeira.",
-        "Rebaixado da Série B, o Tubarão passou por uma limpeza no elenco: 21 jogadores saíram, 13 sem renovação de contrato e oito emprestados que voltaram aos clubes de origem. O comando técnico está com Higo Magalhães, anunciado em outubro, e o objetivo declarado é voltar à Série B em 2028.",
-        "Em 2027, o Londrina disputa o Paranaense, a Copa do Brasil, em que entra na primeira fase, e a Série C. A estreia no estadual é em 6 de janeiro, fora de casa, contra o Foz do Iguaçu."
-      ],
-      "fontes": [
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/londrina-anuncia-terceira-contratacao-para-2027/"
-        },
-        {
-          "n": "Diário do Nordeste",
-          "u": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/vladimir-marques/mais-dificil-para-o-floresta-serie-c-2027-tem-todos-os-participantes-definidos-e-tera-24-clubes-1.3806616"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "indycar-caio-collet-2027-sem-vaga-reserva-indy-500",
       "cat": "automobilismo",
       "comp": "IndyCar",
@@ -5612,33 +5636,6 @@ window.PORTAL = {
         {
           "n": "TimesLIVE",
           "u": "https://www.timeslive.co.za/motoring/2026-12-15-sa-built-hiluxes-head-strong-sa-dakar-field-back-into-africa/"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "serie-c-2027-participantes-formato",
-      "cat": "futebol",
-      "comp": "Série C",
-      "data": "2026-11-15",
-      "titulo": "Série C 2027 terá 24 clubes, turno único e quadrangulares; veja quem disputa",
-      "linha": "Londrina, Avaí, América-MG e Ponte Preta chegam rebaixados; campeonato vai de 4 de abril a 31 de outubro.",
-      "corpo": [
-        "A Série C de 2027 será a primeira com 24 clubes. Caíram da Série B Avaí, Londrina, América-MG e Ponte Preta; subiram da Série D Uberlândia, ASA, ABC, Gama, Goiatuba e Nacional-AM. Permaneceram na divisão Amazonas, Anápolis, Barra-SC, Botafogo-PB, Brusque, Caxias, Figueirense, Floresta, Guarani, Ituano, Maranhão, Paysandu, Volta Redonda e Ypiranga-RS. Santa Catarina é o estado com mais representantes, quatro.",
-        "No formato de transição, a primeira fase terá turno único, com 23 rodadas. Os oito primeiros vão para dois grupos de quatro; os dois melhores de cada grupo sobem para a Série B de 2028, e os líderes decidem o título. Os dois últimos da primeira fase são rebaixados. Pelo calendário da CBF, a competição vai de 4 de abril a 31 de outubro, com pausa entre 19 de junho e 10 de julho por causa da Copa do Mundo Feminina."
-      ],
-      "fontes": [
-        {
-          "n": "Correio",
-          "u": "https://www.correio24horas.com.br/esportes/com-rebaixados-e-promovidos-serie-c-2027-define-todos-os-24-participantes-veja-lista-1126"
-        },
-        {
-          "n": "ABC do ABC",
-          "u": "https://abcdoabc.com.br/serie-c-2027-tem-todos-os-times-definidos"
-        },
-        {
-          "n": "Diário do Nordeste",
-          "u": "https://diariodonordeste.verdesmares.com.br/jogada/cbf-divulga-calendario-do-futebol-brasileiro-para-2027-veja-datas-das-competicoes-1.3797779"
         }
       ],
       "destaque": false
