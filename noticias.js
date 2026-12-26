@@ -1,29 +1,17 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-25T18:30:00-03:00",
+  "atualizado": "2026-12-25T21:30:00-03:00",
   "ticker": [
+    "Bears vencem os Packers por 21 a 19 no Natal e voltam aos playoffs da NFL",
+    "Celtics massacram o Heat por 131 a 85 e chegam a 11 vitórias seguidas",
     "Wembanyama faz 41, e Spurs batem os Knicks por 93 a 91 no Natal",
-    "Mirassol encaminha o lateral Nicolas, que rescindiu com o Goiás",
-    "Natal da NFL: Bears recebem os Packers e podem garantir vaga nos playoffs",
-    "Supercopa 2027: Flamengo e Palmeiras decidem em Brasília em 24/1",
-    "Athletico abre conversa com o Palmeiras por Felipe Anderson",
     "Boxing Day: City visita o Newcastle e pode encostar no Arsenal",
     "Trabzonspor oficializa Richarlison, que deixa o Tottenham em janeiro",
+    "Athletico abre conversa com o Palmeiras por Felipe Anderson",
+    "Supercopa 2027: Flamengo e Palmeiras decidem em Brasília em 24/1",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
-    {
-      "d": "25/12 · 19h",
-      "t": "Lakers x 76ers segue a noite de Natal da NBA",
-      "nota": [
-        "Depois de Knicks x Spurs e Celtics x Heat, a rodada de Natal da NBA continua com Los Angeles Lakers x Philadelphia 76ers, às 19h (de Brasília). Ainda há Timberwolves x Thunder, às 22h, e Warriors x Nuggets, à 0h30 de sábado."
-      ],
-      "rel": "nba-spurs-93x91-knicks-natal-wembanyama-41",
-      "fonte": {
-        "n": "CBS Sports",
-        "u": "https://cbssports.com/nba/news/2026-nba-christmas-day-schedule-rankings"
-      }
-    },
     {
       "d": "26/12 · 17h",
       "t": "Newcastle x Manchester City — Boxing Day na Premier League",
@@ -63,6 +51,18 @@ window.PORTAL = {
       "rel": "parana-clube-empata-hercilio-luz-aniversario-37-anos"
     },
     {
+      "d": "03/01 · 17h25",
+      "t": "Bears x Lions pode decidir a NFC Norte",
+      "nota": [
+        "Já classificados, o Chicago Bears (12-3) recebem o Detroit Lions no Soldier Field no domingo, 3 de janeiro, às 15h25 de Chicago (17h25 de Brasília). Os Lions também já garantiram vaga nos playoffs, e o confronto direto pode valer o título da divisão."
+      ],
+      "rel": "nfl-bears-21x19-packers-natal-vaga-playoffs",
+      "fonte": {
+        "n": "Shaw Local",
+        "u": "https://www.shawlocal.com/bears/2026/12/25/bears-beat-packers-21-19-in-christmas-day-thriller-clinch-return-to-playoffs/"
+      }
+    },
+    {
       "d": "06/01 · 20h30",
       "t": "Operário x Maringá: bicampeão estadual estreia em casa",
       "nota": [
@@ -89,6 +89,75 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "nfl-bears-21x19-packers-natal-vaga-playoffs",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-25",
+      "destaque": true,
+      "titulo": "Bears seguram os Packers por 21 a 19 no Natal e garantem vaga nos playoffs da NFL",
+      "linha": "D'Andre Swift faz dois touchdowns e iguala recorde de Walter Payton e Gale Sayers; defesa barra conversão de dois pontos no fim",
+      "placar": {
+        "a": "Bears",
+        "pa": "21",
+        "b": "Packers",
+        "pb": "19",
+        "nota": "NFL · semana 16 · 25/12 · Soldier Field"
+      },
+      "corpo": [
+        "O Chicago Bears venceu o Green Bay Packers por 21 a 19 nesta sexta-feira (25), no Soldier Field, e assegurou a vaga nos playoffs da NFL pela segunda temporada consecutiva. O clássico de Natal teve os visitantes na frente no intervalo, por 10 a 7, mas Chicago virou no segundo tempo com dois touchdowns terrestres de D'Andre Swift, o segundo deles numa corrida de 19 jardas a pouco mais de nove minutos do fim. Com 14 touchdowns corridos na temporada, Swift igualou a marca de Walter Payton e Gale Sayers, recorde do clube em um único ano.",
+        "Green Bay ainda reagiu: um field goal de Trey Smack e um passe de 14 jardas de Jordan Love para Savion Williams, a 1min16 do fim, deixaram o placar em 21 a 19. Na tentativa de dois pontos, o passe de Love para Matthew Golden foi desviado por D'Marco Jackson, e T.J. Edwards recuperou o onside kick em seguida. Love terminou com 270 jardas, dois touchdowns e duas interceptações, enquanto Caleb Williams teve sua pior marca do ano, com 120 jardas e um touchdown. O técnico Ben Johnson arriscou quatro quartas descidas no segundo tempo e converteu todas.",
+        "Os Bears chegam a 12 vitórias e 3 derrotas, meio jogo à frente do Detroit Lions na NFC Norte, divisão que ainda não está decidida. Os Packers caem para 8-7. Chicago recebe justamente os Lions no domingo, 3 de janeiro, em jogo que pode definir o título da divisão."
+      ],
+      "fontes": [
+        {
+          "n": "Sky Sports",
+          "u": "https://www.skysports.com/nfl/news/13627423/nfl-chicago-bears-beat-green-bay-packers-on-christmas-day-to-clinch-playoff-spot-after-dandre-swift-double"
+        },
+        {
+          "n": "Shaw Local",
+          "u": "https://www.shawlocal.com/bears/2026/12/25/bears-beat-packers-21-19-in-christmas-day-thriller-clinch-return-to-playoffs/"
+        },
+        {
+          "n": "Touchdown Wire / Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/articles/bears-end-20-drought-playoff-230751432.html"
+        }
+      ]
+    },
+    {
+      "id": "nba-celtics-131x85-heat-natal-tatum-30",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-25",
+      "titulo": "Celtics atropelam o Heat por 131 a 85 no Natal e chegam a 11 vitórias seguidas na NBA",
+      "linha": "Jayson Tatum faz 30 pontos e nem joga o último quarto; Giannis Antetokounmpo anota 21 por Miami",
+      "placar": {
+        "a": "Celtics",
+        "pa": "131",
+        "b": "Heat",
+        "pb": "85",
+        "nota": "NBA · 25/12 · TD Garden"
+      },
+      "corpo": [
+        "O Boston Celtics transformou o duelo entre os dois primeiros colocados da Conferência Leste em passeio nesta sexta-feira (25). Jogando no TD Garden, o time venceu o Miami Heat por 131 a 85 no segundo jogo da rodada de Natal da NBA. Jayson Tatum comandou a vitória com 30 pontos e nove assistências, acertando 12 de 22 arremessos, e assistiu ao quarto período do banco. Derrick White somou 20 pontos, e o português Neemias Queta contribuiu com 15 pontos, nove rebotes e três tocos.",
+        "Boston acertou 21 de 47 bolas de três e teve 52,1% de aproveitamento nos arremessos. Do outro lado, o Heat converteu só 34,1% e cometeu 19 desperdícios de bola. Giannis Antetokounmpo foi o cestinha de Miami, com 21 pontos e sete rebotes, depois de um primeiro tempo em que acertou apenas 3 de 10 tentativas.",
+        "Foi a 11ª vitória seguida dos Celtics na temporada regular — a última derrota foi em 29 de novembro, em San Antonio. Com o resultado, Boston chega a 23 vitórias e 8 derrotas e amplia a vantagem sobre o Heat na liderança do Leste."
+      ],
+      "fontes": [
+        {
+          "n": "Boston Globe",
+          "u": "https://www.bostonglobe.com/2026/12/25/sports/celtics-heat-christmas-matchup-nba-basketball/"
+        },
+        {
+          "n": "NBC Sports Boston",
+          "u": "https://nbcsportsboston.com/nba/boston-celtics/live-updates-heat-christmas-day-jayson-tatum-giannis-antetokounmpo/821768"
+        },
+        {
+          "n": "NBA.com",
+          "u": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
+        }
+      ]
+    },
     {
       "id": "nba-spurs-93x91-knicks-natal-wembanyama-41",
       "cat": "basquete",
@@ -796,8 +865,7 @@ window.PORTAL = {
           "n": "Placar",
           "u": "https://placar.com.br/mercado-da-bola/botafogo-anuncia-paulo-pezzolano-como-treinador-para-2027/"
         }
-      ],
-      "destaque": true
+      ]
     },
     {
       "id": "f1-rafael-camara-capa-forbes-under-30-2026",
@@ -1182,37 +1250,6 @@ window.PORTAL = {
           "u": "https://tribunadejundiai.com.br/mais/esportes/brasileirao-serie-c-2027-lista-dos-24-clubes-foi-definida-veja-todos/"
         }
       ]
-    },
-    {
-      "id": "nba-cavaliers-107x100-knicks-merrill-26",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-21",
-      "titulo": "Sam Merrill acerta oito bolas de três e Cavaliers derrotam os Knicks em Cleveland",
-      "linha": "Sem Jalen Brunson, Nova York fica para trás desde o início e perde por 107 a 100",
-      "placar": {
-        "a": "Cavaliers",
-        "pa": "107",
-        "b": "Knicks",
-        "pb": "100",
-        "nota": "NBA · temporada regular · Cleveland"
-      },
-      "corpo": [
-        "O Cleveland Cavaliers venceu o New York Knicks por 107 a 100 na noite desta segunda-feira, em casa. O destaque foi o ala Sam Merrill, que fez 26 pontos, sua melhor marca na temporada, com oito cestas de três. Evan Mobley somou 22 pontos e 12 rebotes, e Donovan Mitchell anotou 18.",
-        "Cleveland liderou o placar do começo ao fim. Uma sequência de 13 pontos seguidos abriu 21 a 7 ainda no primeiro quarto, e a vantagem chegou a 16 pontos (93 a 77) no último período. Os Knicks, sem o armador Jalen Brunson, poupado por dores no punho esquerdo, reagiram no fim, mas não passaram de uma diferença de um dígito. Karl-Anthony Towns teve 22 pontos e 19 rebotes.",
-        "Com o resultado, os Cavaliers chegaram a 13 vitórias e 17 derrotas e ocupam a 8ª posição do Leste. Os Knicks caíram para 15-14, em 7º."
-      ],
-      "fontes": [
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nba/recap/_/gameId/401910160"
-        },
-        {
-          "n": "ESPN — classificação",
-          "u": "https://www.espn.com/nba/standings"
-        }
-      ],
-      "destaque": false
     },
     {
       "id": "sao-bernardo-anuncia-alef-manga-serie-b-2027",
@@ -3082,30 +3119,6 @@ window.PORTAL = {
         {
           "n": "Opta Analyst",
           "u": "https://theanalyst.com/articles/lazio-vs-roma-prediction-serie-a-derby-della-capitale-preview-december-2026"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "nfl-semana-15-bears-bills-lions-vikings",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-12-18",
-      "titulo": "Semana 15 da NFL tem Bears x Bills, duelo de 11-2, e Lions x Vikings no domingo à noite",
-      "linha": "Bills, Jaguars, Panthers, Bears e Broncos podem garantir vaga ou título de divisão neste fim de semana.",
-      "corpo": [
-        "Depois da vitória dos 49ers sobre os Chargers na quinta-feira, a semana 15 da NFL tem no sábado (19) o confronto entre duas das melhores campanhas da liga: o Chicago Bears visita o Buffalo Bills, ambos com 11 vitórias e duas derrotas. No mesmo dia, o Seattle Seahawks (8-5) vai à Filadélfia enfrentar os Eagles (4-9), que serão eliminados se perderem.",
-        "No domingo (20), o destaque é o Sunday Night Football entre Detroit Lions e Minnesota Vikings, ambos com 10-3 e brigando por posição nos playoffs da NFC. A rodada também tem Browns x Giants, Bengals x Panthers, Broncos x Raiders e Cowboys x Rams, e termina com Kansas City Chiefs x New England Patriots.",
-        "Já campeão da NFC Oeste, o San Francisco (13-1) é o único classificado até aqui. Os Bills fecham a AFC Leste se vencerem ou empatarem com os Bears e os Patriots não vencerem os Chiefs; os Jaguars garantem a AFC Sul com vitória ou empate diante dos Texans; os Bears se classificam com vitória ou empate. Broncos e Panthers também podem confirmar vaga, dependendo de outros resultados."
-      ],
-      "fontes": [
-        {
-          "n": "NBC Sports",
-          "u": "https://www.nbcsportsboston.com/nfl/nfl-week-15-schedule-games-matchups-times-tv-2026/819890/"
-        },
-        {
-          "n": "Bleacher Report",
-          "u": "https://bleacherreport.com/articles/25545553-nfl-playoff-picture-2026-27-bracket-clinching-and-elimination-scenarios-week-15"
         }
       ],
       "destaque": false
@@ -9472,8 +9485,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "nfl-49ers-vencem-chargers-13-1",
-    "coritiba-troca-diadora-pela-macron-2027",
     "nfl-semana-15-bears-bills-lions-vikings",
     "petraglia-assume-presidencia-futebol-forte-uniao",
     "inter-apresenta-jair-ventura-serie-b-2027-reapresentacao",
@@ -9531,6 +9542,8 @@ window.PORTAL = {
     "athletico-sonda-felipe-anderson-palmeiras-2027",
     "supercopa-2027-flamengo-palmeiras-mane-garrincha-24-janeiro",
     "nba-spurs-93x91-knicks-natal-wembanyama-41",
-    "mirassol-acordo-verbal-lateral-nicolas-ex-goias-2027"
+    "mirassol-acordo-verbal-lateral-nicolas-ex-goias-2027",
+    "nfl-bears-21x19-packers-natal-vaga-playoffs",
+    "nba-celtics-131x85-heat-natal-tatum-30"
   ]
 };
