@@ -1,30 +1,17 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-26T12:10:00-03:00",
+  "atualizado": "2026-12-26T18:40:00-03:00",
   "ticker": [
-    "Aston Villa bate o Leeds por 2 a 0 no Boxing Day e sobe para quinto na Premier",
-    "Boxing Day: City visita o Newcastle às 17h e pode encostar no Arsenal",
+    "Hull segura o Liverpool: 1 a 1 no Boxing Day, com gols de Mac Allister e Egan",
+    "Aston Villa bate o Leeds por 2 a 0 e sobe para quinto na Premier",
+    "Benfica x Sporting, clássico da 16ª rodada em Portugal, é na terça (29), às 17h45",
     "Na volta de LeBron a LA, 76ers atropelam os Lakers por 126 a 104",
-    "Jokic tem triplo-duplo, e Nuggets batem os Warriors no Natal",
     "Bills viram no fim e batem os Broncos por 24 a 20 em Denver",
-    "Coritiba empresta o zagueiro Guilherme Aquino à Portuguesa",
     "São Paulo acerta com o zagueiro Patrick, ex-Novorizontino",
+    "Chiefs recebem os 49ers neste domingo (27), às 18h25",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
-    {
-      "d": "26/12 · 17h",
-      "t": "Newcastle x Manchester City — Boxing Day na Premier League",
-      "nota": [
-        "Vice-líder, seis pontos atrás do Arsenal, o Manchester City fecha o dia 26 de dezembro visitando o Newcastle, no St James' Park. É o último dos sete jogos que a Premier League marcou para o Boxing Day, que volta a ter rodada cheia nesta temporada.",
-        "O jogo começa às 20h no horário britânico, 17h em Brasília."
-      ],
-      "rel": "premier-boxing-day-2026-sete-jogos-city-newcastle",
-      "fonte": {
-        "n": "Band",
-        "u": "https://www.band.com.br/esportes/futebol/premier-league-tera-sete-jogos-especiais-no-boxing-day-de-2026"
-      }
-    },
     {
       "d": "27/12 · 18h25",
       "t": "Chiefs x 49ers na semana 16 da NFL",
@@ -36,6 +23,18 @@ window.PORTAL = {
       "fonte": {
         "n": "ESPN",
         "u": "https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf"
+      }
+    },
+    {
+      "d": "29/12 · 17h45",
+      "t": "Benfica x Sporting — clássico de Lisboa na Liga Portugal",
+      "nota": [
+        "O dérbi de Lisboa fecha a 16ª rodada da Liga Portugal na terça-feira, 29 de dezembro, no Estádio da Luz. O Benfica entra como vice-líder, a três pontos do Porto, e o Sporting, terceiro colocado, precisa da vitória para não se distanciar da briga pelo título.",
+        "A bola rola às 20h45 no horário de Lisboa, 17h45 em Brasília."
+      ],
+      "fonte": {
+        "n": "A Bola",
+        "u": "https://www.abola.pt/noticias/benfica-sporting-ja-tem-dia-e-hora-sera-entre-o-natal-e-o-ano-novo-2026112518510313719"
       }
     },
     {
@@ -103,6 +102,37 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "premier-hull-1x1-liverpool-boxing-day-mac-allister-egan",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-26",
+      "destaque": true,
+      "titulo": "Hull segura o Liverpool no Boxing Day: 1 a 1 no MKM Stadium",
+      "linha": "Mac Allister abriu o placar nos acréscimos do primeiro tempo, e John Egan empatou para o recém-promovido; Liverpool fica sete pontos atrás do líder Arsenal",
+      "placar": {
+        "a": "Hull City",
+        "pa": "1",
+        "b": "Liverpool",
+        "pb": "1",
+        "nota": "Premier League · 17ª rodada"
+      },
+      "corpo": [
+        "O Liverpool tropeçou na rodada do Boxing Day. Fora de casa, no MKM Stadium, o time empatou por 1 a 1 com o Hull City neste sábado (26), pela 17ª rodada da Premier League, e perdeu a chance de encostar nos primeiros colocados.",
+        "Os visitantes saíram na frente já nos acréscimos do primeiro tempo: Alexis Mac Allister completou passe de Dominik Szoboszlai. O Hull, que fez uma campanha sólida desde a volta à elite, empatou aos 15 minutos da etapa final com o zagueiro John Egan, em jogada de Sean Thomas. Ninguém foi expulso.",
+        "Com o ponto, o Liverpool chega a 30 e segue sete atrás do líder Arsenal, que tinha 37 antes da rodada. O Hull vai a 25 pontos e se mantém na metade de cima da tabela."
+      ],
+      "fontes": [
+        {
+          "n": "Cooperativa",
+          "u": "https://cooperativa.cl/noticias/deportes/futbol/liga-inglesa/liverpool-se-enredo-frente-a-hull-city-en-el-boxing-day-y-se-alejo-de/2026-12-26/162951.html"
+        },
+        {
+          "n": "theScore",
+          "u": "https://www.thescore.com/epl/event/98428"
+        }
+      ]
+    },
     {
       "id": "premier-aston-villa-2x0-leeds-boxing-day-jackson-quinto",
       "cat": "mundial",
@@ -450,7 +480,6 @@ window.PORTAL = {
       "cat": "basquete",
       "comp": "NBA",
       "data": "2026-12-25",
-      "destaque": true,
       "titulo": "Wembanyama faz 41 pontos, e Spurs vencem os Knicks por 93 a 91 no Natal, na revanche da final da NBA",
       "linha": "Francês decidiu no fim com cesta de três e falta de Towns; San Antonio chega a 27-6 e lidera o Oeste",
       "placar": {
@@ -930,29 +959,6 @@ window.PORTAL = {
         {
           "n": "Gazeta do Paraná",
           "u": "https://gazetadoparana.com.br/esportes/guilherme-e-o-sexto-reforco-do-cascavel-futsal-para-a-temporada-de-2027"
-        }
-      ]
-    },
-    {
-      "id": "vila-nova-anuncia-centroavante-kaka-21-gols-serie-a-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-21",
-      "titulo": "Vila Nova anuncia o centroavante Kaká, autor de 21 gols em 2026, para a Série A",
-      "linha": "Atacante paraibano de 22 anos passou por quatro clubes na temporada e foi artilheiro da Segunda Divisão da Paraíba",
-      "numero": {
-        "v": "21",
-        "l": "gols de Kaká em 35 jogos na temporada 2026"
-      },
-      "corpo": [
-        "O Vila Nova, um dos clubes que estreiam na Série A em 2027, anunciou a contratação do centroavante Kaká, de 22 anos. Nascido em Emas, no sertão da Paraíba, e revelado pelo Nacional de Patos, Kayslan Alves da Silva chega a Goiânia depois de uma temporada de muitos gols nas divisões menores do futebol brasileiro.",
-        "Pelas contas do próprio jogador, foram 21 gols e 5 assistências em 35 partidas em 2026. O melhor momento foi no Santa Rita, onde marcou 17 vezes em 12 jogos, terminou como artilheiro da Segunda Divisão paraibana e ajudou o time a subir como vice-campeão. Ele também jogou por Camboriú, semifinalista do Catarinense, Sampaio Corrêa e Nacional de Patos, na Copa Paraíba.",
-        "O tempo de contrato não foi divulgado. Antes, Kaká havia passado pelas categorias de base de Desportivo Brasil, Sertãozinho e Santo André."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/vila-nova/apos-marcar-21-gols-na-temporada-atacante-e-anunciado-por-clube-da-serie-a.html"
         }
       ]
     },
