@@ -1,14 +1,14 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-26T06:40:00-03:00",
+  "atualizado": "2026-12-26T12:45:00-03:00",
   "ticker": [
-    "Bills viram no fim e batem os Broncos por 24 a 20 em Denver no Natal",
-    "Seahawks vencem os Rams por 20 a 13 e ficam perto dos playoffs",
-    "Bears vencem os Packers por 21 a 19 e voltam aos playoffs da NFL",
-    "Wembanyama faz 41, e Spurs batem os Knicks por 93 a 91 no Natal",
-    "Boxing Day: City visita o Newcastle e pode encostar no Arsenal",
-    "Ceará encaminha venda de Melk ao Grêmio",
-    "Inter encaminha empréstimo do zagueiro Lyncon, do Vasco",
+    "Aston Villa bate o Leeds por 2 a 0 no Boxing Day e sobe para quinto na Premier",
+    "Boxing Day: City visita o Newcastle às 17h e pode encostar no Arsenal",
+    "Na volta de LeBron a LA, 76ers atropelam os Lakers por 126 a 104",
+    "Jokic tem triplo-duplo, e Nuggets batem os Warriors no Natal",
+    "Bills viram no fim e batem os Broncos por 24 a 20 em Denver",
+    "Coritiba empresta o zagueiro Guilherme Aquino à Portuguesa",
+    "São Paulo acerta com o zagueiro Patrick, ex-Novorizontino",
     "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
   ],
   "agenda": [
@@ -51,15 +51,16 @@ window.PORTAL = {
       "rel": "parana-clube-empata-hercilio-luz-aniversario-37-anos"
     },
     {
-      "d": "03/01 · 17h25",
+      "d": "03/01 · 18h25",
       "t": "Bears x Lions pode decidir a NFC Norte",
       "nota": [
-        "Já classificados, o Chicago Bears (12-3) recebem o Detroit Lions no Soldier Field no domingo, 3 de janeiro, às 15h25 de Chicago (17h25 de Brasília). Os Lions também já garantiram vaga nos playoffs, e o confronto direto pode valer o título da divisão."
+        "Já classificados, o Chicago Bears (12-3) recebem o Detroit Lions no Soldier Field, em Chicago, no domingo, 3 de janeiro, pela semana 17 da NFL. O jogo está marcado para 16h25 no horário de Nova York, 18h25 em Brasília, com transmissão da Fox nos Estados Unidos.",
+        "Os Lions também já garantiram vaga nos playoffs, e o confronto direto pode valer o título da divisão Norte da NFC."
       ],
       "rel": "nfl-bears-21x19-packers-natal-vaga-playoffs",
       "fonte": {
-        "n": "Shaw Local",
-        "u": "https://www.shawlocal.com/bears/2026/12/25/bears-beat-packers-21-19-in-christmas-day-thriller-clinch-return-to-playoffs/"
+        "n": "FBSchedules",
+        "u": "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/amp/"
       }
     },
     {
@@ -73,6 +74,19 @@ window.PORTAL = {
         "u": "https://www.umdoisesportes.com.br/campeonatos/paranaense/campeonato-paranaense-tem-horarios-e-datas-da-1a-rodada-confirmadas-veja-a-tabela/"
       },
       "rel": "operario-acerta-gege-ex-goias-serie-b-2027"
+    },
+    {
+      "d": "09/01",
+      "t": "Largada do Rally Dakar 2027, em Portugal",
+      "nota": [
+        "A 49ª edição do Rally Dakar começa em 9 de janeiro em Portimão, no Algarve, com prólogo, e termina em 23 de janeiro em Marrakech, no Marrocos. A prova volta à Europa e à África depois de duas décadas na América do Sul e na Arábia Saudita.",
+        "O brasileiro Lucas Moraes, campeão mundial de rally-raid em 2025, estreia pela Aston Martin na categoria principal dos carros."
+      ],
+      "rel": "dakar-2027-roteiro-7824-km-portugal-marrocos",
+      "fonte": {
+        "n": "La Nación",
+        "u": "https://www.lanacion.com.ar/deportes/rally-dakar-2027-cuando-empieza-donde-se-corre-y-que-argentinos-participaran-nid23122026/"
+      }
     },
     {
       "d": "24/01 · 16h",
@@ -89,6 +103,169 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "premier-aston-villa-2x0-leeds-boxing-day-jackson-quinto",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-26",
+      "destaque": true,
+      "titulo": "Aston Villa bate o Leeds por 2 a 0 no Boxing Day e sobe para o quinto lugar da Premier League",
+      "linha": "Nicolas Jackson marca o 10º gol na liga, e um gol contra de Gruev completa a terceira vitória seguida do time de Birmingham",
+      "placar": {
+        "a": "Aston Villa",
+        "pa": "2",
+        "b": "Leeds",
+        "pb": "0",
+        "nota": "Premier League · Boxing Day · 26/12 · Villa Park"
+      },
+      "corpo": [
+        "O Aston Villa abriu a rodada do Boxing Day da Premier League com vitória por 2 a 0 sobre o Leeds United, neste sábado (26), no Villa Park, em Birmingham. O jogo colocava frente a frente dois vizinhos de tabela, e o time da casa resolveu tudo no primeiro tempo.",
+        "Nicolas Jackson abriu o placar aos 16 minutos, completando cruzamento de Johan Manzambi. Foi o décimo gol do atacante no campeonato. Cerca de 12 minutos depois, o búlgaro Ilia Gruev tentou recuar a bola para o goleiro James Trafford e acabou mandando para a própria rede.",
+        "Com o resultado, o Villa chega à terceira vitória seguida na liga, amplia para 13 jogos a sequência sem derrota no campeonato e sobe para o quinto lugar, na zona de classificação para as copas europeias. O Leeds cai para a sexta posição. A rodada segue ao longo do dia e termina com Newcastle x Manchester City, às 17h (de Brasília)."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com.ve/futbol/inglaterra/nota/_/id/17677506/aston-villa-vencio-a-leeds-boxing-day-premier-league"
+        },
+        {
+          "n": "The Nation",
+          "u": "https://www.nation.com.pk/26-Dec-2026/aston-villa-beat-leeds-2-0-move-premier-league-top-five"
+        }
+      ]
+    },
+    {
+      "id": "nba-76ers-126x104-lakers-natal-lebron-volta-los-angeles",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-25",
+      "titulo": "Na volta de LeBron a Los Angeles, 76ers atropelam os Lakers por 126 a 104 no Natal",
+      "linha": "LeBron faz 24 pontos, 12 rebotes e 6 assistências e amplia recordes de Natal; Lakers jogam sem Doncic e perdem a segunda seguida",
+      "placar": {
+        "a": "76ers",
+        "pa": "126",
+        "b": "Lakers",
+        "pb": "104",
+        "nota": "NBA · Natal · 25/12 · Crypto.com Arena"
+      },
+      "corpo": [
+        "O Philadelphia 76ers venceu o Los Angeles Lakers por 126 a 104 no dia de Natal, na Crypto.com Arena, em Los Angeles, em um jogo marcado pelo reencontro de LeBron James com o antigo time. Agora em Philadelphia, LeBron terminou com 24 pontos, 12 rebotes e 6 assistências, acertando 57% dos arremessos. Tyrese Maxey foi o cestinha dos visitantes, com 29 pontos.",
+        "Os Lakers jogaram sem Luka Doncic, que deixou o jogo contra o Denver na quarta-feira no terceiro quarto. Austin Reaves fez 25 pontos, 7 rebotes e 6 assistências, e Quentin Grimes somou 18, 14 deles no primeiro período. O Philadelphia dominou os contra-ataques (34 a 6 em pontos de transição) e se aproveitou de 19 desperdícios de bola do adversário. Foi a segunda derrota seguida dos Lakers.",
+        "LeBron, que completa 42 anos em 30 de dezembro, disputou seu 21º jogo de Natal, recorde da NBA, e passou Oscar Robertson em assistências e Russell Westbrook em roubos de bola na data. No último quarto, ele chegou a ficar em quadra ao mesmo tempo que o filho, Bronny James, que defende os Lakers."
+      ],
+      "fontes": [
+        {
+          "n": "NBA.com",
+          "u": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
+        },
+        {
+          "n": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nba/articles/lakers-routed-sixers-christmas-day-004526290.html"
+        },
+        {
+          "n": "USA Today / Central Oregon Daily",
+          "u": "https://www.centraloregondaily.com/sports/nba-on-christmas-winners-losers-lebron-shines-in-la-return-steph-curry-warriors-stumble/article_6c841502-271d-5f5f-9d37-6ecd56f996ae.html"
+        }
+      ]
+    },
+    {
+      "id": "nba-nuggets-116x108-warriors-natal-jokic-triplo-duplo",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-25",
+      "titulo": "Jokic tem triplo-duplo, e Nuggets vencem os Warriors por 116 a 108 no Natal",
+      "linha": "Sérvio faz 22 pontos, 14 rebotes e 14 assistências; Murray anota 27, e Golden State comete 20 erros de posse",
+      "placar": {
+        "a": "Nuggets",
+        "pa": "116",
+        "b": "Warriors",
+        "pb": "108",
+        "nota": "NBA · Natal · 25/12 · San Francisco"
+      },
+      "corpo": [
+        "O Denver Nuggets fechou a rodada de Natal da NBA com vitória por 116 a 108 sobre o Golden State Warriors, em San Francisco. Nikola Jokic terminou com 22 pontos, 14 rebotes e 14 assistências, o terceiro triplo-duplo dele em jogos de Natal. Jamal Murray foi o cestinha da partida, com 27 pontos.",
+        "Stephen Curry marcou 23 pontos, acertando 6 de 13 arremessos, mas cometeu seis desperdícios de bola. O Golden State perdeu a posse 20 vezes, o que rendeu 26 pontos ao Denver, e jogou sem De'Anthony Melton, Jimmy Butler e Moses Moody.",
+        "Os Nuggets chegam a três vitórias seguidas na sequência de jogos fora de casa. Os Warriors caem para 15 vitórias e 16 derrotas e seguem abaixo de 50% de aproveitamento na temporada."
+      ],
+      "fontes": [
+        {
+          "n": "NBA.com",
+          "u": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
+        },
+        {
+          "n": "USA Today / Central Oregon Daily",
+          "u": "https://www.centraloregondaily.com/sports/nba-on-christmas-winners-losers-lebron-shines-in-la-return-steph-curry-warriors-stumble/article_6c841502-271d-5f5f-9d37-6ecd56f996ae.html"
+        }
+      ]
+    },
+    {
+      "id": "nba-thunder-114x107-timberwolves-natal-sga-38",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-25",
+      "titulo": "Shai faz 38 pontos, e Thunder estraga o primeiro Natal dos Timberwolves em casa",
+      "linha": "Atual campeão vence por 114 a 107 em Minneapolis; Minnesota joga sem Anthony Edwards e perde a quarta em cinco jogos",
+      "placar": {
+        "a": "Thunder",
+        "pa": "114",
+        "b": "Timberwolves",
+        "pb": "107",
+        "nota": "NBA · Natal · 25/12 · Minneapolis"
+      },
+      "corpo": [
+        "O Oklahoma City Thunder venceu o Minnesota Timberwolves por 114 a 107 no Natal, no primeiro jogo da história dos Timberwolves em casa na data. Shai Gilgeous-Alexander comandou a vitória com 38 pontos, 7 assistências, 4 rebotes, 3 tocos e 3 roubos de bola. Jared McCain contribuiu com 31 pontos.",
+        "Minnesota jogou sem Anthony Edwards, que só deve voltar em janeiro, além de Bones Hyland, Terrence Shannon Jr., Joan Beringer e Jonathan Kuminga. Jaden McDaniels fez 22 pontos, LaMelo Ball marcou 21 e Rudy Gobert pegou 13 rebotes. Donte DiVincenzo voltou de lesão e anotou 13 pontos saindo do banco.",
+        "O Thunder emendou a segunda vitória seguida. Os Timberwolves perderam quatro das últimas cinco partidas."
+      ],
+      "fontes": [
+        {
+          "n": "NBA.com",
+          "u": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
+        },
+        {
+          "n": "USA Today / Central Oregon Daily",
+          "u": "https://www.centraloregondaily.com/sports/nba-on-christmas-winners-losers-lebron-shines-in-la-return-steph-curry-warriors-stumble/article_6c841502-271d-5f5f-9d37-6ecd56f996ae.html"
+        }
+      ]
+    },
+    {
+      "id": "coritiba-empresta-zagueiro-guilherme-aquino-portuguesa-2027",
+      "cat": "futebol",
+      "comp": "Coritiba",
+      "data": "2026-12-26",
+      "titulo": "Coritiba empresta o zagueiro Guilherme Aquino à Portuguesa até o fim de 2027",
+      "linha": "Cria da base, defensor de 1,95 m passou o início de 2026 emprestado ao Avaí e fez dois jogos pelo Coritiba B no Paranaense",
+      "corpo": [
+        "O Coritiba anunciou neste sábado (26), pelas redes sociais, o empréstimo do zagueiro Guilherme Aquino à Portuguesa, de São Paulo, até o fim da temporada de 2027. Formado nas categorias de base do clube, o defensor tem 22 anos, completa 23 em 13 de janeiro e mede 1,95 m.",
+        "Aquino estreou no time principal na Série B de 2025, com dez jogos. Em 2026, atuou duas vezes pelo Coritiba B no Campeonato Paranaense, com um gol na derrota por 3 a 2 para o Foz, no Couto Pereira, e depois foi emprestado ao Avaí, onde fez 21 partidas entre Catarinense, Copa Sul-Sudeste e Série B. O time catarinense acabou rebaixado.",
+        "Enquanto libera jogadores com pouco espaço no elenco principal, o Coritiba segue a montagem do grupo para 2027. Nos últimos dias, o clube já havia renovado com o meia Josué e com o lateral Bruno Melo."
+      ],
+      "fontes": [
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/coritiba/coritiba-cede-zagueiro-gigante-a-portuguesa-por-emprestimo/"
+        }
+      ]
+    },
+    {
+      "id": "sao-paulo-contrata-zagueiro-patrick-novorizontino-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-26",
+      "titulo": "São Paulo acerta com o zagueiro Patrick, peça do acesso do Novorizontino",
+      "linha": "Defensor fez 46 jogos pelo time do interior na última temporada e é o primeiro passo da reformulação do elenco tricolor para 2027",
+      "corpo": [
+        "O São Paulo contratou o zagueiro Patrick para a temporada de 2027. Nascido na capital paulista, o defensor foi titular do Novorizontino na campanha que levou o clube do interior à Série A e, antes, passou por ABC e Portuguesa.",
+        "Na última temporada, Patrick disputou 46 partidas, com um gol e duas assistências. Segundo levantamento citado pelo site SPFC.net, ele venceu 59% das disputas individuais e 69% das disputas pelo alto, com média de 3,8 ações defensivas por jogo. Prazo de contrato e valores não foram divulgados.",
+        "A chegada é o primeiro movimento da reestruturação do elenco tricolor para 2027, sob o comando do técnico Rafael Guanaes."
+      ],
+      "fontes": [
+        {
+          "n": "SPFC.net",
+          "u": "https://spfc.net/news/287794/sao-paulo-comeca-reestruturacao-no-elenco-para-2027"
+        }
+      ]
+    },
     {
       "id": "nfl-bills-24x20-broncos-natal-allen-3-td",
       "cat": "nfl",
@@ -454,8 +631,7 @@ window.PORTAL = {
           "n": "Gazeta Esportiva",
           "u": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-segunda-feira-21-de-dezembro/"
         }
-      ],
-      "destaque": true
+      ]
     },
     {
       "id": "atletico-mg-anuncia-felipe-rabelo-saude-performance-ex-athletico",
@@ -2100,66 +2276,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "nfl-bills-viram-bears-34-28-garantem-afc-leste",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-12-19",
-      "titulo": "Bills buscam virada sobre os Bears, vencem por 34 a 28 e são os primeiros da AFC garantidos nos playoffs",
-      "linha": "Josh Allen lança quatro passes para touchdown, Buffalo sai de 0 a 14 e conquista a divisão Leste; Chicago perde depois de oito vitórias seguidas",
-      "placar": {
-        "a": "Bills",
-        "pa": "34",
-        "b": "Bears",
-        "pb": "28",
-        "nota": "NFL · semana 15 · Orchard Park"
-      },
-      "corpo": [
-        "No duelo entre os dois times que chegaram à semana 15 com 11 vitórias e 2 derrotas, o Buffalo Bills levou a melhor sobre o Chicago Bears por 34 a 28, no sábado à noite, no Highmark Stadium. Os donos da casa chegaram a perder por 14 a 0, mas viraram e seguraram o resultado no fim: os Bears falharam no onside kick e o kicker brasileiro Cairo Santos errou um field goal de 50 jardas.",
-        "Josh Allen completou 17 de 28 passes para 296 jardas, com quatro touchdowns e uma interceptação, e ainda correu 47 jardas. DJ Moore recebeu dois passes para touchdown e somou 113 jardas, Khalil Shakir teve 130 jardas e James Cook correu 115. Do lado de Chicago, Caleb Williams passou para 391 jardas e um touchdown e anotou outro correndo.",
-        "Com a vitória, o Buffalo chegou a 12-2, conquistou a divisão Leste da AFC e se tornou o primeiro time da conferência com vaga garantida nos playoffs. Os Bears caíram para 11-3, viram terminar uma série de oito vitórias e seguem na liderança da divisão Norte da NFC, uma vitória à frente de Lions e Vikings, que se enfrentam neste domingo."
-      ],
-      "fontes": [
-        {
-          "n": "theScore",
-          "u": "https://www.thescore.com/nfl/event/140787"
-        },
-        {
-          "n": "OutKick / Fox News",
-          "u": "https://www.foxnews.com/outkick-sports/bills-take-down-bears-potential-super-bowl-preview-become-first-team-afc-clinch-playoff-spot"
-        }
-      ]
-    },
-    {
-      "id": "nfl-seahawks-vencem-eagles-25-17",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-12-19",
-      "titulo": "Seahawks vencem os Eagles na Filadélfia e se fortalecem na briga pelo wild card da NFC",
-      "linha": "Sam Darnold lança dois passes para touchdown na virada por 25 a 17; Philadelphia cai para 4-10 e está eliminado",
-      "placar": {
-        "a": "Seahawks",
-        "pa": "25",
-        "b": "Eagles",
-        "pb": "17",
-        "nota": "NFL · semana 15 · Filadélfia"
-      },
-      "corpo": [
-        "O Seattle Seahawks venceu o Philadelphia Eagles por 25 a 17, no sábado, no Lincoln Financial Field, e chegou a nove vitórias na temporada. Sam Darnold completou 21 de 28 passes para 221 jardas e dois touchdowns, sem interceptações: um para Cooper Kupp, a pouco mais de dez minutos do fim, e outro para Jaxon Smith-Njigba, que chegou a 15 recepções para touchdown no ano.",
-        "Pelos Eagles, o quarterback Joe Milton passou para 235 jardas, com um touchdown de 73 jardas para DeVonta Smith, e marcou outro correndo. Saquon Barkley ficou limitado a 37 jardas em 11 corridas.",
-        "Com 9-5, Seattle ocupa a última vaga de wild card da NFC, à frente de Green Bay Packers e Los Angeles Rams, ambos com 7-6. Os Eagles caíram para 4-10 e estão fora da disputa dos playoffs."
-      ],
-      "fontes": [
-        {
-          "n": "theScore",
-          "u": "https://www.thescore.com/nfl/event/140786"
-        },
-        {
-          "n": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nfl/articles/seahawks-rally-past-eagles-boost-011427508.html"
-        }
-      ]
-    },
-    {
       "id": "premier-city-vence-hull-haaland-dois-gols",
       "cat": "mundial",
       "comp": "Premier League",
@@ -2685,64 +2801,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "coritiba-renova-josue-2027",
-      "cat": "futebol",
-      "comp": "Coritiba",
-      "data": "2026-12-18",
-      "titulo": "Coritiba renova com Josué, líder de assistências da Série A, para 2027",
-      "linha": "Meia português ganha aumento, vira o maior salário do elenco ao lado de Breno Lopes e tem cláusula para seguir até 2028.",
-      "numero": {
-        "v": "13",
-        "l": "assistências na Série A 2026"
-      },
-      "corpo": [
-        "O Coritiba anunciou na sexta-feira (18) a renovação de contrato do meia português Josué. O novo vínculo cobre toda a temporada de 2027 e tem cláusula que permite estendê-lo por mais um ano, até 2028. O jogador recebeu aumento e passou a ter o maior salário do elenco, no mesmo patamar do atacante Breno Lopes. Na divulgação, o clube brincou com o Dia do Fico de 1822: \"o Dia do Fico é do Josué!\".",
-        "Josué foi um dos principais nomes do Coxa em 2026: em 45 jogos, marcou três gols e deu 16 assistências, 13 delas na Série A, o que fez dele o líder do fundamento no campeonato. Pelo clube, soma 11 gols e 25 assistências em 100 partidas. Fluminense, São Paulo, Vasco e Athletico chegaram a ser apontados como interessados.",
-        "No início da semana, a permanência do meia ainda era tratada como indefinida. O Coritiba, que tem Guila Bossle efetivado como técnico, se prepara para a estreia no Paranaense 2027, em janeiro."
-      ],
-      "fontes": [
-        {
-          "n": "Um Dois Esportes",
-          "u": "https://www.umdoisesportes.com.br/coritiba/coritiba-renovacao-meia-josue-2027/"
-        },
-        {
-          "n": "Flashscore",
-          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
-        },
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/coritiba/reserva-da-chapecoense-e-o-primeiro-reforco-do-coritiba-para-2027/"
-        }
-      ]
-    },
-    {
-      "id": "londrina-willian-bigode-2027",
-      "cat": "futebol",
-      "comp": "Londrina",
-      "data": "2026-12-18",
-      "titulo": "Aos 40 anos, Willian Bigode acerta com o Londrina para a Série C 2027",
-      "linha": "Atacante tricampeão da Libertadores chega do América-MG e volta a jogar no Paraná, onde defendeu o Athletico.",
-      "numero": {
-        "v": "40",
-        "l": "anos do novo reforço"
-      },
-      "corpo": [
-        "O Londrina anunciou na sexta-feira (18) a contratação do atacante Willian Bigode, de 40 anos. Ele chega do América-MG, que também foi rebaixado em 2026, para reforçar o Tubarão na Série C de 2027. Segundo o clube, o vínculo é definitivo até o fim de 2027. Em 2026, o atacante fez seis gols e deu duas assistências em 40 jogos; em 2025, tinha marcado 11 vezes em 33 partidas.",
-        "Com longa carreira, Willian tem no currículo duas Libertadores pelo Palmeiras (2020 e 2021), uma pelo Corinthians (2012) e títulos brasileiros por Corinthians, Cruzeiro e Palmeiras. No Paraná, defendeu o Athletico entre 2006 e 2008 e voltou ao clube em 2023. Nas redes, falou em \"um novo ciclo, um novo desafio\".",
-        "O Londrina remonta o elenco depois da queda e terá pela frente o Paranaense e a primeira Série C com 24 clubes."
-      ],
-      "fontes": [
-        {
-          "n": "Um Dois Esportes",
-          "u": "https://www.umdoisesportes.com.br/futebol-paranaense/willian-bigode-acerto-clube-rebaixado-serie-c/"
-        },
-        {
-          "n": "Itatiaia",
-          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-sul/londrina/ex-america-willian-bigode-reage-a-acerto-com-clube-da-serie-c-novo-ciclo/"
-        }
-      ]
-    },
-    {
       "id": "athletico-encaminha-luan-candido-2027",
       "cat": "futebol",
       "comp": "Athletico",
@@ -2827,33 +2885,6 @@ window.PORTAL = {
         {
           "n": "FIFA World Cup News",
           "u": "https://www.fifaworldcupnews.com/2026-27-champions-league-play-offs/"
-        }
-      ]
-    },
-    {
-      "id": "inter-apresenta-jair-ventura-serie-b-2027-reapresentacao",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-18",
-      "titulo": "Apresentado no Beira-Rio, Jair Ventura diz que o Inter é \"o time a ser batido\" na Série B",
-      "linha": "Elenco rebaixado voltou aos treinos na quinta-feira; diretoria admite interesse em Pedro Raul, mas descarta salários altos.",
-      "corpo": [
-        "O Internacional apresentou oficialmente Jair Ventura nesta sexta-feira (18), no Beira-Rio, como técnico para a temporada 2027. Ao lado do presidente eleito Roberto Melo e de Abel Braga, o treinador afirmou que o Inter \"com certeza é um time a ser batido\" na competição e prometeu uma equipe que proponha o jogo em casa. Na véspera, o elenco se reapresentou no Parque Gigante para avaliações físicas, de olho no Gauchão.",
-        "O mercado segue em aberto. Em entrevista à Rádio Gaúcha, Melo confirmou interesse no atacante Pedro Raul, do Corinthians, que trabalhou com Jair no Goiás em 2022, mas disse que qualquer acordo depende de redução salarial e que ninguém no clube receberá R$ 800 mil por mês. O Inter também monitora o jovem Gui Negão, de 19 anos, do mesmo Corinthians.",
-        "Outro nome em pauta é o meia Praxedes, de 24 anos, revelado no clube e livre desde julho, quando deixou o Red Bull Bragantino. A diretoria procura jogadores sem custo de transferência e com salários compatíveis com a nova realidade financeira, e precisa quitar quatro punições de transferência (transfer bans) na Fifa antes de registrar reforços."
-      ],
-      "fontes": [
-        {
-          "n": "Metrópoles",
-          "u": "https://www.metropoles.com/esportes/jair-ventura-afirma-que-internacional-e-o-time-a-ser-batido-na-serie-b"
-        },
-        {
-          "n": "VAVEL Brasil",
-          "u": "https://vavel.com/br/futebol/2026/12/17/corinthians/1284272-pedro-raul-desperta-interesse-do-internacional-para-a-disputa-da-serie-b-de-2027.html"
-        },
-        {
-          "n": "O Tempo",
-          "u": "https://www.otempo.com.br/sports/futebol-nacional/2026/12/16/internacional-negocia-retorno-de-praxedes-para-a-serie-b-de-2027"
         }
       ]
     },
@@ -2949,29 +2980,6 @@ window.PORTAL = {
         {
           "n": "VAVEL",
           "u": "https://www.vavel.com/es/futbol/2026/12/17/1284181-granada-vs-athletic-club-en-vivo-y-en-directo-goles-y-minuto-a-minuto-en-copa-del-rey.html"
-        }
-      ]
-    },
-    {
-      "id": "premier-league-rodada-16-arsenal-manchester-united-cunha-duvida",
-      "cat": "mundial",
-      "comp": "Premier League",
-      "data": "2026-12-18",
-      "titulo": "Na zona de rebaixamento, Manchester United visita o líder Arsenal; Matheus Cunha é dúvida",
-      "linha": "Pochettino tem três jogadores incertos para domingo; Van Dijk preocupa o Liverpool antes de pegar o Tottenham",
-      "corpo": [
-        "A 16ª rodada da Premier League, entre sábado (19) e segunda-feira (21), tem como principal jogo o encontro do líder com um time em crise. O Arsenal, seis pontos à frente do Manchester City, recebe no domingo (20) o Manchester United, 19º colocado, com 11 pontos em 15 jogos, depois da derrota por 2 a 1 para o Crystal Palace no último fim de semana. Nas entrevistas desta sexta-feira (18), Mauricio Pochettino listou Matheus Cunha, De Ligt e Lisandro Martínez como dúvidas.",
-        "No Arsenal, Mikel Arteta disse que Bukayo Saka, com lesão na coxa, está perto de voltar a treinar e que o retorno deve ser \"bem em breve\", mas sem data. O City, que venceu só uma de suas últimas oito partidas no campeonato, recebe o Hull no sábado; Enzo Maresca afirmou que só Kovacic está fora e que Haaland precisa de descanso.",
-        "No Liverpool, Andoni Iraola tratou Virgil van Dijk, com desconforto no joelho, como dúvida para o duelo com o Tottenham, sábado, em Anfield; Gravenberch, Ekitike e Endo estão fora. No Nottingham Forest, Murillo cumpre suspensão, e Igor Jesus voltou após se recuperar de uma doença. O Aston Villa perdeu Goretzka e Lindelöf para o jogo de segunda contra o Chelsea."
-      ],
-      "fontes": [
-        {
-          "n": "Fantasy Football Scout",
-          "u": "https://www.fantasyfootballscout.co.uk/2026/12/18/fpl-gameweek-16-team-news-fridays-live-injury-updates-3"
-        },
-        {
-          "n": "Dave.Sport",
-          "u": "https://dave.sport/news/premier-league-news-today-18-december-2026/"
         }
       ]
     },
@@ -9286,8 +9294,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "inter-apresenta-jair-ventura-serie-b-2027-reapresentacao",
-    "ferrari-togninalli-deixa-equipe-vasseur-se-despede",
     "serie-a-rodada-16-frosinone-2x6-lazio-lecce-1x5-inter",
     "coritiba-renova-josue-2027",
     "londrina-willian-bigode-2027",
@@ -9345,6 +9351,8 @@ window.PORTAL = {
     "nfl-bears-21x19-packers-natal-vaga-playoffs",
     "nba-celtics-131x85-heat-natal-tatum-30",
     "melk-ceara-encaminha-venda-gremio-20-por-cento",
-    "nfl-bills-24x20-broncos-natal-allen-3-td"
+    "nfl-bills-24x20-broncos-natal-allen-3-td",
+    "coritiba-empresta-zagueiro-guilherme-aquino-portuguesa-2027",
+    "premier-aston-villa-2x0-leeds-boxing-day-jackson-quinto"
   ]
 };
