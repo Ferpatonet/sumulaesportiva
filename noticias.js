@@ -9300,8 +9300,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "serie-a-rodada-16-frosinone-2x6-lazio-lecce-1x5-inter",
-    "coritiba-renova-josue-2027",
     "londrina-willian-bigode-2027",
     "palmeiras-acerta-lucas-barbosa-bragantino-2027",
     "nba-wizards-knicks-brunson-bulls-spurs-suggs-45",
@@ -9359,6 +9357,8 @@ window.PORTAL = {
     "melk-ceara-encaminha-venda-gremio-20-por-cento",
     "nfl-bills-24x20-broncos-natal-allen-3-td",
     "coritiba-empresta-zagueiro-guilherme-aquino-portuguesa-2027",
-    "premier-aston-villa-2x0-leeds-boxing-day-jackson-quinto"
+    "premier-aston-villa-2x0-leeds-boxing-day-jackson-quinto",
+    "premier-hull-1x1-liverpool-boxing-day-mac-allister-egan",
+    "sao-paulo-contrata-zagueiro-patrick-novorizontino-2027"
   ]
 };
