@@ -1,6 +1,6 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-26T12:45:00-03:00",
+  "atualizado": "2026-12-26T12:10:00-03:00",
   "ticker": [
     "Aston Villa bate o Leeds por 2 a 0 no Boxing Day e sobe para quinto na Premier",
     "Boxing Day: City visita o Newcastle às 17h e pode encostar no Arsenal",
