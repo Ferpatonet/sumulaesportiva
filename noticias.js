@@ -1,8 +1,8 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-26T18:40:00-03:00",
+  "atualizado": "2026-12-26T21:20:00-03:00",
   "ticker": [
-    "Hull segura o Liverpool: 1 a 1 no Boxing Day, com gols de Mac Allister e Egan",
+    "Haaland e Doku dão vitória ao City por 2 a 1 sobre o Newcastle no Boxing Day",
     "Aston Villa bate o Leeds por 2 a 0 e sobe para quinto na Premier",
     "Benfica x Sporting, clássico da 16ª rodada em Portugal, é na terça (29), às 17h45",
     "Na volta de LeBron a LA, 76ers atropelam os Lakers por 126 a 104",
@@ -103,6 +103,37 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "premier-newcastle-1x2-city-boxing-day-haaland-doku",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-26",
+      "destaque": true,
+      "titulo": "Haaland e Doku decidem, e o Manchester City vence o Newcastle por 2 a 1 no Boxing Day",
+      "linha": "Time de Maresca vira vice-líder da Premier League, a três pontos do Arsenal, que tem um jogo a menos",
+      "placar": {
+        "a": "Newcastle",
+        "pa": "1",
+        "b": "Manchester City",
+        "pb": "2",
+        "nota": "Premier League · Boxing Day · 26/12 · St James' Park"
+      },
+      "corpo": [
+        "O Manchester City fechou a rodada do Boxing Day da Premier League com vitória por 2 a 1 sobre o Newcastle, neste sábado (26), no St James' Park, em Newcastle. Erling Haaland abriu o placar aos 17 minutos, ao receber passe em profundidade de Joško Gvardiol e finalizar na saída do goleiro Lukas Hornicek.",
+        "O Newcastle empatou aos 41, depois de uma falha na saída de bola do City: Jacob Murphy interceptou a reposição de mão de Gianluigi Donnarumma e encobriu o goleiro italiano. A resposta veio logo na volta do intervalo, quando Jérémy Doku acertou um chute colocado da entrada da área e garantiu os três pontos. O brasileiro Joelinton foi titular no Newcastle e saiu aos 28 minutos do segundo tempo.",
+        "Com o resultado, o City chega a 34 pontos em 17 jogos e assume o segundo lugar, três pontos atrás do líder Arsenal, que soma 37 e tem uma partida a menos. O próximo compromisso do time de Enzo Maresca é contra o Everton, na terça-feira (29)."
+      ],
+      "fontes": [
+        {
+          "n": "Manchester City",
+          "u": "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909"
+        },
+        {
+          "n": "Pulse",
+          "u": "https://www.pulse.ng/story/newcastle-man-city-boxing-day-haaland-doku-2026122622254581974"
+        }
+      ]
+    },
+    {
       "id": "premier-hull-1x1-liverpool-boxing-day-mac-allister-egan",
       "cat": "mundial",
       "comp": "Premier League",
@@ -138,7 +169,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Premier League",
       "data": "2026-12-26",
-      "destaque": true,
       "titulo": "Aston Villa bate o Leeds por 2 a 0 no Boxing Day e sobe para o quinto lugar da Premier League",
       "linha": "Nicolas Jackson marca o 10º gol na liga, e um gol contra de Gruev completa a terceira vitória seguida do time de Birmingham",
       "placar": {
@@ -859,31 +889,6 @@ window.PORTAL = {
         {
           "n": "The Basketball Scores",
           "u": "https://thebasketballscores.com/en/nba/2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "nba-mavericks-128x118-warriors-flagg-29-podziemski",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-22",
-      "titulo": "Flagg faz 29 pontos, e Mavericks vencem Warriors sem Curry em San Francisco",
-      "linha": "Dallas ganhou por 128 a 118 e soma cinco vitórias nos últimos seis jogos; Podziemski fez 29 pelo Golden State",
-      "placar": {
-        "a": "Mavericks",
-        "pa": "128",
-        "b": "Warriors",
-        "pb": "118",
-        "nota": "NBA · 22/12 · em San Francisco"
-      },
-      "corpo": [
-        "O Dallas Mavericks venceu o Golden State Warriors por 128 a 118 na noite de terça-feira (22), no Chase Center, e chegou à quinta vitória em seis partidas. Cooper Flagg, que vinha de 48 pontos contra o Chicago Bulls, liderou o time com 29 pontos, 7 rebotes e 7 assistências, acertando 9 de 17 arremessos. Max Christie saiu do banco para anotar 22 pontos, Zaccharie Risacher marcou 20 e Caleb Martin fez 16, sua melhor marca na temporada.",
-        "Os Warriors jogaram sem Stephen Curry, poupado por uma inflamação no cotovelo direito, e também sem Draymond Green e Al Horford, que descansaram. Brandin Podziemski aproveitou o espaço e fez 29 pontos e 11 assistências, recordes pessoais na temporada. Golden State usou sua 16ª formação titular diferente no campeonato. Dallas segue sem Kyrie Irving, que perdeu o terceiro jogo seguido por causa do joelho esquerdo."
-      ],
-      "fontes": [
-        {
-          "n": "ESPN / AP",
-          "u": "https://africa.espn.com/nba/recap/_/gameId/401910171"
         }
       ]
     },
@@ -9300,8 +9305,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "londrina-willian-bigode-2027",
-    "palmeiras-acerta-lucas-barbosa-bragantino-2027",
     "nba-wizards-knicks-brunson-bulls-spurs-suggs-45",
     "inter-pedro-raul-tadeu-serie-b-2027",
     "laliga-barcelona-real-sociedad-raphinha",
@@ -9359,6 +9362,8 @@ window.PORTAL = {
     "coritiba-empresta-zagueiro-guilherme-aquino-portuguesa-2027",
     "premier-aston-villa-2x0-leeds-boxing-day-jackson-quinto",
     "premier-hull-1x1-liverpool-boxing-day-mac-allister-egan",
-    "sao-paulo-contrata-zagueiro-patrick-novorizontino-2027"
+    "sao-paulo-contrata-zagueiro-patrick-novorizontino-2027",
+    "premier-newcastle-1x2-city-boxing-day-haaland-doku",
+    "internacional-encaminha-emprestimo-lyncon-vasco-serie-b"
   ]
 };
