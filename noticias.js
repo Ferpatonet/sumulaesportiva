@@ -1,15 +1,15 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-27T06:20:00-03:00",
+  "atualizado": "2026-12-27T12:20:00-03:00",
   "ticker": [
-    "São Paulo encaminha a contratação do zagueiro Kanu, do Bahia",
-    "Vitória acerta com o lateral Samuel Xavier, liberado pelo Fluminense",
-    "Botafogo assina por quatro temporadas com o uruguaio Mateo Peralta",
+    "Bengals atropelam os Colts por 41 a 23 e chegam a dez vitórias na NFL",
+    "Commanders vencem os Vikings por 17 a 10 em Minneapolis",
+    "Texans viram no último minuto e batem os Eagles por 17 a 13",
+    "Operário fecha pré-contrato com quatro reforços para o Paranaense 2027",
     "Haaland e Doku dão vitória ao City por 2 a 1 sobre o Newcastle no Boxing Day",
-    "Aston Villa bate o Leeds por 2 a 0 e sobe para quinto na Premier",
+    "Lazio fecha 2026 na liderança da Serie A italiana, cinco pontos à frente da Inter",
     "Benfica x Sporting, clássico da 16ª rodada em Portugal, é na terça (29), às 17h45",
-    "Na volta de LeBron a LA, 76ers atropelam os Lakers por 126 a 104",
-    "Bills viram no fim e batem os Broncos por 24 a 20 em Denver"
+    "Na volta de LeBron a LA, 76ers atropelam os Lakers por 126 a 104"
   ],
   "agenda": [
     {
@@ -102,6 +102,92 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "nfl-bengals-41x23-colts-perine-tres-interceptacoes",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-26",
+      "destaque": false,
+      "titulo": "Bengals atropelam os Colts por 41 a 23 em Indianápolis e chegam a dez vitórias",
+      "linha": "Samaje Perine corre para 137 jardas, recorde da carreira, e a defesa força quatro interceptações de Anthony Richardson",
+      "placar": {
+        "a": "Bengals",
+        "pa": "41",
+        "b": "Colts",
+        "pb": "23",
+        "nota": "NFL · semana 16 · 26/12 · Indianápolis"
+      },
+      "corpo": [
+        "O Cincinnati Bengals venceu o Indianapolis Colts por 41 a 23 no sábado, 26 de dezembro, fora de casa, em um dos dois jogos do dia pela semana 16 da NFL. Sem Chase Brown, lesionado, o ataque terrestre ficou com Samaje Perine, que fez a melhor atuação da carreira: 137 jardas corridas e um touchdown.",
+        "A defesa de Cincinnati também decidiu. Os safeties Jordan Battle e Bryan Cook somaram três interceptações e Isaiah Foskey forçou um fumble. Anthony Richardson, quarterback dos Colts, lançou um touchdown, mas foi interceptado quatro vezes; ele ainda correu para 83 jardas e anotou um touchdown terrestre, e chegou a sair do jogo por alguns minutos com dor no cotovelo.",
+        "Com o resultado, os Bengals chegam a 10 vitórias e 5 derrotas e seguem na briga por vaga nos playoffs da AFC. Os Colts caem para 4-11. No outro jogo de sábado, o Washington Commanders venceu o Minnesota Vikings por 17 a 10, fora de casa, com 103 jardas e um touchdown do recebedor Antonio Williams."
+      ],
+      "fontes": [
+        {
+          "n": "Bleacher Report",
+          "u": "https://bleacherreport.com/articles/25548739-2026-nfl-week-16-biggest-takeaways-every-team"
+        },
+        {
+          "n": "Pro Football Reference",
+          "u": "https://www.pro-football-reference.com/years/2026/week_16.htm"
+        }
+      ]
+    },
+    {
+      "id": "nfl-texans-17x13-eagles-stroud-harrison-chuva",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-24",
+      "destaque": false,
+      "titulo": "Texans viram no último minuto e vencem os Eagles por 17 a 13 debaixo de chuva na Filadélfia",
+      "linha": "C.J. Stroud lança dois touchdowns, o da vitória para Marvin Harrison Jr. a menos de um minuto do fim",
+      "placar": {
+        "a": "Texans",
+        "pa": "17",
+        "b": "Eagles",
+        "pb": "13",
+        "nota": "NFL · semana 16 · 24/12 · Filadélfia"
+      },
+      "corpo": [
+        "O Houston Texans venceu o Philadelphia Eagles por 17 a 13 na quinta-feira, 24 de dezembro, na Filadélfia, no jogo que abriu a semana 16 da NFL. A partida foi disputada sob chuva forte e teve poucos lances de ataque: C.J. Stroud completou 16 de 28 passes para 114 jardas, mas lançou dois touchdowns e não perdeu a bola.",
+        "O passe decisivo saiu a menos de um minuto do fim, para Marvin Harrison Jr., que terminou com seis recepções, 66 jardas e um touchdown. Sem Jalen Hurts, os Eagles tiveram Tanner McKee como quarterback, com 119 jardas aéreas, e Tank Bigsby correu para 69 jardas.",
+        "Os Texans chegam a 6 vitórias e 9 derrotas, enquanto os Eagles caem para 4-11 e terminam a semana entre as piores campanhas da NFC."
+      ],
+      "fontes": [
+        {
+          "n": "Bleacher Report",
+          "u": "https://bleacherreport.com/articles/25548739-2026-nfl-week-16-biggest-takeaways-every-team"
+        },
+        {
+          "n": "Pro Football Reference",
+          "u": "https://www.pro-football-reference.com/years/2026/week_16.htm"
+        }
+      ]
+    },
+    {
+      "id": "operario-pre-contrato-raynan-marlon-rodrigo-rodrigues-clinton",
+      "cat": "futebol",
+      "comp": "Operário-PR",
+      "data": "2026-12-09",
+      "destaque": false,
+      "titulo": "Operário fecha pré-contrato com quatro reforços para o Paranaense 2027, entre eles o meia Marlon",
+      "linha": "Volante Raynan Martins, o meia curitibano Marlon, o atacante Rodrigo Rodrigues e o nigeriano Clinton foram os primeiros nomes anunciados",
+      "corpo": [
+        "O Operário anunciou em 9 de dezembro os primeiros quatro reforços para a temporada 2027, todos por pré-contrato: o volante Raynan Martins, de 25 anos, que defendeu o Figueirense; o meia Marlon, de 36, nascido em Curitiba e campeão da Série B de 2026 pelo Novorizontino; o atacante Rodrigo Rodrigues, de 26, que volta ao clube depois de ser campeão paranaense pelo Fantasma e passar por Mirassol e Cuiabá; e o atacante nigeriano Clinton, de 24, com passagens por Brusque, Cianorte, Londrina e futebol português.",
+        "Depois disso, o clube de Ponta Grossa também acertou com o meia Gegê, ex-Goiás, que chega para a vaga de Boschilia, negociado com o futebol chinês. O elenco se reapresentou em 14 de dezembro para a pré-temporada.",
+        "Em 2026, o Operário terminou a Série B em décimo lugar, com 57 pontos, e chegou às oitavas de final da Copa do Brasil, quando foi eliminado pelo Fluminense. A estreia no Paranaense 2027 está marcada para 6 de janeiro, contra o Maringá, no Germano Krüger."
+      ],
+      "fontes": [
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
+        },
+        {
+          "n": "TNH1",
+          "u": "https://www.tnh1.com.br/noticia/nid/ex-crb-e-botafogo-assina-com-o-operario-pr-ate-o-fim-da-serie-b-de-2027/"
+        }
+      ]
+    },
     {
       "id": "sao-paulo-encaminha-kanu-zagueiro-bahia-2027",
       "cat": "futebol",
@@ -2287,36 +2373,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "premier-city-vence-hull-haaland-dois-gols",
-      "cat": "mundial",
-      "comp": "Premier League",
-      "data": "2026-12-19",
-      "titulo": "Haaland marca duas vezes, City vence o Hull e assume a vice-liderança da Premier League",
-      "linha": "Manchester City bate o promovido por 2 a 1 e fica a três pontos do Arsenal, que ainda joga na rodada",
-      "placar": {
-        "a": "Man. City",
-        "pa": "2",
-        "b": "Hull City",
-        "pb": "1",
-        "nota": "Premier League · 16ª rodada"
-      },
-      "corpo": [
-        "O Manchester City venceu o Hull City por 2 a 1, neste sábado, pela 16ª rodada do Campeonato Inglês. Erling Haaland abriu o placar aos 42 minutos do primeiro tempo e ampliou aos 31 da etapa final. O Hull, que subiu nesta temporada, descontou com Ansah a quatro minutos do fim.",
-        "Com o resultado, o time de Pep Guardiola foi a 31 pontos em 16 jogos e passou a ocupar o segundo lugar, três atrás do líder Arsenal, que tem um jogo a menos e recebe o Manchester United neste domingo. O Liverpool, que bateu o Tottenham, é o terceiro, com 29.",
-        "Ainda no sábado, o Newcastle goleou o Brentford por 4 a 1 fora de casa, o Leeds fez 3 a 0 no Fulham e Bournemouth e Coventry empataram por 1 a 1. O Hull segue em oitavo, com 24 pontos."
-      ],
-      "fontes": [
-        {
-          "n": "Football Web Pages",
-          "u": "https://www.footballwebpages.co.uk/premier-league/20261219"
-        },
-        {
-          "n": "SportyTrader",
-          "u": "https://www.sportytrader.com/en/results-live/manchester-city-hull-8558970/"
-        }
-      ]
-    },
-    {
       "id": "laliga-sevilla-goleia-racing-4x0",
       "cat": "mundial",
       "comp": "LaLiga",
@@ -2509,24 +2565,6 @@ window.PORTAL = {
         {
           "n": "ESPN",
           "u": "https://www.espn.com/soccer/match/_/gameId/401882760"
-        }
-      ]
-    },
-    {
-      "id": "goias-encaminha-igor-carius-vila-nova",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-19",
-      "titulo": "Goiás encaminha a contratação do lateral-esquerdo Igor Cariús, que subiu com o Vila Nova",
-      "linha": "Aos 33 anos, jogador ficou livre após o Mirassol não renovar seu vínculo; Sport também tinha interesse",
-      "corpo": [
-        "O Goiás está perto de fechar com o lateral-esquerdo Igor Cariús, de 33 anos, para 2027. Segundo a Rádio Bandeirantes Goiânia, as conversas estão avançadas, mas a assinatura ainda não foi oficializada. O Sport também havia demonstrado interesse no jogador.",
-        "Cariús defendeu o Vila Nova no segundo semestre de 2026, emprestado pelo Mirassol, e participou da campanha do acesso: foram 13 jogos na Série B, sem gols nem assistências. Como o Mirassol optou por não renovar seu contrato, que termina em dezembro, ele chega livre. O Goiás já havia acertado com o zagueiro Fábio Alemão e o volante Jean Lucas."
-      ],
-      "fontes": [
-        {
-          "n": "Mais Goiás",
-          "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/goias-esta-proximo-acertar-lateral-conseguiu-acesso-vila-nova/"
         }
       ]
     },
@@ -2808,29 +2846,6 @@ window.PORTAL = {
         {
           "n": "Super Rádio Tupi",
           "u": "https://www.tupi.fm/esportes/selecao-brasileira/selecao-brasileira-ancelotti-cbf-prazo-copa-america-2028/"
-        }
-      ]
-    },
-    {
-      "id": "athletico-encaminha-luan-candido-2027",
-      "cat": "futebol",
-      "comp": "Athletico",
-      "data": "2026-12-18",
-      "titulo": "Athletico encaminha Luan Cândido como primeiro reforço de 2027; Lyanco esbarra no salário",
-      "linha": "Defensor deixa o Bragantino ao fim do contrato e chegaria sem custo de transferência; negócio ainda não foi oficializado.",
-      "corpo": [
-        "O Athletico está perto de fechar sua primeira contratação para 2027: o defensor Luan Cândido, que atua como zagueiro ou lateral-esquerdo. O contrato dele com o Red Bull Bragantino termina neste mês, e ele chegaria sem custo de transferência. Segundo o colunista PVC, do UOL, o acerto está encaminhado, mas o clube ainda não fez o anúncio oficial. Em 2026, Luan esteve emprestado ao Vitória e disputou 42 jogos, com um gol e duas assistências.",
-        "O Furacão também consultou o Atlético-MG sobre um empréstimo do zagueiro Lyanco, mas o salário do jogador afastou a negociação. A diretoria quer cerca de sete reforços e tem como prioridade um goleiro, um zagueiro e um centroavante.",
-        "O time rubro-negro abre a temporada internacional na fase preliminar da Libertadores, na altitude, contra Melgar ou Real Potosí."
-      ],
-      "fontes": [
-        {
-          "n": "Um Dois Esportes",
-          "u": "https://www.umdoisesportes.com.br/athletico/athletico-procura-zagueiro-atletico-mg-acerto-primeira-contratacao-2027/"
-        },
-        {
-          "n": "Flashscore",
-          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
         }
       ]
     },
@@ -7329,11 +7344,11 @@ window.PORTAL = {
       "id": "serie-a-italiana-2026-27",
       "cat": "mundial",
       "nome": "Serie A italiana 2026/27",
-      "atualizado": "2026-12-20",
-      "nota": "Após Fiorentina 1x3 Bologna, no domingo; quatro jogos da 16ª rodada ainda neste domingo",
+      "atualizado": "2026-12-22",
+      "nota": "Após a 16ª rodada, a última de 2026; o campeonato volta em 2 e 3 de janeiro",
       "fonte": {
-        "n": "ANSA",
-        "u": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-fiorentina-bologna-1-3_e012476f-5d0a-431f-97d2-e17efffee6a7.html"
+        "n": "Sport.ua",
+        "u": "https://sport.ua/uk/news/936662-italiya-latsio-zustrine-2027-rik-liderom-turnirna-tablitsya"
       },
       "grupos": [
         {
@@ -7406,44 +7421,44 @@ window.PORTAL = {
             [
               "9",
               "Atalanta",
-              "22",
-              "15",
+              "23",
+              "16",
               "+1"
             ],
             [
               "10",
               "Napoli",
-              "20",
-              "15",
+              "21",
+              "16",
               "+4"
             ],
             [
               "11",
-              "Genoa",
-              "17",
-              "15",
-              "-10"
+              "Torino",
+              "19",
+              "16",
+              "-3"
             ],
             [
               "12",
-              "Cagliari",
-              "17",
-              "15",
-              "-10"
+              "Monza",
+              "19",
+              "16",
+              "-5"
             ],
             [
               "13",
-              "Torino",
+              "Cagliari",
+              "17",
               "16",
-              "15",
-              "-4"
+              "-11"
             ],
             [
               "14",
-              "Monza",
+              "Genoa",
+              "17",
               "16",
-              "15",
-              "-6"
+              "-12"
             ],
             [
               "15",
@@ -7468,24 +7483,24 @@ window.PORTAL = {
             ],
             [
               "18",
-              "Venezia",
-              "11",
-              "15",
-              "-16"
+              "Udinese",
+              "12",
+              "16",
+              "-15"
             ],
             [
               "19",
+              "Venezia",
+              "11",
+              "16",
+              "-17"
+            ],
+            [
+              "20",
               "Parma",
               "11",
               "16",
               "-18"
-            ],
-            [
-              "20",
-              "Udinese",
-              "9",
-              "15",
-              "-17"
             ]
           ]
         }
@@ -8176,11 +8191,11 @@ window.PORTAL = {
       "id": "nfl-2026",
       "cat": "nfl",
       "nome": "NFL 2026",
-      "atualizado": "2026-12-26",
-      "nota": "Temporada regular · semana 16 parcial (jogos de Natal; Texans x Eagles ainda não computado) · ordem por aproveitamento",
+      "atualizado": "2026-12-27",
+      "nota": "Temporada regular · semana 16 parcial (até os jogos de sábado, 26/12) · ordem por aproveitamento",
       "fonte": {
-        "n": "theScore",
-        "u": "https://www.thescore.com/nfl/event/140803"
+        "n": "Bleacher Report",
+        "u": "https://bleacherreport.com/articles/25548739-2026-nfl-week-16-biggest-takeaways-every-team"
       },
       "grupos": [
         {
@@ -8209,12 +8224,12 @@ window.PORTAL = {
             ],
             [
               "4",
-              "Kansas City Chiefs",
-              "9-5"
+              "Cincinnati Bengals",
+              "10-5"
             ],
             [
               "5",
-              "Cincinnati Bengals",
+              "Kansas City Chiefs",
               "9-5"
             ],
             [
@@ -8234,13 +8249,13 @@ window.PORTAL = {
             ],
             [
               "9",
-              "Las Vegas Raiders",
-              "5-8"
+              "Houston Texans",
+              "6-9"
             ],
             [
               "10",
-              "Houston Texans",
-              "5-9"
+              "Las Vegas Raiders",
+              "5-8"
             ],
             [
               "11",
@@ -8255,7 +8270,7 @@ window.PORTAL = {
             [
               "13",
               "Indianapolis Colts",
-              "4-10"
+              "4-11"
             ],
             [
               "14",
@@ -8301,7 +8316,7 @@ window.PORTAL = {
             [
               "4",
               "Minnesota Vikings",
-              "10-4"
+              "10-5"
             ],
             [
               "5",
@@ -8331,7 +8346,7 @@ window.PORTAL = {
             [
               "10",
               "Washington Commanders",
-              "6-7-1"
+              "7-7-1"
             ],
             [
               "11",
@@ -8350,18 +8365,18 @@ window.PORTAL = {
             ],
             [
               "14",
-              "Philadelphia Eagles",
-              "4-10"
-            ],
-            [
-              "15",
               "Atlanta Falcons",
               "4-10"
             ],
             [
-              "16",
+              "15",
               "New Orleans Saints",
               "4-10"
+            ],
+            [
+              "16",
+              "Philadelphia Eagles",
+              "4-11"
             ]
           ]
         }
@@ -9305,7 +9320,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "laliga-barcelona-real-sociedad-raphinha",
     "gremio-acerta-bruno-rodrigues-palmeiras-2030",
     "premier-liverpool-tottenham-gakpo",
     "f1-rafael-camara-ultrapassagem-do-ano-fia",
@@ -9364,6 +9378,7 @@ window.PORTAL = {
     "premier-newcastle-1x2-city-boxing-day-haaland-doku",
     "internacional-encaminha-emprestimo-lyncon-vasco-serie-b",
     "sao-paulo-encaminha-kanu-zagueiro-bahia-2027",
-    "vitoria-acerta-lateral-samuel-xavier-fluminense-2027"
+    "vitoria-acerta-lateral-samuel-xavier-fluminense-2027",
+    "nfl-bengals-41x23-colts-perine-tres-interceptacoes"
   ]
 };
