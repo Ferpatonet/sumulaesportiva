@@ -1,15 +1,15 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-26T21:20:00-03:00",
+  "atualizado": "2026-12-27T06:20:00-03:00",
   "ticker": [
+    "São Paulo encaminha a contratação do zagueiro Kanu, do Bahia",
+    "Vitória acerta com o lateral Samuel Xavier, liberado pelo Fluminense",
+    "Botafogo assina por quatro temporadas com o uruguaio Mateo Peralta",
     "Haaland e Doku dão vitória ao City por 2 a 1 sobre o Newcastle no Boxing Day",
     "Aston Villa bate o Leeds por 2 a 0 e sobe para quinto na Premier",
     "Benfica x Sporting, clássico da 16ª rodada em Portugal, é na terça (29), às 17h45",
     "Na volta de LeBron a LA, 76ers atropelam os Lakers por 126 a 104",
-    "Bills viram no fim e batem os Broncos por 24 a 20 em Denver",
-    "São Paulo acerta com o zagueiro Patrick, ex-Novorizontino",
-    "Chiefs recebem os 49ers neste domingo (27), às 18h25",
-    "Paranaense 2027: Operário x Maringá abre o estadual em 6/1"
+    "Bills viram no fim e batem os Broncos por 24 a 20 em Denver"
   ],
   "agenda": [
     {
@@ -102,6 +102,87 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "sao-paulo-encaminha-kanu-zagueiro-bahia-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-24",
+      "titulo": "São Paulo encaminha a contratação do zagueiro Kanu, do Bahia, para 2027",
+      "linha": "Defensor de 29 anos deve assinar por duas temporadas; anúncio fica para depois da posse do novo presidente, em 1º de janeiro",
+      "numero": {
+        "v": "2",
+        "l": "temporadas de contrato previstas"
+      },
+      "corpo": [
+        "O São Paulo está perto de fechar com o zagueiro Kanu, de 29 anos, que defende o Bahia. As bases salariais com o jogador já estão acertadas, e os clubes acertam os últimos detalhes da transferência. A ideia é um vínculo de duas temporadas no Morumbis.",
+        "Pelo que foi divulgado, o pagamento ao Bahia será feito de forma progressiva, com parcelas ligadas a metas esportivas, e o clube baiano seguirá com uma porcentagem dos direitos econômicos do defensor, que tem contrato em Salvador até dezembro de 2027. Kanu chegou ao Bahia emprestado pelo Botafogo em 2023 e depois foi comprado em definitivo.",
+        "Se confirmado, Kanu será o segundo reforço do São Paulo para 2027, depois do também zagueiro Patrick, ex-Novorizontino. Os anúncios oficiais devem ficar para depois de 1º de janeiro, quando Marcelo Portugal Gouvêa assume a presidência do clube."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/sao-paulo/sao-paulo-encaminha-contratacao-de-kanu-zagueiro-do-bahia.html"
+        },
+        {
+          "n": "Imirante",
+          "u": "https://m.imirante.com/esporte/brasil/2026/12/24/paulo-encaminha-contratacao-zagueiro-kanu-bahia"
+        }
+      ]
+    },
+    {
+      "id": "vitoria-acerta-lateral-samuel-xavier-fluminense-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-25",
+      "titulo": "Vitória vence a concorrência do Botafogo e acerta com o lateral Samuel Xavier, do Fluminense",
+      "linha": "Experiente lateral-direito é liberado sem custos pelo Tricolor e deve assinar por uma temporada em Salvador",
+      "corpo": [
+        "O Vitória fechou acordo para contar com o lateral-direito Samuel Xavier, do Fluminense, na temporada 2027. Os termos foram acertados em reunião na sexta-feira (25), dia de Natal, e a minuta do contrato já foi trocada entre as partes. O jogador deve viajar a Salvador nos próximos dias para fazer exames médicos e assinar.",
+        "O Fluminense aceitou liberar o lateral sem cobrar nada, apesar de ele ainda ter vínculo com o clube carioca. O contrato oferecido pelo Vitória é de uma temporada, com renovação automática até 2028 caso uma meta de jogos seja atingida. O Botafogo e o Vila Nova também tinham demonstrado interesse.",
+        "Samuel Xavier estava no Fluminense desde março de 2021, quando chegou do Ceará. A negociação foi revelada pelo jornalista Venê Casagrande e confirmada por outros veículos; o anúncio oficial ainda não foi feito."
+      ],
+      "fontes": [
+        {
+          "n": "Correio Braziliense",
+          "u": "https://www.correiobraziliense.com.br/esportes/2026/12/7559639-fluminense-libera-o-lateral-samuel-xavier-acertado-com-o-vitoria.html"
+        },
+        {
+          "n": "CNN Brasil",
+          "u": "https://www.cnnbrasil.com.br/esportes/futebol/vitoria/vitoria-supera-botafogo-e-encaminha-contratacao-de-samuel-xavier-do-fluminense/"
+        },
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/futebol-nacional/especulado-no-botafogo-samuel-xavier-deve-fechar-com-clube-da-serie-a.html"
+        }
+      ]
+    },
+    {
+      "id": "botafogo-assina-mateo-peralta-danubio-quatro-temporadas",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-25",
+      "titulo": "Botafogo assina com o meia uruguaio Mateo Peralta, de 20 anos, por quatro temporadas",
+      "linha": "Clube compra 70% dos direitos do jogador do Danubio, que fez oito gols em 2026",
+      "numero": {
+        "v": "70%",
+        "l": "dos direitos econômicos comprados pelo Botafogo"
+      },
+      "corpo": [
+        "O Botafogo assinou contrato de quatro temporadas com o meia uruguaio Mateo Peralta, de 20 anos, que estava no Danubio. O jogador viajou ao Rio no dia de Natal para concluir a transferência, depois de ter firmado um pré-contrato em outubro, e recebeu liberação antecipada do clube uruguaio, com quem tinha vínculo até março de 2027.",
+        "Segundo a imprensa uruguaia, o Botafogo adquiriu 70% dos direitos econômicos do atleta, e o Danubio mantém o restante. Peralta é um meia criativo, que também pode atuar mais recuado. Formado no Nacional, ele foi para o Danubio no início de 2024 e marcou oito gols na temporada 2026.",
+        "O uruguaio é mais um reforço do Botafogo para 2027, ano em que o clube vai disputar a Série B sob o comando do técnico Paulo Pezzolano, também uruguaio."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/botafogo/botafogo-assina-contrato-com-joia-uruguaia-do-danubio.html"
+        },
+        {
+          "n": "Super Rádio Tupi",
+          "u": "https://www.tupi.fm/esportes/mateo-peralta-no-botafogo-reforco-2027/"
+        }
+      ]
+    },
     {
       "id": "premier-newcastle-1x2-city-boxing-day-haaland-doku",
       "cat": "mundial",
@@ -1596,37 +1677,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "neymar-renova-santos-ate-2027-libertadores",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-21",
-      "titulo": "Neymar renova com o Santos até o fim de 2027 e vai disputar a Libertadores pelo clube",
-      "linha": "Anúncio saiu nas redes do Peixe na segunda-feira; valores do novo contrato não foram divulgados",
-      "numero": {
-        "v": "2027",
-        "l": "Neymar fica no Santos até 31 de dezembro"
-      },
-      "corpo": [
-        "O Santos anunciou na noite desta segunda-feira (21) a renovação do contrato de Neymar até 31 de dezembro de 2027. A confirmação veio pelas redes sociais do clube, com a mensagem \"O Príncipe fica\". O Santos não revelou os valores do acordo.",
-        "Com a renovação, o camisa 10 vai jogar a Copa Libertadores de 2027 pelo clube em que foi revelado — o Santos garantiu a volta ao torneio continental pela campanha no Brasileirão de 2026. Na temporada que terminou, Neymar teve 22 participações diretas em gols em 33 partidas, segundo o SBT News.",
-        "Somando as duas passagens pela Vila Belmiro, o atacante tem 162 gols em 291 jogos e ocupa o nono lugar na lista de maiores artilheiros da história do clube."
-      ],
-      "fontes": [
-        {
-          "n": "SBT News",
-          "u": "https://sbtnews.sbt.com.br/noticia/esportes/neymar-renova-com-o-santos-ate-dezembro-de-2027"
-        },
-        {
-          "n": "Esporte News Mundo / Tribuna do Sertão",
-          "u": "https://www.tribunadosertao.com.br/esportes/2026/12/21/1050650-neymar-renova-com-o-santos-ate-2027-e-disputara-a-libertadores"
-        },
-        {
-          "n": "Band",
-          "u": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/resumo-de-segunda-veja-as-novidades-do-mercado-da-bola"
-        }
-      ]
-    },
-    {
       "id": "nfl-patriots-23x20-chiefs-devito-hunter-henry",
       "cat": "nfl",
       "comp": "NFL",
@@ -1653,33 +1703,6 @@ window.PORTAL = {
         {
           "n": "NBC Boston",
           "u": "https://www.nbcboston.com/news/sports/nfl/chiefs-patriots-score-devito-mahomes-kelce-walker/4067083/"
-        }
-      ]
-    },
-    {
-      "id": "bahia-inter-acordo-bruno-gomes",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-21",
-      "titulo": "Bahia e Inter chegam a acordo pela venda do volante Bruno Gomes",
-      "linha": "Negócio, de pouco mais de R$ 23 milhões segundo a Band, depende de exames e assinatura",
-      "corpo": [
-        "O Internacional aceitou negociar o volante Bruno Gomes com o Bahia. Segundo a Band, os clubes chegaram a um acordo nesta segunda-feira (21), e falta apenas a realização de exames médicos e a assinatura do contrato. O Colorado deve receber pouco mais de R$ 23 milhões.",
-        "A proposta do Bahia, apoiada pelo técnico Rogério Ceni, havia sido formalizada na semana passada, no valor de cerca de R$ 24 milhões por 100% dos direitos, de acordo com o NC News. Aos 25 anos, Bruno Gomes fez 50 jogos pelo Inter em 2026 e atuou como volante, lateral e até zagueiro. Ele tinha contrato até dezembro de 2027.",
-        "Revelado pelo Vasco, o jogador deve render ao clube carioca cerca de R$ 1,2 milhão pelo mecanismo de solidariedade. O Inter, rebaixado para a Série B, vem reformulando o elenco para 2027."
-      ],
-      "fontes": [
-        {
-          "n": "Band",
-          "u": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/resumo-de-segunda-veja-as-novidades-do-mercado-da-bola"
-        },
-        {
-          "n": "NC News",
-          "u": "https://ncnews.com.br/2026/12/18/bahia-oferece-r-24-mi-bruno-gomes-inter-aceita-vender/"
-        },
-        {
-          "n": "NetVasco",
-          "u": "https://www.netvasco.com.br/n/398527/bahia-oferece-r-24-milhoes-ao-inter-pelo-cria-bruno-gomes-vasco-tera-direito-a-r-12-milhao-em-caso-de-acerto"
         }
       ]
     },
@@ -1748,29 +1771,6 @@ window.PORTAL = {
         {
           "n": "Brasileirão",
           "u": "https://www.brasileirao.com.br/famalicao-porto-pos-jogo-gols"
-        }
-      ]
-    },
-    {
-      "id": "gremio-acerta-joao-klauss-la-galaxy-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-21",
-      "titulo": "Grêmio acerta a contratação do centroavante João Klauss, do LA Galaxy, para 2027",
-      "linha": "Catarinense de 29 anos fez 11 gols pelo time americano em 2026 e chega para disputar posição com Braithwaite",
-      "corpo": [
-        "O Grêmio acertou a contratação do centroavante João Klauss para a temporada de 2027, segundo o Portal do Gremista, com informações da GZH. O atacante de 29 anos, nascido em Criciúma (SC), defendia o Los Angeles Galaxy, dos Estados Unidos, onde marcou 11 gols e deu duas assistências em 23 partidas neste ano. Para fechar o retorno ao Brasil, ele aceitou reduzir o salário.",
-        "Klauss passou pelas categorias de base de Internacional, Juventude e do próprio Grêmio, mas nunca atuou pelo time profissional tricolor. Em 2017 foi para o Hoffenheim, da Alemanha, e depois rodou por HJK (Finlândia), LASK (Áustria), Standard Liège e Sint-Truiden (Bélgica), antes de ir para a MLS.",
-        "Aprovado por Renato Portaluppi, que renovou como técnico até o fim de 2027, o centroavante chega para ocupar a vaga deixada por Carlos Vinícius e disputar posição com o dinamarquês Martin Braithwaite. Duração do contrato e valores não foram divulgados."
-      ],
-      "fontes": [
-        {
-          "n": "Portal do Gremista",
-          "u": "https://portaldogremista.com.br/joao-klauss-e-do-gremio/"
-        },
-        {
-          "n": "Jornal do Comércio",
-          "u": "https://www.jornaldocomercio.com/esportes/2026/12/1274117-renato-portaluppi-renova-como-tecnico-do-gremio-ate-o-fim-de-2027.html"
         }
       ]
     },
