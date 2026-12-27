@@ -9305,8 +9305,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "nba-wizards-knicks-brunson-bulls-spurs-suggs-45",
-    "inter-pedro-raul-tadeu-serie-b-2027",
     "laliga-barcelona-real-sociedad-raphinha",
     "gremio-acerta-bruno-rodrigues-palmeiras-2030",
     "premier-liverpool-tottenham-gakpo",
@@ -9364,6 +9362,8 @@ window.PORTAL = {
     "premier-hull-1x1-liverpool-boxing-day-mac-allister-egan",
     "sao-paulo-contrata-zagueiro-patrick-novorizontino-2027",
     "premier-newcastle-1x2-city-boxing-day-haaland-doku",
-    "internacional-encaminha-emprestimo-lyncon-vasco-serie-b"
+    "internacional-encaminha-emprestimo-lyncon-vasco-serie-b",
+    "sao-paulo-encaminha-kanu-zagueiro-bahia-2027",
+    "vitoria-acerta-lateral-samuel-xavier-fluminense-2027"
   ]
 };
