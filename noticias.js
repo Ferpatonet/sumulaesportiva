@@ -1,15 +1,15 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-27T12:20:00-03:00",
+  "atualizado": "2026-12-27T18:20:00-03:00",
   "ticker": [
+    "João Pedro faz três gols, e o Chelsea vence o Coventry por 3 a 1",
+    "Manchester United bate o Forest por 2 a 0 e sai da zona de rebaixamento",
+    "Cooper Flagg anota 41 pontos e 15 assistências na virada dos Mavericks sobre os Suns",
     "Bengals atropelam os Colts por 41 a 23 e chegam a dez vitórias na NFL",
-    "Commanders vencem os Vikings por 17 a 10 em Minneapolis",
-    "Texans viram no último minuto e batem os Eagles por 17 a 13",
     "Operário fecha pré-contrato com quatro reforços para o Paranaense 2027",
     "Haaland e Doku dão vitória ao City por 2 a 1 sobre o Newcastle no Boxing Day",
-    "Lazio fecha 2026 na liderança da Serie A italiana, cinco pontos à frente da Inter",
     "Benfica x Sporting, clássico da 16ª rodada em Portugal, é na terça (29), às 17h45",
-    "Na volta de LeBron a LA, 76ers atropelam os Lakers por 126 a 104"
+    "Lazio fecha 2026 na liderança da Serie A italiana, cinco pontos à frente da Inter"
   ],
   "agenda": [
     {
@@ -103,11 +103,109 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "premier-coventry-1x3-chelsea-joao-pedro-hat-trick",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-27",
+      "destaque": true,
+      "titulo": "João Pedro marca três vezes e o Chelsea vence o Coventry por 3 a 1 na Premier League",
+      "linha": "Atacante brasileiro decide na volta ao time titular, e o time de Xabi Alonso sobe para o oitavo lugar",
+      "placar": {
+        "a": "Coventry",
+        "pa": "1",
+        "b": "Chelsea",
+        "pb": "3",
+        "nota": "Premier League · 17ª rodada · 27/12 · Coventry Building Society Arena"
+      },
+      "corpo": [
+        "O brasileiro João Pedro foi o nome do Chelsea na vitória por 3 a 1 sobre o Coventry, neste domingo (27), fora de casa, pela 17ª rodada da Premier League. De volta ao time titular depois de lesão, o atacante abriu o placar aos 7 minutos, em cruzamento de Malo Gusto, e ampliou no segundo tempo, aos 11, com passe de Cole Palmer.",
+        "O terceiro gol saiu aos 17 minutos da etapa final, depois de assistência de Morgan Rogers, e completou o hat-trick do brasileiro, que deixou o campo pouco depois. Ephram Mason-Clark descontou para o Coventry aos 31, diante de 31.729 torcedores, no reencontro do técnico Frank Lampard com o clube que defendeu como jogador e treinador.",
+        "O resultado alivia o Chelsea, que vinha de quatro derrotas nos últimos sete jogos da liga. O time de Xabi Alonso chega a 26 pontos e sobe para o oitavo lugar, dois pontos atrás do Aston Villa, quinto colocado. O Coventry, recém-promovido, segue com 16 pontos, em 16º."
+      ],
+      "fontes": [
+        {
+          "n": "Sky Sports",
+          "u": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605"
+        },
+        {
+          "n": "NBC Sports",
+          "u": "https://www.nbcsports.com/soccer/live/coventry-city-vs-chelsea-live-updates-score-goals-highlights-stats-2026-december-27"
+        },
+        {
+          "n": "VAVEL",
+          "u": "https://www.vavel.com/es/data/premier-league/resultados/"
+        }
+      ]
+    },
+    {
+      "id": "premier-manchester-united-2x0-forest-tielemans-rashford",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-27",
+      "destaque": true,
+      "titulo": "Tielemans e Rashford marcam, e o Manchester United bate o Forest e deixa a zona de rebaixamento",
+      "linha": "Time de Pochettino vence por 2 a 0 em Old Trafford e sai da lanterna da Premier League",
+      "placar": {
+        "a": "Manchester United",
+        "pa": "2",
+        "b": "Nottingham Forest",
+        "pb": "0",
+        "nota": "Premier League · 17ª rodada · 27/12 · Old Trafford"
+      },
+      "corpo": [
+        "O Manchester United ganhou fôlego na luta contra o rebaixamento ao vencer o Nottingham Forest por 2 a 0, neste domingo (27), em Old Trafford, pela 17ª rodada da Premier League. Depois de um primeiro tempo sem gols, Youri Tielemans abriu o placar no começo da etapa final, aproveitando uma cobrança de escanteio na primeira trave, e Marcus Rashford fechou a conta.",
+        "O United de Mauricio Pochettino entrou em campo na última posição da tabela, com apenas 11 pontos, e corria o risco de chegar a dez derrotas nos primeiros 17 jogos do campeonato, algo que não acontecia desde a temporada 1936/37. Com a vitória, chega a 14 pontos e sobe para o 17º lugar, fora da zona de rebaixamento.",
+        "O Forest, de Oliver Glasner, vinha de cinco jogos sem perder na liga e para nos 18 pontos, em 13º. Na tabela, o Crystal Palace, com um jogo a menos, passou a ocupar a lanterna."
+      ],
+      "fontes": [
+        {
+          "n": "NBC Sports",
+          "u": "https://www.nbcsports.com/soccer/live/manchester-united-vs-nottingham-forest-live-updates-score-goals-highlights-stats-2026-december-27"
+        },
+        {
+          "n": "VAVEL",
+          "u": "https://www.vavel.com/en/football/2026/12/27/1285226-manchester-united-vs-nottingham-forest-live-latest-score-goals-and-premier-league-updates.html"
+        },
+        {
+          "n": "The Analyst",
+          "u": "https://theanalyst.com/articles/manchester-united-vs-nottingham-forest-stats-premier-league-12-2026"
+        }
+      ]
+    },
+    {
+      "id": "nba-mavericks-117x109-suns-flagg-41-pontos-15-assistencias",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-26",
+      "titulo": "Cooper Flagg faz 41 pontos e 15 assistências, e os Mavericks viram sobre os Suns",
+      "linha": "Dallas sai de 14 pontos atrás no terceiro quarto e vence Phoenix por 117 a 109",
+      "placar": {
+        "a": "Phoenix Suns",
+        "pa": "109",
+        "b": "Dallas Mavericks",
+        "pb": "117",
+        "nota": "NBA · temporada regular · 26/12 · Dallas"
+      },
+      "corpo": [
+        "Cooper Flagg comandou a virada do Dallas Mavericks sobre o Phoenix Suns por 117 a 109, neste sábado (26), em Dallas, pela temporada regular da NBA. O jovem astro dos Mavericks terminou com 41 pontos, acertando 13 de 23 arremessos, e ainda distribuiu 15 assistências.",
+        "O Phoenix chegou a abrir 14 pontos de vantagem no terceiro período, mas o Dallas reagiu e venceu o último quarto por 33 a 20. Devin Booker foi o cestinha dos Suns, com 31 pontos, e Miles Bridges somou 16. Pelo lado texano, Caleb Martin contribuiu com 13 pontos."
+      ],
+      "fontes": [
+        {
+          "n": "Fox Sports",
+          "u": "https://www.foxsports.com/nba/phoenix-suns-vs-dallas-mavericks-dec-26-2026-game-boxscore-106964"
+        },
+        {
+          "n": "NBA",
+          "u": "https://www.nba.com/game/phx-vs-dal-0022600444"
+        }
+      ]
+    },
+    {
       "id": "nfl-bengals-41x23-colts-perine-tres-interceptacoes",
       "cat": "nfl",
       "comp": "NFL",
       "data": "2026-12-26",
-      "destaque": false,
       "titulo": "Bengals atropelam os Colts por 41 a 23 em Indianápolis e chegam a dez vitórias",
       "linha": "Samaje Perine corre para 137 jardas, recorde da carreira, e a defesa força quatro interceptações de Anthony Richardson",
       "placar": {
@@ -138,7 +236,6 @@ window.PORTAL = {
       "cat": "nfl",
       "comp": "NFL",
       "data": "2026-12-24",
-      "destaque": false,
       "titulo": "Texans viram no último minuto e vencem os Eagles por 17 a 13 debaixo de chuva na Filadélfia",
       "linha": "C.J. Stroud lança dois touchdowns, o da vitória para Marvin Harrison Jr. a menos de um minuto do fim",
       "placar": {
@@ -169,7 +266,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Operário-PR",
       "data": "2026-12-09",
-      "destaque": false,
       "titulo": "Operário fecha pré-contrato com quatro reforços para o Paranaense 2027, entre eles o meia Marlon",
       "linha": "Volante Raynan Martins, o meia curitibano Marlon, o atacante Rodrigo Rodrigues e o nigeriano Clinton foram os primeiros nomes anunciados",
       "corpo": [
@@ -305,7 +401,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Premier League",
       "data": "2026-12-26",
-      "destaque": true,
       "titulo": "Hull segura o Liverpool no Boxing Day: 1 a 1 no MKM Stadium",
       "linha": "Mac Allister abriu o placar nos acréscimos do primeiro tempo, e John Egan empatou para o recém-promovido; Liverpool fica sete pontos atrás do líder Arsenal",
       "placar": {
@@ -498,7 +593,6 @@ window.PORTAL = {
       "cat": "nfl",
       "comp": "NFL",
       "data": "2026-12-25",
-      "destaque": true,
       "titulo": "Bills viram no último quarto, vencem os Broncos por 24 a 20 em Denver e chegam a 13 vitórias",
       "linha": "Josh Allen lança três touchdowns, o último de 46 jardas para DJ Moore a 1min10 do fim, na revanche do playoff de janeiro",
       "placar": {
@@ -2569,33 +2663,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "inter-pedro-raul-tadeu-serie-b-2027",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-19",
-      "titulo": "Inter encaminha Pedro Raul, do Corinthians, e mira o goleiro Tadeu para a Série B",
-      "linha": "Centroavante chega por empréstimo de um ano e reencontra Jair Ventura; Goiás diz não ter recebido proposta pelo goleiro",
-      "corpo": [
-        "Rebaixado no Brasileirão, o Internacional encaminhou neste sábado (19) o empréstimo do centroavante Pedro Raul, de 30 anos, que pertence ao Corinthians. O acordo vale para a temporada de 2027, sem opção de compra, e ainda depende da assinatura. Segundo o Bolavip, o Corinthians vai bancar metade do salário, e o jogador aceitou abrir mão da diferença para caber no teto salarial do clube gaúcho. Na véspera, o novo presidente colorado, Roberto Melo, havia confirmado o interesse no atacante.",
-        "Fora dos planos de Clarence Seedorf, Pedro Raul fez 39 jogos pelo Corinthians em 2026, com dois gols e duas assistências. No Inter, ele reencontra o técnico Jair Ventura, com quem viveu sua melhor fase no Goiás, em 2022: 26 gols em 50 partidas. Em 2025, emprestado ao Ceará, marcou 17 vezes em 45 jogos. O contrato com o clube paulista vai até dezembro de 2028.",
-        "O Inter também mira o goleiro Tadeu, do Goiás. A Jovem Pan Esportes noticiou um acerto por três temporadas, mas a diretoria goiana afirma que não recebeu nada oficial e marcou uma reunião com o empresário do atleta para a próxima semana. Tadeu tem contrato até o fim de 2029 e está no clube desde 2019, com 431 jogos, a segunda maior marca da história do Goiás."
-      ],
-      "fontes": [
-        {
-          "n": "Bolavip Brasil",
-          "u": "https://br.bolavip.com/internacional/pedro-raul-emprestimo-inter"
-        },
-        {
-          "n": "Identidade Corinthiana",
-          "u": "https://identidadecorinthiana.com/corinthians/corinthians-pedro-raul/"
-        },
-        {
-          "n": "Mais Goiás",
-          "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/internacional-fecha-contratacao-goleiro-tadeu-goias-informa-jovem-pan/"
-        }
-      ]
-    },
-    {
       "id": "parana-clube-empata-hercilio-luz-aniversario-37-anos",
       "cat": "futebol",
       "comp": "Paranaense",
@@ -2626,40 +2693,6 @@ window.PORTAL = {
         {
           "n": "UmDois Esportes",
           "u": "https://www.umdoisesportes.com.br/parana-clube/brincadeira-patrocinador-parana-clube-anuncia-compra-artilheiro/"
-        }
-      ]
-    },
-    {
-      "id": "premier-liverpool-tottenham-gakpo",
-      "cat": "mundial",
-      "comp": "Premier League",
-      "data": "2026-12-19",
-      "titulo": "Gakpo marca duas vezes, Liverpool vence o Tottenham e sobe para o terceiro lugar",
-      "linha": "Manchester City bate o Hull com dois gols de Haaland e fica a três pontos do líder Arsenal; Joelinton marca na goleada do Newcastle",
-      "placar": {
-        "a": "Liverpool",
-        "pa": "2",
-        "b": "Tottenham",
-        "pb": "1",
-        "nota": "Premier League · 16ª rodada"
-      },
-      "corpo": [
-        "O Liverpool derrotou o Tottenham por 2 a 1 neste sábado, em Anfield, e encerrou a rodada no terceiro lugar da Premier League, com 29 pontos. O holandês Cody Gakpo abriu o placar aos 37 minutos do primeiro tempo, após passe de Florian Wirtz. James Maddison empatou aos 10 da etapa final, mas Gakpo voltou a marcar aos 38 minutos, desta vez servido por Bradley Barcola, e garantiu a vitória. O goleiro brasileiro Alisson recebeu cartão amarelo. Com o resultado, o Tottenham estacionou em 20 pontos, na 12ª posição.",
-        "Mais cedo, o Manchester City venceu o Hull City por 2 a 1 no Etihad Stadium com dois gols de Erling Haaland, aos 42 e aos 76 minutos. Ilyas Ansah descontou aos 86, depois de falha do goleiro Gianluigi Donnarumma. O time de Enzo Maresca chegou a 31 pontos, três a menos que o líder Arsenal, que tem um jogo a menos e recebe o Manchester United neste domingo.",
-        "Fora de casa, o Newcastle goleou o Brentford por 4 a 1, com dois gols de Harvey Barnes e um do brasileiro Joelinton, além de Matías Fernández-Pardo; o goleiro Caoimhín Kelleher foi expulso pelo time da casa. O Leeds fez 3 a 0 no Fulham, com dois gols de Dominic Calvert-Lewin e um de Daniel James, e subiu para o quinto lugar, com 27 pontos. Bournemouth e Coventry empataram por 1 a 1, com gol de Tatsuhiro Sakamoto aos 44 minutos do segundo tempo para os visitantes."
-      ],
-      "fontes": [
-        {
-          "n": "MySportsTab",
-          "u": "https://mysportstab.com/football/premier-league/liverpool-v-tottenham-match-report-2026-12-19/"
-        },
-        {
-          "n": "Channels Television",
-          "u": "https://www.channelstv.com/2026/12/19/haaland-double-helps-man-city-overcome-hull/"
-        },
-        {
-          "n": "Sportschau (tabela)",
-          "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153589/liverpool-fc_leeds-united/blitztabelle"
         }
       ]
     },
@@ -2792,29 +2825,6 @@ window.PORTAL = {
         {
           "n": "Herqles",
           "u": "https://herqles.com/2026/12/19/sevilla-villarreal-espanyol-ganan-europa-laliga/"
-        }
-      ]
-    },
-    {
-      "id": "sport-acerta-fabio-matias-crb-multa",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-19",
-      "titulo": "Sport acerta com Fábio Matias, que deixa o CRB, e deve pagar multa rescisória",
-      "linha": "Técnico levou o time alagoano do 14º ao 7º lugar na Série B de 2026 e é esperado no Recife na segunda-feira",
-      "corpo": [
-        "O Sport chegou a um acordo com o técnico Fábio Matias, que comandava o CRB, segundo informação do ge Pernambuco reproduzida pela imprensa neste sábado (19). O treinador já teria comunicado a decisão à diretoria alagoana e é esperado no Recife na segunda-feira (21). O CRB ainda não havia se manifestado.",
-        "Como o vínculo de Matias com o CRB ia até dezembro de 2027, o Sport terá de pagar uma multa para tirá-lo de Maceió; o valor não foi revelado. O presidente rubro-negro, Paulo Bivar, participou diretamente da negociação. No Sport, o técnico vai reencontrar o executivo Guilherme Sousa, com quem trabalhou no Coritiba.",
-        "Matias assumiu o CRB em julho de 2026, quando o time ocupava a 14ª posição da Série B, e terminou a competição em sétimo, com 59 pontos."
-      ],
-      "fontes": [
-        {
-          "n": "Francês News (com ge)",
-          "u": "https://francesnews.com.br/post/2026/12/19/50205-sport-acerta-com-fabio-matias-e-deve-pagar-multa-ao-crb-diz-ge"
-        },
-        {
-          "n": "TNH1",
-          "u": "https://www.tnh1.com.br/noticia/nid/site-publica-acerto-do-sport-com-tecnico-fabio-matias-do-crb/"
         }
       ]
     },
@@ -7012,11 +7022,11 @@ window.PORTAL = {
       "id": "premier-league-2026-27",
       "cat": "mundial",
       "nome": "Premier League 2026/27",
-      "atualizado": "2026-12-21",
-      "nota": "Após a 16ª rodada completa, encerrada com Chelsea 0x2 Aston Villa",
+      "atualizado": "2026-12-27",
+      "nota": "Após os jogos de 26 e 27/12 da 17ª rodada; Arsenal e Crystal Palace têm um jogo a menos",
       "fonte": {
         "n": "VAVEL",
-        "u": "https://www.vavel.com/en/football/2026/12/21/premier-league/1284828-chelsea-0-2-aston-villa-the-blues-slump-to-defeat-at-home.html"
+        "u": "https://www.vavel.com/es/data/premier-league/resultados/"
       },
       "grupos": [
         {
@@ -7040,135 +7050,135 @@ window.PORTAL = {
             [
               "2",
               "Manchester City",
-              "31",
-              "16",
-              "+11"
+              "34",
+              "17",
+              "+12"
             ],
             [
               "3",
               "Brighton",
-              "30",
-              "16",
-              "+21"
+              "33",
+              "17",
+              "+25"
             ],
             [
               "4",
               "Liverpool",
-              "29",
-              "16",
+              "30",
+              "17",
               "+7"
             ],
             [
               "5",
-              "Leeds United",
-              "27",
-              "16",
-              "+10"
+              "Aston Villa",
+              "28",
+              "17",
+              "+8"
             ],
             [
               "6",
-              "Brentford",
-              "25",
-              "16",
-              "+12"
+              "Leeds United",
+              "27",
+              "17",
+              "+8"
             ],
             [
               "7",
-              "Aston Villa",
-              "25",
-              "16",
-              "+6"
+              "Brentford",
+              "26",
+              "17",
+              "+12"
             ],
             [
               "8",
-              "Newcastle",
-              "25",
-              "16",
-              "+4"
+              "Chelsea",
+              "26",
+              "17",
+              "+3"
             ],
             [
               "9",
               "Hull City",
-              "24",
-              "16",
+              "25",
+              "17",
               "+6"
             ],
             [
               "10",
-              "Chelsea",
-              "23",
-              "16",
-              "+1"
+              "Newcastle",
+              "25",
+              "17",
+              "+3"
             ],
             [
               "11",
-              "Bournemouth",
+              "Tottenham",
               "23",
-              "16",
-              "0"
+              "17",
+              "+1"
             ],
             [
               "12",
-              "Tottenham",
-              "20",
-              "16",
-              "0"
+              "Bournemouth",
+              "23",
+              "17",
+              "-1"
             ],
             [
               "13",
               "Nottingham Forest",
               "18",
-              "16",
-              "-4"
+              "17",
+              "-6"
             ],
             [
               "14",
               "Everton",
               "18",
-              "16",
-              "-5"
+              "17",
+              "-7"
             ],
             [
               "15",
-              "Coventry City",
-              "16",
-              "16",
-              "-17"
+              "Sunderland",
+              "17",
+              "17",
+              "-9"
             ],
             [
               "16",
-              "Sunderland",
-              "14",
+              "Coventry City",
               "16",
-              "-11"
+              "17",
+              "-19"
             ],
             [
               "17",
-              "Fulham",
-              "13",
-              "16",
-              "-8"
+              "Manchester United",
+              "14",
+              "17",
+              "-12"
             ],
             [
               "18",
-              "Crystal Palace",
-              "12",
-              "16",
-              "-16"
+              "Fulham",
+              "13",
+              "17",
+              "-12"
             ],
             [
               "19",
               "Ipswich Town",
-              "12",
-              "16",
+              "13",
+              "17",
               "-17"
             ],
             [
               "20",
-              "Manchester United",
-              "11",
+              "Crystal Palace",
+              "12",
               "16",
-              "-14"
+              "-16"
             ]
           ]
         }
@@ -9320,8 +9330,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "gremio-acerta-bruno-rodrigues-palmeiras-2030",
-    "premier-liverpool-tottenham-gakpo",
     "f1-rafael-camara-ultrapassagem-do-ano-fia",
     "endrick-real-madrid-fecha-porta-janeiro",
     "serie-a-bologna-vira-fiorentina-1x3",
@@ -9379,6 +9387,8 @@ window.PORTAL = {
     "internacional-encaminha-emprestimo-lyncon-vasco-serie-b",
     "sao-paulo-encaminha-kanu-zagueiro-bahia-2027",
     "vitoria-acerta-lateral-samuel-xavier-fluminense-2027",
-    "nfl-bengals-41x23-colts-perine-tres-interceptacoes"
+    "nfl-bengals-41x23-colts-perine-tres-interceptacoes",
+    "premier-coventry-1x3-chelsea-joao-pedro-hat-trick",
+    "nba-mavericks-117x109-suns-flagg-41-pontos-15-assistencias"
   ]
 };
