@@ -1,15 +1,15 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-28T12:20:00-03:00",
+  "atualizado": "2026-12-28T18:20:00-03:00",
   "ticker": [
+    "Bahia oficializa o zagueiro Wagner Leonardo, ex-capitão do Vitória, até 2028",
+    "Juventude anuncia Edenílson, ex-Botafogo, para a volta à Série A",
     "Lawrence volta, e os Jaguars batem os Cowboys por 30 a 24 no Sunday Night Football",
     "Athletico oficializa o defensor Luan Cândido, ex-Vitória, até 2028",
     "Fabinho deixa o Coritiba e acerta com o Vila Nova",
     "Sem SGA, Thunder vence os Rockets em Houston por 119 a 102",
     "Arsenal empata com o Crystal Palace e vê vantagem cair para quatro pontos",
-    "João Pedro faz três gols, e o Chelsea vence o Coventry por 3 a 1",
-    "Benfica x Sporting, clássico da 16ª rodada em Portugal, é na terça (29), às 17h45",
-    "Paraná Clube estreia no Paranaense 2027 no domingo (3), contra o Paranavaí"
+    "João Pedro faz três gols, e o Chelsea vence o Coventry por 3 a 1"
   ],
   "agenda": [
     {
@@ -89,6 +89,56 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "bahia-encaminha-wagner-leonardo-gremio-custo-zero",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-28",
+      "titulo": "Bahia oficializa o zagueiro Wagner Leonardo, ex-capitão do Vitória, até o fim de 2028",
+      "linha": "Defensor de 27 anos rescindiu com o Grêmio e chega a pedido de Rogério Ceni; anúncio veio com provocação ao rival",
+      "corpo": [
+        "O Bahia anunciou nesta segunda-feira (28) a contratação do zagueiro Wagner Leonardo, de 27 anos, com contrato até o fim de 2028. O defensor deixou o Grêmio por meio de rescisão contratual, o que permitiu ao Tricolor baiano trazê-lo sem pagar pelos direitos econômicos. A negociação vinha sendo encaminhada desde a semana anterior ao Natal, a pedido do técnico Rogério Ceni.",
+        "Canhoto, Wagner Leonardo teve pouco espaço na reta final da temporada pelo Grêmio: entrou em campo apenas duas vezes nos últimos cinco meses. Pelo clube gaúcho, somou 63 jogos e dois gols em duas temporadas. Antes, passou por Santos, onde foi formado, Náutico, Fortaleza, Cruzeiro e Portimonense, de Portugal.",
+        "A chegada mexe com a rivalidade em Salvador. O zagueiro foi capitão do Vitória no título da Série B de 2023 e no Baiano de 2024, e o anúncio do Bahia fez uma provocação ao rival. Em fevereiro de 2025, o Grêmio pagou cerca de US$ 4,5 milhões ao Vitória, que manteve 20% dos direitos do jogador e ainda cobra parte do valor na CBF. O Bahia terminou o Brasileirão 2026 em quinto lugar."
+      ],
+      "fontes": [
+        {
+          "n": "Mix Vale",
+          "u": "https://www.mixvale.com.br/2026/12/28/com-provocacao-ao-vitoria-bahia-anuncia-wagner-leonardo-veja/"
+        },
+        {
+          "n": "BNews",
+          "u": "https://www.bnews.com.br/noticias/esporte/negocio-fechado-bahia-acerta-a-contratacao-de-wagner-leonardo-por-tres-temporada.html"
+        },
+        {
+          "n": "A Tarde",
+          "u": "https://atarde.com.br/esportes/ecbahia/bahia-esta-proximo-de-fechar-contratacao-de-wagner-leonardo-1413430"
+        }
+      ]
+    },
+    {
+      "id": "juventude-anuncia-edenilson-ex-botafogo-serie-a-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-28",
+      "titulo": "De volta à Série A, Juventude anuncia o meio-campista Edenílson, ex-Botafogo",
+      "linha": "Aos 37 anos, jogador assina até o fim de 2027 e é o segundo reforço confirmado pelo clube de Caxias do Sul",
+      "corpo": [
+        "O Juventude anunciou nesta segunda-feira (28) a contratação do meio-campista Edenílson, de 37 anos, com contrato até o fim de 2027. Ele é o segundo reforço oficializado pelo clube de Caxias do Sul para a próxima temporada, em que o time volta à Série A depois de terminar a Série B de 2026 como vice-campeão, com 71 pontos.",
+        "Edenílson chega após uma temporada no Botafogo, onde fez 34 jogos, marcou seis gols e deu três assistências desde fevereiro. O clube carioca acabou rebaixado no Brasileirão, e o vínculo do jogador terminava em 31 de dezembro. Somando a passagem pelo Grêmio no início do ano, ele disputou 41 partidas e fez nove gols em 2026.",
+        "Revelado pelo Caxias, rival local do Juventude, o meio-campista tem longa trajetória no futebol gaúcho, com passagens marcantes por Internacional e Grêmio, além de Corinthians, Atlético-MG e clubes da Itália, como Udinese e Genoa. As conversas com o Juventude já vinham sendo noticiadas desde meados de dezembro."
+      ],
+      "fontes": [
+        {
+          "n": "TMC",
+          "u": "https://tmc.com.br/esporte/juventude-anuncia-edenilson-brasileirao/"
+        },
+        {
+          "n": "SpaceMoney",
+          "u": "https://www.spacemoney.com.br/esportes/edenilson-juventude-acerto-botafogo/"
+        }
+      ]
+    },
     {
       "id": "athletico-confirma-luan-candido-ate-2028-garcia-ceara",
       "cat": "futebol",
@@ -1754,59 +1804,6 @@ window.PORTAL = {
         {
           "n": "Sky Sport Italia (albo d'oro)",
           "u": "https://sport.sky.it/calcio/serie-a/2026/12/22/supercoppa-italiana-albo-d-oro"
-        }
-      ]
-    },
-    {
-      "id": "nba-aprova-las-vegas-time-expansao",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-22",
-      "titulo": "NBA aprova por unanimidade a criação de um time em Las Vegas",
-      "linha": "Franquia do casal Nancy e Bill Laurie deve estrear na temporada 2029/30; Seattle segue em negociação",
-      "numero": {
-        "v": "US$ 10,5 bi",
-        "l": "taxa de entrada da nova franquia, segundo a ESPN"
-      },
-      "corpo": [
-        "Las Vegas vai ganhar um time na NBA. O conselho de proprietários da liga aprovou nesta terça-feira (22), por unanimidade, a franquia de expansão na cidade americana, que terá como donos a empresária Nancy Walton Laurie, herdeira do Walmart, e o marido, Bill Laurie. Segundo fontes ouvidas pela ESPN, o grupo pagará US$ 10,5 bilhões pela vaga e ainda se comprometeu a investir outros US$ 2,5 bilhões na construção de uma arena nova, projetada especificamente para o basquete.",
-        "A previsão é que o novo time entre em quadra na temporada 2029/30. Seattle também deve receber uma franquia, mas as conversas para fechar a compra, com valor estimado em US$ 8 bilhões, continuam, e a intenção da liga é votar o caso no início de 2027. Com as duas cidades, a NBA passará a ter 32 equipes."
-      ],
-      "fontes": [
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team"
-        },
-        {
-          "n": "A Bola",
-          "u": "https://www.abola.pt/noticias/e-oficial-las-vegas-entrou-para-a-nba-2026122301452986353"
-        }
-      ]
-    },
-    {
-      "id": "bahia-encaminha-wagner-leonardo-gremio-custo-zero",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-22",
-      "titulo": "Bahia está perto de contratar o zagueiro Wagner Leonardo, do Grêmio, sem pagar transferência",
-      "linha": "Ex-capitão do Vitória deve rescindir com o clube gaúcho e chegar a pedido de Rogério Ceni",
-      "corpo": [
-        "O Bahia está próximo de fechar a contratação do zagueiro Wagner Leonardo, de 27 anos, que pertence ao Grêmio. Segundo o jornal A Tarde e o site Bahia Notícias, as conversas estão em estágio avançado e o defensor deve deixar o clube gaúcho por meio de uma rescisão de contrato, o que permitiria ao Tricolor baiano contratá-lo sem pagar pelos direitos econômicos. O vínculo dele com o Grêmio ia até dezembro de 2028. O negócio ainda não foi anunciado oficialmente.",
-        "Canhoto, Wagner Leonardo seria a principal opção pelo lado esquerdo da zaga para o técnico Rogério Ceni, que pediu a contratação. O Bahia já havia demonstrado interesse no jogador em 2025. Em 2026, ele disputou apenas 11 partidas pelo Grêmio no Brasileirão, nove como titular.",
-        "O zagueiro é conhecido em Salvador: foi capitão do Vitória, rival do Bahia, entre 2023 e 2025, com 97 jogos e 11 gols. Em fevereiro de 2025, o Grêmio pagou cerca de US$ 4,5 milhões para tirá-lo do Barradão, e o Vitória manteve 20% dos direitos. O Bahia também negocia com o Internacional a compra do volante Bruno Gomes."
-      ],
-      "fontes": [
-        {
-          "n": "A Tarde",
-          "u": "https://atarde.com.br/esportes/ecbahia/bahia-esta-proximo-de-fechar-contratacao-de-wagner-leonardo-1413430"
-        },
-        {
-          "n": "Bahia Notícias",
-          "u": "https://www.bahianoticias.com.br/esportes/bahia/34392-bahia-avanca-por-contratacao-de-wagner-leonardo-ex-capitao-do-vitoria-e-zagueiro-do-gremio"
-        },
-        {
-          "n": "Gazeta Esportiva",
-          "u": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-terca-feira-22-de-dezembro/"
         }
       ]
     },
@@ -9321,7 +9318,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "premier-arsenal-3x2-manchester-united-lanterna",
     "mundial-clubes-volei-2026-perugia-warta-final",
     "laliga-real-madrid-3x0-deportivo-mbappe-dois-gols",
     "nfl-panthers-45x20-bengals-bicampeoes-nfc-sul",
@@ -9380,6 +9376,7 @@ window.PORTAL = {
     "premier-crystal-palace-1x1-arsenal-havertz-disasi",
     "nfl-panthers-16x6-steelers-cinco-interceptacoes-hubbard",
     "athletico-confirma-luan-candido-ate-2028-garcia-ceara",
-    "nfl-jaguars-30x24-cowboys-lawrence-volta-afc-sul"
+    "nfl-jaguars-30x24-cowboys-lawrence-volta-afc-sul",
+    "bahia-encaminha-wagner-leonardo-gremio-custo-zero"
   ]
 };
