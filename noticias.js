@@ -1,15 +1,15 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-27T21:20:00-03:00",
+  "atualizado": "2026-12-28T06:30:00-03:00",
   "ticker": [
-    "Arsenal empata com o Crystal Palace por 1 a 1 e vê vantagem cair para quatro pontos",
+    "Lawrence volta, e os Jaguars batem os Cowboys por 30 a 24 no Sunday Night Football",
+    "Athletico oficializa o defensor Luan Cândido, ex-Vitória, até 2028",
+    "Fabinho deixa o Coritiba e acerta com o Vila Nova",
+    "Sem SGA, Thunder vence os Rockets em Houston por 119 a 102",
+    "Arsenal empata com o Crystal Palace e vê vantagem cair para quatro pontos",
     "João Pedro faz três gols, e o Chelsea vence o Coventry por 3 a 1",
-    "Panthers forçam cinco turnovers e batem os Steelers por 16 a 6",
-    "Rattler lança três touchdowns, e os Saints vencem os Cardinals por 41 a 16",
-    "Manchester United bate o Forest por 2 a 0 e sai da zona de rebaixamento",
-    "Operário fecha pré-contrato com quatro reforços para o Paranaense 2027",
     "Benfica x Sporting, clássico da 16ª rodada em Portugal, é na terça (29), às 17h45",
-    "Pedro Rei, do Joinville, é eleito o craque da Copa do Brasil de futsal"
+    "Paraná Clube estreia no Paranaense 2027 no domingo (3), contra o Paranavaí"
   ],
   "agenda": [
     {
@@ -90,11 +90,121 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "athletico-confirma-luan-candido-ate-2028-garcia-ceara",
+      "cat": "futebol",
+      "comp": "Athletico",
+      "data": "2026-12-27",
+      "destaque": true,
+      "titulo": "Athletico oficializa Luan Cândido até 2028 e empresta Alejandro García ao Ceará",
+      "linha": "Defensor de 25 anos, campeão da Copa do Nordeste pelo Vitória, se apresenta no CT do Caju em 4 de janeiro",
+      "numero": {
+        "v": "2028",
+        "l": "fim do contrato de Luan Cândido"
+      },
+      "corpo": [
+        "O Athletico confirmou neste domingo (27) a contratação do defensor Luan Cândido, que estava no Vitória. Aos 25 anos, o mineiro de Ubá pode atuar como zagueiro pelo lado esquerdo ou como lateral e assinou vínculo até o fim de 2028. Ele se junta ao elenco principal em 4 de janeiro, no CT do Caju, para o início da pré-temporada.",
+        "Formado no Palmeiras, Luan Cândido teve passagem pelo RB Leipzig ainda jovem e se firmou no Red Bull Bragantino, onde foi artilheiro do time em 2022, com 13 gols. Depois defendeu Grêmio e Sport em 2025 e, nesta temporada, conquistou a Copa do Nordeste com o Vitória. Também jogou nas seleções de base, incluindo o Mundial Sub-17 de 2017.",
+        "No mesmo dia, o clube emprestou ao Ceará, para 2027, o meia colombiano Alejandro García, que chegou do Once Caldas no início do ano e não conseguiu espaço no time principal: foram apenas dois jogos no Paranaense e cinco na Copa Paraná. O contrato dele com o Athletico segue até o fim de 2028."
+      ],
+      "fontes": [
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/atletico-paranaense/athletico-confirma-a-contratacao-do-defensor-luan-candido-ex-vitoria/"
+        },
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/atletico-paranaense/athletico-cede-o-meia-colombiano-alejandro-garcia-ao-ceara/"
+        },
+        {
+          "n": "Boca",
+          "u": "https://boca.com.br/esportes/futebol/athletico-pr-reforca-defesa-dantas-luan-candido-2027"
+        }
+      ]
+    },
+    {
+      "id": "coritiba-fabinho-deixa-clube-vila-nova-2027",
+      "cat": "futebol",
+      "comp": "Coritiba",
+      "data": "2026-12-27",
+      "titulo": "Fabinho deixa o Coritiba e acerta com o Vila Nova para 2027",
+      "linha": "Atacante de 27 anos é o nono jogador a sair do elenco alviverde após a temporada 2026",
+      "corpo": [
+        "O atacante Fabinho não fica no Coritiba para 2027. O jogador de 27 anos acertou com o Vila Nova, recém-promovido à Série A, com contrato até 31 de dezembro de 2027. O vínculo dele com o Coxa também ia até o fim do próximo ano, e a saída não rendeu valores ao clube paranaense.",
+        "Revelado pelo São Paulo, Fabinho atuou na temporada como ponta e, em alguns jogos, como centroavante ou meia. Pelo Coritiba, fez 19 partidas e marcou dois gols, contra Cianorte e Remo. A negociação com o time goiano vinha sendo encaminhada desde a semana passada, a pedido do técnico Guto Ferreira.",
+        "Com a saída, o Coritiba chega a nove baixas no elenco, entre elas Keiller, Maicon, Rodrigo Moledo, Bustos e Keno, além do empréstimo do zagueiro Guilherme Aquino à Portuguesa. Até aqui, o único reforço anunciado para 2027 é o zagueiro Vinicius Eduardo, de 21 anos, que estava na Chapecoense."
+      ],
+      "fontes": [
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/coritiba/fabinho-deixa-o-coritiba-e-acerta-com-o-vila-nova-go/"
+        },
+        {
+          "n": "Mais Goiás",
+          "u": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/vila-nova/vila-nova-encaminha-contratacao-de-atacante-que-disputou-a-serie-a-pelo-coritiba/"
+        }
+      ]
+    },
+    {
+      "id": "nfl-jaguars-30x24-cowboys-lawrence-volta-afc-sul",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-27",
+      "titulo": "Lawrence volta com dois touchdowns, e os Jaguars seguram os Cowboys por 30 a 24",
+      "linha": "Jacksonville chega a 11-4, garante o bicampeonato da AFC Sul e empata com Denver na briga pelo segundo lugar da conferência",
+      "placar": {
+        "a": "Jaguars",
+        "pa": "30",
+        "b": "Cowboys",
+        "pb": "24",
+        "nota": "NFL · semana 16 · Sunday Night Football · 27/12 · Arlington"
+      },
+      "corpo": [
+        "O Jacksonville Jaguars venceu o Dallas Cowboys por 30 a 24 na noite deste domingo (27), em Arlington, no Texas, no Sunday Night Football da semana 16. Trevor Lawrence, que havia ficado fora do jogo anterior por sintomas de concussão, voltou ao time e completou 12 de 24 passes para 141 jardas, com touchdowns para Jakobi Meyers e Ameer Abdullah e uma interceptação.",
+        "O jogo terrestre fez a diferença: os Jaguars correram para 177 jardas, 79 delas com J.K. Dobbins, e Bhayshul Tuten anotou um touchdown. O kicker Cam Little acertou três field goals de mais de 50 jardas (53, 55 e 54). Pelo Dallas, Dak Prescott lançou para 287 jardas e três touchdowns, dois deles para George Pickens, mas foi interceptado duas vezes, e o último passe, na quarta descida dentro da end zone, foi desviado por Antonio Johnson a 55 segundos do fim.",
+        "Com a vitória, Jacksonville (11-4) confirmou o segundo título seguido da divisão AFC Sul e igualou a campanha do Denver Broncos, que leva vantagem no confronto direto na disputa pela segunda posição da AFC. Os Cowboys (5-10) sofreram a quarta derrota seguida e ainda perderam CeeDee Lamb, que entrou no protocolo de concussão no fim da partida."
+      ],
+      "fontes": [
+        {
+          "n": "ABC News / AP",
+          "u": "https://abcnews.com/Sports/wireStory/trevor-lawrence-throws-2-tds-return-jaguars-hang-139204142"
+        },
+        {
+          "n": "Yahoo Sports / PFT",
+          "u": "https://sports.yahoo.com/nfl/articles/sunday-night-football-jaguars-hold-044438750.html"
+        }
+      ]
+    },
+    {
+      "id": "nba-thunder-119x102-rockets-mccain-29-sem-sga",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-27",
+      "titulo": "Sem Shai Gilgeous-Alexander, Thunder bate os Rockets em Houston por 119 a 102",
+      "linha": "Jared McCain anota 29 pontos, Nikola Topic faz recorde na carreira, e Oklahoma City chega à terceira vitória seguida",
+      "placar": {
+        "a": "Thunder",
+        "pa": "119",
+        "b": "Rockets",
+        "pb": "102",
+        "nota": "NBA · temporada regular · 27/12 · Toyota Center"
+      },
+      "corpo": [
+        "O Oklahoma City Thunder venceu o Houston Rockets por 119 a 102 neste domingo (27), no Toyota Center, mesmo sem Shai Gilgeous-Alexander e Chet Holmgren. Jared McCain liderou o time com 29 pontos, acertando 10 de 16 arremessos e cinco bolas de três. Saindo do banco, Nikola Topic marcou 20 pontos em 19 minutos, sua melhor marca na NBA, e Bennett Stirtz contribuiu com 19 pontos e oito assistências.",
+        "Pelos Rockets, o pivô Alperen Sengun fez 36 pontos e pegou 18 rebotes, e Kevin Durant somou 18 pontos. Houston, que tinha 14 vitórias em 16 jogos em casa até então, acertou só 41% dos arremessos e converteu apenas 5 de 26 tentativas de três.",
+        "O Thunder chegou a 18 vitórias e 14 derrotas, com três triunfos seguidos. Os Rockets, com 22-9, seguem entre os primeiros da Conferência Oeste."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nba/recap?gameId=401910195"
+        }
+      ]
+    },
+    {
       "id": "premier-crystal-palace-1x1-arsenal-havertz-disasi",
       "cat": "mundial",
       "comp": "Premier League",
       "data": "2026-12-27",
-      "destaque": true,
       "titulo": "Arsenal cede empate ao Crystal Palace no fim e vê vantagem na liderança cair para quatro pontos",
       "linha": "Havertz abre o placar no segundo tempo, mas Disasi empata de cabeça em Selhurst Park",
       "placar": {
@@ -118,7 +228,8 @@ window.PORTAL = {
           "n": "Bleacher Report",
           "u": "https://bleacherreport.com/liveblogs/25549034-live-updates-scores-highlights-and-standings-premier-league-and-world-football-1227"
         }
-      ]
+      ],
+      "destaque": true
     },
     {
       "id": "nfl-panthers-16x6-steelers-cinco-interceptacoes-hubbard",
@@ -212,7 +323,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Premier League",
       "data": "2026-12-27",
-      "destaque": true,
       "titulo": "João Pedro marca três vezes e o Chelsea vence o Coventry por 3 a 1 na Premier League",
       "linha": "Atacante brasileiro decide na volta ao time titular, e o time de Xabi Alonso sobe para o oitavo lugar",
       "placar": {
@@ -240,14 +350,14 @@ window.PORTAL = {
           "n": "VAVEL",
           "u": "https://www.vavel.com/es/data/premier-league/resultados/"
         }
-      ]
+      ],
+      "destaque": true
     },
     {
       "id": "premier-manchester-united-2x0-forest-tielemans-rashford",
       "cat": "mundial",
       "comp": "Premier League",
       "data": "2026-12-27",
-      "destaque": true,
       "titulo": "Tielemans e Rashford marcam, e o Manchester United bate o Forest e deixa a zona de rebaixamento",
       "linha": "Time de Pochettino vence por 2 a 0 em Old Trafford e sai da lanterna da Premier League",
       "placar": {
@@ -475,7 +585,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Premier League",
       "data": "2026-12-26",
-      "destaque": false,
       "titulo": "Haaland e Doku decidem, e o Manchester City vence o Newcastle por 2 a 1 no Boxing Day",
       "linha": "Time de Maresca vira vice-líder da Premier League, a três pontos do Arsenal, que tem um jogo a menos",
       "placar": {
@@ -974,33 +1083,6 @@ window.PORTAL = {
         {
           "n": "CNN Brasil",
           "u": "https://www.cnnbrasil.com.br/esportes/futebol/supercopa-rei-2027-flamengo-e-palmeiras-jogam-em-brasilia/"
-        }
-      ]
-    },
-    {
-      "id": "palmeiras-lucas-barbosa-exames-cinco-anos-bragantino",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-22",
-      "titulo": "Palmeiras encaminha Lucas Barbosa, do Bragantino, como primeiro reforço de 2027",
-      "linha": "Atacante passou nos exames médicos e deve assinar por cinco temporadas; negócio ainda não foi oficializado",
-      "corpo": [
-        "O atacante Lucas Barbosa, do Red Bull Bragantino, está perto de ser anunciado como o primeiro reforço do Palmeiras para 2027. Segundo a Itatiaia, ele já passou pelos exames médicos e vai assinar contrato de cinco temporadas, até 2031. Até a noite de quarta-feira (23), os clubes ainda não haviam oficializado a transferência.",
-        "Os valores divulgados variam: a Itatiaia fala em cerca de 7 milhões de euros pagos ao Bragantino, enquanto a Band cita 8 milhões de euros. De acordo com a imprensa, o negócio também envolve a ida de Erick Belé para o clube de Bragança Paulista.",
-        "Na terça-feira (22), Lucas Barbosa publicou nas redes sociais uma foto ao lado de Ademir da Guia, ídolo palmeirense, com a legenda \"Prazer em te conhecer, ídolo\". Vice-campeão brasileiro em 2026, o Palmeiras estreia na temporada contra o Capivariano, pelo Paulistão, e no dia 24 de janeiro decide a Supercopa contra o Flamengo."
-      ],
-      "fontes": [
-        {
-          "n": "Itatiaia",
-          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/palmeiras/perto-de-ser-anunciado-como-reforco-lucas-barbosa-posa-com-idolo-do-palmeiras/"
-        },
-        {
-          "n": "Band",
-          "u": "https://www.band.com.br/nacional/brasil/palmeiras-acerta-lucas-barbosa-por-8-mi-e-renova-com-lomba-e-bertinato"
-        },
-        {
-          "n": "Revista Oeste",
-          "u": "https://revistaoeste.com/esporte/noticias-do-palmeiras-hoje-23-12-2026/"
         }
       ]
     },
@@ -1569,40 +1651,6 @@ window.PORTAL = {
         {
           "n": "Lance!",
           "u": "https://www.lance.com.br/formula-1/gabriel-bortoleto-aproveita-ferias-no-autodromo-de-interlagos.html"
-        }
-      ]
-    },
-    {
-      "id": "nba-quickley-40-pontos-wizards-vencem-raptors-pistons-thunder",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-22",
-      "titulo": "Quickley iguala recorde com 40 pontos, mas Wizards batem os Raptors; Pistons vencem o Thunder fora",
-      "linha": "AJ Dybantsa e Kyshawn George fazem 23 cada em Washington; em Oklahoma City, Detroit derruba os donos da casa por 127 a 117",
-      "placar": {
-        "a": "Wizards",
-        "pa": "109",
-        "b": "Raptors",
-        "pb": "102",
-        "nota": "NBA · Capital One Arena, Washington"
-      },
-      "corpo": [
-        "O Washington Wizards venceu o Toronto Raptors por 109 a 102 na noite desta terça-feira (22), em casa, apesar da atuação de Immanuel Quickley. O armador do Toronto marcou 40 pontos, igualando o melhor jogo da carreira, e converteu os 16 lances livres que tentou. Do lado de Washington, AJ Dybantsa e Kyshawn George anotaram 23 pontos cada, Anthony Davis teve 15 pontos e 16 rebotes, e Trae Young contribuiu com 12 pontos e 11 assistências.",
-        "O Wizards acertou 53% dos arremessos de quadra, contra 37% do adversário, e virou o jogo no último quarto, que venceu por 31 a 19. Com o resultado, Washington chegou a 11 vitórias e 19 derrotas, e Toronto, que vinha de dois triunfos seguidos e segue sem Kawhi Leonard e Scottie Barnes, caiu para 12-17.",
-        "Na mesma noite, o Detroit Pistons foi a Oklahoma City e venceu o Thunder por 127 a 117, apesar dos 31 pontos de Shai Gilgeous-Alexander, e o Dallas Mavericks bateu o Golden State Warriors por 128 a 118 em San Francisco."
-      ],
-      "fontes": [
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nba/recap?gameId=401910169"
-        },
-        {
-          "n": "NBA.com",
-          "u": "https://www.nba.com/game/det-vs-okc-0022600421"
-        },
-        {
-          "n": "ESPN (Mavericks x Warriors)",
-          "u": "https://www.espn.com/nba/game/_/gameId/401910171/mavericks-warriors"
         }
       ]
     },
@@ -2242,24 +2290,6 @@ window.PORTAL = {
         {
           "n": "ANSA",
           "u": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/ce-solo-linter-in-scia-della-super-lazio-il-napoli-non-vince-piu_6be76246-f7f5-4cee-93b3-0e23c74da9e2.html"
-        }
-      ]
-    },
-    {
-      "id": "premier-brighton-goleia-ipswich-4x0-domingo",
-      "cat": "mundial",
-      "comp": "Premier League",
-      "data": "2026-12-20",
-      "titulo": "Brighton goleia o Ipswich por 4 a 0; Forest vence o Everton e Sunderland empata com o Palace",
-      "linha": "Domingo da 16ª rodada da Premier League teve três jogos antes da pausa de Natal",
-      "corpo": [
-        "O Brighton aplicou 4 a 0 no Ipswich Town, neste domingo, em casa, no principal resultado do domingo da 16ª rodada do Campeonato Inglês. No mesmo dia, o Nottingham Forest venceu o Everton por 2 a 1 e o Sunderland ficou no 2 a 2 com o Crystal Palace, com um gol de Danso garantindo o ponto para os donos da casa.",
-        "A rodada também teve, no domingo, a vitória do líder Arsenal sobre o Manchester United por 3 a 2. No sábado, o Liverpool bateu o Tottenham por 2 a 1, o Manchester City venceu o Hull por 2 a 1, o Newcastle goleou o Brentford por 4 a 1 fora de casa e o Leeds fez 3 a 0 no Fulham. A próxima rodada é a do Boxing Day, no dia 26."
-      ],
-      "fontes": [
-        {
-          "n": "VAVEL — resultados da Premier League 2026/27",
-          "u": "https://www.vavel.com/en-us/data/premier-league/results/"
         }
       ]
     },
@@ -5901,29 +5931,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "stock-car-2027-arthur-leist-crown-racing-texaco",
-      "cat": "automobilismo",
-      "comp": "Stock Car",
-      "data": "2026-10-28",
-      "titulo": "Mercado 2027: Arthur Leist segue na Crown Racing com o apoio da Texaco",
-      "linha": "Terceiro colocado em 2025, piloto do Corolla Cross #81 renovou para a quarta temporada da parceria da marca com a equipe",
-      "corpo": [
-        "Arthur Leist continuará na Crown Racing na temporada 2027 da Stock Car, com o patrocínio da Texaco. Será o terceiro ano seguido do piloto com a marca e a quarta temporada da Texaco ao lado da equipe chefiada por William Lube.",
-        "A relação começou em 2023, no automobilismo virtual. Leist estreou na Stock Car em tempo integral em 2024, por outra equipe, e foi o melhor estreante do ano. Em 2025, já na Crown, conquistou seis pódios, com duas vitórias, além de uma pole, e terminou o campeonato em terceiro.",
-        "Em 2026, ao volante do Corolla Cross #81, o piloto somou dois pódios e pontuou em 17 das 19 corridas disputadas até o fim de outubro."
-      ],
-      "fontes": [
-        {
-          "n": "Band",
-          "u": "https://www.band.com.br/esportes/velocidade/stock-car/stock-car-texaco-renova-parceria-com-crown-racing-e-arthur-leist-para-2027"
-        },
-        {
-          "n": "Meio & Mensagem",
-          "u": "https://www.meioemensagem.com.br/marketing/bradesco-mantem-naming-rights-da-stock-car-em-2027"
-        }
-      ]
-    },
-    {
       "id": "relembre-campeoes-serie-c-2012-2026-fim-formato-20-clubes",
       "cat": "futebol",
       "comp": "Série C",
@@ -9314,8 +9321,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "serie-a-bologna-vira-fiorentina-1x3",
-    "laliga-rayo-vence-malaga-3x2-paco-lopez",
     "premier-arsenal-3x2-manchester-united-lanterna",
     "mundial-clubes-volei-2026-perugia-warta-final",
     "laliga-real-madrid-3x0-deportivo-mbappe-dois-gols",
@@ -9373,6 +9378,8 @@ window.PORTAL = {
     "premier-coventry-1x3-chelsea-joao-pedro-hat-trick",
     "nba-mavericks-117x109-suns-flagg-41-pontos-15-assistencias",
     "premier-crystal-palace-1x1-arsenal-havertz-disasi",
-    "nfl-panthers-16x6-steelers-cinco-interceptacoes-hubbard"
+    "nfl-panthers-16x6-steelers-cinco-interceptacoes-hubbard",
+    "athletico-confirma-luan-candido-ate-2028-garcia-ceara",
+    "nfl-jaguars-30x24-cowboys-lawrence-volta-afc-sul"
   ]
 };
