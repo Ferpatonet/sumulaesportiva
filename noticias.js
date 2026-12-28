@@ -1,30 +1,17 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-27T18:20:00-03:00",
+  "atualizado": "2026-12-27T21:20:00-03:00",
   "ticker": [
+    "Arsenal empata com o Crystal Palace por 1 a 1 e vê vantagem cair para quatro pontos",
     "João Pedro faz três gols, e o Chelsea vence o Coventry por 3 a 1",
+    "Panthers forçam cinco turnovers e batem os Steelers por 16 a 6",
+    "Rattler lança três touchdowns, e os Saints vencem os Cardinals por 41 a 16",
     "Manchester United bate o Forest por 2 a 0 e sai da zona de rebaixamento",
-    "Cooper Flagg anota 41 pontos e 15 assistências na virada dos Mavericks sobre os Suns",
-    "Bengals atropelam os Colts por 41 a 23 e chegam a dez vitórias na NFL",
     "Operário fecha pré-contrato com quatro reforços para o Paranaense 2027",
-    "Haaland e Doku dão vitória ao City por 2 a 1 sobre o Newcastle no Boxing Day",
     "Benfica x Sporting, clássico da 16ª rodada em Portugal, é na terça (29), às 17h45",
-    "Lazio fecha 2026 na liderança da Serie A italiana, cinco pontos à frente da Inter"
+    "Pedro Rei, do Joinville, é eleito o craque da Copa do Brasil de futsal"
   ],
   "agenda": [
-    {
-      "d": "27/12 · 18h25",
-      "t": "Chiefs x 49ers na semana 16 da NFL",
-      "nota": [
-        "Depois da derrota para os Patriots, o Kansas City Chiefs (9-5) recebe o San Francisco 49ers, que lidera a NFC com 13-1, no domingo, 27 de dezembro.",
-        "O jogo está marcado para 16h25 no horário de Nova York, 18h25 em Brasília. Os Chiefs perderam três dos últimos quatro jogos e já não alcançam o Denver Broncos na divisão Oeste da AFC."
-      ],
-      "rel": "nfl-patriots-23x20-chiefs-devito-hunter-henry",
-      "fonte": {
-        "n": "ESPN",
-        "u": "https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf"
-      }
-    },
     {
       "d": "29/12 · 17h45",
       "t": "Benfica x Sporting — clássico de Lisboa na Liga Portugal",
@@ -102,6 +89,124 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "premier-crystal-palace-1x1-arsenal-havertz-disasi",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-27",
+      "destaque": true,
+      "titulo": "Arsenal cede empate ao Crystal Palace no fim e vê vantagem na liderança cair para quatro pontos",
+      "linha": "Havertz abre o placar no segundo tempo, mas Disasi empata de cabeça em Selhurst Park",
+      "placar": {
+        "a": "Crystal Palace",
+        "pa": "1",
+        "b": "Arsenal",
+        "pb": "1",
+        "nota": "Premier League · 17ª rodada · 27/12 · Selhurst Park"
+      },
+      "corpo": [
+        "O Arsenal ficou no 1 a 1 com o Crystal Palace neste domingo (27), em Selhurst Park, em Londres, no jogo que fechou a 17ª rodada da Premier League. Depois de um primeiro tempo sem gols, marcado pelas defesas do goleiro Dean Henderson, Kai Havertz abriu o placar aos 26 minutos da etapa final, após lançamento de Martin Odegaard. O gol foi confirmado depois de revisão do VAR por um possível toque de mão.",
+        "O Palace reagiu dez minutos depois: Axel Disasi subiu mais alto que a defesa e cabeceou para a rede uma cobrança de falta de Daichi Kamada. Foi o nono jogo seguido do Arsenal sem terminar com a meta zerada, somando todas as competições.",
+        "Com o empate, o time de Mikel Arteta chega a 38 pontos e segue na ponta, agora quatro à frente do Manchester City, que tem 34. O Crystal Palace soma 13 pontos e continua na zona de rebaixamento, em 19º, à frente do Ipswich apenas no saldo de gols."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/soccer/report/_/gameId/401878735"
+        },
+        {
+          "n": "Bleacher Report",
+          "u": "https://bleacherreport.com/liveblogs/25549034-live-updates-scores-highlights-and-standings-premier-league-and-world-football-1227"
+        }
+      ]
+    },
+    {
+      "id": "nfl-panthers-16x6-steelers-cinco-interceptacoes-hubbard",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-27",
+      "titulo": "Panthers forçam cinco turnovers e vencem os Steelers por 16 a 6 em Pittsburgh",
+      "linha": "Chuba Hubbard passa das 120 jardas, e Carolina chega à terceira vitória seguida, com campanha de 9-6",
+      "placar": {
+        "a": "Panthers",
+        "pa": "16",
+        "b": "Steelers",
+        "pb": "6",
+        "nota": "NFL · semana 16 · 27/12 · Acrisure Stadium"
+      },
+      "corpo": [
+        "O Carolina Panthers venceu o Pittsburgh Steelers por 16 a 6 neste domingo (27), no Acrisure Stadium, pela semana 16 da NFL. A defesa visitante decidiu o jogo: foram cinco turnovers do ataque de Pittsburgh, com o titular Will Howard sofrendo quatro interceptações. O cornerback Mike Jackson ficou com duas delas.",
+        "No ataque, o running back Chuba Hubbard carregou a bola 27 vezes para 124 jardas e um touchdown, e o quarterback Bryce Young completou 18 de 34 passes para 172 jardas e um touchdown. Pelos Steelers, Drew Allar entrou com pouco mais de oito minutos no relógio, acertou seus seis passes e anotou o único touchdown da equipe em corrida de três jardas, mas também foi interceptado nos segundos finais. T.J. Watt teve dois sacks.",
+        "Os Panthers, que já haviam garantido o título da NFC Sul, venceram a terceira seguida e chegaram a 9-6. Os Steelers caíram para 8-6-1 na briga por vaga nos playoffs da AFC."
+      ],
+      "fontes": [
+        {
+          "n": "Pittsburgh Steelers",
+          "u": "https://www.steelers.com/news/steelers-fall-at-home-to-panthers-16-6"
+        },
+        {
+          "n": "Fox Sports",
+          "u": "https://www.foxsports.com/nfl/week-16-carolina-panthers-vs-pittsburgh-steelers-dec-27-2026-game-boxscore-11118"
+        }
+      ]
+    },
+    {
+      "id": "nfl-saints-41x16-cardinals-rattler-tres-td",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-27",
+      "titulo": "Rattler lança três touchdowns, e os Saints atropelam os Cardinals por 41 a 16",
+      "linha": "Audric Estime corre para dois touchdowns, e Julian Blackmon intercepta duas vezes no Superdome",
+      "placar": {
+        "a": "Cardinals",
+        "pa": "16",
+        "b": "Saints",
+        "pb": "41",
+        "nota": "NFL · semana 16 · 27/12 · Caesars Superdome"
+      },
+      "corpo": [
+        "O New Orleans Saints goleou o Arizona Cardinals por 41 a 16 neste domingo (27), no Caesars Superdome, diante de 70.076 torcedores, pela semana 16 da NFL. O quarterback Spencer Rattler completou 18 de 27 passes para 293 jardas e três touchdowns, sem interceptações, com passes para Jake Johnson (42 jardas), Alvin Kamara (24) e Chris Olave (6).",
+        "O running back Audric Estime somou 79 jardas em 15 corridas e marcou duas vezes, uma no primeiro e outra no último quarto. Na defesa, o safety Julian Blackmon interceptou duas vezes Carson Beck, que terminou com 15 de 32 passes, 146 jardas e três interceptações. Os pontos do Arizona vieram de três field goals de Chase Ryland, um deles de 62 jardas, e de um touchdown terrestre de Tyler Allgeier.",
+        "Os dois times já estão fora da briga pelos playoffs. Foi a segunda vitória seguida dos Saints na reta final da temporada regular."
+      ],
+      "fontes": [
+        {
+          "n": "theScore",
+          "u": "https://www.thescore.com/nfl/event/140810"
+        },
+        {
+          "n": "New Orleans Saints",
+          "u": "https://www.neworleanssaints.com/game-day/2026/reg-week16/cardinals-at-saints/box-score"
+        }
+      ]
+    },
+    {
+      "id": "futsal-pedro-rei-joinville-craque-copa-do-brasil-gala-cbfs",
+      "cat": "futsal",
+      "comp": "Copa do Brasil de Futsal",
+      "data": "2026-12-16",
+      "titulo": "Pedro Rei, do Joinville, é eleito o craque da Copa do Brasil de futsal na gala da CBFS",
+      "linha": "Ala foi artilheiro da competição com dez gols; Copagril e Aline levam os prêmios do torneio feminino",
+      "numero": {
+        "v": "10",
+        "l": "gols de Pedro Rei na Copa do Brasil 2026"
+      },
+      "corpo": [
+        "O ala Pedro Rei, do Joinville, foi escolhido o melhor jogador da Copa do Brasil de futsal de 2026 na gala de premiação da Confederação Brasileira de Futsal (CBFS), realizada na quarta-feira (16), em Foz do Iguaçu (PR), dentro do evento Mundo do Futsal Experience. Ele também terminou o torneio como artilheiro, com dez gols. O Joinville, campeão inédito diante do Minas, foi eleito a melhor equipe da competição.",
+        "No feminino, a paranaense Copagril, campeã da Copa do Brasil, levou o prêmio de melhor equipe, e a ala Aline foi a craque do torneio. A noite também premiou o Atlético Piauiense, campeão brasileiro, como melhor time do Campeonato Brasileiro, com o goleiro Lambão como craque e Deividy Hadson como melhor técnico.",
+        "Segundo a CBFS, a temporada 2026 teve 36 competições nacionais, 1.209 jogos e 428 clubes envolvidos. Como campeão da Copa do Brasil, o Joinville já está garantido na Supercopa de 2027."
+      ],
+      "fontes": [
+        {
+          "n": "CBFS",
+          "u": "https://cbfs.com.br/site/noticia_det.asp?cod=6306"
+        },
+        {
+          "n": "CBFS",
+          "u": "https://cbfs.com.br/site/noticia_det.asp?cod=5973"
+        }
+      ]
+    },
     {
       "id": "premier-coventry-1x3-chelsea-joao-pedro-hat-trick",
       "cat": "mundial",
@@ -370,7 +475,7 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Premier League",
       "data": "2026-12-26",
-      "destaque": true,
+      "destaque": false,
       "titulo": "Haaland e Doku decidem, e o Manchester City vence o Newcastle por 2 a 1 no Boxing Day",
       "linha": "Time de Maresca vira vice-líder da Premier League, a três pontos do Arsenal, que tem um jogo a menos",
       "placar": {
@@ -2028,40 +2133,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "nfl-lions-27x24-vikings-empatam-bears-nfc-norte",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-12-20",
-      "titulo": "Defesa decide, Lions vencem os Vikings por 27 a 24 e empatam com os Bears na liderança da NFC Norte",
-      "linha": "D.J. Reed devolve interceptação para touchdown no último quarto, e Andre Cisco sela a vitória a 33 segundos do fim",
-      "placar": {
-        "a": "Lions",
-        "pa": "27",
-        "b": "Vikings",
-        "pb": "24",
-        "nota": "NFL · semana 15 · Minneapolis"
-      },
-      "corpo": [
-        "O Detroit Lions venceu o Minnesota Vikings por 27 a 24 no domingo à noite, no U.S. Bank Stadium, em Minneapolis, e chegou a 11 vitórias e 3 derrotas. O lance que virou o jogo veio no primeiro passe de Kirk Cousins no quarto período: D.J. Reed interceptou e correu 32 jardas até a end zone. A 33 segundos do fim, numa terceira descida para 9 jardas, Andre Cisco interceptou outra bola longa e garantiu o resultado.",
-        "A defesa de Detroit ainda somou sete sacks. Jahmyr Gibbs, de volta após torcer o tornozelo, correu 133 jardas e marcou dois touchdowns; Jared Goff completou 19 de 26 passes para 167 jardas, sem turnovers. Cousins acertou 35 de 44 para 262 jardas e três touchdowns, mas perdeu 60 jardas em sacks. Os Lions perderam Amon-Ra St. Brown, com lesão nas costelas, no intervalo.",
-        "Como os Bears perderam para os Bills no sábado, Detroit e Chicago dividem agora a liderança da divisão Norte da NFC, com 11-3; os dois se enfrentam em Chicago daqui a duas semanas. Os Vikings caem para 10-4. Na próxima rodada, os Lions recebem os Giants e Minnesota pega Washington em casa."
-      ],
-      "fontes": [
-        {
-          "n": "AP / ClickOnDetroit",
-          "u": "https://www.clickondetroit.com/sports/2026/12/21/lions-defense-delivers-a-27-24-victory-over-the-vikings-to-force-a-tie-for-first-with-the-bears/"
-        },
-        {
-          "n": "US News (AP)",
-          "u": "https://www.usnews.com/news/sports/articles/2026-12-20/lions-defense-delivers-a-27-24-victory-over-the-vikings-to-force-a-tie-for-first-with-the-bears"
-        },
-        {
-          "n": "Fox Sports",
-          "u": "https://www.foxsports.com/live-blog/nfl/lions-vs-vikings-live-updates-score"
-        }
-      ]
-    },
-    {
       "id": "bundesliga-freiburg-2x1-stuttgart-hoffenheim-5x1-union",
       "cat": "mundial",
       "comp": "Bundesliga",
@@ -2146,93 +2217,6 @@ window.PORTAL = {
         {
           "n": "El Debate",
           "u": "https://www.eldebate.com/deportes/futbol/la-liga/20261220/asi-queda-clasificacion-liga-jornada-17-barca-paron-ocho-puntos-madrid_493809.html"
-        }
-      ]
-    },
-    {
-      "id": "nfl-panthers-45x20-bengals-bicampeoes-nfc-sul",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-12-20",
-      "titulo": "Bryce Young lança quatro touchdowns, Panthers atropelam os Bengals e são bicampeões da divisão Sul da NFC",
-      "linha": "Carolina vence por 45 a 20 e garante o título da divisão pela segunda temporada seguida",
-      "placar": {
-        "a": "Panthers",
-        "pa": "45",
-        "b": "Bengals",
-        "pb": "20",
-        "nota": "NFL · semana 15 · Charlotte"
-      },
-      "corpo": [
-        "O Carolina Panthers venceu o Cincinnati Bengals por 45 a 20, neste domingo, em Charlotte, e conquistou pela segunda temporada consecutiva o título da divisão Sul da Conferência Nacional (NFC). O quarterback Bryce Young completou 23 de 31 passes para 340 jardas e quatro touchdowns. O recebedor Tetairoa McMillan foi o principal alvo, com cinco recepções, 171 jardas e dois touchdowns, e o running back Chuba Hubbard passou das 100 jardas terrestres, com mais duas anotações.",
-        "Com a vitória, Carolina chega a oito vitórias e seis derrotas. Os Bengals caem para 9-5 e veem complicar a briga pelas primeiras posições da AFC. Na mesma rodada, o Jacksonville Jaguars também garantiu o bicampeonato da divisão Sul da AFC ao bater o Houston Texans por 16 a 10."
-      ],
-      "fontes": [
-        {
-          "n": "NFL.com",
-          "u": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
-        },
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nfl/schedule/_/week/15"
-        }
-      ]
-    },
-    {
-      "id": "nfl-jaguars-16x10-texans-bicampeoes-afc-sul",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-12-20",
-      "titulo": "Jaguars vencem os Texans por 16 a 10 e garantem o bicampeonato da divisão Sul da AFC",
-      "linha": "Jacksonville chega a dez vitórias; Houston cai para 5-9 e fica praticamente fora da briga",
-      "placar": {
-        "a": "Jaguars",
-        "pa": "16",
-        "b": "Texans",
-        "pb": "10",
-        "nota": "NFL · semana 15 · Houston"
-      },
-      "corpo": [
-        "O Jacksonville Jaguars derrotou o Houston Texans por 16 a 10, neste domingo, fora de casa, e assegurou pela segunda temporada seguida o título da divisão Sul da Conferência Americana (AFC). Em um jogo de poucos pontos, decidido pelas defesas, Jacksonville chegou a dez vitórias e quatro derrotas e já tem vaga garantida nos playoffs como campeão de divisão.",
-        "O Houston, com cinco vitórias e nove derrotas, vê as chances de pós-temporada praticamente acabarem. Ainda no domingo, o Green Bay Packers bateu o Miami Dolphins por 28 a 7, com dois passes para touchdown e uma corrida para touchdown de Jordan Love, e o New York Giants venceu o Cleveland Browns por 21 a 13, resultado que deixa o time de Nova York perto do título da divisão Leste da NFC."
-      ],
-      "fontes": [
-        {
-          "n": "NFL.com",
-          "u": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
-        },
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nfl/schedule/_/week/15"
-        }
-      ]
-    },
-    {
-      "id": "nfl-ravens-steelers-empatam-13x13-prorrogacao",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-12-20",
-      "titulo": "Ravens e Steelers empatam por 13 a 13 na prorrogação, e Pittsburgh amplia recorde de temporadas sem campanha negativa",
-      "linha": "Com o empate, os Steelers chegam à 23ª temporada seguida sem terminar com mais derrotas que vitórias",
-      "placar": {
-        "a": "Steelers",
-        "pa": "13",
-        "b": "Ravens",
-        "pb": "13",
-        "nota": "NFL · semana 15 · Pittsburgh · prorrogação"
-      },
-      "corpo": [
-        "Pittsburgh Steelers e Baltimore Ravens empataram por 13 a 13, neste domingo, em Pittsburgh, depois de uma prorrogação sem pontos, em um dos clássicos mais tradicionais da divisão Norte da AFC. Empates são raros na NFL, porque só acontecem quando ninguém vence no período extra.",
-        "Com o resultado, os Steelers vão a 8-5-1 e asseguram matematicamente a 23ª temporada consecutiva sem campanha negativa, recorde da liga. Os Ravens, com 4-9-1, seguem longe da zona de classificação. Em outros jogos da tarde, o New Orleans Saints venceu o Tampa Bay Buccaneers por 32 a 20, o Tennessee Titans bateu o Indianapolis Colts por 20 a 14 e o Atlanta Falcons superou o Washington Commanders por 22 a 21."
-      ],
-      "fontes": [
-        {
-          "n": "NFL.com",
-          "u": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
-        },
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nfl/schedule/_/week/15"
         }
       ]
     },
@@ -7023,10 +7007,10 @@ window.PORTAL = {
       "cat": "mundial",
       "nome": "Premier League 2026/27",
       "atualizado": "2026-12-27",
-      "nota": "Após os jogos de 26 e 27/12 da 17ª rodada; Arsenal e Crystal Palace têm um jogo a menos",
+      "nota": "Após a 17ª rodada completa, encerrada em 27/12",
       "fonte": {
-        "n": "VAVEL",
-        "u": "https://www.vavel.com/es/data/premier-league/resultados/"
+        "n": "ESPN",
+        "u": "https://www.espn.com/soccer/report/_/gameId/401878735"
       },
       "grupos": [
         {
@@ -7043,8 +7027,8 @@ window.PORTAL = {
             [
               "1",
               "Arsenal",
-              "37",
-              "16",
+              "38",
+              "17",
               "+14"
             ],
             [
@@ -7168,17 +7152,17 @@ window.PORTAL = {
             ],
             [
               "19",
+              "Crystal Palace",
+              "13",
+              "17",
+              "-16"
+            ],
+            [
+              "20",
               "Ipswich Town",
               "13",
               "17",
               "-17"
-            ],
-            [
-              "20",
-              "Crystal Palace",
-              "12",
-              "16",
-              "-16"
             ]
           ]
         }
@@ -9330,8 +9314,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "f1-rafael-camara-ultrapassagem-do-ano-fia",
-    "endrick-real-madrid-fecha-porta-janeiro",
     "serie-a-bologna-vira-fiorentina-1x3",
     "laliga-rayo-vence-malaga-3x2-paco-lopez",
     "premier-arsenal-3x2-manchester-united-lanterna",
@@ -9389,6 +9371,8 @@ window.PORTAL = {
     "vitoria-acerta-lateral-samuel-xavier-fluminense-2027",
     "nfl-bengals-41x23-colts-perine-tres-interceptacoes",
     "premier-coventry-1x3-chelsea-joao-pedro-hat-trick",
-    "nba-mavericks-117x109-suns-flagg-41-pontos-15-assistencias"
+    "nba-mavericks-117x109-suns-flagg-41-pontos-15-assistencias",
+    "premier-crystal-palace-1x1-arsenal-havertz-disasi",
+    "nfl-panthers-16x6-steelers-cinco-interceptacoes-hubbard"
   ]
 };
