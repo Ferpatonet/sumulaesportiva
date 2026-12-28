@@ -1,6 +1,6 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-28T06:30:00-03:00",
+  "atualizado": "2026-12-28T12:20:00-03:00",
   "ticker": [
     "Lawrence volta, e os Jaguars batem os Cowboys por 30 a 24 no Sunday Night Football",
     "Athletico oficializa o defensor Luan Cândido, ex-Vitória, até 2028",
