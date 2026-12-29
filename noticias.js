@@ -1,15 +1,15 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-28T21:03:00-03:00",
+  "atualizado": "2026-12-29T06:08:00-03:00",
   "ticker": [
+    "Gibbs marca dois TDs, e os Lions batem os Giants por 17 a 10 no Monday Night",
+    "Grêmio anuncia o centroavante João Klauss, ex-LA Galaxy, por duas temporadas",
+    "Celtics vencem os Cavaliers por 134 a 120 e chegam a 12 vitórias seguidas",
+    "Wolves derrotam os Nuggets em Denver por 113 a 101",
+    "Benfica x Sporting fecham a 16ª rodada da Liga Portugal nesta terça, às 17h45",
+    "Dakar 2027 larga em Portimão no dia 9; Lucas Moraes vai com o número 223",
     "Cruzeiro aceita novo empréstimo, e Gabigol deve seguir no Santos em 2027",
-    "Botafogo supera o Peñarol e acerta com o lateral argentino Gastón Benedetti",
-    "Reaves faz 40 pontos, e Lakers batem os Grizzlies por 110 a 98",
-    "Sem Wembanyama, Spurs acertam 22 bolas de três e massacram os Hawks",
-    "Maxey anota 39 e 76ers vencem os Clippers por 119 a 117",
-    "Bahia oficializa o zagueiro Wagner Leonardo, ex-capitão do Vitória, até 2028",
-    "Lawrence volta, e os Jaguars batem os Cowboys por 30 a 24",
-    "Arsenal empata com o Crystal Palace e vê vantagem cair para quatro pontos"
+    "Bahia oficializa o zagueiro Wagner Leonardo até 2028"
   ],
   "agenda": [
     {
@@ -102,6 +102,189 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "nfl-lions-17x10-giants-gibbs-dois-td-monday-night",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-28",
+      "titulo": "Gibbs marca dois touchdowns, e os Lions seguram os Giants por 17 a 10 no Monday Night Football",
+      "linha": "Detroit chega a 12-3, empata com o Chicago no topo da NFC Norte e leva o duelo direto da próxima semana para a decisão da divisão",
+      "placar": {
+        "a": "Lions",
+        "pa": "17",
+        "b": "Giants",
+        "pb": "10",
+        "nota": "NFL · Monday Night Football · 28/12 · Ford Field, Detroit"
+      },
+      "corpo": [
+        "O Detroit Lions venceu o New York Giants por 17 a 10 na noite desta segunda-feira (28), no Ford Field, no jogo que fechou a rodada da NFL. Jahmyr Gibbs foi o nome do primeiro tempo, com dois touchdowns que colocaram Detroit em vantagem de 14 a 0 no intervalo. No último quarto, J.J. McCarthy achou Isaiah Likely num passe de 40 jardas para o touchdown dos Giants, Ben Sauls ainda diminuiu com um field goal de 44 jardas, e Jake Bates respondeu com um chute de 37 jardas para os Lions.",
+        "A defesa de Detroit pressionou McCarthy ao longo da noite e segurou a reação no fim: a última jogada dos Giants foi um Hail Mary incompleto de Jameis Winston. Os Lions jogaram sem o defensive end Aidan Hutchinson e o linebacker Jack Campbell e perderam o safety Brian Branch, que saiu com lesão nas costas e passou por avaliação de concussão depois de um choque com McCarthy no fim do primeiro tempo.",
+        "Com a vitória, Detroit chega a 12-3 e iguala o Chicago Bears na liderança da NFC Norte, justamente o adversário da próxima rodada. Os Giants caem para 8-6-1, e a derrota mantém o Washington Commanders vivo na briga pela NFC Leste: o time da capital está um jogo atrás e leva vantagem no confronto direto."
+      ],
+      "fontes": [
+        {
+          "n": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nfl/live/giants-lions-score-live-updates-highlights-stats-week-16-monday-night-football-235213555.html"
+        },
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nfl/recap/_/gameId/401873155"
+        },
+        {
+          "n": "CBS Sports",
+          "u": "https://www.cbssports.com/nfl/gametracker/boxscore/NFL_20261228_NYG@DET/"
+        }
+      ],
+      "destaque": true
+    },
+    {
+      "id": "gremio-anuncia-joao-klauss-ex-la-galaxy-duas-temporadas",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-28",
+      "titulo": "Grêmio anuncia o centroavante João Klauss, ex-LA Galaxy, para substituir Carlos Vinícius",
+      "linha": "Formado no clube, atacante de 29 anos volta a Porto Alegre com contrato de duas temporadas depois de dez anos rodando pela Europa e pelos Estados Unidos",
+      "corpo": [
+        "O Grêmio anunciou nesta segunda-feira (28) a contratação do centroavante João Klauss, de 29 anos, que estava livre no mercado depois de deixar o Los Angeles Galaxy, dos Estados Unidos. O acordo vale por duas temporadas. O jogador chega para ocupar a vaga de Carlos Vinícius, negociado com o Vasco.",
+        "Revelado nas categorias de base do próprio Grêmio, Klauss construiu a carreira longe do Brasil: passou por Hoffenheim, da Alemanha, HJK, da Finlândia, LASK, da Áustria, Standard Liège e Sint-Truiden, da Bélgica, e St. Louis City e LA Galaxy, na MLS. Pelo Galaxy, fez 11 gols e deu duas assistências em 23 partidas na última temporada.",
+        "No elenco tricolor, ele vai disputar posição com o dinamarquês Martin Braithwaite e com Matheus Nascimento. Klauss é o segundo reforço do Grêmio para 2027, depois do zagueiro Bruno Rodrigues."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-segunda-feira-28-12.html"
+        },
+        {
+          "n": "Itatiaia",
+          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-sul/gremio/substituto-de-carlos-vinicius-gremio-fecha-com-reforco-e-reabre-disputa-no-ataque/"
+        },
+        {
+          "n": "Revista Oeste",
+          "u": "https://revistaoeste.com/esporte/atacante-mls-contratado-gremio-lugar-carlos-vinicius/"
+        }
+      ]
+    },
+    {
+      "id": "nba-celtics-134x120-cavaliers-12-vitorias-seguidas-wolves-nuggets",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-28",
+      "titulo": "Celtics batem os Cavaliers por 134 a 120 e chegam a 12 vitórias seguidas; Wolves vencem em Denver",
+      "linha": "Boston segue embalado em casa, e Minnesota derrota os Nuggets por 113 a 101 fora de casa",
+      "placar": {
+        "a": "Celtics",
+        "pa": "134",
+        "b": "Cavaliers",
+        "pb": "120",
+        "nota": "NBA · temporada regular · 28/12 · TD Garden, Boston"
+      },
+      "corpo": [
+        "O Boston Celtics venceu o Cleveland Cavaliers por 134 a 120 nesta segunda-feira (28), no TD Garden, e chegou à 12ª vitória consecutiva na temporada. O time entrou em quadra com 23 vitórias e oito derrotas, uma das melhores campanhas da liga, e 13-2 como mandante. Do outro lado, os Cavaliers, que já vinham abaixo de 50% de aproveitamento, somaram mais um tropeço longe de casa.",
+        "Na mesma noite, o Minnesota Timberwolves foi a Denver e derrotou o Nuggets por 113 a 101. Os Wolves, que já tinham 11 vitórias e quatro derrotas como visitantes antes do jogo, abriram vantagem sobre um rival direto na briga pelas primeiras posições da Conferência Oeste."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nba/recap?gameId=401910208"
+        },
+        {
+          "n": "NBA.com",
+          "u": "https://www.nba.com/game/cle-vs-bos-0022600459"
+        },
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nba/recap?gameId=401910210"
+        }
+      ]
+    },
+    {
+      "id": "dakar-2027-guia-portimao-marrakech-lucas-moraes-223",
+      "cat": "automobilismo",
+      "comp": "Rally Dakar",
+      "data": "2026-12-24",
+      "titulo": "Dakar 2027: prólogo em Portimão no dia 9, 12 etapas e chegada em Marrakech; Lucas Moraes larga com o 223",
+      "linha": "Rali volta à África depois de 20 anos; brasileiro estreia o Aston Martin Dreadnought ao lado de Fernando Alonso e Sébastien Loeb",
+      "corpo": [
+        "O Rally Dakar 2027 começa com o prólogo no sábado, 9 de janeiro, em Portimão, no Algarve português, e o tempo dessa prova curta define a ordem de largada da primeira etapa. No domingo (10), a etapa 1 sai e chega em Portimão. Depois, a caravana faz a travessia para o Marrocos, com um dia de deslocamento até Bouarfa, sem trecho cronometrado, e a disputa recomeça no dia 12. O dia de descanso será em Agadir, em 17 de janeiro, e a chegada está marcada para Marrakech, no dia 23, ao fim da 12ª etapa.",
+        "O principal nome brasileiro é Lucas Moraes, campeão mundial de rali-raide em 2025 e terceiro colocado nos carros na estreia no Dakar, em 2023. Ele correrá com o número 223 na lista provisória, ao lado do navegador espanhol Pablo Moreno, pela equipe da Aston Martin, que apresentou em 21 de dezembro o AMR Dreadnought, protótipo construído pela Prodrive. Os companheiros de time são Fernando Alonso e Sébastien Loeb. Será a quinta participação do brasileiro no rali.",
+        "No Brasil, a prova pode ser acompanhada pelo Race Center do site oficial do Dakar e pelo aplicativo gratuito da organização, com tempos ao vivo, além de resumos diários no canal oficial do rali no YouTube."
+      ],
+      "fontes": [
+        {
+          "n": "Portal IN",
+          "u": "https://www.portalin.com.br/in-road/guia-dakar-2027-como-funciona-a-prova-e-onde-acompanhar/"
+        },
+        {
+          "n": "Brazil Journal",
+          "u": "https://braziljournal.com/o-brasileiro-da-aston-martin-no-rally-dakar"
+        },
+        {
+          "n": "Portal IN",
+          "u": "https://www.portalin.com.br/in-road/aston-martin-apresenta-o-carro-de-lucas-moraes-para-a-estreia-da-marca-no-dakar-2027/"
+        }
+      ]
+    },
+    {
+      "id": "stock-light-2027-paranaense-firas-fahs-sg28-racing",
+      "cat": "automobilismo",
+      "comp": "Stock Light",
+      "data": "2026-12-21",
+      "titulo": "Mercado 2027: paranaense Firás Fahs volta à SG28 Racing para a Stock Light",
+      "linha": "Equipe fecha trio com Gabriel Robe e Matheus Morgatto; temporada abre em abril, em Interlagos, com o novo carro Audace SLG01",
+      "corpo": [
+        "A SG28 Racing confirmou o paranaense Firás Fahs como piloto para a temporada 2027 da Stock Light, a categoria de acesso da Stock Car. É um retorno: Fahs já havia defendido a equipe antes de passar por outras categorias e disputou quatro etapas em 2026.",
+        "O time terá ainda Gabriel Robe e Matheus Morgatto, campeão mundial de kart. A abertura do campeonato está prevista para o início de abril de 2027, no Autódromo José Carlos Pace, em Interlagos.",
+        "A Stock Light estreia em 2027 o Audace SLG01, carro de tração traseira com motor V8 de 450 cavalos e 500 Nm de torque, rotação máxima de 5.700 rpm e câmbio sequencial de seis marchas da Hewland."
+      ],
+      "fontes": [
+        {
+          "n": "ABC do ABC",
+          "u": "https://abcdoabc.com.br/stock-light-firas-fahs-equipe-sg28-racing-2027/"
+        }
+      ]
+    },
+    {
+      "id": "f4-italiana-2027-toniolo-bartelle-trident",
+      "cat": "automobilismo",
+      "comp": "F4 Italiana",
+      "data": "2026-12-19",
+      "titulo": "F4 Italiana 2027: curitibano Augustus Toniolo renova com a Trident, que também terá o gaúcho Pedro Paulo Bartelle",
+      "linha": "Dupla brasileira faz a temporada completa na Itália, com Winter Series em janeiro e estreia do campeonato em maio, em Misano",
+      "corpo": [
+        "A Trident terá dois brasileiros na Fórmula 4 Italiana em 2027. O curitibano Augustus Toniolo renovou para a segunda temporada com a equipe e, além do campeonato italiano, vai disputar a Fórmula Winter Series e o E4 Championship. Em 2026, ele conseguiu o primeiro top 10 na F4 Italiana em Imola, onde também venceu na sua classe, e emendou nove chegadas seguidas entre os dez primeiros, com pódios de classe em Misano e Mugello. No E4, foi segundo em Monza e marcou uma pole na geral.",
+        "O outro reforço é Pedro Paulo Bartelle, gaúcho de 16 anos, que fará sua primeira temporada completa de F4. Em 2026 ele trocou o kart pelos monopostos, testou na Itália e correu as duas últimas etapas da F4 Brasil, em Interlagos, pela TMG, com um sétimo lugar como melhor resultado. A programação prevê pelo menos 45 corridas no ano.",
+        "O calendário começa com a Winter Series no Estoril, de 21 a 24 de janeiro. A F4 Italiana abre em Misano, de 7 a 9 de maio, e termina em 10 de outubro, em Barcelona, depois de sete etapas."
+      ],
+      "fontes": [
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://www.gazetaesportiva.com/automobilismo/destaque-brasileiro-na-europa-augustus-toniolo-renova-com-a-trident-e-disputa-f4-italiana-em-2027/"
+        },
+        {
+          "n": "Portal IN",
+          "u": "https://www.portalin.com.br/in-road/pedro-paulo-bartelle-formula-4-italiana-2027/"
+        }
+      ]
+    },
+    {
+      "id": "bundesliga-numeros-pausa-inverno-leverkusen-schick-fellhauer",
+      "cat": "mundial",
+      "comp": "Bundesliga",
+      "data": "2026-12-24",
+      "titulo": "Balanço do 1º turno da Bundesliga: Leverkusen lidera na pausa, Schick tem 14 gols e Fellhauer fez o gol mais rápido da história",
+      "linha": "Números da liga alemã até a 14ª rodada incluem os 100 gols de Kane e a pior campanha da história do Gladbach",
+      "corpo": [
+        "A Bundesliga chegou à pausa de inverno com o Bayer Leverkusen na liderança, a quinta vez que o clube termina o ano no topo da tabela. O Bayern, quarto colocado, está a apenas dois pontos. O balanço oficial da liga, publicado na véspera de Natal, reúne os números da temporada 2026/27 até a 14ª rodada.",
+        "O artilheiro é o tcheco Patrik Schick, com 14 gols. Harry Kane, do Bayern, atingiu a marca de 100 gols na Bundesliga na quarta rodada, em apenas 98 jogos. O recorde mais curioso é de Robin Fellhauer, que marcou cerca de oito segundos após o apito inicial de Augsburg x Bayern, na quinta rodada: o gol mais rápido da história da competição.",
+        "Na outra ponta, o Borussia Mönchengladbach soma uma vitória e seis pontos em 14 rodadas, as piores marcas do clube nessa altura do campeonato. A estreante Elversberg marcou seus primeiros gols na elite já na rodada de abertura."
+      ],
+      "fontes": [
+        {
+          "n": "Bundesliga.com",
+          "u": "https://www.bundesliga.com/de/bundesliga/news/bundesliga-zahlen-saison-winterpause-rekorde-jubilaen-serien-statistiken-40534"
+        }
+      ]
+    },
     {
       "id": "santos-encaminha-novo-emprestimo-gabigol-cruzeiro-2027",
       "cat": "futebol",
@@ -301,7 +484,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Athletico",
       "data": "2026-12-27",
-      "destaque": true,
       "titulo": "Athletico oficializa Luan Cândido até 2028 e empresta Alejandro García ao Ceará",
       "linha": "Defensor de 25 anos, campeão da Copa do Nordeste pelo Vitória, se apresenta no CT do Caju em 4 de janeiro",
       "numero": {
@@ -326,7 +508,8 @@ window.PORTAL = {
           "n": "Boca",
           "u": "https://boca.com.br/esportes/futebol/athletico-pr-reforca-defesa-dantas-luan-candido-2027"
         }
-      ]
+      ],
+      "destaque": true
     },
     {
       "id": "coritiba-fabinho-deixa-clube-vila-nova-2027",
@@ -435,8 +618,7 @@ window.PORTAL = {
           "n": "Bleacher Report",
           "u": "https://bleacherreport.com/liveblogs/25549034-live-updates-scores-highlights-and-standings-premier-league-and-world-football-1227"
         }
-      ],
-      "destaque": true
+      ]
     },
     {
       "id": "nfl-panthers-16x6-steelers-cinco-interceptacoes-hubbard",
@@ -707,33 +889,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "sao-paulo-encaminha-kanu-zagueiro-bahia-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-24",
-      "titulo": "São Paulo encaminha a contratação do zagueiro Kanu, do Bahia, para 2027",
-      "linha": "Defensor de 29 anos deve assinar por duas temporadas; anúncio fica para depois da posse do novo presidente, em 1º de janeiro",
-      "numero": {
-        "v": "2",
-        "l": "temporadas de contrato previstas"
-      },
-      "corpo": [
-        "O São Paulo está perto de fechar com o zagueiro Kanu, de 29 anos, que defende o Bahia. As bases salariais com o jogador já estão acertadas, e os clubes acertam os últimos detalhes da transferência. A ideia é um vínculo de duas temporadas no Morumbis.",
-        "Pelo que foi divulgado, o pagamento ao Bahia será feito de forma progressiva, com parcelas ligadas a metas esportivas, e o clube baiano seguirá com uma porcentagem dos direitos econômicos do defensor, que tem contrato em Salvador até dezembro de 2027. Kanu chegou ao Bahia emprestado pelo Botafogo em 2023 e depois foi comprado em definitivo.",
-        "Se confirmado, Kanu será o segundo reforço do São Paulo para 2027, depois do também zagueiro Patrick, ex-Novorizontino. Os anúncios oficiais devem ficar para depois de 1º de janeiro, quando Marcelo Portugal Gouvêa assume a presidência do clube."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/sao-paulo/sao-paulo-encaminha-contratacao-de-kanu-zagueiro-do-bahia.html"
-        },
-        {
-          "n": "Imirante",
-          "u": "https://m.imirante.com/esporte/brasil/2026/12/24/paulo-encaminha-contratacao-zagueiro-kanu-bahia"
-        }
-      ]
-    },
-    {
       "id": "vitoria-acerta-lateral-samuel-xavier-fluminense-2027",
       "cat": "futebol",
       "comp": "Série A",
@@ -874,40 +1029,6 @@ window.PORTAL = {
         {
           "n": "The Nation",
           "u": "https://www.nation.com.pk/26-Dec-2026/aston-villa-beat-leeds-2-0-move-premier-league-top-five"
-        }
-      ]
-    },
-    {
-      "id": "nba-76ers-126x104-lakers-natal-lebron-volta-los-angeles",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-25",
-      "titulo": "Na volta de LeBron a Los Angeles, 76ers atropelam os Lakers por 126 a 104 no Natal",
-      "linha": "LeBron faz 24 pontos, 12 rebotes e 6 assistências e amplia recordes de Natal; Lakers jogam sem Doncic e perdem a segunda seguida",
-      "placar": {
-        "a": "76ers",
-        "pa": "126",
-        "b": "Lakers",
-        "pb": "104",
-        "nota": "NBA · Natal · 25/12 · Crypto.com Arena"
-      },
-      "corpo": [
-        "O Philadelphia 76ers venceu o Los Angeles Lakers por 126 a 104 no dia de Natal, na Crypto.com Arena, em Los Angeles, em um jogo marcado pelo reencontro de LeBron James com o antigo time. Agora em Philadelphia, LeBron terminou com 24 pontos, 12 rebotes e 6 assistências, acertando 57% dos arremessos. Tyrese Maxey foi o cestinha dos visitantes, com 29 pontos.",
-        "Os Lakers jogaram sem Luka Doncic, que deixou o jogo contra o Denver na quarta-feira no terceiro quarto. Austin Reaves fez 25 pontos, 7 rebotes e 6 assistências, e Quentin Grimes somou 18, 14 deles no primeiro período. O Philadelphia dominou os contra-ataques (34 a 6 em pontos de transição) e se aproveitou de 19 desperdícios de bola do adversário. Foi a segunda derrota seguida dos Lakers.",
-        "LeBron, que completa 42 anos em 30 de dezembro, disputou seu 21º jogo de Natal, recorde da NBA, e passou Oscar Robertson em assistências e Russell Westbrook em roubos de bola na data. No último quarto, ele chegou a ficar em quadra ao mesmo tempo que o filho, Bronny James, que defende os Lakers."
-      ],
-      "fontes": [
-        {
-          "n": "NBA.com",
-          "u": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
-        },
-        {
-          "n": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nba/articles/lakers-routed-sixers-christmas-day-004526290.html"
-        },
-        {
-          "n": "USA Today / Central Oregon Daily",
-          "u": "https://www.centraloregondaily.com/sports/nba-on-christmas-winners-losers-lebron-shines-in-la-return-steph-curry-warriors-stumble/article_6c841502-271d-5f5f-9d37-6ecd56f996ae.html"
         }
       ]
     },
@@ -1448,33 +1569,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "nba-anthony-edwards-retorno-janeiro-timberwolves",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-24",
-      "titulo": "Anthony Edwards mira volta aos Timberwolves entre meados e o fim de janeiro",
-      "linha": "Astro operou o joelho direito em outubro; Minnesota é quarto no Oeste mesmo sem ele",
-      "numero": {
-        "v": "21-10",
-        "l": "campanha dos Timberwolves"
-      },
-      "corpo": [
-        "Anthony Edwards tem prazo para voltar. Segundo o jornalista Shams Charania, da ESPN, o astro do Minnesota Timberwolves planeja retornar às quadras entre a metade e o fim de janeiro. Ele passou por uma artroscopia no joelho direito no fim de outubro, depois de sentir inchaço e incômodo, e a previsão inicial era de cerca de dois meses de recuperação.",
-        "Mesmo sem seu principal jogador, Minnesota soma 21 vitórias e 10 derrotas e ocupa o quarto lugar da Conferência Oeste. Antes de parar, Edwards havia marcado 47 pontos contra o Cleveland.",
-        "O time ainda deve ganhar outro reforço: o armador Donte DiVincenzo, que rompeu o tendão de Aquiles na temporada passada, está previsto para estrear em 2026/27 no jogo de Natal contra o Oklahoma City Thunder."
-      ],
-      "fontes": [
-        {
-          "n": "Yahoo Sports / ClutchPoints",
-          "u": "https://sports.yahoo.com/nba/articles/timberwolves-superstar-anthony-edwards-could-203609633.html"
-        },
-        {
-          "n": "CBS Sports",
-          "u": "https://cbssports.com/nba/news/2026-nba-christmas-day-schedule-rankings"
-        }
-      ]
-    },
-    {
       "id": "america-rn-futsal-crystiano-roberto-tecnico-2027-lnf",
       "cat": "futsal",
       "comp": "LNF",
@@ -1889,37 +1983,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "novorizontino-oficializa-eduardo-ex-mirassol-serie-a-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-22",
-      "titulo": "Novorizontino oficializa Eduardo e Neto Moura, ambos ex-Mirassol, para a estreia na Série A",
-      "linha": "Meia de 37 anos assina até dezembro de 2027; volante de 30 anos chega após não renovar com o Mirassol",
-      "numero": {
-        "v": "11",
-        "l": "gols de Eduardo pelo Mirassol em 2026"
-      },
-      "corpo": [
-        "O Grêmio Novorizontino oficializou nesta terça-feira (22) a contratação do meio-campista Eduardo, de 37 anos, que defendeu o Mirassol em 2026. O contrato vale até dezembro de 2027, temporada em que o clube do interior paulista vai disputar a Série A do Campeonato Brasileiro pela primeira vez na história.",
-        "Eduardo teve um ano produtivo no Mirassol: marcou oito gols no Brasileirão, dois na Libertadores e um no Campeonato Paulista. Ex-Botafogo, ele é o sétimo reforço anunciado pelo Novorizontino, campeão da Série B de 2026, para a temporada de estreia na elite.",
-        "Mais tarde, o clube também confirmou o volante Neto Moura, de 30 anos, outro ex-Mirassol. O contrato dele com o time de Mirassol terminou em dezembro sem acordo financeiro para a renovação. O Novorizontino estreia em 2027 no Paulistão, contra o Corinthians, em 10 de janeiro, e também disputa a Copa do Brasil."
-      ],
-      "fontes": [
-        {
-          "n": "Futebol Interior",
-          "u": "https://www.futebolinterior.com.br/novorizontino-oficializa-contratacao-de-meia-ex-mirassol/"
-        },
-        {
-          "n": "Terra",
-          "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/novorizontino-anuncia-setimo-reforco-para-serie-a-2027-veja-lista,58d2871dd7b3a542a2da24872329ca6eugfbbnkx.html"
-        },
-        {
-          "n": "Região Noroeste",
-          "u": "https://regiaonoroeste.com/novorizontino-anuncia-contratacao-do-volante-neto-moura-ex-mirassol-para-a-temporada-2027"
-        }
-      ]
-    },
-    {
       "id": "sport-oficializa-fabio-matias-tecnico-serie-b-2027",
       "cat": "futebol",
       "comp": "Série B",
@@ -2031,36 +2094,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "nfl-patriots-23x20-chiefs-devito-hunter-henry",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-12-21",
-      "titulo": "DeVito acha Hunter Henry a 8 segundos do fim, e Patriots surpreendem os Chiefs em Kansas City",
-      "linha": "Vitória por 23 a 20 deixa New England com 8-6 e na sétima vaga da AFC; Chiefs perdem a chance de alcançar os Broncos",
-      "placar": {
-        "a": "Patriots",
-        "pa": "23",
-        "b": "Chiefs",
-        "pb": "20",
-        "nota": "NFL · semana 15 · Monday Night Football · Arrowhead Stadium"
-      },
-      "corpo": [
-        "O New England Patriots venceu o Kansas City Chiefs por 23 a 20, na noite desta segunda-feira, no Arrowhead Stadium, no jogo que fechou a semana 15 da NFL. Reserva de Drake Maye, que está fora por lesão na fíbula, o quarterback Tommy DeVito comandou a campanha decisiva e lançou para o tight end Hunter Henry anotar o touchdown da vitória, de 9 jardas, com apenas 8 segundos no relógio.",
-        "A jogada nasceu de uma aposta frustrada dos Chiefs: com cerca de 1min34 restando, Kansas City tentou converter uma quarta descida para uma jarda e parou na defesa, num passe de Patrick Mahomes para Travis Kelce desviado pelo linebacker Darius Muasau. DeVito terminou com 23 de 36 passes, 255 jardas, dois touchdowns e nenhuma interceptação. Mahomes completou só 13 de 27, para 109 jardas; o running back Kenneth Walker III anotou os dois touchdowns dos Chiefs.",
-        "Com a vitória, os Patriots chegam a 8-6 e ocupam a sétima vaga da AFC pelo critério de desempate com os Browns. Os Chiefs caem para 9-5, perderam três dos últimos quatro jogos e deram adeus à briga pelo título da divisão Oeste com o Denver Broncos (11-3). Kelce, mesmo na derrota, virou o primeiro jogador da história da liga com 800 jardas recebidas em 13 temporadas seguidas."
-      ],
-      "fontes": [
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf"
-        },
-        {
-          "n": "NBC Boston",
-          "u": "https://www.nbcboston.com/news/sports/nfl/chiefs-patriots-score-devito-mahomes-kelce-walker/4067083/"
-        }
-      ]
-    },
-    {
       "id": "premier-aston-villa-vence-chelsea-2x0-alysson",
       "cat": "mundial",
       "comp": "Premier League",
@@ -2125,29 +2158,6 @@ window.PORTAL = {
         {
           "n": "Brasileirão",
           "u": "https://www.brasileirao.com.br/famalicao-porto-pos-jogo-gols"
-        }
-      ]
-    },
-    {
-      "id": "tiago-nunes-tigres-clausura-2027",
-      "cat": "futebol",
-      "comp": "Athletico",
-      "data": "2026-12-20",
-      "titulo": "Campeão da Sul-Americana com o Athletico, Tiago Nunes é o novo técnico do Tigres, do México",
-      "linha": "Clube de Monterrey oficializa o treinador gaúcho para o Clausura 2027; estreia será em 9 de janeiro, contra o Santos Laguna",
-      "corpo": [
-        "O Tigres, um dos clubes mais tradicionais do México, anunciou no domingo (20) a contratação de Tiago Nunes como técnico do time principal para o Clausura 2027. O treinador brasileiro chegou a Monterrey no mesmo dia, e a oficialização foi reforçada pelo clube nas redes sociais nesta segunda-feira.",
-        "Tiago Nunes ganhou projeção nacional no Athletico, com quem conquistou a Copa Sul-Americana de 2018. Depois, passou por Corinthians, Grêmio e Botafogo no Brasil e trabalhou no Sporting Cristal, do Peru, na Universidad Católica, do Chile, e na LDU, do Equador, que levou à semifinal da Libertadores de 2025.",
-        "O desafio no México é recuperar um time que terminou o Apertura 2026 apenas em 15º lugar, com um dos ataques menos eficientes do torneio. O Tigres estreia no Clausura em 9 de janeiro, em casa, contra o Santos Laguna. O prazo do contrato não foi divulgado."
-      ],
-      "fontes": [
-        {
-          "n": "Infobae / EFE",
-          "u": "https://www.infobae.com/espana/agencias/2026/12/21/el-brasileno-tiago-nunes-nuevo-entrenador-del-tigres-uanl-mexicano/"
-        },
-        {
-          "n": "Gazeta Esportiva",
-          "u": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-segunda-feira-21-de-dezembro/"
         }
       ]
     },
@@ -6272,33 +6282,6 @@ window.PORTAL = {
           "u": "https://formula1.com/en/latest/article/f2-dunne-crowned-2026-champion-as-ugochukwu-claims-maiden-f2-win.2iTJdVJ39NKfwgdOLUx32k"
         }
       ]
-    },
-    {
-      "id": "balanco-2026-sertoes-lucas-moraes-tetracampeao",
-      "cat": "automobilismo",
-      "comp": "Sertões",
-      "data": "2026-08-30",
-      "titulo": "Balanço 2026 do Sertões: Lucas Moraes conquista o tetra nos carros e Bruno Crivilin vence nas motos",
-      "linha": "Campeão mundial de rally-raid venceu seis das oito especiais e terminou mais de 26 minutos à frente de Marcelo Gastaldi.",
-      "numero": {
-        "v": "4º",
-        "l": "título de Lucas Moraes no Sertões"
-      },
-      "corpo": [
-        "Lucas Moraes foi o campeão dos carros no Sertões 2026, encerrado em 30 de agosto, em Goiânia. Ao lado do navegador Kaique Bentivoglio, da MEM Motorsport, o atual campeão mundial de rally-raid chegou ao quarto título na prova, com tempo total de 36h10min11s. A dupla venceu seis das oito especiais e terminou mais de 26 minutos à frente de Marcelo Gastaldi e Cadu Sachs. Flávio Lunardi e Fred Budtekevitz completaram o pódio.",
-        "Nas motos, Bruno Crivilin, da Honda Racing, conquistou seu primeiro título do Sertões, com 37h10min43s, à frente do português Martim Ventura e de Guilherme Bissoto. Nos UTVs, venceram Deni Nascimento e Gunnar Dums, da Bompack Racing. A categoria Production, novidade em 2026, ficou com João Carlos Cardoso e Frederico Zettel.",
-        "A edição teve oito dias de competição, com cerca de 4 mil km de percurso, passando por Goiás, Tocantins, Bahia e Maranhão, incluindo as dunas do Jalapão."
-      ],
-      "fontes": [
-        {
-          "n": "O Hoje",
-          "u": "https://ohoje.com/2026/08/31/rally-dos-sertoes-2026-termina-em-goiania-e-define-campeoes/"
-        },
-        {
-          "n": "Tribuna do Sertão",
-          "u": "https://tribunadosertao.com.br/vida-esportiva/2026/08/30/970015-campeao-mundial-lucas-moraes-conquista-o-rally-dos-sertoes-2026"
-        }
-      ]
     }
   ],
   "tabelas": [
@@ -9308,7 +9291,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "laliga-real-madrid-3x0-deportivo-mbappe-dois-gols",
     "nfl-panthers-45x20-bengals-bicampeoes-nfc-sul",
     "corinthians-yuri-alberto-acordo-saida-amigavel",
     "bundesliga-freiburg-2x1-stuttgart-hoffenheim-5x1-union",
@@ -9367,6 +9349,7 @@ window.PORTAL = {
     "athletico-confirma-luan-candido-ate-2028-garcia-ceara",
     "nfl-jaguars-30x24-cowboys-lawrence-volta-afc-sul",
     "bahia-encaminha-wagner-leonardo-gremio-custo-zero",
-    "santos-encaminha-novo-emprestimo-gabigol-cruzeiro-2027"
+    "santos-encaminha-novo-emprestimo-gabigol-cruzeiro-2027",
+    "nfl-lions-17x10-giants-gibbs-dois-td-monday-night"
   ]
 };
