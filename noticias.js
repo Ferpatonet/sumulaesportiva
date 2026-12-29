@@ -1,29 +1,17 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-29T12:25:00-03:00",
+  "atualizado": "2026-12-29T18:20:00-03:00",
   "ticker": [
-    "Juventude anuncia o meia Vitor Bueno, ex-Santos e São Paulo, até o fim de 2027",
-    "Goiás apresenta o lateral Igor Cariús e acerta com Patrick de Paula para a Série B",
-    "Guarani confirma Gustavo Fagundes e Felipe Garcia e chega a nove reforços",
-    "Benfica x Sporting fecham a 16ª rodada da Liga Portugal nesta terça, às 17h45",
+    "Corinthians encaminha a venda de André ao Napoli; volante faz exames na Itália",
+    "Cruzeiro encerra o empréstimo de Viña, que volta ao Flamengo",
+    "Tiquinho Soares não renova e deixa o Botafogo aos 35 anos",
+    "Ceará anuncia o lateral Kauê Leonardo, ex-Londrina",
+    "Juventude anuncia o meia Vitor Bueno até o fim de 2027",
     "Booker faz 32, e os Suns batem os Warriors por 110 a 107",
-    "Gibbs marca dois TDs, e os Lions batem os Giants por 17 a 10 no Monday Night",
-    "Celtics vencem os Cavaliers por 134 a 120 e chegam a 12 vitórias seguidas",
+    "Celtics vencem os Cavaliers e chegam a 12 vitórias seguidas",
     "Dakar 2027 larga em Portimão no dia 9; Lucas Moraes vai com o número 223"
   ],
   "agenda": [
-    {
-      "d": "29/12 · 17h45",
-      "t": "Benfica x Sporting — clássico de Lisboa na Liga Portugal",
-      "nota": [
-        "O dérbi de Lisboa fecha a 16ª rodada da Liga Portugal na terça-feira, 29 de dezembro, no Estádio da Luz. O Benfica entra como vice-líder, a três pontos do Porto, e o Sporting, terceiro colocado, precisa da vitória para não se distanciar da briga pelo título.",
-        "A bola rola às 20h45 no horário de Lisboa, 17h45 em Brasília."
-      ],
-      "fonte": {
-        "n": "A Bola",
-        "u": "https://www.abola.pt/noticias/benfica-sporting-ja-tem-dia-e-hora-sera-entre-o-natal-e-o-ano-novo-2026112518510313719"
-      }
-    },
     {
       "d": "30/12 · 16h30",
       "t": "Fulham x Arsenal — líder visita Craven Cottage",
@@ -102,6 +90,131 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "corinthians-encaminha-venda-andre-napoli-exames",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-29",
+      "destaque": true,
+      "titulo": "Corinthians encaminha a venda de André ao Napoli, e volante viaja para exames na Itália",
+      "linha": "Negociação gira em torno de 15 milhões de euros fixos; acordo ainda não foi oficializado pelos clubes",
+      "numero": {
+        "v": "€ 15 mi",
+        "l": "valor fixo noticiado pela venda de André"
+      },
+      "corpo": [
+        "O Corinthians acertou os detalhes da venda do volante André ao Napoli, da Itália. Segundo a imprensa esportiva, o jogador viaja nesta terça-feira (29) para fazer os exames médicos, última etapa antes de o negócio ser oficializado. Até a publicação desta nota, nem o clube paulista nem o italiano haviam confirmado a transferência.",
+        "Os valores divulgados variam conforme a fonte. Reportagem citada pelo Flashscore, com base no UOL, fala em 15 milhões de euros fixos (cerca de R$ 93,5 milhões) mais 5 milhões em bônus por metas. O Lance! aponta um total próximo de 13 milhões de euros já com as variáveis.",
+        "O Corinthians tem 60% dos direitos econômicos do atleta, mas deve ficar com cerca de 70% do valor da venda, porque o empresário do jogador abriu mão da parte que lhe caberia na negociação."
+      ],
+      "fontes": [
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com.br/noticias/corinthians-ajusta-detalhes-e-encaminha-venda-de-andre-ao-napoli/2ZHRk5M0/"
+        },
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-terca-feira-29-12.html"
+        },
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/corinthians/corinthians-encaminha-venda-de-andre-para-o-napoli.html"
+        }
+      ]
+    },
+    {
+      "id": "cruzeiro-oficializa-fim-emprestimo-vina-volta-flamengo",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-29",
+      "titulo": "Cruzeiro oficializa o fim do empréstimo de Matías Viña, que volta ao Flamengo",
+      "linha": "Sem acordo salarial com o clube mineiro, o lateral-esquerdo uruguaio retorna ao Rio com contrato até dezembro de 2028",
+      "corpo": [
+        "O Cruzeiro confirmou nesta terça-feira (29) o encerramento do empréstimo do lateral-esquerdo uruguaio Matías Viña, que retorna ao Flamengo. O clube mineiro não chegou a um acordo salarial para estender a permanência do jogador.",
+        "Viña tem contrato com o Flamengo até dezembro de 2028 e se reapresenta ao clube carioca para a pré-temporada de 2027. O destino do lateral para a próxima temporada ainda não foi definido."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-terca-feira-29-12.html"
+        }
+      ]
+    },
+    {
+      "id": "tiquinho-soares-deixa-botafogo-fim-contrato-serie-b-2027",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-29",
+      "titulo": "Tiquinho Soares não renova e deixa o Botafogo depois da segunda passagem",
+      "linha": "Aos 35 anos, o atacante fez 12 jogos e dois gols desde que voltou ao clube em agosto",
+      "numero": {
+        "v": "2",
+        "l": "gols de Tiquinho em 12 jogos na volta ao Botafogo"
+      },
+      "corpo": [
+        "O atacante Tiquinho Soares, de 35 anos, não terá o contrato renovado e está fora dos planos do Botafogo para 2027, temporada em que o clube disputa a Série B. A saída foi noticiada nesta terça-feira (29).",
+        "Na segunda passagem pelo clube, iniciada em agosto de 2026, Tiquinho entrou em campo 12 vezes, sete delas como titular, com dois gols e uma assistência. Os números ficaram distantes dos da primeira passagem, entre 2022 e 2024, quando marcou 28 gols e deu nove assistências em 75 jogos e se tornou ídolo da torcida."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-terca-feira-29-12.html"
+        }
+      ]
+    },
+    {
+      "id": "ceara-anuncia-lateral-kaue-leonardo-ex-londrina-serie-b-2027",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-29",
+      "titulo": "Ceará anuncia o lateral Kauê Leonardo, ex-Londrina, e chega a 12 reforços para 2027",
+      "linha": "Lateral-direito de 21 anos fez 25 jogos pelo Tubarão na temporada 2026",
+      "numero": {
+        "v": "12",
+        "l": "reforços anunciados pelo Ceará para 2027"
+      },
+      "corpo": [
+        "O Ceará oficializou nesta terça-feira (29) a contratação do lateral-direito Kauê Leonardo, de 21 anos, que defendia o Londrina. Ele é o 12º reforço confirmado pelo clube cearense para a temporada 2027, na qual o Vozão disputa a Série B.",
+        "Pelo Londrina, Kauê disputou 25 partidas em 2026 e deu uma assistência. Antes, havia atuado pelo Ferroviário, de Fortaleza, em 2025, com 33 jogos e um gol. Revelado na base do Botafogo, também passou pelo Linense, de São Paulo."
+      ],
+      "fontes": [
+        {
+          "n": "SpaceMoney",
+          "u": "https://www.spacemoney.com.br/esportes/ceara-kaue-leonardo-2027/"
+        },
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-terca-feira-29-de-dezembro/"
+        }
+      ]
+    },
+    {
+      "id": "balanco-2026-campeoes-futsal-brasileiro-joinville-copagril",
+      "cat": "futsal",
+      "comp": "Copa do Brasil de Futsal",
+      "data": "2026-12-16",
+      "titulo": "Balanço 2026: Joinville e Copagril, campeões da Copa do Brasil, entre os vencedores do futsal no ano",
+      "linha": "Retrospectiva: 13 clubes brasileiros dividiram 17 títulos nacionais e continentais; Magnus, ACBF e Stein Cascavel brilharam",
+      "numero": {
+        "v": "17",
+        "l": "títulos nacionais e continentais de clubes brasileiros em 2026"
+      },
+      "corpo": [
+        "A temporada 2026 do futsal brasileiro terminou com 13 clubes campeões em 17 competições organizadas pela Liga Nacional, pela CBFS e pela Conmebol, somando masculino e feminino. Na Copa do Brasil masculina, o Joinville conquistou o título inédito diante do Minas, e o ala Pedro Rei foi eleito o craque, com dez gols. No feminino, a paranaense Copagril ficou com a taça nos pênaltis contra o Taboão.",
+        "Entre os homens, o Magnus venceu a LNF e a Supercopa, o Vasco levou a LNF Silver, o ACBF ficou com a Copa LNF e com a sétima Libertadores, e o Atlético Piauiense ganhou o Campeonato Brasileiro e a Taça Brasil. O paranaense Campo Mourão foi campeão da Copa Sul.",
+        "No feminino, o Taboão Magnus conquistou a Liga Feminina, e o Stein Cascavel, do Paraná, venceu a Supercopa e a Libertadores. A data desta retrospectiva é a da gala de premiação da CBFS, realizada em 16 de dezembro, em Foz do Iguaçu."
+      ],
+      "fontes": [
+        {
+          "n": "LNF",
+          "u": "https://lnfoficial.com.br/noticias/campeoes-futsal-brasileiro-2026"
+        },
+        {
+          "n": "CBFS",
+          "u": "https://cbfs.com.br/site/noticia_det.asp?cod=6306"
+        }
+      ]
+    },
     {
       "id": "juventude-anuncia-vitor-bueno-ex-santos-sao-paulo-2027",
       "cat": "futebol",
@@ -834,8 +947,7 @@ window.PORTAL = {
           "n": "VAVEL",
           "u": "https://www.vavel.com/es/data/premier-league/resultados/"
         }
-      ],
-      "destaque": true
+      ]
     },
     {
       "id": "premier-manchester-united-2x0-forest-tielemans-rashford",
@@ -1128,36 +1240,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "nba-nuggets-116x108-warriors-natal-jokic-triplo-duplo",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-25",
-      "titulo": "Jokic tem triplo-duplo, e Nuggets vencem os Warriors por 116 a 108 no Natal",
-      "linha": "Sérvio faz 22 pontos, 14 rebotes e 14 assistências; Murray anota 27, e Golden State comete 20 erros de posse",
-      "placar": {
-        "a": "Nuggets",
-        "pa": "116",
-        "b": "Warriors",
-        "pb": "108",
-        "nota": "NBA · Natal · 25/12 · San Francisco"
-      },
-      "corpo": [
-        "O Denver Nuggets fechou a rodada de Natal da NBA com vitória por 116 a 108 sobre o Golden State Warriors, em San Francisco. Nikola Jokic terminou com 22 pontos, 14 rebotes e 14 assistências, o terceiro triplo-duplo dele em jogos de Natal. Jamal Murray foi o cestinha da partida, com 27 pontos.",
-        "Stephen Curry marcou 23 pontos, acertando 6 de 13 arremessos, mas cometeu seis desperdícios de bola. O Golden State perdeu a posse 20 vezes, o que rendeu 26 pontos ao Denver, e jogou sem De'Anthony Melton, Jimmy Butler e Moses Moody.",
-        "Os Nuggets chegam a três vitórias seguidas na sequência de jogos fora de casa. Os Warriors caem para 15 vitórias e 16 derrotas e seguem abaixo de 50% de aproveitamento na temporada."
-      ],
-      "fontes": [
-        {
-          "n": "NBA.com",
-          "u": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
-        },
-        {
-          "n": "USA Today / Central Oregon Daily",
-          "u": "https://www.centraloregondaily.com/sports/nba-on-christmas-winners-losers-lebron-shines-in-la-return-steph-curry-warriors-stumble/article_6c841502-271d-5f5f-9d37-6ecd56f996ae.html"
-        }
-      ]
-    },
-    {
       "id": "nba-thunder-114x107-timberwolves-natal-sga-38",
       "cat": "basquete",
       "comp": "NBA",
@@ -1282,33 +1364,6 @@ window.PORTAL = {
         {
           "n": "KIRO / Yahoo Sports",
           "u": "https://sports.yahoo.com/nfl/articles/seahawks-beat-rams-20-13-044634311.html"
-        }
-      ]
-    },
-    {
-      "id": "melk-ceara-encaminha-venda-gremio-20-por-cento",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-24",
-      "titulo": "Ceará encaminha a venda de Melk ao Grêmio e deve manter cerca de 20% dos direitos",
-      "linha": "Meia-atacante de 20 anos, que pediu rescisão na CNRD por atraso salarial, tem acordo verbal com o clube gaúcho; contrato ainda não foi assinado",
-      "corpo": [
-        "O Ceará avançou na negociação para vender o meia-atacante Melk ao Grêmio. Segundo o Diário do Nordeste, o clube cearense deve ficar com aproximadamente 20% dos direitos econômicos do jogador, e a operação também prevê a ida de um atleta do Grêmio ao Ceará, provavelmente por empréstimo, nome que ainda está em discussão. Os valores não foram divulgados, e até a véspera do Natal não havia contrato assinado.",
-        "O acordo é a saída encontrada para um impasse que começou no início de dezembro, quando Melk acionou a Câmara Nacional de Resolução de Disputas (CNRD) pedindo a rescisão indireta do contrato por atrasos salariais, acusação que o Ceará contesta. O vínculo dele com o clube vai até dezembro de 2028. De acordo com O Povo, as partes passaram a ajustar os últimos detalhes de um termo extrajudicial para evitar que o atleta saia sem compensação.",
-        "Revelado na base do Ceará, Melk fez em 2026 sua primeira temporada como profissional e somou 17 participações diretas em gols, com 9 gols e 10 assistências em 48 jogos, segundo o Portal do Gremista. O jogador chegou a receber propostas maiores do mundo árabe, mas preferiu continuar no Brasil."
-      ],
-      "fontes": [
-        {
-          "n": "Diário do Nordeste",
-          "u": "https://diariodonordeste.verdesmares.com.br/jogada/ceara-encaminha-venda-de-melk-ao-gremio-e-deve-manter-pelo-menos-20-dos-direitos-do-jogador-1.3814177"
-        },
-        {
-          "n": "O Povo",
-          "u": "https://www.opovo.com.br/esportes/futebol/times/ceara/2026/12/24/ceara-e-melk-avancam-por-acordo-extrajudicial.html"
-        },
-        {
-          "n": "Portal do Gremista",
-          "u": "https://portaldogremista.com.br/gremio-negocia-contratacao-melk-ceara/"
         }
       ]
     },
@@ -1564,29 +1619,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "atletico-mg-anuncia-felipe-rabelo-saude-performance-ex-athletico",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-24",
-      "titulo": "Atlético-MG cria cargo de saúde e performance e anuncia Felipe Rabelo, campeão pelo Athletico",
-      "linha": "Preparador com passagens por Bragantino e Valladolid vai coordenar médicos, fisioterapia, fisiologia e preparação física",
-      "corpo": [
-        "Poucas horas depois de apresentar Cadu Santoro como diretor de futebol, o Atlético-MG anunciou na quinta-feira (24) mais um nome para a nova estrutura da SAF: Felipe Rabelo assume o cargo inédito de gestor executivo de saúde e performance. A função reúne sob o mesmo comando os departamentos médico, de fisioterapia, de fisiologia e de preparação física.",
-        "Rabelo tem mais de 15 anos de carreira. Trabalhou no Red Bull Bragantino entre 2023 e 2025, cuidando da performance do time profissional e da base, e esteve no Athletico nas conquistas da Copa Sul-Americana de 2018 e da Copa do Brasil de 2019. Também passou pelo Real Valladolid, da Espanha, na temporada 2021/22, que terminou com o acesso à primeira divisão.",
-        "Formado em Ciências do Esporte pela UEL, onde também fez mestrado em fisiologia do exercício, ele já deu aulas em cursos de preparação física da CBF e da Conmebol. O clube não informou a duração do contrato."
-      ],
-      "fontes": [
-        {
-          "n": "No Ataque",
-          "u": "https://noataque.com.br/futebol/time/atletico-mg/noticia/2026/12/24/atletico-anuncia-campeao-continental-para-cargo-inedito-no-clube/"
-        },
-        {
-          "n": "O Fluminense",
-          "u": "https://ofluminense.com.br/atletico-mg-felipe-rabelo-saude-performance-dezembro-2026/"
-        }
-      ]
-    },
-    {
       "id": "guarani-anuncia-junior-todinho-terceira-passagem-serie-c-2027",
       "cat": "futebol",
       "comp": "Série C",
@@ -1633,33 +1665,6 @@ window.PORTAL = {
         {
           "n": "FotMob",
           "u": "https://www.fotmob.com/pt-PT/players/268055/lucca"
-        }
-      ]
-    },
-    {
-      "id": "atletico-mg-anuncia-cadu-santoro-diretor-ex-bahia",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-24",
-      "titulo": "Atlético-MG anuncia Cadu Santoro, ex-Bahia, como novo diretor de futebol",
-      "linha": "Dirigente de 40 anos, que passou 13 anos no Grupo City, assina por quatro temporadas e substitui Paulo Bracks",
-      "corpo": [
-        "O Atlético-MG oficializou nesta quinta-feira (24) a contratação de Cadu Santoro como diretor de futebol. O dirigente chega com contrato de quatro anos e ocupa a vaga aberta com a saída de Paulo Bracks, no início de dezembro. Antes de fechar com Santoro, o clube mineiro chegou a conversar com Rodrigo Caetano, mas a negociação não avançou.",
-        "Santoro, de 40 anos, deixa o Bahia, onde comandava o futebol desde dezembro de 2022. No período, o clube baiano levou o Baiano e a Copa do Nordeste em 2025 e terminou o Brasileirão em quinto lugar em 2026. Antes disso, ele trabalhou por mais de uma década no Grupo City, onde chegou a diretor de scouting e recrutamento para a América Latina.",
-        "No mesmo dia, o Galo anunciou Felipe Rabelo, ex-Red Bull Bragantino e campeão da Sul-Americana de 2018 e da Copa do Brasil de 2019 com o Athletico, para um cargo novo: gestor executivo de saúde e performance, que reúne departamento médico, fisioterapia, fisiologia e preparação física."
-      ],
-      "fontes": [
-        {
-          "n": "Brasileirão.com.br",
-          "u": "https://www.brasileirao.com.br/atletico-mg-cadu-santoro-diretor-futebol"
-        },
-        {
-          "n": "No Ataque",
-          "u": "https://noataque.com.br/futebol/brasileirao-serie-a/time/atletico-mg/noticia/2026/12/24/qual-o-tempo-do-contrato-de-cadu-santoro-com-o-atletico/"
-        },
-        {
-          "n": "No Ataque",
-          "u": "https://noataque.com.br/futebol/time/atletico-mg/noticia/2026/12/24/atletico-anuncia-campeao-continental-para-cargo-inedito-no-clube/"
         }
       ]
     },
@@ -1940,29 +1945,6 @@ window.PORTAL = {
         {
           "n": "Lance!",
           "u": "https://www.lance.com.br/formula-1/gabriel-bortoleto-aproveita-ferias-no-autodromo-de-interlagos.html"
-        }
-      ]
-    },
-    {
-      "id": "nfl-jaguars-perdem-van-lanen-vikings-slayton",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-12-22",
-      "titulo": "Jaguars perdem o tackle esquerdo Cole Van Lanen para o resto da temporada regular",
-      "linha": "Titular fraturou o tornozelo na vitória que garantiu o bicampeonato da AFC South; Vikings contratam o recebedor Darius Slayton",
-      "corpo": [
-        "O Jacksonville Jaguars pagou caro pela vitória por 16 a 10 sobre o Houston Texans, que garantiu o título da AFC South pela segunda temporada seguida, algo inédito na história da franquia. O tackle esquerdo titular Cole Van Lanen fraturou o tornozelo direito, vai passar por cirurgia e está fora do restante da temporada regular, segundo o técnico Liam Coen. Um retorno nos playoffs não foi descartado.",
-        "É mais um desfalque na posição: Anton Harrison e Walker Little, outros dois tackles esquerdos do elenco, já haviam sofrido lesões no joelho que encerraram suas temporadas. Wyatt Milum deve assumir a função, e o tackle direito Daniel Faalele, que também saiu com dor no tornozelo, deve estar disponível para o jogo de domingo, contra o Dallas Cowboys.",
-        "Ainda na terça-feira (22), o Minnesota Vikings (10-4) acertou a contratação do recebedor Darius Slayton, e o Philadelphia Eagles (4-10) confirmou Tanner McKee como titular no jogo de quinta contra o Houston, já que Joe Milton III sofreu uma entorse alta no tornozelo."
-      ],
-      "fontes": [
-        {
-          "n": "Yahoo Sports / Heavy",
-          "u": "https://sports.yahoo.com/nfl/articles/jaguars-brutal-injury-news-clinching-003300957.html"
-        },
-        {
-          "n": "NFL.com",
-          "u": "https://nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-22"
         }
       ]
     },
@@ -9275,8 +9257,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "corinthians-yuri-alberto-acordo-saida-amigavel",
-    "bundesliga-freiburg-2x1-stuttgart-hoffenheim-5x1-union",
     "coritiba-renova-bruno-melo-vinicius-eduardo-chapecoense",
     "inter-confirma-saida-rochet-fim-de-contrato-serie-b",
     "tiago-nunes-tigres-clausura-2027",
@@ -9334,6 +9314,8 @@ window.PORTAL = {
     "bahia-encaminha-wagner-leonardo-gremio-custo-zero",
     "santos-encaminha-novo-emprestimo-gabigol-cruzeiro-2027",
     "nfl-lions-17x10-giants-gibbs-dois-td-monday-night",
-    "juventude-anuncia-vitor-bueno-ex-santos-sao-paulo-2027"
+    "juventude-anuncia-vitor-bueno-ex-santos-sao-paulo-2027",
+    "corinthians-encaminha-venda-andre-napoli-exames",
+    "cruzeiro-oficializa-fim-emprestimo-vina-volta-flamengo"
   ]
 };
