@@ -1,15 +1,15 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-28T18:20:00-03:00",
+  "atualizado": "2026-12-28T21:03:00-03:00",
   "ticker": [
+    "Cruzeiro aceita novo empréstimo, e Gabigol deve seguir no Santos em 2027",
+    "Botafogo supera o Peñarol e acerta com o lateral argentino Gastón Benedetti",
+    "Reaves faz 40 pontos, e Lakers batem os Grizzlies por 110 a 98",
+    "Sem Wembanyama, Spurs acertam 22 bolas de três e massacram os Hawks",
+    "Maxey anota 39 e 76ers vencem os Clippers por 119 a 117",
     "Bahia oficializa o zagueiro Wagner Leonardo, ex-capitão do Vitória, até 2028",
-    "Juventude anuncia Edenílson, ex-Botafogo, para a volta à Série A",
-    "Lawrence volta, e os Jaguars batem os Cowboys por 30 a 24 no Sunday Night Football",
-    "Athletico oficializa o defensor Luan Cândido, ex-Vitória, até 2028",
-    "Fabinho deixa o Coritiba e acerta com o Vila Nova",
-    "Sem SGA, Thunder vence os Rockets em Houston por 119 a 102",
-    "Arsenal empata com o Crystal Palace e vê vantagem cair para quatro pontos",
-    "João Pedro faz três gols, e o Chelsea vence o Coventry por 3 a 1"
+    "Lawrence volta, e os Jaguars batem os Cowboys por 30 a 24",
+    "Arsenal empata com o Crystal Palace e vê vantagem cair para quatro pontos"
   ],
   "agenda": [
     {
@@ -22,6 +22,19 @@ window.PORTAL = {
       "fonte": {
         "n": "A Bola",
         "u": "https://www.abola.pt/noticias/benfica-sporting-ja-tem-dia-e-hora-sera-entre-o-natal-e-o-ano-novo-2026112518510313719"
+      }
+    },
+    {
+      "d": "30/12 · 16h30",
+      "t": "Fulham x Arsenal — líder visita Craven Cottage",
+      "nota": [
+        "O Arsenal volta a campo na quarta-feira, 30 de dezembro, contra o Fulham, em Londres, pela Premier League. Os Gunners lideram, mas viram a vantagem cair para quatro pontos depois do empate com o Crystal Palace.",
+        "No mesmo horário, o Manchester United recebe o Sunderland; às 17h15 de Brasília, o Aston Villa enfrenta o Liverpool. O jogo do Arsenal começa às 19h30 no horário do Reino Unido."
+      ],
+      "rel": "premier-crystal-palace-1x1-arsenal-havertz-disasi",
+      "fonte": {
+        "n": "Football Web Pages",
+        "u": "https://www.footballwebpages.co.uk/premier-league/20261230"
       }
     },
     {
@@ -89,6 +102,150 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "santos-encaminha-novo-emprestimo-gabigol-cruzeiro-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-28",
+      "titulo": "Cruzeiro muda de posição, e Santos encaminha novo empréstimo de Gabigol para 2027",
+      "linha": "Clube mineiro aceita ceder o atacante por mais uma temporada se o Peixe bancar todo o salário; detalhes ainda estão em aberto",
+      "corpo": [
+        "O Cruzeiro recuou da ideia de vender Gabigol em definitivo e passou a aceitar um novo empréstimo do atacante ao Santos, segundo informações publicadas nesta segunda-feira (28). As conversas avançaram e a tendência é que o jogador continue na Vila Belmiro até o fim de 2027, mas ainda há pontos a acertar antes de qualquer anúncio oficial.",
+        "A principal mudança está no salário. Em 2026, Santos e Cruzeiro dividiram os custos do atacante, estimados em cerca de R$ 3 milhões por mês somando vencimentos e luvas. Pelo novo desenho, o clube paulista assumiria a despesa inteira. O Santos não tem condições de pagar por uma compra definitiva, e o vínculo atual de empréstimo termina em 31 de dezembro. O contrato de Gabigol com o Cruzeiro vai até dezembro de 2028.",
+        "Dias antes, o Cruzeiro ainda descartava ceder o jogador outra vez e preferia uma venda. Sem acordo até a virada do ano, o atacante teria de se reapresentar em Belo Horizonte na primeira semana de janeiro. Em 2026, pelo Santos, Gabigol disputou 53 partidas e marcou 26 gols."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/futebol-nacional/cruzeiro-muda-postura-e-encaminha-novo-emprestimo-de-gabigol-ao-santos.html"
+        },
+        {
+          "n": "Tribuna de Jundiaí",
+          "u": "https://tribunadejundiai.com.br/mais/esportes/santos-aposta-em-necessidade-do-cruzeiro-para-manter-gabigol/"
+        },
+        {
+          "n": "Folha do Leste",
+          "u": "https://folhadoleste.com.br/gabigol-santos-cruzeiro-negociacao-2027/"
+        }
+      ]
+    },
+    {
+      "id": "botafogo-acerta-gaston-benedetti-estudiantes-serie-b-2027",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-28",
+      "titulo": "Botafogo supera o Peñarol e acerta a chegada do lateral Gastón Benedetti, do Estudiantes",
+      "linha": "Argentino de 25 anos vem por empréstimo de uma temporada, com opção de compra de 70% dos direitos",
+      "numero": {
+        "v": "€ 1,5 mi",
+        "l": "opção de compra por 70% dos direitos"
+      },
+      "corpo": [
+        "O Botafogo acertou a contratação do lateral-esquerdo argentino Gastón Benedetti, de 25 anos, que pertence ao Estudiantes. Segundo o Lance!, os clubes chegaram a um acordo e agora trocam a documentação. O Alvinegro venceu a disputa com o Peñarol, do Uruguai, que também tinha feito proposta de empréstimo pelo defensor.",
+        "O desenho do negócio prevê empréstimo por uma temporada, ao custo de 150 mil euros (cerca de R$ 970 mil), e uma opção de compra de 70% dos direitos econômicos por 1,5 milhão de euros. Benedetti chega como o quarto reforço do clube para 2027, depois do uruguaio Mateo Peralta, de Ademir e de Jair.",
+        "Pelo Estudiantes, o lateral conquistou dois títulos do Campeonato Argentino (2024 e 2025), a Copa Argentina de 2023, a Supercopa Argentina de 2025 e dois Trofeos de Campeones. Em 2027, o Botafogo, sob o comando de Diego Pezzolano, vai disputar a Série B."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/botafogo/botafogo-vence-concorrencia-do-penarol-e-acerta-contratacao-de-gaston-benedetti-lateral-do-estudiantes.html"
+        },
+        {
+          "n": "Lance! — Mercado da Bola 28/12",
+          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-segunda-feira-28-12.html"
+        }
+      ]
+    },
+    {
+      "id": "nba-lakers-110x98-grizzlies-reaves-40-pontos-doente",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-27",
+      "titulo": "Mesmo doente e sem Doncic, Reaves faz 40 pontos e Lakers batem os Grizzlies",
+      "linha": "Armador marca 17 só no terceiro quarto, dá nove assistências e garante a vitória por 110 a 98 em Los Angeles",
+      "placar": {
+        "a": "Lakers",
+        "pa": "110",
+        "b": "Grizzlies",
+        "pb": "98",
+        "nota": "NBA · temporada regular · 27/12 · Los Angeles"
+      },
+      "corpo": [
+        "Austin Reaves carregou o Los Angeles Lakers na vitória por 110 a 98 sobre o Memphis Grizzlies neste domingo (27), em Los Angeles. Jogando mesmo adoentado e sem a companhia de Luka Doncic, que desfalcou a equipe, o armador anotou 40 pontos e distribuiu nove assistências.",
+        "O terceiro quarto foi decisivo: Reaves marcou 17 pontos no período e ajudou o time da casa a abrir a vantagem que administrou até o fim. Os Lakers chegavam ao jogo com campanha de 23 vitórias e 8 derrotas, entre as melhores do Oeste.",
+        "Do outro lado, o Memphis vinha de três vitórias seguidas e tinha uma das melhores campanhas fora de casa da liga antes de ser parado em Los Angeles."
+      ],
+      "fontes": [
+        {
+          "n": "Respect My Region (AP)",
+          "u": "https://respectmyregion.com/nba-december-27-2026-recap"
+        },
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nba/recap?gameId=401910206"
+        }
+      ]
+    },
+    {
+      "id": "nba-76ers-119x117-clippers-maxey-39-pontos",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-27",
+      "titulo": "Maxey anota 39 pontos, recorde dele na temporada, e 76ers vencem os Clippers por 119 a 117",
+      "linha": "Armador acerta sete bolas de três em jogo decidido no detalhe; rodada de domingo teve 12 partidas",
+      "placar": {
+        "a": "76ers",
+        "pa": "119",
+        "b": "Clippers",
+        "pb": "117",
+        "nota": "NBA · temporada regular · 27/12"
+      },
+      "corpo": [
+        "Tyrese Maxey teve sua melhor noite na temporada e comandou o Philadelphia 76ers na vitória apertada por 119 a 117 sobre o Los Angeles Clippers neste domingo (27). O armador marcou 39 pontos, maior pontuação dele no campeonato, e converteu sete arremessos de três, também a melhor marca da temporada.",
+        "Na mesma rodada de 12 jogos, Jamal Murray fez 38 pontos na vitória do Denver Nuggets sobre o Indiana Pacers por 125 a 102, com 24 pontos e 12 assistências de Nikola Jokic. Donovan Mitchell anotou 34 e o Cleveland Cavaliers bateu o Washington Wizards por 123 a 104, chegando à quarta vitória seguida, melhor sequência do time na temporada.",
+        "O Golden State Warriors venceu o Minnesota Timberwolves por 105 a 104 com lances livres decisivos de Yaxel Lendeborg a 26 segundos do fim, mas viu Stephen Curry hiperestender o joelho direito no fim da partida; ele fará ressonância magnética. O Charlotte Hornets virou uma desvantagem de 22 pontos e bateu o Miami Heat por 129 a 123, com 33 de Brandon Miller."
+      ],
+      "fontes": [
+        {
+          "n": "Respect My Region (AP)",
+          "u": "https://respectmyregion.com/nba-december-27-2026-recap"
+        },
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nba/recap/_/gameId/401910202"
+        }
+      ]
+    },
+    {
+      "id": "nba-spurs-132x96-hawks-22-bolas-de-tres-sem-wembanyama",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-27",
+      "titulo": "Sem Wembanyama, Spurs acertam 22 bolas de três e atropelam os Hawks por 132 a 96",
+      "linha": "San Antonio chega à quinta vitória seguida e soma 28-6; Dylan Harper faz 26 e Stephon Castle, 24",
+      "placar": {
+        "a": "Spurs",
+        "pa": "132",
+        "b": "Hawks",
+        "pb": "96",
+        "nota": "NBA · temporada regular · 27/12 · San Antonio"
+      },
+      "corpo": [
+        "O San Antonio Spurs não sentiu a ausência de Victor Wembanyama, fora com uma entorse no tornozelo, e aplicou 132 a 96 no Atlanta Hawks neste domingo (27), em San Antonio. Foi a maior diferença da rodada: 36 pontos.",
+        "O time texano acertou 22 arremessos de três e teve Dylan Harper como cestinha, com 26 pontos, seguido por Stephon Castle, com 24. Os Spurs venceram os quatro quartos e abriram vantagem já no segundo período, quando fizeram 37 a 22.",
+        "Com o resultado, San Antonio chegou à quinta vitória consecutiva e a uma campanha de 28 vitórias e 6 derrotas, com 13-4 em casa. O Atlanta caiu para 18-13 e sofreu a segunda derrota seguida."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nba/recap/_/gameId/401910202"
+        },
+        {
+          "n": "Respect My Region (AP)",
+          "u": "https://respectmyregion.com/nba-december-27-2026-recap"
+        }
+      ]
+    },
     {
       "id": "bahia-encaminha-wagner-leonardo-gremio-custo-zero",
       "cat": "futebol",
@@ -1264,45 +1421,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "nba-nuggets-132x110-lakers-murray-39-doncic-lesao-coxa",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-23",
-      "titulo": "Murray faz 39, Nuggets atropelam os Lakers por 132 a 110 e Doncic sai machucado",
-      "linha": "Esloveno sofreu contusão no quadríceps direito no terceiro quarto e virou dúvida para o jogo de Natal contra os 76ers",
-      "placar": {
-        "a": "Nuggets",
-        "pa": "132",
-        "b": "Lakers",
-        "pb": "110",
-        "nota": "NBA · temporada regular · Los Angeles"
-      },
-      "corpo": [
-        "O Denver Nuggets impôs aos Lakers a derrota mais elástica da temporada na noite de quarta-feira (23), em Los Angeles: 132 a 110. Jamal Murray foi o principal nome da partida, com 39 pontos, num jogo em que Denver acertou 22 bolas de três.",
-        "O resultado ficou ainda mais pesado para os donos da casa por causa de Luka Doncic. O esloveno se chocou joelho com joelho com Rui Hachimura a pouco mais de seis minutos do fim do terceiro quarto, sentiu uma contusão no quadríceps direito e não voltou. Ele deixou a quadra com 24 pontos e 8 assistências em 24 minutos.",
-        "Segundo a imprensa americana, Doncic é tratado como dúvida e será avaliado na hora do jogo de Natal, contra o Philadelphia 76ers, na sexta-feira (25), às 19h (de Brasília). Nesta temporada, os Lakers venceram quatro dos cinco jogos que fizeram sem o esloveno.",
-        "Na quinta-feira (24), a lesão foi descrita como uma contusão no quadríceps direito, causada por um choque de joelhos com Rui Hachimura no terceiro quarto. Segundo a imprensa americana, não há previsão de exames de imagem, e o esloveno seria reavaliado pelo departamento médico antes da rodada de Natal."
-      ],
-      "fontes": [
-        {
-          "n": "CBS Sports",
-          "u": "https://www.cbssports.com/nba/news/jamal-murray-scores-39-as-nuggets-sink-22-3s-to-rout-lakers/"
-        },
-        {
-          "n": "Yahoo Sports",
-          "u": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-exits-with-quad-injury-as-lakers-take-worst-loss-of-season-to-nuggets-053249763.html"
-        },
-        {
-          "n": "Last Word on Sports",
-          "u": "https://lastwordonsports.com/basketball/2026/12/24/luka-doncic-injury/"
-        },
-        {
-          "n": "Dunkest",
-          "u": "https://www.dunkest.com/en/nba/news/253094/luka-doncic-injury-nba-christmas-day-at-risk"
-        }
-      ]
-    },
-    {
       "id": "atletico-mg-anuncia-cadu-santoro-diretor-ex-bahia",
       "cat": "futebol",
       "comp": "Série A",
@@ -1357,40 +1475,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "nba-bulls-143x110-heat-hield-25-banco-93",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-23",
-      "titulo": "Bulls atropelam o Heat por 143 a 110 e encerram série de 13 vitórias em casa do time de Giannis",
-      "linha": "Buddy Hield fez 25 pontos em 18 minutos, e o banco de Chicago somou 93 pontos em Miami",
-      "placar": {
-        "a": "Bulls",
-        "pa": "143",
-        "b": "Heat",
-        "pb": "110",
-        "nota": "NBA · 23/12 · em Miami"
-      },
-      "corpo": [
-        "O Chicago Bulls aplicou uma das maiores surpresas da rodada desta quarta-feira (23) ao vencer o Miami Heat por 143 a 110, fora de casa. O resultado acabou com a sequência de 13 vitórias seguidas do Heat diante da própria torcida. O jogo estava empatado em 68 a 68 no começo do terceiro quarto, quando Chicago disparou com uma corrida de 51 a 17 em pouco mais de 11 minutos e chegou a abrir 34 pontos de frente. Miami ficou na liderança por menos de quatro minutos em toda a partida.",
-        "Saindo do banco, Buddy Hield foi o cestinha com 25 pontos em apenas 18 minutos, incluindo seis pontos em 11 segundos na abertura do último quarto. Tre Jones anotou 15, Leonard Miller 14, e Matas Buzelis, Isaac Okoro e Norman Powell marcaram 12 cada. Os reservas dos Bulls somaram 93 pontos, contra 41 dos reservas do Heat. Pelo lado de Miami, Giannis Antetokounmpo fez 28 pontos e 9 rebotes, e Klay Thompson contribuiu com 14.",
-        "Com a vitória, Chicago empatou a série da temporada contra o Heat em 1 a 1. Na mesma noite, o Atlanta Hawks venceu o Detroit Pistons por 129 a 102. Os dois times voltam à quadra depois do Natal: o Heat visita o Boston Celtics, e os Bulls recebem os Pistons no sábado (26)."
-      ],
-      "fontes": [
-        {
-          "n": "CBS Sports / AP",
-          "u": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261223_CHI@MIA/"
-        },
-        {
-          "n": "NBA.com",
-          "u": "https://www.nba.com/watch/video/game-recap-bulls-143-heat-110-dec-23"
-        },
-        {
-          "n": "The Basketball Scores",
-          "u": "https://thebasketballscores.com/en/nba/2026-12-23"
-        }
-      ]
-    },
-    {
       "id": "america-rn-futsal-crystiano-roberto-tecnico-2027-lnf",
       "cat": "futsal",
       "comp": "LNF",
@@ -1405,40 +1489,6 @@ window.PORTAL = {
         {
           "n": "Portal N10",
           "u": "https://portaln10.com.br/esporte/futebol/america-futsal-crystiano-roberto-tecnico-2027-renovacao-betinho-361210/"
-        }
-      ]
-    },
-    {
-      "id": "nba-harden-top-10-assistencias-cavaliers-vencem-wizards",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-23",
-      "titulo": "Harden entra no top 10 de assistências da história, e Cavaliers vencem os Wizards",
-      "linha": "Armador fez 26 pontos e 11 passes no 125 a 112; na mesma noite, Hornets atropelaram o Magic e Jazz bateram os Knicks",
-      "placar": {
-        "a": "Wizards",
-        "pa": "112",
-        "b": "Cavaliers",
-        "pb": "125",
-        "nota": "NBA · 23/12 · em Washington"
-      },
-      "corpo": [
-        "James Harden ganhou mais uma marca para a carreira nesta quarta-feira (23). Na vitória do Cleveland Cavaliers por 125 a 112 sobre o Washington Wizards, fora de casa, o armador anotou 26 pontos e distribuiu 11 assistências. A quinta delas o levou ao 10º lugar na lista de assistências de todos os tempos da NBA, e ele passa a figurar entre os dez maiores da história tanto em pontos quanto em passes para cesta.",
-        "Donovan Mitchell somou 21 pontos, Jarrett Allen teve 19 pontos e 11 rebotes e Evan Mobley contribuiu com 14 pontos e 10 rebotes. Os Cavaliers acertaram 54,2% dos arremessos, melhor aproveitamento da equipe na temporada, e venceram o terceiro jogo seguido pela primeira vez desde o fim de outubro, chegando a 14 vitórias e 17 derrotas. Pelos Wizards (11-20), Kyshawn George marcou 26 pontos, Trae Young 19 e o calouro AJ Dybantsa 18; sem Anthony Davis, o time tem uma vitória em cinco jogos.",
-        "Na mesma noite, o Charlotte Hornets venceu o Orlando Magic por 129 a 114, em Orlando, com 35 pontos de Brandon Miller — 26 deles no segundo tempo — e 23 de Naz Reid, que acertou seis bolas de três. Foi a sexta vitória dos Hornets em sete jogos, mesmo sem três titulares. Em Salt Lake City, o Utah Jazz derrotou o New York Knicks por 127 a 114. A NBA volta na sexta-feira (25) com a tradicional rodada de Natal, de cinco jogos."
-      ],
-      "fontes": [
-        {
-          "n": "CBS Sports / AP",
-          "u": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261223_CLE@WAS/"
-        },
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nba/recap?gameId=401910173"
-        },
-        {
-          "n": "NBA.com",
-          "u": "https://www.nba.com/watch/video/game-recap-jazz-127-knicks-114-dec-23?plsrc=nba&collection=2026-27-game-recaps"
         }
       ]
     },
@@ -1835,32 +1885,6 @@ window.PORTAL = {
         {
           "n": "Boca Notícias",
           "u": "https://boca.com.br/esportes/futebol/athletico-pr-reforca-defesa-dantas-luan-candido-2027"
-        }
-      ]
-    },
-    {
-      "id": "vila-nova-compra-breno-bora-empresta-volantes-nautico",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-22",
-      "titulo": "Vila Nova compra o zagueiro Breno Bora e empresta dois volantes ao Náutico para 2027",
-      "linha": "Defensor fica no clube goiano até o fim de 2028; Marco Antônio e Enzo Bizzotto vão jogar a Série B pelo time pernambucano",
-      "numero": {
-        "v": "2028",
-        "l": "fim do novo contrato de Breno Bora com o Vila Nova"
-      },
-      "corpo": [
-        "O Vila Nova decidiu comprar em definitivo o zagueiro Breno Bora, de 24 anos, que estava emprestado pelo Foz do Iguaçu e defendeu o time goiano na campanha da Série B de 2026. O novo vínculo vai até o fim de 2028, e os valores da negociação não foram divulgados. Em 2027, o Vila Nova disputa o Campeonato Goiano, a Copa do Brasil, a Copa Centro-Oeste e a Série A do Brasileirão.",
-        "No mesmo dia, o clube informou oficialmente o empréstimo de dois volantes ao Náutico, que joga a Série B em 2027: Marco Antônio, de 26 anos, que estava no Botafogo-SP, e Enzo Bizzotto, de 23, filho do ex-atacante Fernandão, que fez 16 jogos, três gols e deu três assistências pelo Vila em 2026. Os dois ficam no time pernambucano até o fim da próxima temporada e têm contrato com o Vila Nova até 2028. O ponta Emerson Urso também deixou o clube, rumo ao Noroeste-SP."
-      ],
-      "fontes": [
-        {
-          "n": "Diário de Goiás",
-          "u": "https://diariodegoias.com.br/vila-nova-adquire-zagueiro-em-definitivo-e-acerta-permanencia-ate-2028/558443/"
-        },
-        {
-          "n": "Mais Goiás",
-          "u": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/vila-nova/vila-nova-empresta-dois-volantes-nautico-anuncia-saida-atacante-noroeste/"
         }
       ]
     },
@@ -2316,40 +2340,6 @@ window.PORTAL = {
         {
           "n": "MyKhel",
           "u": "https://www.mykhel.com/football/ucl-matchday-roundup-slavia-stun-bayern-barcelona-edge-man-city-psg-man-united-held-to-draws-461215.html"
-        }
-      ]
-    },
-    {
-      "id": "premier-arsenal-3x2-manchester-united-lanterna",
-      "cat": "mundial",
-      "comp": "Premier League",
-      "data": "2026-12-20",
-      "titulo": "Arsenal vence o Manchester United por 3 a 2 e volta a abrir seis pontos na liderança da Premier League",
-      "linha": "Tzolis, Hincapié e Havertz marcam no Emirates; Bruno Fernandes faz dois, mas o United fecha a rodada na lanterna",
-      "placar": {
-        "a": "Arsenal",
-        "pa": "3",
-        "b": "Man. United",
-        "pb": "2",
-        "nota": "Premier League · 16ª rodada · Emirates Stadium"
-      },
-      "corpo": [
-        "O Arsenal venceu o Manchester United por 3 a 2, neste domingo, no Emirates Stadium, pela 16ª rodada do Campeonato Inglês, e chegou a 37 pontos. Com isso, o time de Mikel Arteta recuperou a vantagem de seis pontos sobre o Manchester City, que tinha diminuído a diferença ao bater o Hull no sábado. Foi a segunda vitória seguida dos Gunners na liga, depois de uma série de quatro empates.",
-        "Christos Tzolis abriu o placar logo no começo, após tabela com o zagueiro brasileiro Gabriel Magalhães, e Piero Hincapié ampliou de cabeça, num cruzamento de Ben White em jogada iniciada por Bruno Guimarães. Nos acréscimos do primeiro tempo, Gabriel foi punido por segurar Harry Maguire na área, e Bruno Fernandes cobrou o pênalti. Kai Havertz fez o terceiro no início da etapa final, e o capitão do United voltou a marcar pouco depois, mas a reação parou aí.",
-        "O resultado afunda o Manchester United de Mauricio Pochettino: com 11 pontos, o time caiu para a 20ª e última posição depois do empate entre Crystal Palace e Sunderland. Na mesma tarde, o Brighton goleou o Ipswich por 4 a 0 e o Nottingham Forest venceu o Everton por 2 a 1."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/futebol-internacional/arsenal-vence-manchester-united-em-classico-e-afunda-rival-na-lanterna-da-premier-league.html"
-        },
-        {
-          "n": "Metrópoles",
-          "u": "https://www.metropoles.com/esportes/premier-league-arsenal-bate-united-por-3-x-2-e-afunda-o-rival-na-lanterna"
-        },
-        {
-          "n": "A Crítica (Estadão Conteúdo)",
-          "u": "https://acritica.net/esportes/arsenal-vence-manchester-united-3-a-2-premier-league-seis-pontos-city"
         }
       ]
     },
@@ -9318,7 +9308,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "mundial-clubes-volei-2026-perugia-warta-final",
     "laliga-real-madrid-3x0-deportivo-mbappe-dois-gols",
     "nfl-panthers-45x20-bengals-bicampeoes-nfc-sul",
     "corinthians-yuri-alberto-acordo-saida-amigavel",
@@ -9377,6 +9366,7 @@ window.PORTAL = {
     "nfl-panthers-16x6-steelers-cinco-interceptacoes-hubbard",
     "athletico-confirma-luan-candido-ate-2028-garcia-ceara",
     "nfl-jaguars-30x24-cowboys-lawrence-volta-afc-sul",
-    "bahia-encaminha-wagner-leonardo-gremio-custo-zero"
+    "bahia-encaminha-wagner-leonardo-gremio-custo-zero",
+    "santos-encaminha-novo-emprestimo-gabigol-cruzeiro-2027"
   ]
 };
