@@ -1,15 +1,15 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-29T06:08:00-03:00",
+  "atualizado": "2026-12-29T12:25:00-03:00",
   "ticker": [
-    "Gibbs marca dois TDs, e os Lions batem os Giants por 17 a 10 no Monday Night",
-    "Grêmio anuncia o centroavante João Klauss, ex-LA Galaxy, por duas temporadas",
-    "Celtics vencem os Cavaliers por 134 a 120 e chegam a 12 vitórias seguidas",
-    "Wolves derrotam os Nuggets em Denver por 113 a 101",
+    "Juventude anuncia o meia Vitor Bueno, ex-Santos e São Paulo, até o fim de 2027",
+    "Goiás apresenta o lateral Igor Cariús e acerta com Patrick de Paula para a Série B",
+    "Guarani confirma Gustavo Fagundes e Felipe Garcia e chega a nove reforços",
     "Benfica x Sporting fecham a 16ª rodada da Liga Portugal nesta terça, às 17h45",
-    "Dakar 2027 larga em Portimão no dia 9; Lucas Moraes vai com o número 223",
-    "Cruzeiro aceita novo empréstimo, e Gabigol deve seguir no Santos em 2027",
-    "Bahia oficializa o zagueiro Wagner Leonardo até 2028"
+    "Booker faz 32, e os Suns batem os Warriors por 110 a 107",
+    "Gibbs marca dois TDs, e os Lions batem os Giants por 17 a 10 no Monday Night",
+    "Celtics vencem os Cavaliers por 134 a 120 e chegam a 12 vitórias seguidas",
+    "Dakar 2027 larga em Portimão no dia 9; Lucas Moraes vai com o número 223"
   ],
   "agenda": [
     {
@@ -102,6 +102,101 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "juventude-anuncia-vitor-bueno-ex-santos-sao-paulo-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-29",
+      "titulo": "Juventude anuncia o meia Vitor Bueno, ex-Santos e São Paulo, para a Série A de 2027",
+      "linha": "Aos 32 anos, o jogador assina até o fim de 2027 e reforça o meio-campo do time de Caxias do Sul",
+      "corpo": [
+        "O Juventude oficializou nesta terça-feira (29) a contratação do meia Vitor Bueno, de 32 anos, para a temporada 2027. O vínculo vai até o fim do próximo ano. Com passagens por Santos e São Paulo, o meia chega para dar experiência ao meio-campo do clube gaúcho na disputa da Série A de 2027.",
+        "A chegada de Vitor Bueno faz parte de uma sequência de movimentações do Juventude nos últimos dias. Na segunda-feira (28), o clube já havia confirmado o zagueiro Gabriel Pinheiro, de 29 anos, em definitivo, depois de um período de empréstimo junto ao Volta Redonda, com contrato até dezembro de 2028. Antes disso, o veterano Edenilson, ex-Botafogo, também foi anunciado para 2027."
+      ],
+      "fontes": [
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-terca-feira-29-de-dezembro/"
+        },
+        {
+          "n": "Digoreste Notícias",
+          "u": "https://www.digorestenoticias.com.br/siga-as-novidades-do-mercado-da-bola/29/12/2026/"
+        }
+      ]
+    },
+    {
+      "id": "goias-apresenta-igor-carius-acerta-patrick-de-paula-serie-b-2027",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-29",
+      "titulo": "Goiás apresenta o lateral Igor Cariús e acerta com o volante Patrick de Paula para a Série B",
+      "linha": "Cariús, de 33 anos, sai do rival Vila Nova depois do acesso; Patrick de Paula, ex-Palmeiras, estava livre no mercado",
+      "corpo": [
+        "O Goiás apresentou oficialmente nesta terça-feira (29) o lateral Igor Cariús, de 33 anos, que assinou por uma temporada. O jogador chega do Vila Nova, rival da capital goiana, com quem conquistou o acesso à Série A em 2026, e disse na apresentação que quer repetir a campanha com a camisa esmeraldina, que segue na Série B em 2027.",
+        "Na véspera, o clube já havia anunciado o meio-campista Patrick de Paula, de 27 anos, revelado pelo Palmeiras e com passagem recente pelo Sport. Ele estava sem clube desde novembro. O Goiás monta o elenco para uma temporada que começa com o Campeonato Goiano e tem o acesso à Série A como objetivo."
+      ],
+      "fontes": [
+        {
+          "n": "Esporte Goiano",
+          "u": "https://esportegoiano.com.br/apresentado-goias-igor-carius-fala-sobre-saida-vila-projeta-novo-acesso-carreira"
+        },
+        {
+          "n": "Digoreste Notícias",
+          "u": "https://www.digorestenoticias.com.br/siga-as-novidades-do-mercado-da-bola/29/12/2026/"
+        }
+      ]
+    },
+    {
+      "id": "guarani-anuncia-gustavo-fagundes-felipe-garcia-serie-c-2027",
+      "cat": "futebol",
+      "comp": "Série C",
+      "data": "2026-12-29",
+      "titulo": "Guarani anuncia o zagueiro Gustavo Fagundes e o centroavante Felipe Garcia e chega a nove reforços",
+      "linha": "Dupla vem do Itabaiana e do São Bernardo para a disputa do Paulista e da Série C de 2027",
+      "corpo": [
+        "O Guarani confirmou nesta terça-feira (29) mais duas contratações para 2027: o zagueiro Gustavo Fagundes, de 25 anos, que defendeu o Itabaiana nas duas últimas temporadas, e o centroavante Felipe Garcia, de 36, que estava no São Bernardo havia três anos. Fagundes assinou até o fim da próxima Série C.",
+        "Felipe Garcia terminou 2026 com oito gols e três assistências pelo São Bernardo. Com a dupla, o clube de Campinas chega a nove reforços oficializados para a temporada, entre eles o volante Vinicius Balieiro e o atacante Júnior Todinho, anunciados na semana passada."
+      ],
+      "fontes": [
+        {
+          "n": "Jornal Opinião",
+          "u": "https://jornalopiniao.net/guarani-anuncia-mais-duas-contratacoes-para-2027"
+        },
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://www.gazetaesportiva.com/times/guarani/guarani-anuncia-vinicius-balieiro-reforco-2027/"
+        }
+      ]
+    },
+    {
+      "id": "nba-suns-110x107-warriors-booker-32-raptors-pelicans",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-28",
+      "titulo": "Booker marca 32, e os Suns seguram os Warriors por 110 a 107; Raptors batem os Pelicans",
+      "linha": "Golden State jogou sem Stephen Curry, que fará ressonância no joelho direito; Barrett faz 27 na vitória de Toronto",
+      "placar": {
+        "a": "Suns",
+        "pa": "110",
+        "b": "Warriors",
+        "pb": "107",
+        "nota": "NBA · temporada regular · 28/12 · Phoenix"
+      },
+      "corpo": [
+        "O Phoenix Suns venceu o Golden State Warriors por 110 a 107 nesta segunda-feira (28), em Phoenix. Devin Booker comandou o time da casa com 32 pontos. Os Warriors, sem Stephen Curry, que hiperestendeu o joelho direito e vai passar por ressonância magnética, chegaram a diminuir para um ponto a 18 segundos do fim, mas não conseguiram a virada. Brandon Williams saiu do banco e fez 34 pontos pelo Golden State.",
+        "Em Toronto, os Raptors derrotaram o New Orleans Pelicans por 108 a 95, com uma vantagem de 17 pontos construída só no terceiro quarto. RJ Barrett foi o cestinha, com 27 pontos, Immanuel Quickley somou 23 pontos e 10 assistências, e Jakob Poeltl fez 20. Saddiq Bey liderou os Pelicans, com 16."
+      ],
+      "fontes": [
+        {
+          "n": "Respect My Region",
+          "u": "https://respectmyregion.com/nba-december-28-2026-recap/"
+        },
+        {
+          "n": "NBA.com",
+          "u": "https://www.nba.com/game/gsw-vs-phx-0022600460"
+        }
+      ]
+    },
     {
       "id": "nfl-lions-17x10-giants-gibbs-dois-td-monday-night",
       "cat": "nfl",
@@ -1872,29 +1967,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "serie-b-santa-cruz-ricardo-graca-crb-breno-riquelme",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-21",
-      "titulo": "Santa Cruz contrata o campeão olímpico Ricardo Graça, e CRB anuncia Breno e Riquelme para a Série B",
-      "linha": "Tricolor pernambucano volta à segunda divisão após nove anos; time alagoano ficou a dois pontos do acesso em 2026",
-      "corpo": [
-        "Dois clubes nordestinos da Série B de 2027 reforçaram o elenco nos últimos dias. O Santa Cruz, que volta à segunda divisão depois de ter disputado a competição pela última vez em 2017, anunciou o zagueiro Ricardo Graça, revelado pelo Vasco e integrante do grupo campeão olímpico em Tóquio. Ele estava havia quatro temporadas no Júbilo Iwata, do Japão.",
-        "O Tricolor do Arruda também confirmou o goleiro Matheus Albino, o atacante André Bava, os laterais Igor Inocêncio e Guilherme Sityá e os meio-campistas Kauan Lindes e Fernandinho. Além da Série B, o clube terá em 2027 o Campeonato Pernambucano e a Copa do Brasil.",
-        "Já o CRB anunciou no domingo (21) o volante Breno, de 26 anos, com passagens por Botafogo, Goiás e Ceará e campeão da Copa Santa Catarina de 2025 pelo Figueirense, e o lateral-esquerdo Riquelme, formado no Vasco e com passagens por Sport e Panserraikos, da Grécia. O time alagoano terminou a Série B de 2026 com 59 pontos, a dois do G-6."
-      ],
-      "fontes": [
-        {
-          "n": "Itatiaia (Santa Cruz)",
-          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-nordeste/santa-cruz/clube-da-serie-b-anuncia-contratacao-de-campeao-olimpico-e-mais-reforcos/"
-        },
-        {
-          "n": "Itatiaia (CRB)",
-          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-nordeste/crb/clube-da-serie-b-anuncia-contratacoes-de-campeao-por-vasco-e-ex-botafogo-para-2027/"
-        }
-      ]
-    },
-    {
       "id": "lnf-pato-apresenta-fixo-ernani-2027-sao-jose-reforcos",
       "cat": "futsal",
       "comp": "LNF",
@@ -2094,40 +2166,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "premier-aston-villa-vence-chelsea-2x0-alysson",
-      "cat": "mundial",
-      "comp": "Premier League",
-      "data": "2026-12-21",
-      "titulo": "Com dois gols do brasileiro Alysson, Aston Villa vence o Chelsea em Stamford Bridge e entra no G-7",
-      "linha": "Villa chega a 25 pontos e sobe para o sétimo lugar; Chelsea cai para a décima posição",
-      "placar": {
-        "a": "Chelsea",
-        "pa": "0",
-        "b": "Aston Villa",
-        "pb": "2",
-        "nota": "Premier League · 16ª rodada · Stamford Bridge"
-      },
-      "corpo": [
-        "O Aston Villa venceu o Chelsea por 2 a 0, nesta segunda-feira, em Stamford Bridge, no jogo que fechou a 16ª rodada do Campeonato Inglês. O atacante brasileiro Alysson, revelado pelo Grêmio, foi o nome da noite ao marcar os dois gols do time de Unai Emery ainda no primeiro tempo, de acordo com a NBC Sports e a VAVEL — o primeiro de cabeça, aos 9 minutos, e o segundo aos 37, ambos em jogadas de Johan Manzambi.",
-        "Com a vitória fora de casa, o Villa chegou a 25 pontos e saltou para a sétima colocação, empatado em pontos com Brentford e Newcastle. O Chelsea, que começou a rodada em nono, ficou com 23 pontos e caiu para o décimo lugar, longe da briga pelas vagas na Champions.",
-        "A Premier League volta já no sábado, 26 de dezembro, com a rodada do Boxing Day. O Arsenal lidera com 37 pontos, seis à frente do Manchester City."
-      ],
-      "fontes": [
-        {
-          "n": "VAVEL",
-          "u": "https://www.vavel.com/en/football/2026/12/21/premier-league/1284828-chelsea-0-2-aston-villa-the-blues-slump-to-defeat-at-home.html"
-        },
-        {
-          "n": "NBC Sports",
-          "u": "https://www.nbcsports.com/soccer/live/chelsea-vs-aston%20villa-live-updates-score-goals-highlights-stats-2026-december-21"
-        },
-        {
-          "n": "Flashscore",
-          "u": "https://www.flashscore.com/news/soccer-premier-league-aston-villa-leapfrog-stuttering-chelsea-into-top-half-with-stamford-bridge-upset/MHvgqXwI"
-        }
-      ]
-    },
-    {
       "id": "portugal-famalicao-3x4-porto-rosario-pepe-natal-lider",
       "cat": "mundial",
       "comp": "Liga Portugal",
@@ -2185,29 +2223,6 @@ window.PORTAL = {
         {
           "n": "Flashscore",
           "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
-        }
-      ]
-    },
-    {
-      "id": "inter-confirma-saida-rochet-fim-de-contrato-serie-b",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-20",
-      "titulo": "Inter confirma que o goleiro Sergio Rochet deixa o clube ao fim do contrato",
-      "linha": "Uruguaio perdeu espaço em 2026 e não fará parte do elenco que disputa a Série B",
-      "corpo": [
-        "O Internacional confirmou no domingo (20) que o goleiro uruguaio Sergio Rochet não seguirá no clube. O contrato dele termina neste mês e não será renovado, segundo informação divulgada pela Gaúcha ZH.",
-        "Contratado junto ao Nacional, do Uruguai, Rochet perdeu a condição de titular ao longo de 2026. Em agosto, a imprensa uruguaia já relatava que ele havia caído para terceira opção, atrás de Matheus Cunha e Anthoni, e que o clube controlava as partidas do goleiro para não acionar uma cláusula de renovação automática ligada ao número de jogos no ano. Até então, ele tinha 13 partidas oficiais na temporada.",
-        "A saída faz parte da reformulação do Inter para a Série B de 2027, que já inclui a chegada do técnico Jair Ventura e as despedidas de Bruno Henrique e Thiago Maia."
-      ],
-      "fontes": [
-        {
-          "n": "Flashscore",
-          "u": "https://www.flashscore.com.br/noticias/mercado-da-bola-ao-vivo/6BbW5mxI/"
-        },
-        {
-          "n": "Montevideo Portal",
-          "u": "https://www.montevideo.com.uy/Deportes/Brasil-Inter-no-renovara-a-Rochet-y-busca-evitar-una-clausula-automatica-de-su-contrato-uc970370"
         }
       ]
     },
@@ -5928,37 +5943,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "relembre-campeoes-serie-c-2012-2026-fim-formato-20-clubes",
-      "cat": "futebol",
-      "comp": "Série C",
-      "data": "2026-10-24",
-      "titulo": "Relembre: os campeões da Série C desde 2012 e a despedida do formato com 20 clubes",
-      "linha": "Título do Maringá fechou a última edição com 20 participantes; Paraná soma duas taças, com o Operário em 2018.",
-      "numero": {
-        "v": "2",
-        "l": "títulos paranaenses na Série C (Operário e Maringá)"
-      },
-      "corpo": [
-        "O título do Maringá, conquistado em 24 de outubro com vitória por 2 a 1 sobre a Ferroviária em Araraquara, encerrou a última Série C com 20 clubes. A partir de 2027 a terceira divisão terá 24 participantes e, em 2028, passará a 28, divididos em dois grupos de 14, com seis rebaixados à Série D.",
-        "A lista recente mostra alta rotatividade: Oeste (2012), Santa Cruz (2013), Macaé (2014), Vila Nova (2015), Boa Esporte (2016), CSA (2017), Operário (2018), Náutico (2019), Vila Nova (2020), Ituano (2021), Mirassol (2022), Amazonas (2023), Volta Redonda (2024), Ponte Preta (2025) e Maringá (2026). Em 2025, a Ponte venceu justamente o Londrina na final e conquistou o primeiro título nacional em 125 anos.",
-        "O Vila Nova é o maior campeão, com três taças (1996, 2015 e 2020); Atlético-GO e Ituano têm duas cada. Entre os estados, São Paulo lidera com 11 títulos, conquistados por dez clubes diferentes, seguido por Goiás, com cinco. O Paraná tem dois troféus, ambos de clubes do interior: o Operário, em 2018, e agora o Maringá."
-      ],
-      "fontes": [
-        {
-          "n": "CBF",
-          "u": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-c/a/titulo-do-maringa-encerra-ultima-serie-c-com-20-clubes"
-        },
-        {
-          "n": "UmDois Esportes",
-          "u": "https://www.umdoisesportes.com.br/futebol/todos-os-campeoes-da-serie-c-a-lista-completa-da-terceira-divisao-do-brasileirao/"
-        },
-        {
-          "n": "Diario de Pernambuco",
-          "u": "https://www.diariodepernambuco.com.br/esportes-dp/nacional/2025/10/11698959-ponte-preta-vence-londrina-na-final-da-serie-c-e-comemora-o-seu-1-titulo-nacional-em-125-anos.html"
-        }
-      ]
-    },
-    {
       "id": "balanco-2026-serie-c-maringa-campeao",
       "cat": "futebol",
       "comp": "Série C",
@@ -9291,7 +9275,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "nfl-panthers-45x20-bengals-bicampeoes-nfc-sul",
     "corinthians-yuri-alberto-acordo-saida-amigavel",
     "bundesliga-freiburg-2x1-stuttgart-hoffenheim-5x1-union",
     "coritiba-renova-bruno-melo-vinicius-eduardo-chapecoense",
@@ -9350,6 +9333,7 @@ window.PORTAL = {
     "nfl-jaguars-30x24-cowboys-lawrence-volta-afc-sul",
     "bahia-encaminha-wagner-leonardo-gremio-custo-zero",
     "santos-encaminha-novo-emprestimo-gabigol-cruzeiro-2027",
-    "nfl-lions-17x10-giants-gibbs-dois-td-monday-night"
+    "nfl-lions-17x10-giants-gibbs-dois-td-monday-night",
+    "juventude-anuncia-vitor-bueno-ex-santos-sao-paulo-2027"
   ]
 };
