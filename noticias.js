@@ -1,13 +1,13 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-30T06:52:00-03:00",
+  "atualizado": "2026-12-30T12:04:00-03:00",
   "ticker": [
-    "Porto vence o Nacional e abre seis pontos na liderança em Portugal",
-    "Janela da Série A tem o menor número de reforços desde 2022",
-    "Vasco encaminha dez saídas; Jair acerta com o Botafogo",
-    "Avaí anuncia o colombiano Juan Ocampo, 14º reforço",
-    "Londrina contrata William Bigode, de 40 anos",
+    "Benfica vence o Sporting por 3 a 1 e fica a três pontos do Porto",
+    "Flagg faz triplo-duplo de 39 pontos na vitória dos Mavericks",
+    "Wembanyama volta, e os Spurs vencem a sexta seguida",
     "Arsenal visita o Fulham nesta quarta pela Premier League",
+    "Janela da Série A tem o menor número de reforços desde 2022",
+    "Paranaense 2027 começa no sábado, dia 3",
     "Dakar 2027 larga em Portimão no dia 9; Lucas Moraes vai com o número 223"
   ],
   "agenda": [
@@ -102,6 +102,99 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "liga-portugal-benfica-3x1-sporting-derbi-pavlidis-prestianni",
+      "cat": "mundial",
+      "comp": "Liga Portugal",
+      "data": "2026-12-29",
+      "destaque": true,
+      "titulo": "Benfica vira o dérbi, vence o Sporting por 3 a 1 e fica a três pontos do Porto",
+      "linha": "Zalazar abre o placar cedo, mas Pavlidis, Prestianni e Lukebakio decidem na Luz na despedida de 2026",
+      "placar": {
+        "a": "Benfica",
+        "pa": "3",
+        "b": "Sporting",
+        "pb": "1",
+        "nota": "Liga Portugal · 16ª rodada · 29/12 · Estádio da Luz"
+      },
+      "corpo": [
+        "O Benfica venceu o Sporting por 3 a 1 na terça-feira, 29 de dezembro, no Estádio da Luz, em Lisboa, no jogo que fechou a 16ª rodada da Liga Portugal. Os visitantes saíram na frente logo no começo, com o uruguaio Rodrigo Zalazar, mas o grego Vangelis Pavlidis empatou por volta dos 25 minutos e o argentino Gianluca Prestianni virou antes do intervalo, com uma finalização que ainda bateu na trave antes de entrar. Já nos acréscimos, Dodi Lukebakio, que tinha saído do banco, fechou o placar em contra-ataque.",
+        "O clássico teve lances polêmicos: aos 12 minutos, o árbitro Fábio Veríssimo não marcou pênalti reclamado pelo Sporting após revisão do VAR, e o capitão Luis Suárez levou cartão amarelo por reclamação. Luís Guilherme e Gonçalo Inácio acertaram a trave pelo lado leonino. Segundo o Diário de Notícias, Pavlidis chegou a 40 gols em 2026, marca que o iguala a Eusébio.",
+        "Com a vitória, o Benfica, que tinha um jogo a menos, encostou no líder Porto e ficou a três pontos de distância. O Sporting, que ainda sonhava com a briga pelo título, viu o rival se distanciar. Porto e Benfica voltam a se enfrentar já em 5 de janeiro, no Dragão, pela Taça da Liga."
+      ],
+      "fontes": [
+        {
+          "n": "SL Benfica",
+          "u": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/29/futebol-cronica-benfica-sporting-16-jornada-liga-betclic"
+        },
+        {
+          "n": "Diário de Notícias",
+          "u": "https://www.dn.pt/desporto/benfica-vence-drbi-e-mantm-perseguio-ao-fc-porto"
+        },
+        {
+          "n": "Dia de Jogo",
+          "u": "https://diadejogo.pt/noticias/golos-benfica-sporting-cp-2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "nba-mavericks-115x99-heat-flagg-triplo-duplo-sga-40-thunder",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-29",
+      "titulo": "Flagg faz triplo-duplo de 39 pontos, e os Mavericks batem o Heat; SGA anota 40 para o Thunder",
+      "linha": "Dallas chega à quinta vitória seguida, mas o novato sai com dor no bíceps direito; Oklahoma City vence os Bucks por 116 a 104",
+      "placar": {
+        "a": "Mavericks",
+        "pa": "115",
+        "b": "Heat",
+        "pb": "99",
+        "nota": "NBA · temporada regular · 29/12 · Dallas"
+      },
+      "corpo": [
+        "O Dallas Mavericks venceu o Miami Heat por 115 a 99 nesta terça-feira (29), em Dallas, com uma atuação completa de Cooper Flagg: 39 pontos, 11 rebotes e 10 assistências, o segundo triplo-duplo da carreira dele. Santi Aldama somou 24 pontos. Os Mavericks chegaram a abrir 26 pontos de frente, viram o Heat reagir no segundo tempo, mas seguraram a quinta vitória consecutiva e chegaram a 20-11. Flagg sentiu o bíceps direito no fim do último quarto e não voltou; segundo o técnico, os exames de raio-X não apontaram problema. Bam Adebayo, com 17 pontos, liderou o Miami, que perdeu a quarta seguida e está em 20-13.",
+        "Em Oklahoma City, Shai Gilgeous-Alexander fez 40 pontos, acertando 17 de 25 arremessos, e deu nove assistências na vitória do Thunder sobre o Milwaukee Bucks por 116 a 104. Alex Caruso contribuiu com 11 pontos, seis assistências e quatro roubos. Pelos Bucks, o destaque foi Brayden Burries, com 24 pontos."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nba/recap/_/gameId/401910214"
+        },
+        {
+          "n": "FOX Sports",
+          "u": "https://www.foxsports.com/nba/milwaukee-bucks-vs-oklahoma-city-thunder-dec-29-2026-game-boxscore-106988"
+        }
+      ]
+    },
+    {
+      "id": "nba-spurs-123x104-grizzlies-wembanyama-volta-76ers-128x85-kings",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-29",
+      "titulo": "Wembanyama volta com 25 pontos e 7 tocos, e os Spurs vencem a sexta seguida; 76ers atropelam os Kings",
+      "linha": "San Antonio fez 65 a 35 no primeiro tempo em Memphis e chegou a 29 vitórias; Philadelphia vence por 43 pontos em Sacramento",
+      "placar": {
+        "a": "Spurs",
+        "pa": "123",
+        "b": "Grizzlies",
+        "pb": "104",
+        "nota": "NBA · temporada regular · 29/12 · Memphis"
+      },
+      "corpo": [
+        "O San Antonio Spurs venceu o Memphis Grizzlies por 123 a 104 nesta terça-feira (29), fora de casa, e emendou a sexta vitória seguida. Victor Wembanyama, que tinha ficado fora do jogo de domingo por causa de uma entorse no tornozelo esquerdo, voltou com 25 pontos, nove rebotes e sete tocos. Dylan Harper anotou 20 pontos, Stephon Castle fez 19 e Carter Bryant, 18. Os Spurs construíram a vitória cedo: o Memphis acertou apenas 22% dos arremessos no primeiro tempo, e o intervalo chegou com 65 a 35 para os visitantes. Cedric Coward, com 19, foi o cestinha dos Grizzlies.",
+        "Com o resultado, San Antonio passou a ter 29 vitórias e seis derrotas na temporada. Na mesma noite, o Philadelphia 76ers aplicou 128 a 85 no Sacramento Kings, na Califórnia. Dominick Barlow liderou os visitantes com 22 pontos, e Darius Acuff Jr. fez 14 pelos Kings."
+      ],
+      "fontes": [
+        {
+          "n": "CBS Sports",
+          "u": "https://www.cbssports.com/nba/gametracker/live/NBA_20261229_SA@MEM/"
+        },
+        {
+          "n": "Hoops Nightly",
+          "u": "https://hoopsnightly.com/video/2026-12-29-phi-at-sac"
+        }
+      ]
+    },
     {
       "id": "premier-leeds-5x0-hull-everton-0x0-city-spurs-1x1-brighton",
       "cat": "mundial",
@@ -771,7 +864,7 @@ window.PORTAL = {
           "u": "https://boca.com.br/esportes/futebol/athletico-pr-reforca-defesa-dantas-luan-candido-2027"
         }
       ],
-      "destaque": true
+      "destaque": false
     },
     {
       "id": "coritiba-fabinho-deixa-clube-vila-nova-2027",
@@ -1203,25 +1296,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "sao-paulo-contrata-zagueiro-patrick-novorizontino-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-26",
-      "titulo": "São Paulo acerta com o zagueiro Patrick, peça do acesso do Novorizontino",
-      "linha": "Defensor fez 46 jogos pelo time do interior na última temporada e é o primeiro passo da reformulação do elenco tricolor para 2027",
-      "corpo": [
-        "O São Paulo contratou o zagueiro Patrick para a temporada de 2027. Nascido na capital paulista, o defensor foi titular do Novorizontino na campanha que levou o clube do interior à Série A e, antes, passou por ABC e Portuguesa.",
-        "Na última temporada, Patrick disputou 46 partidas, com um gol e duas assistências. Segundo levantamento citado pelo site SPFC.net, ele venceu 59% das disputas individuais e 69% das disputas pelo alto, com média de 3,8 ações defensivas por jogo. Prazo de contrato e valores não foram divulgados.",
-        "A chegada é o primeiro movimento da reestruturação do elenco tricolor para 2027, sob o comando do técnico Rafael Guanaes."
-      ],
-      "fontes": [
-        {
-          "n": "SPFC.net",
-          "u": "https://spfc.net/news/287794/sao-paulo-comeca-reestruturacao-no-elenco-para-2027"
-        }
-      ]
-    },
-    {
       "id": "botafogo-assina-mateo-peralta-danubio-quatro-temporadas",
       "cat": "futebol",
       "comp": "Série B",
@@ -1366,40 +1440,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "nba-celtics-131x85-heat-natal-tatum-30",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-25",
-      "titulo": "Celtics atropelam o Heat por 131 a 85 no Natal e chegam a 11 vitórias seguidas na NBA",
-      "linha": "Jayson Tatum faz 30 pontos e nem joga o último quarto; Giannis Antetokounmpo anota 21 por Miami",
-      "placar": {
-        "a": "Celtics",
-        "pa": "131",
-        "b": "Heat",
-        "pb": "85",
-        "nota": "NBA · 25/12 · TD Garden"
-      },
-      "corpo": [
-        "O Boston Celtics transformou o duelo entre os dois primeiros colocados da Conferência Leste em passeio nesta sexta-feira (25). Jogando no TD Garden, o time venceu o Miami Heat por 131 a 85 no segundo jogo da rodada de Natal da NBA. Jayson Tatum comandou a vitória com 30 pontos e nove assistências, acertando 12 de 22 arremessos, e assistiu ao quarto período do banco. Derrick White somou 20 pontos, e o português Neemias Queta contribuiu com 15 pontos, nove rebotes e três tocos.",
-        "Boston acertou 21 de 47 bolas de três e teve 52,1% de aproveitamento nos arremessos. Do outro lado, o Heat converteu só 34,1% e cometeu 19 desperdícios de bola. Giannis Antetokounmpo foi o cestinha de Miami, com 21 pontos e sete rebotes, depois de um primeiro tempo em que acertou apenas 3 de 10 tentativas.",
-        "Foi a 11ª vitória seguida dos Celtics na temporada regular — a última derrota foi em 29 de novembro, em San Antonio. Com o resultado, Boston chega a 23 vitórias e 8 derrotas e amplia a vantagem sobre o Heat na liderança do Leste."
-      ],
-      "fontes": [
-        {
-          "n": "Boston Globe",
-          "u": "https://www.bostonglobe.com/2026/12/25/sports/celtics-heat-christmas-matchup-nba-basketball/"
-        },
-        {
-          "n": "NBC Sports Boston",
-          "u": "https://nbcsportsboston.com/nba/boston-celtics/live-updates-heat-christmas-day-jayson-tatum-giannis-antetokounmpo/821768"
-        },
-        {
-          "n": "NBA.com",
-          "u": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
-        }
-      ]
-    },
-    {
       "id": "nba-spurs-93x91-knicks-natal-wembanyama-41",
       "cat": "basquete",
       "comp": "NBA",
@@ -1430,28 +1470,6 @@ window.PORTAL = {
         {
           "n": "NBA.com",
           "u": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
-        }
-      ]
-    },
-    {
-      "id": "mirassol-acordo-verbal-lateral-nicolas-ex-goias-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-25",
-      "titulo": "Mirassol encaminha a contratação do lateral-esquerdo Nicolas, que rescindiu com o Goiás",
-      "linha": "Jogador de 29 anos tem acordo verbal com o time paulista para 2027 e deve ser anunciado nos próximos dias",
-      "corpo": [
-        "O Mirassol, que disputa a Série A em 2027, tem acordo verbal com o lateral-esquerdo Nicolas, de 29 anos, segundo o portal Mais Goiás. O jogador deixou o Goiás depois de obter a rescisão do contrato na Câmara Nacional de Resolução de Disputas (CNRD), por causa de salários atrasados. O Atlético-GO chegou a ser apontado como possível destino, mas o lateral preferiu o clube do interior paulista. O vínculo previsto é de uma temporada, com possibilidade de renovação se metas forem atingidas, e a oficialização deve sair nos próximos dias.",
-        "Nicolas chegou ao Goiás no fim de 2025, vindo do América-MG, depois de duas tentativas frustradas do clube de contratá-lo em anos anteriores. Antes, ele havia passado pelo Ceará. Em 2026, fez 47 jogos, com 3 gols e 3 assistências, e foi campeão goiano invicto com o time esmeraldino. No total, somou 92 partidas, 4 gols e 9 assistências pelo Goiás."
-      ],
-      "fontes": [
-        {
-          "n": "Mais Goiás",
-          "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/cogitado-atletico-deixar-goias-lateral-acertar-clube-serie-a/"
-        },
-        {
-          "n": "O Hoje",
-          "u": "https://ohoje.com/2025/12/03/nicolas-finalmente-chega-ao-goias/"
         }
       ]
     },
@@ -9255,7 +9273,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "tiago-nunes-tigres-clausura-2027",
     "nba-wembanyama-spurs-sga-thunder-curry-warriors-domingo",
     "gremio-acerta-joao-klauss-la-galaxy-2027",
     "premier-aston-villa-vence-chelsea-2x0-alysson",
@@ -9314,6 +9331,7 @@ window.PORTAL = {
     "corinthians-encaminha-venda-andre-napoli-exames",
     "cruzeiro-oficializa-fim-emprestimo-vina-volta-flamengo",
     "melk-rescisao-ceara-bid-perto-do-gremio",
-    "liga-portugal-porto-3x1-nacional-lider-invicto-46-pontos"
+    "liga-portugal-porto-3x1-nacional-lider-invicto-46-pontos",
+    "liga-portugal-benfica-3x1-sporting-derbi-pavlidis-prestianni"
   ]
 };
