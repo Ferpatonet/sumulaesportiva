@@ -1,29 +1,16 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-30T12:04:00-03:00",
+  "atualizado": "2026-12-30T18:20:00-03:00",
   "ticker": [
+    "Operário vence o Coritiba por 3 a 1 em jogo-treino em Ponta Grossa",
+    "Corinthians vende Duda Sampaio em transação recorde do futebol feminino",
+    "Paquetá lidera a lista das contratações mais caras de 2026",
+    "Novorizontino tira o artilheiro Vinícius do Náutico",
     "Benfica vence o Sporting por 3 a 1 e fica a três pontos do Porto",
-    "Flagg faz triplo-duplo de 39 pontos na vitória dos Mavericks",
-    "Wembanyama volta, e os Spurs vencem a sexta seguida",
-    "Arsenal visita o Fulham nesta quarta pela Premier League",
-    "Janela da Série A tem o menor número de reforços desde 2022",
     "Paranaense 2027 começa no sábado, dia 3",
     "Dakar 2027 larga em Portimão no dia 9; Lucas Moraes vai com o número 223"
   ],
   "agenda": [
-    {
-      "d": "30/12 · 16h30",
-      "t": "Fulham x Arsenal — líder visita Craven Cottage",
-      "nota": [
-        "O Arsenal volta a campo na quarta-feira, 30 de dezembro, contra o Fulham, em Londres, pela Premier League. Os Gunners lideram, mas viram a vantagem cair para quatro pontos depois do empate com o Crystal Palace.",
-        "No mesmo horário, o Manchester United recebe o Sunderland; às 17h15 de Brasília, o Aston Villa enfrenta o Liverpool. O jogo do Arsenal começa às 19h30 no horário do Reino Unido."
-      ],
-      "rel": "premier-crystal-palace-1x1-arsenal-havertz-disasi",
-      "fonte": {
-        "n": "Football Web Pages",
-        "u": "https://www.footballwebpages.co.uk/premier-league/20261230"
-      }
-    },
     {
       "d": "03/01 · 16h",
       "t": "Paraná Clube x Paranavaí — estreia no Paranaense 2027",
@@ -85,7 +72,7 @@ window.PORTAL = {
         "n": "UmDois Esportes",
         "u": "https://www.umdoisesportes.com.br/campeonatos/paranaense/campeonato-paranaense-tem-horarios-e-datas-da-1a-rodada-confirmadas-veja-a-tabela/"
       },
-      "rel": "operario-acerta-gege-ex-goias-serie-b-2027"
+      "rel": "operario-vence-coritiba-3x1-jogo-treino-pre-temporada-2027"
     },
     {
       "d": "09/01",
@@ -102,6 +89,106 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "operario-vence-coritiba-3x1-jogo-treino-pre-temporada-2027",
+      "cat": "futebol",
+      "comp": "Operário-PR",
+      "data": "2026-12-29",
+      "destaque": true,
+      "titulo": "Operário vence o Coritiba por 3 a 1 em jogo-treino em Ponta Grossa",
+      "linha": "Cuenú, Raynan e Maxwell marcam no CT da UEPG; Fantasma estreia no Paranaense em 6 de janeiro, contra o Maringá",
+      "placar": {
+        "a": "Operário",
+        "pa": "3",
+        "b": "Coritiba",
+        "pb": "1",
+        "nota": "Jogo-treino · 29/12 · CT da UEPG, Ponta Grossa"
+      },
+      "corpo": [
+        "O Operário Ferroviário venceu o Coritiba por 3 a 1 na manhã de terça-feira, 29 de dezembro, em jogo-treino disputado no centro de treinamento da UEPG, em Ponta Grossa. Os gols do Fantasma foram marcados pelo colombiano José Cuenú, pelo volante Raynan e por Maxwell; Dudu Mosconi e o atacante nigeriano Clinton deram as assistências.",
+        "O amistoso fez parte da preparação do time de Alberto Valentim para 2027. O elenco se reapresentou em 14 de dezembro e já conta com reforços como Raynan, ex-Figueirense, Clinton, ex-Brusque, o experiente Marlon, campeão da Série B com o Novorizontino, e o atacante Rodrigo Rodrigues, que volta ao clube.",
+        "Bicampeão estadual, o Operário estreia no Campeonato Paranaense de 2027 na quarta-feira, 6 de janeiro, às 20h30, contra o Maringá, na Arena Espaço Smart, em Ponta Grossa. O Coritiba abre sua campanha dois dias antes, contra o Cianorte."
+      ],
+      "fontes": [
+        {
+          "n": "aRede",
+          "u": "https://arede.info/esporte/701935/operario-vence-coritiba-por-3-a-1-em-jogo-treino-de-preparacao-para-2027"
+        },
+        {
+          "n": "aRede",
+          "u": "https://arede.info/esporte/700710/operario-ferroviario-intensifica-pre-temporada-e-jogadores-projetam-2027"
+        },
+        {
+          "n": "Diário dos Campos",
+          "u": "https://dcmais.com.br/esportes/operario-anuncia-quatro-reforcos-para-a-disputa-do-paranaense-2027/"
+        }
+      ]
+    },
+    {
+      "id": "corinthians-vende-duda-sampaio-kansas-city-recorde-futebol-feminino",
+      "cat": "futebol",
+      "comp": "Brasileirão Feminino",
+      "data": "2026-12-30",
+      "titulo": "Corinthians oficializa a venda de Duda Sampaio ao Kansas City Current, recorde do futebol feminino brasileiro",
+      "linha": "Meio-campista de 25 anos vai para a NWSL por € 1,05 milhão, pagos por 80% dos direitos econômicos",
+      "numero": {
+        "v": "€ 1,05 mi",
+        "l": "valor pago por 80% dos direitos de Duda Sampaio"
+      },
+      "corpo": [
+        "O Corinthians anunciou nesta quarta-feira, 30 de dezembro, a venda da meio-campista Duda Sampaio ao Kansas City Current, dos Estados Unidos. Segundo o clube, é a maior transferência da história do futebol feminino brasileiro: € 1,05 milhão, cerca de R$ 6,37 milhões, por 80% dos direitos econômicos da jogadora, de 25 anos.",
+        "A marca anterior era de Amanda Gutierres, vendida pelo Palmeiras ao Boston Legacy em outubro de 2025 por cerca de R$ 5,89 milhões. Duda tinha contrato com o Corinthians até o fim de 2028 e deixa o clube com 141 jogos, 34 gols, 26 assistências e oito títulos.",
+        "No Kansas City Current, a meia vai disputar a NWSL, a liga profissional feminina dos Estados Unidos. Na despedida, o clube paulista escreveu que a camisa 27 das Brabas \"nunca mais será a mesma\"."
+      ],
+      "fontes": [
+        {
+          "n": "Meu Timão",
+          "u": "https://www.meutimao.com.br/noticias-do-corinthians/546811/corinthians-oficializa-saida-de-duda-sampaio"
+        }
+      ]
+    },
+    {
+      "id": "novorizontino-acerta-vinicius-artilheiro-nautico-serie-a-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-30",
+      "titulo": "Novorizontino tira o artilheiro Vinícius do Náutico para a estreia na Série A",
+      "linha": "Atacante de 33 anos, ex-Goiás e revelado pelo Palmeiras, fez 12 gols pelo Timbu em 2026",
+      "corpo": [
+        "Campeão da Série B de 2026, o Novorizontino acertou nesta quarta-feira, 30 de dezembro, a contratação do atacante Vinícius, de 33 anos, que deixa o Náutico para disputar a Série A de 2027. Ele foi o artilheiro do time pernambucano na temporada, com 12 gols em 38 jogos: três no Pernambucano e nove na Série B.",
+        "Revelado pelo Palmeiras, onde ganhou a Copa do Brasil de 2012 e a Série B de 2013, Vinícius jogou na Grécia, pelo Larissa, e teve passagem longa pelo Goiás entre 2022 e 2025, com 101 jogos, 13 gols e 18 assistências. Também defendeu o América-MG em 2024. A duração do contrato não foi divulgada.",
+        "No Novorizontino, o atacante vai trabalhar com o técnico Enderson Moreira na preparação para a Série A de 2027."
+      ],
+      "fontes": [
+        {
+          "n": "Mais Goiás",
+          "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/ex-goias-e-palmeiras-artilheiro-deixa-o-nautico-e-reforca-o-novorizontino-para-a-serie-a/"
+        }
+      ]
+    },
+    {
+      "id": "balanco-2026-paqueta-lidera-contratacoes-mais-caras-do-brasil",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-30",
+      "titulo": "Balanço 2026: Paquetá lidera a lista das contratações mais caras do futebol brasileiro",
+      "linha": "Flamengo pagou € 42 milhões ao West Ham; Gerson, no Cruzeiro, e Jhon Arias, no Palmeiras, completam o pódio",
+      "numero": {
+        "v": "€ 42 mi",
+        "l": "pagos pelo Flamengo ao West Ham por Lucas Paquetá"
+      },
+      "corpo": [
+        "Levantamento publicado nesta quarta-feira, 30 de dezembro, pelo Diário do Grande ABC aponta Lucas Paquetá como a contratação mais cara do futebol brasileiro em 2026. O Flamengo pagou € 42 milhões, cerca de R$ 260 milhões, ao West Ham, valor que é recorde no país. Somando bônus e taxas, o custo total para o clube carioca chegou a R$ 315,7 milhões.",
+        "Na segunda posição aparece o meia Gerson, que voltou ao Brasil pelo Cruzeiro: o clube mineiro pagou € 27 milhões ao Zenit, da Rússia, mais € 3 milhões em bônus, e o jogador assinou por quatro temporadas. Em terceiro está o colombiano Jhon Arias, contratado pelo Palmeiras junto ao Wolverhampton por € 25 milhões, com contrato até o fim de 2029.",
+        "As três negociações somam € 94 milhões. Segundo o levantamento, os clubes da Série A gastaram cerca de R$ 2 bilhões em 242 contratações ao longo da temporada."
+      ],
+      "fontes": [
+        {
+          "n": "Diário do Grande ABC",
+          "u": "https://www.dgabc.com.br/Noticia/4377037/paqueta-lidera-lista-das-contratacoes-mais-caras-do-brasil-em-2026"
+        }
+      ]
+    },
     {
       "id": "liga-portugal-benfica-3x1-sporting-derbi-pavlidis-prestianni",
       "cat": "mundial",
@@ -200,7 +287,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Premier League",
       "data": "2026-12-29",
-      "destaque": false,
       "titulo": "Leeds goleia o Hull por 5 a 0 e entra no G4; City só empata com o Everton e fica a três do Arsenal",
       "linha": "Stach marca duas vezes no fim; Rulli segura o 0 a 0 em Liverpool, e Tottenham e Brighton empatam em Londres",
       "placar": {
@@ -235,7 +321,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Série A",
       "data": "2026-12-29",
-      "destaque": false,
       "titulo": "Rescisão de Melk com o Ceará sai no BID, e meia de 20 anos fica perto do Grêmio",
       "linha": "Acordo com o clube cearense prevê que o Vozão mantenha 20% dos direitos econômicos do jogador",
       "corpo": [
@@ -426,7 +511,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Liga Portugal",
       "data": "2026-12-28",
-      "destaque": false,
       "titulo": "Porto vence o Nacional por 3 a 1 e abre seis pontos na liderança em Portugal",
       "linha": "Samu, Borja Sainz e Bednarek marcam no Dragão; time de Farioli segue invicto na Liga Portugal",
       "placar": {
@@ -445,30 +529,6 @@ window.PORTAL = {
         {
           "n": "Gazeta Esportiva",
           "u": "https://www.gazetaesportiva.com/campeonatos/liga-nos/porto-vence-nacional-e-amplia-vantagem-na-lideranca-do-campeonato-portugues/"
-        }
-      ]
-    },
-    {
-      "id": "janela-serie-a-2027-menor-volume-historia-19-reforcos",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-28",
-      "destaque": false,
-      "titulo": "Janela da Série A tem o menor número de reforços oficializados desde 2022",
-      "linha": "Até 28 de dezembro, só 19 contratações tinham sido anunciadas; Novorizontino e Vila Nova somam 14 delas",
-      "numero": {
-        "v": "19",
-        "l": "reforços oficializados pelos clubes da Série A até 28/12"
-      },
-      "corpo": [
-        "Os 20 clubes da Série A de 2027 oficializaram apenas 19 reforços até 28 de dezembro, o menor volume para o fim de ano desde que a CBF passou a organizar as janelas de transferências, em 2022. O levantamento, publicado pelo ge e reproduzido pelo NetVasco, mostra que só sete clubes anunciaram ao menos uma contratação. O recorde anterior de baixa era de 21; em 2023, foram 81 nesse mesmo ponto do calendário.",
-        "Os recém-promovidos Novorizontino e Vila Nova concentram 14 das 19 chegadas, sete cada. O Novorizontino trouxe Carlos Eduardo, Neto Moura e Eduardo, que estavam no Mirassol.",
-        "O número deve subir nas próximas semanas: o levantamento aponta 33 negócios encaminhados, mas ainda não anunciados, entre eles Carlos Vinícius e Henry Mosquera no Vasco. O Palmeiras negocia o atacante Lucas Barbosa, em operação que envolveria o volante Belé indo para o Bragantino."
-      ],
-      "fontes": [
-        {
-          "n": "NetVasco (com informações do ge)",
-          "u": "https://www.netvasco.com.br/n/399003/janela-da-serie-a-tem-o-menor-volume-de-contratacoes-da-historia-ate-2912-veja-a-lista-de-reforcos"
         }
       ]
     },
@@ -533,8 +593,7 @@ window.PORTAL = {
           "n": "CBS Sports",
           "u": "https://www.cbssports.com/nfl/gametracker/boxscore/NFL_20261228_NYG@DET/"
         }
-      ],
-      "destaque": true
+      ]
     },
     {
       "id": "gremio-anuncia-joao-klauss-ex-la-galaxy-duas-temporadas",
@@ -701,35 +760,10 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "vasco-reformula-elenco-dez-saidas-cuesta-rojas-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-27",
-      "destaque": false,
-      "titulo": "Vasco encaminha a saída de dez jogadores na reformulação para 2027",
-      "linha": "Tchê Tchê, Jair, Fuzato e Riquelme não renovam; clube não compra Cuesta nem Johan Rojas",
-      "corpo": [
-        "Sob a nova gestão da SAF, controlada pela Almirante Participações, o Vasco encaminhou a saída de dez jogadores do elenco para a temporada 2027. Terminam contrato e não renovam o volante Tchê Tchê, o volante Jair (acertado com o Botafogo), o goleiro Daniel Fuzato (que vai para a Portuguesa) e o lateral Riquelme, que assinou com o CRB até o fim de 2027.",
-        "O clube também decidiu não exercer as opções de compra do zagueiro Carlos Cuesta e do atacante Johan Rojas, o que, segundo a apuração, evita um gasto de cerca de R$ 57 milhões. Spinelli vai para o Mirassol, Lyncon segue para o Internacional, Walace Falcão para o Bangu e Ray Breno foi negociado em definitivo com o Atlético-GO.",
-        "Nuno Moreira está a caminho do Santos Laguna, do México, e outras saídas não estão descartadas. Do outro lado, o Vasco tem acertos encaminhados com o atacante Carlos Vinícius e o meia Henry Mosquera, ainda sem anúncio oficial."
-      ],
-      "fontes": [
-        {
-          "n": "NetVasco (com informações do ge)",
-          "u": "https://www.netvasco.com.br/n/398982/vasco-reformula-elenco-encaminhando-a-saida-de-10-jogadores"
-        },
-        {
-          "n": "NetVasco",
-          "u": "https://www.netvasco.com.br/n/399003/janela-da-serie-a-tem-o-menor-volume-de-contratacoes-da-historia-ate-2912-veja-a-lista-de-reforcos"
-        }
-      ]
-    },
-    {
       "id": "avai-anuncia-zagueiro-colombiano-juan-ocampo-serie-c-2027",
       "cat": "futebol",
       "comp": "Série C",
       "data": "2026-12-27",
-      "destaque": false,
       "titulo": "Avaí anuncia o zagueiro colombiano Juan Ocampo, 14º reforço para 2027",
       "linha": "Defensor de 27 anos, com passagens por Once Caldas e Portimonense, chega para a Série C e o Catarinense",
       "corpo": [
@@ -863,8 +897,7 @@ window.PORTAL = {
           "n": "Boca",
           "u": "https://boca.com.br/esportes/futebol/athletico-pr-reforca-defesa-dantas-luan-candido-2027"
         }
-      ],
-      "destaque": false
+      ]
     },
     {
       "id": "coritiba-fabinho-deixa-clube-vila-nova-2027",
@@ -1108,7 +1141,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Série B",
       "data": "2026-12-26",
-      "destaque": false,
       "titulo": "Botafogo acerta com o volante Jair, que deixa o Vasco após quatro anos",
       "linha": "Jogador de 32 anos recusou renovação com redução salarial e assina por duas temporadas, sem custo",
       "corpo": [
@@ -1436,40 +1468,6 @@ window.PORTAL = {
         {
           "n": "Touchdown Wire / Yahoo Sports",
           "u": "https://sports.yahoo.com/nfl/articles/bears-end-20-drought-playoff-230751432.html"
-        }
-      ]
-    },
-    {
-      "id": "nba-spurs-93x91-knicks-natal-wembanyama-41",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-25",
-      "titulo": "Wembanyama faz 41 pontos, e Spurs vencem os Knicks por 93 a 91 no Natal, na revanche da final da NBA",
-      "linha": "Francês decidiu no fim com cesta de três e falta de Towns; San Antonio chega a 27-6 e lidera o Oeste",
-      "placar": {
-        "a": "Spurs",
-        "pa": "93",
-        "b": "Knicks",
-        "pb": "91",
-        "nota": "NBA · 25/12 · Madison Square Garden"
-      },
-      "corpo": [
-        "O San Antonio Spurs abriu a rodada de Natal da NBA com vitória por 93 a 91 sobre o New York Knicks, nesta sexta-feira (25), no Madison Square Garden. Foi o primeiro encontro entre os dois times desde a final da última temporada, quando os Knicks ficaram com o título em cinco jogos. Victor Wembanyama foi o nome do jogo, com 41 pontos e 13 rebotes, aproveitando 19 dos 22 lances livres que cobrou.",
-        "San Antonio chegou a abrir 16 pontos de vantagem e foi para o intervalo ganhando por 54 a 42, mas os Knicks reagiram e empataram em 79 a 79 no último quarto. A cerca de um minuto do fim, Wembanyama acertou uma bola de três sofrendo a sexta falta de Karl-Anthony Towns, que foi excluído, e converteu o lance livre para colocar o placar em 85 a 80. Jalen Brunson liderou Nova York com 32 pontos, Josh Hart fez 17 pontos e 10 rebotes, e Towns terminou com 15 pontos e 11 rebotes. Mesmo vencendo, os Spurs tiveram aproveitamento baixo: 33,7% nos arremessos e 11 de 40 de três.",
-        "Com o resultado, os Spurs chegam a 27 vitórias e 6 derrotas e seguem na liderança da Conferência Oeste. Os Knicks perderam o quarto jogo seguido e ficam com 15-16. No domingo (27), San Antonio recebe o Atlanta Hawks, e Nova York encara o Brooklyn Nets em casa."
-      ],
-      "fontes": [
-        {
-          "n": "AP / News4JAX",
-          "u": "https://www.news4jax.com/sports/2026/12/25/wembanyama-has-41-points-and-13-rebounds-to-lead-spurs-past-knicks-in-christmas-nba-finals-rematch/"
-        },
-        {
-          "n": "Diario de Pernambuco / Estadão Conteúdo",
-          "u": "https://www.diariodepernambuco.com.br/esportes-dp/basquete/2026/12/11732482-wembanyama-decide-e-spurs-vencem-revanche-contra-os-knicks-na-rodada-de-natal-da-nba.html"
-        },
-        {
-          "n": "NBA.com",
-          "u": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
         }
       ]
     },
@@ -1921,35 +1919,10 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "crb-anuncia-volante-breno-lateral-riquelme-serie-b-2027",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-21",
-      "destaque": false,
-      "titulo": "CRB anuncia o volante Breno e o lateral Riquelme para a Série B de 2027",
-      "linha": "Clube alagoano chega a quatro reforços; Riquelme, revelado pelo Vasco, assina até o fim de 2027",
-      "corpo": [
-        "O CRB anunciou duas contratações para a temporada 2027: o volante Breno, de 26 anos, e o lateral-esquerdo Riquelme. Com eles, o clube alagoano chega a quatro reforços na janela, depois de Raí Lopes e Léo Maia.",
-        "Breno tem passagens por Botafogo, Goiás e Ceará e chega do Figueirense. Riquelme foi formado no Vasco, onde terminou contrato, e também defendeu Sport e Panserraikos, da Grécia; o vínculo com o CRB vai até o fim de 2027.",
-        "O CRB terminou a Série B de 2026 com 59 pontos, a dois do G6, e volta a disputar a segunda divisão em 2027."
-      ],
-      "fontes": [
-        {
-          "n": "Itatiaia",
-          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-nordeste/crb/clube-da-serie-b-anuncia-contratacoes-de-campeao-por-vasco-e-ex-botafogo-para-2027/"
-        },
-        {
-          "n": "NetVasco",
-          "u": "https://www.netvasco.com.br/n/398982/vasco-reformula-elenco-encaminhando-a-saida-de-10-jogadores"
-        }
-      ]
-    },
-    {
       "id": "dakar-2027-aston-martin-apresenta-dreadnought-lucas-moraes",
       "cat": "automobilismo",
       "comp": "Rally Dakar",
       "data": "2026-12-21",
-      "destaque": false,
       "titulo": "Aston Martin apresenta o Dreadnought, carro de Lucas Moraes no Dakar 2027",
       "linha": "Brasileiro corre com o número 223 ao lado do navegador espanhol Pablo Moreno; Alonso e Loeb são os companheiros",
       "corpo": [
@@ -2655,7 +2628,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Londrina",
       "data": "2026-12-18",
-      "destaque": false,
       "titulo": "Londrina contrata William Bigode, de 40 anos, para a temporada 2027",
       "linha": "Atacante multicampeão, que estava no América-MG, assina até o fim do ano e é o sexto reforço do Tubarão",
       "corpo": [
@@ -8144,11 +8116,11 @@ window.PORTAL = {
       "id": "nfl-2026",
       "cat": "nfl",
       "nome": "NFL 2026",
-      "atualizado": "2026-12-27",
-      "nota": "Temporada regular · semana 16 parcial (até os jogos de sábado, 26/12) · ordem por aproveitamento",
+      "atualizado": "2026-12-29",
+      "nota": "Temporada regular · após a semana 16 completa (até Lions x Giants, 28/12) · ordem por aproveitamento",
       "fonte": {
-        "n": "Bleacher Report",
-        "u": "https://bleacherreport.com/articles/25548739-2026-nfl-week-16-biggest-takeaways-every-team"
+        "n": "ESPN",
+        "u": "https://www.espn.com/nfl/standings"
       },
       "grupos": [
         {
@@ -8167,13 +8139,13 @@ window.PORTAL = {
             ],
             [
               "2",
-              "Denver Broncos",
+              "Jacksonville Jaguars",
               "11-4"
             ],
             [
               "3",
-              "Jacksonville Jaguars",
-              "10-4"
+              "Denver Broncos",
+              "11-4"
             ],
             [
               "4",
@@ -8183,42 +8155,42 @@ window.PORTAL = {
             [
               "5",
               "Kansas City Chiefs",
-              "9-5"
+              "10-5"
             ],
             [
               "6",
               "Pittsburgh Steelers",
-              "8-5-1"
+              "8-6-1"
             ],
             [
               "7",
               "New England Patriots",
-              "8-6"
+              "8-7"
             ],
             [
               "8",
               "Cleveland Browns",
-              "8-6"
+              "8-7"
             ],
             [
               "9",
-              "Houston Texans",
+              "New York Jets",
               "6-9"
             ],
             [
               "10",
-              "Las Vegas Raiders",
-              "5-8"
+              "Houston Texans",
+              "6-9"
             ],
             [
               "11",
-              "Baltimore Ravens",
-              "4-9-1"
+              "Las Vegas Raiders",
+              "6-9"
             ],
             [
               "12",
-              "New York Jets",
-              "4-9"
+              "Baltimore Ravens",
+              "5-9-1"
             ],
             [
               "13",
@@ -8228,17 +8200,17 @@ window.PORTAL = {
             [
               "14",
               "Tennessee Titans",
-              "3-11"
+              "3-12"
             ],
             [
               "15",
               "Los Angeles Chargers",
-              "2-12"
+              "3-12"
             ],
             [
               "16",
               "Miami Dolphins",
-              "1-13"
+              "1-14"
             ]
           ]
         },
@@ -8254,7 +8226,7 @@ window.PORTAL = {
             [
               "1",
               "San Francisco 49ers",
-              "13-1"
+              "13-2"
             ],
             [
               "2",
@@ -8264,7 +8236,7 @@ window.PORTAL = {
             [
               "3",
               "Detroit Lions",
-              "11-3"
+              "12-3"
             ],
             [
               "4",
@@ -8278,13 +8250,13 @@ window.PORTAL = {
             ],
             [
               "6",
-              "New York Giants",
-              "8-5-1"
+              "Carolina Panthers",
+              "9-6"
             ],
             [
               "7",
-              "Carolina Panthers",
-              "8-6"
+              "New York Giants",
+              "8-6-1"
             ],
             [
               "8",
@@ -8303,28 +8275,28 @@ window.PORTAL = {
             ],
             [
               "11",
-              "Dallas Cowboys",
-              "5-8"
+              "Tampa Bay Buccaneers",
+              "6-9"
             ],
             [
               "12",
-              "Tampa Bay Buccaneers",
-              "5-9"
+              "Dallas Cowboys",
+              "5-10"
             ],
             [
               "13",
-              "Arizona Cardinals",
-              "4-9"
+              "New Orleans Saints",
+              "5-10"
             ],
             [
               "14",
               "Atlanta Falcons",
-              "4-10"
+              "4-11"
             ],
             [
               "15",
-              "New Orleans Saints",
-              "4-10"
+              "Arizona Cardinals",
+              "4-11"
             ],
             [
               "16",
@@ -9273,8 +9245,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "nba-wembanyama-spurs-sga-thunder-curry-warriors-domingo",
-    "gremio-acerta-joao-klauss-la-galaxy-2027",
     "premier-aston-villa-vence-chelsea-2x0-alysson",
     "neymar-renova-santos-ate-2027-libertadores",
     "nfl-patriots-23x20-chiefs-devito-hunter-henry",
@@ -9332,6 +9302,8 @@ window.PORTAL = {
     "cruzeiro-oficializa-fim-emprestimo-vina-volta-flamengo",
     "melk-rescisao-ceara-bid-perto-do-gremio",
     "liga-portugal-porto-3x1-nacional-lider-invicto-46-pontos",
-    "liga-portugal-benfica-3x1-sporting-derbi-pavlidis-prestianni"
+    "liga-portugal-benfica-3x1-sporting-derbi-pavlidis-prestianni",
+    "operario-vence-coritiba-3x1-jogo-treino-pre-temporada-2027",
+    "corinthians-vende-duda-sampaio-kansas-city-recorde-futebol-feminino"
   ]
 };
