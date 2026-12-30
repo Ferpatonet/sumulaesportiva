@@ -1,13 +1,12 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-29T18:20:00-03:00",
+  "atualizado": "2026-12-29T21:01:00-03:00",
   "ticker": [
-    "Corinthians encaminha a venda de André ao Napoli; volante faz exames na Itália",
-    "Cruzeiro encerra o empréstimo de Viña, que volta ao Flamengo",
+    "Leeds goleia o Hull por 5 a 0 e entra no G4 da Premier League",
+    "City empata com o Everton e fica a três pontos do Arsenal",
+    "Rescisão de Melk com o Ceará sai no BID; Grêmio está perto",
+    "Corinthians encaminha a venda de André ao Napoli",
     "Tiquinho Soares não renova e deixa o Botafogo aos 35 anos",
-    "Ceará anuncia o lateral Kauê Leonardo, ex-Londrina",
-    "Juventude anuncia o meia Vitor Bueno até o fim de 2027",
-    "Booker faz 32, e os Suns batem os Warriors por 110 a 107",
     "Celtics vencem os Cavaliers e chegam a 12 vitórias seguidas",
     "Dakar 2027 larga em Portimão no dia 9; Lucas Moraes vai com o número 223"
   ],
@@ -90,6 +89,68 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "premier-leeds-5x0-hull-everton-0x0-city-spurs-1x1-brighton",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-29",
+      "destaque": false,
+      "titulo": "Leeds goleia o Hull por 5 a 0 e entra no G4; City só empata com o Everton e fica a três do Arsenal",
+      "linha": "Stach marca duas vezes no fim; Rulli segura o 0 a 0 em Liverpool, e Tottenham e Brighton empatam em Londres",
+      "placar": {
+        "a": "Hull City",
+        "pa": "0",
+        "b": "Leeds United",
+        "pb": "5",
+        "nota": "Premier League · 18ª rodada · 29/12 · MKM Stadium"
+      },
+      "corpo": [
+        "O Leeds United fechou 2026 com a maior vitória da noite desta terça-feira (29) na Premier League: 5 a 0 sobre o Hull City, fora de casa. Dominic Calvert-Lewin abriu o placar de pênalti logo aos 5 minutos, James Justin e Nico Elvedi ampliaram antes do intervalo, e o alemão Anton Stach, que saiu do banco, fez dois gols nos minutos finais. Com o resultado, o Leeds chega a 30 pontos e sobe para o quarto lugar; o Hull cai para 10º.",
+        "Em Liverpool, o Manchester City ficou no 0 a 0 com o Everton. O goleiro argentino Gerónimo Rulli, que estreou na liga no lugar de Gianluigi Donnarumma, fez defesas importantes, inclusive numa sequência de finalizações ainda no primeiro tempo. O time de Pep Guardiola soma 35 pontos em 18 jogos e fica a três do líder Arsenal, que ainda joga a rodada nesta quarta-feira, contra o Fulham.",
+        "Em Londres, Tottenham e Brighton empataram por 1 a 1. Omar Marmoush abriu o placar para os Spurs aos 4 minutos, e Charalampos Kostoulas empatou aos 33, em cobrança rápida de falta, chegando a dez gols na temporada. O Brighton vai a 34 pontos, em terceiro, e o Tottenham soma 24."
+      ],
+      "fontes": [
+        {
+          "n": "101 Great Goals",
+          "u": "https://www.101greatgoals.com/match-reports/hull-city-0-5-leeds-united-report-result-goals/"
+        },
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/soccer/report/_/gameId/401879186"
+        },
+        {
+          "n": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/soccer/articles/match-report-player-ratings-everton-221224315.html"
+        }
+      ]
+    },
+    {
+      "id": "melk-rescisao-ceara-bid-perto-do-gremio",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-29",
+      "destaque": false,
+      "titulo": "Rescisão de Melk com o Ceará sai no BID, e meia de 20 anos fica perto do Grêmio",
+      "linha": "Acordo com o clube cearense prevê que o Vozão mantenha 20% dos direitos econômicos do jogador",
+      "corpo": [
+        "A rescisão do contrato do meia-atacante Melk, de 20 anos, com o Ceará foi publicada nesta terça-feira (29) no Boletim Informativo Diário (BID) da CBF. Com isso, o jogador fica livre para assinar com outro clube, e o Grêmio é quem está mais adiantado na negociação, com a expectativa de acerto nas próximas semanas.",
+        "A saída encerra uma disputa que começou no início de dezembro, quando Melk acionou o Ceará na Justiça pedindo a rescisão por atrasos salariais, o que o clube nega. As partes chegaram a um acordo extrajudicial, e, segundo a imprensa cearense, o Ceará deve manter 20% dos direitos econômicos do atleta. Corinthians, São Paulo e Red Bull Bragantino também se interessaram pelo meia."
+      ],
+      "fontes": [
+        {
+          "n": "Portal do Gremista",
+          "u": "https://portaldogremista.com.br/melk-rescisao-bid-ceara-gremio/"
+        },
+        {
+          "n": "Diário do Nordeste",
+          "u": "https://diariodonordeste.verdesmares.com.br/jogada/ceara-encaminha-venda-de-melk-ao-gremio-e-deve-manter-pelo-menos-20-dos-direitos-do-jogador-1.3814177"
+        },
+        {
+          "n": "O Povo",
+          "u": "https://www.opovo.com.br/esportes/futebol/times/ceara/2026/12/24/ceara-e-melk-avancam-por-acordo-extrajudicial.html"
+        }
+      ]
+    },
     {
       "id": "corinthians-encaminha-venda-andre-napoli-exames",
       "cat": "futebol",
@@ -1096,33 +1157,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "vitoria-acerta-lateral-samuel-xavier-fluminense-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-25",
-      "titulo": "Vitória vence a concorrência do Botafogo e acerta com o lateral Samuel Xavier, do Fluminense",
-      "linha": "Experiente lateral-direito é liberado sem custos pelo Tricolor e deve assinar por uma temporada em Salvador",
-      "corpo": [
-        "O Vitória fechou acordo para contar com o lateral-direito Samuel Xavier, do Fluminense, na temporada 2027. Os termos foram acertados em reunião na sexta-feira (25), dia de Natal, e a minuta do contrato já foi trocada entre as partes. O jogador deve viajar a Salvador nos próximos dias para fazer exames médicos e assinar.",
-        "O Fluminense aceitou liberar o lateral sem cobrar nada, apesar de ele ainda ter vínculo com o clube carioca. O contrato oferecido pelo Vitória é de uma temporada, com renovação automática até 2028 caso uma meta de jogos seja atingida. O Botafogo e o Vila Nova também tinham demonstrado interesse.",
-        "Samuel Xavier estava no Fluminense desde março de 2021, quando chegou do Ceará. A negociação foi revelada pelo jornalista Venê Casagrande e confirmada por outros veículos; o anúncio oficial ainda não foi feito."
-      ],
-      "fontes": [
-        {
-          "n": "Correio Braziliense",
-          "u": "https://www.correiobraziliense.com.br/esportes/2026/12/7559639-fluminense-libera-o-lateral-samuel-xavier-acertado-com-o-vitoria.html"
-        },
-        {
-          "n": "CNN Brasil",
-          "u": "https://www.cnnbrasil.com.br/esportes/futebol/vitoria/vitoria-supera-botafogo-e-encaminha-contratacao-de-samuel-xavier-do-fluminense/"
-        },
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/futebol-nacional/especulado-no-botafogo-samuel-xavier-deve-fechar-com-clube-da-serie-a.html"
-        }
-      ]
-    },
-    {
       "id": "botafogo-assina-mateo-peralta-danubio-quatro-temporadas",
       "cat": "futebol",
       "comp": "Série B",
@@ -1236,36 +1270,6 @@ window.PORTAL = {
         {
           "n": "The Nation",
           "u": "https://www.nation.com.pk/26-Dec-2026/aston-villa-beat-leeds-2-0-move-premier-league-top-five"
-        }
-      ]
-    },
-    {
-      "id": "nba-thunder-114x107-timberwolves-natal-sga-38",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-25",
-      "titulo": "Shai faz 38 pontos, e Thunder estraga o primeiro Natal dos Timberwolves em casa",
-      "linha": "Atual campeão vence por 114 a 107 em Minneapolis; Minnesota joga sem Anthony Edwards e perde a quarta em cinco jogos",
-      "placar": {
-        "a": "Thunder",
-        "pa": "114",
-        "b": "Timberwolves",
-        "pb": "107",
-        "nota": "NBA · Natal · 25/12 · Minneapolis"
-      },
-      "corpo": [
-        "O Oklahoma City Thunder venceu o Minnesota Timberwolves por 114 a 107 no Natal, no primeiro jogo da história dos Timberwolves em casa na data. Shai Gilgeous-Alexander comandou a vitória com 38 pontos, 7 assistências, 4 rebotes, 3 tocos e 3 roubos de bola. Jared McCain contribuiu com 31 pontos.",
-        "Minnesota jogou sem Anthony Edwards, que só deve voltar em janeiro, além de Bones Hyland, Terrence Shannon Jr., Joan Beringer e Jonathan Kuminga. Jaden McDaniels fez 22 pontos, LaMelo Ball marcou 21 e Rudy Gobert pegou 13 rebotes. Donte DiVincenzo voltou de lesão e anotou 13 pontos saindo do banco.",
-        "O Thunder emendou a segunda vitória seguida. Os Timberwolves perderam quatro das últimas cinco partidas."
-      ],
-      "fontes": [
-        {
-          "n": "NBA.com",
-          "u": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
-        },
-        {
-          "n": "USA Today / Central Oregon Daily",
-          "u": "https://www.centraloregondaily.com/sports/nba-on-christmas-winners-losers-lebron-shines-in-la-return-steph-curry-warriors-stumble/article_6c841502-271d-5f5f-9d37-6ecd56f996ae.html"
         }
       ]
     },
@@ -6949,11 +6953,11 @@ window.PORTAL = {
       "id": "premier-league-2026-27",
       "cat": "mundial",
       "nome": "Premier League 2026/27",
-      "atualizado": "2026-12-27",
-      "nota": "Após a 17ª rodada completa, encerrada em 27/12",
+      "atualizado": "2026-12-29",
+      "nota": "Após os jogos de 29/12 (18ª rodada em andamento)",
       "fonte": {
         "n": "ESPN",
-        "u": "https://www.espn.com/soccer/report/_/gameId/401878735"
+        "u": "https://www.espn.com/soccer/report/_/gameId/401879186"
       },
       "grupos": [
         {
@@ -6977,35 +6981,35 @@ window.PORTAL = {
             [
               "2",
               "Manchester City",
-              "34",
-              "17",
+              "35",
+              "18",
               "+12"
             ],
             [
               "3",
               "Brighton",
-              "33",
-              "17",
+              "34",
+              "18",
               "+25"
             ],
             [
               "4",
+              "Leeds United",
+              "30",
+              "18",
+              "+13"
+            ],
+            [
+              "5",
               "Liverpool",
               "30",
               "17",
               "+7"
             ],
             [
-              "5",
+              "6",
               "Aston Villa",
               "28",
-              "17",
-              "+8"
-            ],
-            [
-              "6",
-              "Leeds United",
-              "27",
               "17",
               "+8"
             ],
@@ -7025,23 +7029,23 @@ window.PORTAL = {
             ],
             [
               "9",
-              "Hull City",
-              "25",
-              "17",
-              "+6"
-            ],
-            [
-              "10",
               "Newcastle",
               "25",
               "17",
               "+3"
             ],
             [
+              "10",
+              "Hull City",
+              "25",
+              "18",
+              "+1"
+            ],
+            [
               "11",
               "Tottenham",
-              "23",
-              "17",
+              "24",
+              "18",
               "+1"
             ],
             [
@@ -7053,17 +7057,17 @@ window.PORTAL = {
             ],
             [
               "13",
+              "Everton",
+              "19",
+              "18",
+              "-7"
+            ],
+            [
+              "14",
               "Nottingham Forest",
               "18",
               "17",
               "-6"
-            ],
-            [
-              "14",
-              "Everton",
-              "18",
-              "17",
-              "-7"
             ],
             [
               "15",
@@ -9257,7 +9261,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "coritiba-renova-bruno-melo-vinicius-eduardo-chapecoense",
     "inter-confirma-saida-rochet-fim-de-contrato-serie-b",
     "tiago-nunes-tigres-clausura-2027",
     "nba-wembanyama-spurs-sga-thunder-curry-warriors-domingo",
@@ -9316,6 +9319,7 @@ window.PORTAL = {
     "nfl-lions-17x10-giants-gibbs-dois-td-monday-night",
     "juventude-anuncia-vitor-bueno-ex-santos-sao-paulo-2027",
     "corinthians-encaminha-venda-andre-napoli-exames",
-    "cruzeiro-oficializa-fim-emprestimo-vina-volta-flamengo"
+    "cruzeiro-oficializa-fim-emprestimo-vina-volta-flamengo",
+    "melk-rescisao-ceara-bid-perto-do-gremio"
   ]
 };
