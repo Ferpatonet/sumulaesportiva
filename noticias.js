@@ -1,13 +1,13 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-29T21:01:00-03:00",
+  "atualizado": "2026-12-30T06:52:00-03:00",
   "ticker": [
-    "Leeds goleia o Hull por 5 a 0 e entra no G4 da Premier League",
-    "City empata com o Everton e fica a três pontos do Arsenal",
-    "Rescisão de Melk com o Ceará sai no BID; Grêmio está perto",
-    "Corinthians encaminha a venda de André ao Napoli",
-    "Tiquinho Soares não renova e deixa o Botafogo aos 35 anos",
-    "Celtics vencem os Cavaliers e chegam a 12 vitórias seguidas",
+    "Porto vence o Nacional e abre seis pontos na liderança em Portugal",
+    "Janela da Série A tem o menor número de reforços desde 2022",
+    "Vasco encaminha dez saídas; Jair acerta com o Botafogo",
+    "Avaí anuncia o colombiano Juan Ocampo, 14º reforço",
+    "Londrina contrata William Bigode, de 40 anos",
+    "Arsenal visita o Fulham nesta quarta pela Premier League",
     "Dakar 2027 larga em Portimão no dia 9; Lucas Moraes vai com o número 223"
   ],
   "agenda": [
@@ -50,6 +50,32 @@ window.PORTAL = {
       }
     },
     {
+      "d": "04/01 · 20h",
+      "t": "Coritiba x Cianorte abre a campanha do Coxa no Paranaense",
+      "nota": [
+        "O Coritiba estreia no Campeonato Paranaense de 2027 na segunda-feira, 4 de janeiro, às 20h, contra o Cianorte, na Vila Capanema. O time de Guila Bossle iniciou a pré-temporada em 26 de dezembro, no CT da Graciosa, já de olho também na Série A.",
+        "O elenco passa por reformulação: o zagueiro Vinícius Eduardo, emprestado pela Chapecoense, é até aqui a única contratação oficial, enquanto nomes como Keno, Richard e Fabinho deixaram o clube."
+      ],
+      "rel": "coritiba-renova-bruno-melo-vinicius-eduardo-chapecoense",
+      "fonte": {
+        "n": "Band",
+        "u": "https://www.band.com.br/esportes/futebol/times/coritiba/mercado-da-bola-2027-quem-chega-e-quem-sai-do-coritiba"
+      }
+    },
+    {
+      "d": "05/01 · 17h15",
+      "t": "Porto x Benfica pela Taça da Liga, no Dragão",
+      "nota": [
+        "Líder invicto da Liga Portugal, com seis pontos de vantagem, o Porto recebe o Benfica na terça-feira, 5 de janeiro, às 17h15 de Brasília, no Estádio do Dragão, pela Taça da Liga.",
+        "O clássico vem uma semana depois de o time de Francesco Farioli vencer o Nacional por 3 a 1 e chegar a 46 pontos no campeonato."
+      ],
+      "rel": "liga-portugal-porto-3x1-nacional-lider-invicto-46-pontos",
+      "fonte": {
+        "n": "Gazeta Esportiva",
+        "u": "https://www.gazetaesportiva.com/campeonatos/liga-nos/porto-vence-nacional-e-amplia-vantagem-na-lideranca-do-campeonato-portugues/"
+      }
+    },
+    {
       "d": "06/01 · 20h30",
       "t": "Operário x Maringá: bicampeão estadual estreia em casa",
       "nota": [
@@ -72,19 +98,6 @@ window.PORTAL = {
       "fonte": {
         "n": "La Nación",
         "u": "https://www.lanacion.com.ar/deportes/rally-dakar-2027-cuando-empieza-donde-se-corre-y-que-argentinos-participaran-nid23122026/"
-      }
-    },
-    {
-      "d": "24/01 · 16h",
-      "t": "Supercopa: Flamengo x Palmeiras em Brasília",
-      "nota": [
-        "Campeão brasileiro de 2026, o Flamengo enfrenta o Palmeiras, campeão da Copa do Brasil, na decisão da Supercopa do Brasil de 2027. O jogo é único e vale o primeiro título nacional da temporada.",
-        "A partida será no domingo, 24 de janeiro, às 16h (de Brasília), no Estádio Mané Garrincha, em Brasília, onde os dois clubes já decidiram a Supercopa em 2021 e 2023."
-      ],
-      "rel": "supercopa-2027-flamengo-palmeiras-mane-garrincha-24-janeiro",
-      "fonte": {
-        "n": "Correio Braziliense",
-        "u": "https://www.correiobraziliense.com.br/esportes/2026/12/7558499-supercopa-cbf-confirma-data-e-local-da-final-entre-flamengo-e-palmeiras.html"
       }
     }
   ],
@@ -250,33 +263,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "balanco-2026-campeoes-futsal-brasileiro-joinville-copagril",
-      "cat": "futsal",
-      "comp": "Copa do Brasil de Futsal",
-      "data": "2026-12-16",
-      "titulo": "Balanço 2026: Joinville e Copagril, campeões da Copa do Brasil, entre os vencedores do futsal no ano",
-      "linha": "Retrospectiva: 13 clubes brasileiros dividiram 17 títulos nacionais e continentais; Magnus, ACBF e Stein Cascavel brilharam",
-      "numero": {
-        "v": "17",
-        "l": "títulos nacionais e continentais de clubes brasileiros em 2026"
-      },
-      "corpo": [
-        "A temporada 2026 do futsal brasileiro terminou com 13 clubes campeões em 17 competições organizadas pela Liga Nacional, pela CBFS e pela Conmebol, somando masculino e feminino. Na Copa do Brasil masculina, o Joinville conquistou o título inédito diante do Minas, e o ala Pedro Rei foi eleito o craque, com dez gols. No feminino, a paranaense Copagril ficou com a taça nos pênaltis contra o Taboão.",
-        "Entre os homens, o Magnus venceu a LNF e a Supercopa, o Vasco levou a LNF Silver, o ACBF ficou com a Copa LNF e com a sétima Libertadores, e o Atlético Piauiense ganhou o Campeonato Brasileiro e a Taça Brasil. O paranaense Campo Mourão foi campeão da Copa Sul.",
-        "No feminino, o Taboão Magnus conquistou a Liga Feminina, e o Stein Cascavel, do Paraná, venceu a Supercopa e a Libertadores. A data desta retrospectiva é a da gala de premiação da CBFS, realizada em 16 de dezembro, em Foz do Iguaçu."
-      ],
-      "fontes": [
-        {
-          "n": "LNF",
-          "u": "https://lnfoficial.com.br/noticias/campeoes-futsal-brasileiro-2026"
-        },
-        {
-          "n": "CBFS",
-          "u": "https://cbfs.com.br/site/noticia_det.asp?cod=6306"
-        }
-      ]
-    },
-    {
       "id": "juventude-anuncia-vitor-bueno-ex-santos-sao-paulo-2027",
       "cat": "futebol",
       "comp": "Série A",
@@ -339,6 +325,57 @@ window.PORTAL = {
         {
           "n": "Gazeta Esportiva",
           "u": "https://www.gazetaesportiva.com/times/guarani/guarani-anuncia-vinicius-balieiro-reforco-2027/"
+        }
+      ]
+    },
+    {
+      "id": "liga-portugal-porto-3x1-nacional-lider-invicto-46-pontos",
+      "cat": "mundial",
+      "comp": "Liga Portugal",
+      "data": "2026-12-28",
+      "destaque": false,
+      "titulo": "Porto vence o Nacional por 3 a 1 e abre seis pontos na liderança em Portugal",
+      "linha": "Samu, Borja Sainz e Bednarek marcam no Dragão; time de Farioli segue invicto na Liga Portugal",
+      "placar": {
+        "a": "Porto",
+        "pa": "3",
+        "b": "Nacional",
+        "pb": "1",
+        "nota": "Liga Portugal · 16ª rodada · 28/12 · Estádio do Dragão"
+      },
+      "corpo": [
+        "O Porto fechou a 16ª rodada da Liga Portugal com vitória por 3 a 1 sobre o Nacional, na segunda-feira, 28 de dezembro, no Estádio do Dragão. Samu Aghehowa abriu o placar aos 12 minutos, Abdel Kader Njoya empatou aos 20 e Borja Sainz recolocou os donos da casa na frente aos 33. Logo no começo do segundo tempo, o zagueiro Jan Bednarek fechou a conta.",
+        "Com o resultado, o time comandado pelo italiano Francesco Farioli chegou a 46 pontos, segue sem derrota no campeonato e abriu seis de vantagem sobre o Benfica, que soma 40 e tem um jogo a menos. O Nacional ficou em 11º, com 17 pontos.",
+        "Os dois rivais se reencontram já em 5 de janeiro, no Dragão, pela Taça da Liga. Pelo campeonato, o Nacional recebe o Gil Vicente no dia 10, na 17ª rodada."
+      ],
+      "fontes": [
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://www.gazetaesportiva.com/campeonatos/liga-nos/porto-vence-nacional-e-amplia-vantagem-na-lideranca-do-campeonato-portugues/"
+        }
+      ]
+    },
+    {
+      "id": "janela-serie-a-2027-menor-volume-historia-19-reforcos",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-28",
+      "destaque": false,
+      "titulo": "Janela da Série A tem o menor número de reforços oficializados desde 2022",
+      "linha": "Até 28 de dezembro, só 19 contratações tinham sido anunciadas; Novorizontino e Vila Nova somam 14 delas",
+      "numero": {
+        "v": "19",
+        "l": "reforços oficializados pelos clubes da Série A até 28/12"
+      },
+      "corpo": [
+        "Os 20 clubes da Série A de 2027 oficializaram apenas 19 reforços até 28 de dezembro, o menor volume para o fim de ano desde que a CBF passou a organizar as janelas de transferências, em 2022. O levantamento, publicado pelo ge e reproduzido pelo NetVasco, mostra que só sete clubes anunciaram ao menos uma contratação. O recorde anterior de baixa era de 21; em 2023, foram 81 nesse mesmo ponto do calendário.",
+        "Os recém-promovidos Novorizontino e Vila Nova concentram 14 das 19 chegadas, sete cada. O Novorizontino trouxe Carlos Eduardo, Neto Moura e Eduardo, que estavam no Mirassol.",
+        "O número deve subir nas próximas semanas: o levantamento aponta 33 negócios encaminhados, mas ainda não anunciados, entre eles Carlos Vinícius e Henry Mosquera no Vasco. O Palmeiras negocia o atacante Lucas Barbosa, em operação que envolveria o volante Belé indo para o Bragantino."
+      ],
+      "fontes": [
+        {
+          "n": "NetVasco (com informações do ge)",
+          "u": "https://www.netvasco.com.br/n/399003/janela-da-serie-a-tem-o-menor-volume-de-contratacoes-da-historia-ate-2912-veja-a-lista-de-reforcos"
         }
       ]
     },
@@ -467,94 +504,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "dakar-2027-guia-portimao-marrakech-lucas-moraes-223",
-      "cat": "automobilismo",
-      "comp": "Rally Dakar",
-      "data": "2026-12-24",
-      "titulo": "Dakar 2027: prólogo em Portimão no dia 9, 12 etapas e chegada em Marrakech; Lucas Moraes larga com o 223",
-      "linha": "Rali volta à África depois de 20 anos; brasileiro estreia o Aston Martin Dreadnought ao lado de Fernando Alonso e Sébastien Loeb",
-      "corpo": [
-        "O Rally Dakar 2027 começa com o prólogo no sábado, 9 de janeiro, em Portimão, no Algarve português, e o tempo dessa prova curta define a ordem de largada da primeira etapa. No domingo (10), a etapa 1 sai e chega em Portimão. Depois, a caravana faz a travessia para o Marrocos, com um dia de deslocamento até Bouarfa, sem trecho cronometrado, e a disputa recomeça no dia 12. O dia de descanso será em Agadir, em 17 de janeiro, e a chegada está marcada para Marrakech, no dia 23, ao fim da 12ª etapa.",
-        "O principal nome brasileiro é Lucas Moraes, campeão mundial de rali-raide em 2025 e terceiro colocado nos carros na estreia no Dakar, em 2023. Ele correrá com o número 223 na lista provisória, ao lado do navegador espanhol Pablo Moreno, pela equipe da Aston Martin, que apresentou em 21 de dezembro o AMR Dreadnought, protótipo construído pela Prodrive. Os companheiros de time são Fernando Alonso e Sébastien Loeb. Será a quinta participação do brasileiro no rali.",
-        "No Brasil, a prova pode ser acompanhada pelo Race Center do site oficial do Dakar e pelo aplicativo gratuito da organização, com tempos ao vivo, além de resumos diários no canal oficial do rali no YouTube."
-      ],
-      "fontes": [
-        {
-          "n": "Portal IN",
-          "u": "https://www.portalin.com.br/in-road/guia-dakar-2027-como-funciona-a-prova-e-onde-acompanhar/"
-        },
-        {
-          "n": "Brazil Journal",
-          "u": "https://braziljournal.com/o-brasileiro-da-aston-martin-no-rally-dakar"
-        },
-        {
-          "n": "Portal IN",
-          "u": "https://www.portalin.com.br/in-road/aston-martin-apresenta-o-carro-de-lucas-moraes-para-a-estreia-da-marca-no-dakar-2027/"
-        }
-      ]
-    },
-    {
-      "id": "stock-light-2027-paranaense-firas-fahs-sg28-racing",
-      "cat": "automobilismo",
-      "comp": "Stock Light",
-      "data": "2026-12-21",
-      "titulo": "Mercado 2027: paranaense Firás Fahs volta à SG28 Racing para a Stock Light",
-      "linha": "Equipe fecha trio com Gabriel Robe e Matheus Morgatto; temporada abre em abril, em Interlagos, com o novo carro Audace SLG01",
-      "corpo": [
-        "A SG28 Racing confirmou o paranaense Firás Fahs como piloto para a temporada 2027 da Stock Light, a categoria de acesso da Stock Car. É um retorno: Fahs já havia defendido a equipe antes de passar por outras categorias e disputou quatro etapas em 2026.",
-        "O time terá ainda Gabriel Robe e Matheus Morgatto, campeão mundial de kart. A abertura do campeonato está prevista para o início de abril de 2027, no Autódromo José Carlos Pace, em Interlagos.",
-        "A Stock Light estreia em 2027 o Audace SLG01, carro de tração traseira com motor V8 de 450 cavalos e 500 Nm de torque, rotação máxima de 5.700 rpm e câmbio sequencial de seis marchas da Hewland."
-      ],
-      "fontes": [
-        {
-          "n": "ABC do ABC",
-          "u": "https://abcdoabc.com.br/stock-light-firas-fahs-equipe-sg28-racing-2027/"
-        }
-      ]
-    },
-    {
-      "id": "f4-italiana-2027-toniolo-bartelle-trident",
-      "cat": "automobilismo",
-      "comp": "F4 Italiana",
-      "data": "2026-12-19",
-      "titulo": "F4 Italiana 2027: curitibano Augustus Toniolo renova com a Trident, que também terá o gaúcho Pedro Paulo Bartelle",
-      "linha": "Dupla brasileira faz a temporada completa na Itália, com Winter Series em janeiro e estreia do campeonato em maio, em Misano",
-      "corpo": [
-        "A Trident terá dois brasileiros na Fórmula 4 Italiana em 2027. O curitibano Augustus Toniolo renovou para a segunda temporada com a equipe e, além do campeonato italiano, vai disputar a Fórmula Winter Series e o E4 Championship. Em 2026, ele conseguiu o primeiro top 10 na F4 Italiana em Imola, onde também venceu na sua classe, e emendou nove chegadas seguidas entre os dez primeiros, com pódios de classe em Misano e Mugello. No E4, foi segundo em Monza e marcou uma pole na geral.",
-        "O outro reforço é Pedro Paulo Bartelle, gaúcho de 16 anos, que fará sua primeira temporada completa de F4. Em 2026 ele trocou o kart pelos monopostos, testou na Itália e correu as duas últimas etapas da F4 Brasil, em Interlagos, pela TMG, com um sétimo lugar como melhor resultado. A programação prevê pelo menos 45 corridas no ano.",
-        "O calendário começa com a Winter Series no Estoril, de 21 a 24 de janeiro. A F4 Italiana abre em Misano, de 7 a 9 de maio, e termina em 10 de outubro, em Barcelona, depois de sete etapas."
-      ],
-      "fontes": [
-        {
-          "n": "Gazeta Esportiva",
-          "u": "https://www.gazetaesportiva.com/automobilismo/destaque-brasileiro-na-europa-augustus-toniolo-renova-com-a-trident-e-disputa-f4-italiana-em-2027/"
-        },
-        {
-          "n": "Portal IN",
-          "u": "https://www.portalin.com.br/in-road/pedro-paulo-bartelle-formula-4-italiana-2027/"
-        }
-      ]
-    },
-    {
-      "id": "bundesliga-numeros-pausa-inverno-leverkusen-schick-fellhauer",
-      "cat": "mundial",
-      "comp": "Bundesliga",
-      "data": "2026-12-24",
-      "titulo": "Balanço do 1º turno da Bundesliga: Leverkusen lidera na pausa, Schick tem 14 gols e Fellhauer fez o gol mais rápido da história",
-      "linha": "Números da liga alemã até a 14ª rodada incluem os 100 gols de Kane e a pior campanha da história do Gladbach",
-      "corpo": [
-        "A Bundesliga chegou à pausa de inverno com o Bayer Leverkusen na liderança, a quinta vez que o clube termina o ano no topo da tabela. O Bayern, quarto colocado, está a apenas dois pontos. O balanço oficial da liga, publicado na véspera de Natal, reúne os números da temporada 2026/27 até a 14ª rodada.",
-        "O artilheiro é o tcheco Patrik Schick, com 14 gols. Harry Kane, do Bayern, atingiu a marca de 100 gols na Bundesliga na quarta rodada, em apenas 98 jogos. O recorde mais curioso é de Robin Fellhauer, que marcou cerca de oito segundos após o apito inicial de Augsburg x Bayern, na quinta rodada: o gol mais rápido da história da competição.",
-        "Na outra ponta, o Borussia Mönchengladbach soma uma vitória e seis pontos em 14 rodadas, as piores marcas do clube nessa altura do campeonato. A estreante Elversberg marcou seus primeiros gols na elite já na rodada de abertura."
-      ],
-      "fontes": [
-        {
-          "n": "Bundesliga.com",
-          "u": "https://www.bundesliga.com/de/bundesliga/news/bundesliga-zahlen-saison-winterpause-rekorde-jubilaen-serien-statistiken-40534"
-        }
-      ]
-    },
-    {
       "id": "santos-encaminha-novo-emprestimo-gabigol-cruzeiro-2027",
       "cat": "futebol",
       "comp": "Série A",
@@ -605,6 +554,100 @@ window.PORTAL = {
         {
           "n": "Lance! — Mercado da Bola 28/12",
           "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-segunda-feira-28-12.html"
+        }
+      ]
+    },
+    {
+      "id": "bahia-encaminha-wagner-leonardo-gremio-custo-zero",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-28",
+      "titulo": "Bahia oficializa o zagueiro Wagner Leonardo, ex-capitão do Vitória, até o fim de 2028",
+      "linha": "Defensor de 27 anos rescindiu com o Grêmio e chega a pedido de Rogério Ceni; anúncio veio com provocação ao rival",
+      "corpo": [
+        "O Bahia anunciou nesta segunda-feira (28) a contratação do zagueiro Wagner Leonardo, de 27 anos, com contrato até o fim de 2028. O defensor deixou o Grêmio por meio de rescisão contratual, o que permitiu ao Tricolor baiano trazê-lo sem pagar pelos direitos econômicos. A negociação vinha sendo encaminhada desde a semana anterior ao Natal, a pedido do técnico Rogério Ceni.",
+        "Canhoto, Wagner Leonardo teve pouco espaço na reta final da temporada pelo Grêmio: entrou em campo apenas duas vezes nos últimos cinco meses. Pelo clube gaúcho, somou 63 jogos e dois gols em duas temporadas. Antes, passou por Santos, onde foi formado, Náutico, Fortaleza, Cruzeiro e Portimonense, de Portugal.",
+        "A chegada mexe com a rivalidade em Salvador. O zagueiro foi capitão do Vitória no título da Série B de 2023 e no Baiano de 2024, e o anúncio do Bahia fez uma provocação ao rival. Em fevereiro de 2025, o Grêmio pagou cerca de US$ 4,5 milhões ao Vitória, que manteve 20% dos direitos do jogador e ainda cobra parte do valor na CBF. O Bahia terminou o Brasileirão 2026 em quinto lugar."
+      ],
+      "fontes": [
+        {
+          "n": "Mix Vale",
+          "u": "https://www.mixvale.com.br/2026/12/28/com-provocacao-ao-vitoria-bahia-anuncia-wagner-leonardo-veja/"
+        },
+        {
+          "n": "BNews",
+          "u": "https://www.bnews.com.br/noticias/esporte/negocio-fechado-bahia-acerta-a-contratacao-de-wagner-leonardo-por-tres-temporada.html"
+        },
+        {
+          "n": "A Tarde",
+          "u": "https://atarde.com.br/esportes/ecbahia/bahia-esta-proximo-de-fechar-contratacao-de-wagner-leonardo-1413430"
+        }
+      ]
+    },
+    {
+      "id": "juventude-anuncia-edenilson-ex-botafogo-serie-a-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-28",
+      "titulo": "De volta à Série A, Juventude anuncia o meio-campista Edenílson, ex-Botafogo",
+      "linha": "Aos 37 anos, jogador assina até o fim de 2027 e é o segundo reforço confirmado pelo clube de Caxias do Sul",
+      "corpo": [
+        "O Juventude anunciou nesta segunda-feira (28) a contratação do meio-campista Edenílson, de 37 anos, com contrato até o fim de 2027. Ele é o segundo reforço oficializado pelo clube de Caxias do Sul para a próxima temporada, em que o time volta à Série A depois de terminar a Série B de 2026 como vice-campeão, com 71 pontos.",
+        "Edenílson chega após uma temporada no Botafogo, onde fez 34 jogos, marcou seis gols e deu três assistências desde fevereiro. O clube carioca acabou rebaixado no Brasileirão, e o vínculo do jogador terminava em 31 de dezembro. Somando a passagem pelo Grêmio no início do ano, ele disputou 41 partidas e fez nove gols em 2026.",
+        "Revelado pelo Caxias, rival local do Juventude, o meio-campista tem longa trajetória no futebol gaúcho, com passagens marcantes por Internacional e Grêmio, além de Corinthians, Atlético-MG e clubes da Itália, como Udinese e Genoa. As conversas com o Juventude já vinham sendo noticiadas desde meados de dezembro."
+      ],
+      "fontes": [
+        {
+          "n": "TMC",
+          "u": "https://tmc.com.br/esporte/juventude-anuncia-edenilson-brasileirao/"
+        },
+        {
+          "n": "SpaceMoney",
+          "u": "https://www.spacemoney.com.br/esportes/edenilson-juventude-acerto-botafogo/"
+        }
+      ]
+    },
+    {
+      "id": "vasco-reformula-elenco-dez-saidas-cuesta-rojas-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-27",
+      "destaque": false,
+      "titulo": "Vasco encaminha a saída de dez jogadores na reformulação para 2027",
+      "linha": "Tchê Tchê, Jair, Fuzato e Riquelme não renovam; clube não compra Cuesta nem Johan Rojas",
+      "corpo": [
+        "Sob a nova gestão da SAF, controlada pela Almirante Participações, o Vasco encaminhou a saída de dez jogadores do elenco para a temporada 2027. Terminam contrato e não renovam o volante Tchê Tchê, o volante Jair (acertado com o Botafogo), o goleiro Daniel Fuzato (que vai para a Portuguesa) e o lateral Riquelme, que assinou com o CRB até o fim de 2027.",
+        "O clube também decidiu não exercer as opções de compra do zagueiro Carlos Cuesta e do atacante Johan Rojas, o que, segundo a apuração, evita um gasto de cerca de R$ 57 milhões. Spinelli vai para o Mirassol, Lyncon segue para o Internacional, Walace Falcão para o Bangu e Ray Breno foi negociado em definitivo com o Atlético-GO.",
+        "Nuno Moreira está a caminho do Santos Laguna, do México, e outras saídas não estão descartadas. Do outro lado, o Vasco tem acertos encaminhados com o atacante Carlos Vinícius e o meia Henry Mosquera, ainda sem anúncio oficial."
+      ],
+      "fontes": [
+        {
+          "n": "NetVasco (com informações do ge)",
+          "u": "https://www.netvasco.com.br/n/398982/vasco-reformula-elenco-encaminhando-a-saida-de-10-jogadores"
+        },
+        {
+          "n": "NetVasco",
+          "u": "https://www.netvasco.com.br/n/399003/janela-da-serie-a-tem-o-menor-volume-de-contratacoes-da-historia-ate-2912-veja-a-lista-de-reforcos"
+        }
+      ]
+    },
+    {
+      "id": "avai-anuncia-zagueiro-colombiano-juan-ocampo-serie-c-2027",
+      "cat": "futebol",
+      "comp": "Série C",
+      "data": "2026-12-27",
+      "destaque": false,
+      "titulo": "Avaí anuncia o zagueiro colombiano Juan Ocampo, 14º reforço para 2027",
+      "linha": "Defensor de 27 anos, com passagens por Once Caldas e Portimonense, chega para a Série C e o Catarinense",
+      "corpo": [
+        "Rebaixado na Série B de 2026, o Avaí oficializou no domingo, 27 de dezembro, a contratação do zagueiro colombiano Juan Ocampo, de 27 anos. Natural de Manizales, ele é o 14º reforço do clube catarinense para a temporada 2027 e terá no Avaí a primeira experiência no futebol brasileiro.",
+        "Ocampo atuou em seu país por Deportes Quindío, Once Caldas e Unión Magdalena e jogou em Portugal por Ribeirão, Portimonense e Ovarense.",
+        "O Avaí terminou a Série B em 17º, com 43 pontos, e disputará a Série C em 2027. A estreia na temporada será no Campeonato Catarinense, contra o Barra, em 10 de janeiro."
+      ],
+      "fontes": [
+        {
+          "n": "Space Money",
+          "u": "https://www.spacemoney.com.br/esportes/avai-contrata-zagueiro-juan-ocampo-2027/"
         }
       ]
     },
@@ -695,56 +738,6 @@ window.PORTAL = {
         {
           "n": "Respect My Region (AP)",
           "u": "https://respectmyregion.com/nba-december-27-2026-recap"
-        }
-      ]
-    },
-    {
-      "id": "bahia-encaminha-wagner-leonardo-gremio-custo-zero",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-28",
-      "titulo": "Bahia oficializa o zagueiro Wagner Leonardo, ex-capitão do Vitória, até o fim de 2028",
-      "linha": "Defensor de 27 anos rescindiu com o Grêmio e chega a pedido de Rogério Ceni; anúncio veio com provocação ao rival",
-      "corpo": [
-        "O Bahia anunciou nesta segunda-feira (28) a contratação do zagueiro Wagner Leonardo, de 27 anos, com contrato até o fim de 2028. O defensor deixou o Grêmio por meio de rescisão contratual, o que permitiu ao Tricolor baiano trazê-lo sem pagar pelos direitos econômicos. A negociação vinha sendo encaminhada desde a semana anterior ao Natal, a pedido do técnico Rogério Ceni.",
-        "Canhoto, Wagner Leonardo teve pouco espaço na reta final da temporada pelo Grêmio: entrou em campo apenas duas vezes nos últimos cinco meses. Pelo clube gaúcho, somou 63 jogos e dois gols em duas temporadas. Antes, passou por Santos, onde foi formado, Náutico, Fortaleza, Cruzeiro e Portimonense, de Portugal.",
-        "A chegada mexe com a rivalidade em Salvador. O zagueiro foi capitão do Vitória no título da Série B de 2023 e no Baiano de 2024, e o anúncio do Bahia fez uma provocação ao rival. Em fevereiro de 2025, o Grêmio pagou cerca de US$ 4,5 milhões ao Vitória, que manteve 20% dos direitos do jogador e ainda cobra parte do valor na CBF. O Bahia terminou o Brasileirão 2026 em quinto lugar."
-      ],
-      "fontes": [
-        {
-          "n": "Mix Vale",
-          "u": "https://www.mixvale.com.br/2026/12/28/com-provocacao-ao-vitoria-bahia-anuncia-wagner-leonardo-veja/"
-        },
-        {
-          "n": "BNews",
-          "u": "https://www.bnews.com.br/noticias/esporte/negocio-fechado-bahia-acerta-a-contratacao-de-wagner-leonardo-por-tres-temporada.html"
-        },
-        {
-          "n": "A Tarde",
-          "u": "https://atarde.com.br/esportes/ecbahia/bahia-esta-proximo-de-fechar-contratacao-de-wagner-leonardo-1413430"
-        }
-      ]
-    },
-    {
-      "id": "juventude-anuncia-edenilson-ex-botafogo-serie-a-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-28",
-      "titulo": "De volta à Série A, Juventude anuncia o meio-campista Edenílson, ex-Botafogo",
-      "linha": "Aos 37 anos, jogador assina até o fim de 2027 e é o segundo reforço confirmado pelo clube de Caxias do Sul",
-      "corpo": [
-        "O Juventude anunciou nesta segunda-feira (28) a contratação do meio-campista Edenílson, de 37 anos, com contrato até o fim de 2027. Ele é o segundo reforço oficializado pelo clube de Caxias do Sul para a próxima temporada, em que o time volta à Série A depois de terminar a Série B de 2026 como vice-campeão, com 71 pontos.",
-        "Edenílson chega após uma temporada no Botafogo, onde fez 34 jogos, marcou seis gols e deu três assistências desde fevereiro. O clube carioca acabou rebaixado no Brasileirão, e o vínculo do jogador terminava em 31 de dezembro. Somando a passagem pelo Grêmio no início do ano, ele disputou 41 partidas e fez nove gols em 2026.",
-        "Revelado pelo Caxias, rival local do Juventude, o meio-campista tem longa trajetória no futebol gaúcho, com passagens marcantes por Internacional e Grêmio, além de Corinthians, Atlético-MG e clubes da Itália, como Udinese e Genoa. As conversas com o Juventude já vinham sendo noticiadas desde meados de dezembro."
-      ],
-      "fontes": [
-        {
-          "n": "TMC",
-          "u": "https://tmc.com.br/esporte/juventude-anuncia-edenilson-brasileirao/"
-        },
-        {
-          "n": "SpaceMoney",
-          "u": "https://www.spacemoney.com.br/esportes/edenilson-juventude-acerto-botafogo/"
         }
       ]
     },
@@ -950,33 +943,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "futsal-pedro-rei-joinville-craque-copa-do-brasil-gala-cbfs",
-      "cat": "futsal",
-      "comp": "Copa do Brasil de Futsal",
-      "data": "2026-12-16",
-      "titulo": "Pedro Rei, do Joinville, é eleito o craque da Copa do Brasil de futsal na gala da CBFS",
-      "linha": "Ala foi artilheiro da competição com dez gols; Copagril e Aline levam os prêmios do torneio feminino",
-      "numero": {
-        "v": "10",
-        "l": "gols de Pedro Rei na Copa do Brasil 2026"
-      },
-      "corpo": [
-        "O ala Pedro Rei, do Joinville, foi escolhido o melhor jogador da Copa do Brasil de futsal de 2026 na gala de premiação da Confederação Brasileira de Futsal (CBFS), realizada na quarta-feira (16), em Foz do Iguaçu (PR), dentro do evento Mundo do Futsal Experience. Ele também terminou o torneio como artilheiro, com dez gols. O Joinville, campeão inédito diante do Minas, foi eleito a melhor equipe da competição.",
-        "No feminino, a paranaense Copagril, campeã da Copa do Brasil, levou o prêmio de melhor equipe, e a ala Aline foi a craque do torneio. A noite também premiou o Atlético Piauiense, campeão brasileiro, como melhor time do Campeonato Brasileiro, com o goleiro Lambão como craque e Deividy Hadson como melhor técnico.",
-        "Segundo a CBFS, a temporada 2026 teve 36 competições nacionais, 1.209 jogos e 428 clubes envolvidos. Como campeão da Copa do Brasil, o Joinville já está garantido na Supercopa de 2027."
-      ],
-      "fontes": [
-        {
-          "n": "CBFS",
-          "u": "https://cbfs.com.br/site/noticia_det.asp?cod=6306"
-        },
-        {
-          "n": "CBFS",
-          "u": "https://cbfs.com.br/site/noticia_det.asp?cod=5973"
-        }
-      ]
-    },
-    {
       "id": "premier-coventry-1x3-chelsea-joao-pedro-hat-trick",
       "cat": "mundial",
       "comp": "Premier League",
@@ -1045,6 +1011,30 @@ window.PORTAL = {
       ]
     },
     {
+      "id": "botafogo-acerta-volante-jair-ex-vasco-duas-temporadas",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-26",
+      "destaque": false,
+      "titulo": "Botafogo acerta com o volante Jair, que deixa o Vasco após quatro anos",
+      "linha": "Jogador de 32 anos recusou renovação com redução salarial e assina por duas temporadas, sem custo",
+      "corpo": [
+        "O Botafogo acertou a contratação do volante Jair, de 32 anos, que defendeu o Vasco nas últimas quatro temporadas. O jogador fica livre no mercado em 1º de janeiro e assina com o clube alvinegro por duas temporadas, sem pagamento de taxa de transferência.",
+        "Jair recusou a proposta de renovação do Vasco, que previa corte no salário, e também recebeu sondagens de Internacional e Grêmio. Segundo a apuração publicada pelo NetVasco com base no ge, o novo CEO botafoguense, Rodrigo Caetano, foi peça-chave: os dois trabalharam juntos no Atlético-MG em 2021.",
+        "O Botafogo, que disputa a Série B em 2027, também está perto de fechar com o meia Ademir, ex-Bahia."
+      ],
+      "fontes": [
+        {
+          "n": "NetVasco (com informações do ge)",
+          "u": "https://www.netvasco.com.br/n/398955/botafogo-acerta-a-contratacao-de-jair-ex-vasco"
+        },
+        {
+          "n": "NetVasco",
+          "u": "https://www.netvasco.com.br/n/398982/vasco-reformula-elenco-encaminhando-a-saida-de-10-jogadores"
+        }
+      ]
+    },
+    {
       "id": "nba-mavericks-117x109-suns-flagg-41-pontos-15-assistencias",
       "cat": "basquete",
       "comp": "NBA",
@@ -1100,86 +1090,6 @@ window.PORTAL = {
         {
           "n": "Pro Football Reference",
           "u": "https://www.pro-football-reference.com/years/2026/week_16.htm"
-        }
-      ]
-    },
-    {
-      "id": "nfl-texans-17x13-eagles-stroud-harrison-chuva",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-12-24",
-      "titulo": "Texans viram no último minuto e vencem os Eagles por 17 a 13 debaixo de chuva na Filadélfia",
-      "linha": "C.J. Stroud lança dois touchdowns, o da vitória para Marvin Harrison Jr. a menos de um minuto do fim",
-      "placar": {
-        "a": "Texans",
-        "pa": "17",
-        "b": "Eagles",
-        "pb": "13",
-        "nota": "NFL · semana 16 · 24/12 · Filadélfia"
-      },
-      "corpo": [
-        "O Houston Texans venceu o Philadelphia Eagles por 17 a 13 na quinta-feira, 24 de dezembro, na Filadélfia, no jogo que abriu a semana 16 da NFL. A partida foi disputada sob chuva forte e teve poucos lances de ataque: C.J. Stroud completou 16 de 28 passes para 114 jardas, mas lançou dois touchdowns e não perdeu a bola.",
-        "O passe decisivo saiu a menos de um minuto do fim, para Marvin Harrison Jr., que terminou com seis recepções, 66 jardas e um touchdown. Sem Jalen Hurts, os Eagles tiveram Tanner McKee como quarterback, com 119 jardas aéreas, e Tank Bigsby correu para 69 jardas.",
-        "Os Texans chegam a 6 vitórias e 9 derrotas, enquanto os Eagles caem para 4-11 e terminam a semana entre as piores campanhas da NFC."
-      ],
-      "fontes": [
-        {
-          "n": "Bleacher Report",
-          "u": "https://bleacherreport.com/articles/25548739-2026-nfl-week-16-biggest-takeaways-every-team"
-        },
-        {
-          "n": "Pro Football Reference",
-          "u": "https://www.pro-football-reference.com/years/2026/week_16.htm"
-        }
-      ]
-    },
-    {
-      "id": "operario-pre-contrato-raynan-marlon-rodrigo-rodrigues-clinton",
-      "cat": "futebol",
-      "comp": "Operário-PR",
-      "data": "2026-12-09",
-      "titulo": "Operário fecha pré-contrato com quatro reforços para o Paranaense 2027, entre eles o meia Marlon",
-      "linha": "Volante Raynan Martins, o meia curitibano Marlon, o atacante Rodrigo Rodrigues e o nigeriano Clinton foram os primeiros nomes anunciados",
-      "corpo": [
-        "O Operário anunciou em 9 de dezembro os primeiros quatro reforços para a temporada 2027, todos por pré-contrato: o volante Raynan Martins, de 25 anos, que defendeu o Figueirense; o meia Marlon, de 36, nascido em Curitiba e campeão da Série B de 2026 pelo Novorizontino; o atacante Rodrigo Rodrigues, de 26, que volta ao clube depois de ser campeão paranaense pelo Fantasma e passar por Mirassol e Cuiabá; e o atacante nigeriano Clinton, de 24, com passagens por Brusque, Cianorte, Londrina e futebol português.",
-        "Depois disso, o clube de Ponta Grossa também acertou com o meia Gegê, ex-Goiás, que chega para a vaga de Boschilia, negociado com o futebol chinês. O elenco se reapresentou em 14 de dezembro para a pré-temporada.",
-        "Em 2026, o Operário terminou a Série B em décimo lugar, com 57 pontos, e chegou às oitavas de final da Copa do Brasil, quando foi eliminado pelo Fluminense. A estreia no Paranaense 2027 está marcada para 6 de janeiro, contra o Maringá, no Germano Krüger."
-      ],
-      "fontes": [
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
-        },
-        {
-          "n": "TNH1",
-          "u": "https://www.tnh1.com.br/noticia/nid/ex-crb-e-botafogo-assina-com-o-operario-pr-ate-o-fim-da-serie-b-de-2027/"
-        }
-      ]
-    },
-    {
-      "id": "botafogo-assina-mateo-peralta-danubio-quatro-temporadas",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-25",
-      "titulo": "Botafogo assina com o meia uruguaio Mateo Peralta, de 20 anos, por quatro temporadas",
-      "linha": "Clube compra 70% dos direitos do jogador do Danubio, que fez oito gols em 2026",
-      "numero": {
-        "v": "70%",
-        "l": "dos direitos econômicos comprados pelo Botafogo"
-      },
-      "corpo": [
-        "O Botafogo assinou contrato de quatro temporadas com o meia uruguaio Mateo Peralta, de 20 anos, que estava no Danubio. O jogador viajou ao Rio no dia de Natal para concluir a transferência, depois de ter firmado um pré-contrato em outubro, e recebeu liberação antecipada do clube uruguaio, com quem tinha vínculo até março de 2027.",
-        "Segundo a imprensa uruguaia, o Botafogo adquiriu 70% dos direitos econômicos do atleta, e o Danubio mantém o restante. Peralta é um meia criativo, que também pode atuar mais recuado. Formado no Nacional, ele foi para o Danubio no início de 2024 e marcou oito gols na temporada 2026.",
-        "O uruguaio é mais um reforço do Botafogo para 2027, ano em que o clube vai disputar a Série B sob o comando do técnico Paulo Pezzolano, também uruguaio."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/botafogo/botafogo-assina-contrato-com-joia-uruguaia-do-danubio.html"
-        },
-        {
-          "n": "Super Rádio Tupi",
-          "u": "https://www.tupi.fm/esportes/mateo-peralta-no-botafogo-reforco-2027/"
         }
       ]
     },
@@ -1308,6 +1218,33 @@ window.PORTAL = {
         {
           "n": "SPFC.net",
           "u": "https://spfc.net/news/287794/sao-paulo-comeca-reestruturacao-no-elenco-para-2027"
+        }
+      ]
+    },
+    {
+      "id": "botafogo-assina-mateo-peralta-danubio-quatro-temporadas",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-25",
+      "titulo": "Botafogo assina com o meia uruguaio Mateo Peralta, de 20 anos, por quatro temporadas",
+      "linha": "Clube compra 70% dos direitos do jogador do Danubio, que fez oito gols em 2026",
+      "numero": {
+        "v": "70%",
+        "l": "dos direitos econômicos comprados pelo Botafogo"
+      },
+      "corpo": [
+        "O Botafogo assinou contrato de quatro temporadas com o meia uruguaio Mateo Peralta, de 20 anos, que estava no Danubio. O jogador viajou ao Rio no dia de Natal para concluir a transferência, depois de ter firmado um pré-contrato em outubro, e recebeu liberação antecipada do clube uruguaio, com quem tinha vínculo até março de 2027.",
+        "Segundo a imprensa uruguaia, o Botafogo adquiriu 70% dos direitos econômicos do atleta, e o Danubio mantém o restante. Peralta é um meia criativo, que também pode atuar mais recuado. Formado no Nacional, ele foi para o Danubio no início de 2024 e marcou oito gols na temporada 2026.",
+        "O uruguaio é mais um reforço do Botafogo para 2027, ano em que o clube vai disputar a Série B sob o comando do técnico Paulo Pezzolano, também uruguaio."
+      ],
+      "fontes": [
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/botafogo/botafogo-assina-contrato-com-joia-uruguaia-do-danubio.html"
+        },
+        {
+          "n": "Super Rádio Tupi",
+          "u": "https://www.tupi.fm/esportes/mateo-peralta-no-botafogo-reforco-2027/"
         }
       ]
     },
@@ -1519,56 +1456,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "athletico-sonda-felipe-anderson-palmeiras-2027",
-      "cat": "futebol",
-      "comp": "Athletico",
-      "data": "2026-12-22",
-      "titulo": "Athletico abre conversa com o Palmeiras por Felipe Anderson",
-      "linha": "Meia de 33 anos tem contrato até o fim de 2027, está fora dos planos no Allianz e também foi sondado por outros quatro clubes",
-      "corpo": [
-        "O Athletico procurou o Palmeiras para saber das condições de uma transferência do meia Felipe Anderson, de 33 anos. O interesse foi revelado pelo site Nosso Palestra e, segundo o UOL, as conversas avançaram nos últimos dias. Não há acordo fechado nem anúncio de nenhum dos clubes.",
-        "Felipe Anderson tem contrato com o Palmeiras até 31 de dezembro de 2027, mas não está nos planos da comissão técnica para a próxima temporada, e o clube paulista busca um destino para ele já na próxima janela. A preferência palmeirense é por uma venda, sem descartar usar o jogador em troca por atletas de outras posições. Pelo Palmeiras, ele soma 124 jogos, 11 gols e 11 assistências; em 2026 foram 49 partidas e cinco gols.",
-        "O salário é o principal obstáculo: de acordo com o UmDois Esportes, os valores estão hoje fora do alcance do Furacão, que só viabilizaria o negócio com o meia livre ou num empréstimo em que o Palmeiras arcasse com a maior parte dos vencimentos. Atlético-MG, Fluminense, Grêmio e Santos também perguntaram pelo jogador, sem avançar."
-      ],
-      "fontes": [
-        {
-          "n": "UmDois Esportes",
-          "u": "https://www.umdoisesportes.com.br/athletico/athletico-negocia-vilao-palmeiras-mundial-de-clubes/"
-        },
-        {
-          "n": "ABC do ABC",
-          "u": "https://abcdoabc.com.br/palmeiras-busca-destino-para-felipe-anderson/"
-        },
-        {
-          "n": "Revista Oeste",
-          "u": "https://revistaoeste.com/esporte/noticias-do-palmeiras-hoje-23-12-2026/"
-        }
-      ]
-    },
-    {
-      "id": "supercopa-2027-flamengo-palmeiras-mane-garrincha-24-janeiro",
-      "cat": "futebol",
-      "comp": "Copa do Brasil",
-      "data": "2026-12-22",
-      "titulo": "Supercopa 2027: Flamengo e Palmeiras decidem em Brasília no dia 24 de janeiro",
-      "linha": "CBF confirma o Mané Garrincha como palco do duelo entre o campeão brasileiro e o campeão da Copa do Brasil, às 16h",
-      "corpo": [
-        "A CBF confirmou na terça-feira (22) a data, o horário e o local da Supercopa do Brasil de 2027. Flamengo, campeão do Brasileirão de 2026, e Palmeiras, campeão da Copa do Brasil, fazem jogo único no domingo, 24 de janeiro, às 16h (de Brasília), no Estádio Mané Garrincha, em Brasília.",
-        "O estádio é conhecido do Palmeiras: foi lá que o time venceu o Grêmio por 2 a 1 na final da Copa do Brasil, no início de dezembro. Os dois clubes já decidiram a Supercopa em Brasília em outras duas ocasiões: em 2021, o Flamengo ganhou nos pênaltis (6 a 5) depois de empate por 2 a 2, e em 2023 o Palmeiras levou a melhor por 4 a 3.",
-        "A decisão abre o calendário nacional dos dois clubes, que voltam a campo pelo Brasileirão de 2027 poucos dias depois, nos dias 27 e 28 de janeiro. A CBF ainda não divulgou informações sobre a venda de ingressos."
-      ],
-      "fontes": [
-        {
-          "n": "Correio Braziliense",
-          "u": "https://www.correiobraziliense.com.br/esportes/2026/12/7558499-supercopa-cbf-confirma-data-e-local-da-final-entre-flamengo-e-palmeiras.html"
-        },
-        {
-          "n": "CNN Brasil",
-          "u": "https://www.cnnbrasil.com.br/esportes/futebol/supercopa-rei-2027-flamengo-e-palmeiras-jogam-em-brasilia/"
-        }
-      ]
-    },
-    {
       "id": "premier-boxing-day-2026-sete-jogos-city-newcastle",
       "cat": "mundial",
       "comp": "Premier League",
@@ -1592,6 +1479,82 @@ window.PORTAL = {
         {
           "n": "Daily Cannon",
           "u": "https://dailycannon.com/2026/09/arsenal-fixture-changes-no-boxing-day/"
+        }
+      ]
+    },
+    {
+      "id": "dakar-2027-guia-portimao-marrakech-lucas-moraes-223",
+      "cat": "automobilismo",
+      "comp": "Rally Dakar",
+      "data": "2026-12-24",
+      "titulo": "Dakar 2027: prólogo em Portimão no dia 9, 12 etapas e chegada em Marrakech; Lucas Moraes larga com o 223",
+      "linha": "Rali volta à África depois de 20 anos; brasileiro estreia o Aston Martin Dreadnought ao lado de Fernando Alonso e Sébastien Loeb",
+      "corpo": [
+        "O Rally Dakar 2027 começa com o prólogo no sábado, 9 de janeiro, em Portimão, no Algarve português, e o tempo dessa prova curta define a ordem de largada da primeira etapa. No domingo (10), a etapa 1 sai e chega em Portimão. Depois, a caravana faz a travessia para o Marrocos, com um dia de deslocamento até Bouarfa, sem trecho cronometrado, e a disputa recomeça no dia 12. O dia de descanso será em Agadir, em 17 de janeiro, e a chegada está marcada para Marrakech, no dia 23, ao fim da 12ª etapa.",
+        "O principal nome brasileiro é Lucas Moraes, campeão mundial de rali-raide em 2025 e terceiro colocado nos carros na estreia no Dakar, em 2023. Ele correrá com o número 223 na lista provisória, ao lado do navegador espanhol Pablo Moreno, pela equipe da Aston Martin, que apresentou em 21 de dezembro o AMR Dreadnought, protótipo construído pela Prodrive. Os companheiros de time são Fernando Alonso e Sébastien Loeb. Será a quinta participação do brasileiro no rali.",
+        "No Brasil, a prova pode ser acompanhada pelo Race Center do site oficial do Dakar e pelo aplicativo gratuito da organização, com tempos ao vivo, além de resumos diários no canal oficial do rali no YouTube."
+      ],
+      "fontes": [
+        {
+          "n": "Portal IN",
+          "u": "https://www.portalin.com.br/in-road/guia-dakar-2027-como-funciona-a-prova-e-onde-acompanhar/"
+        },
+        {
+          "n": "Brazil Journal",
+          "u": "https://braziljournal.com/o-brasileiro-da-aston-martin-no-rally-dakar"
+        },
+        {
+          "n": "Portal IN",
+          "u": "https://www.portalin.com.br/in-road/aston-martin-apresenta-o-carro-de-lucas-moraes-para-a-estreia-da-marca-no-dakar-2027/"
+        }
+      ]
+    },
+    {
+      "id": "bundesliga-numeros-pausa-inverno-leverkusen-schick-fellhauer",
+      "cat": "mundial",
+      "comp": "Bundesliga",
+      "data": "2026-12-24",
+      "titulo": "Balanço do 1º turno da Bundesliga: Leverkusen lidera na pausa, Schick tem 14 gols e Fellhauer fez o gol mais rápido da história",
+      "linha": "Números da liga alemã até a 14ª rodada incluem os 100 gols de Kane e a pior campanha da história do Gladbach",
+      "corpo": [
+        "A Bundesliga chegou à pausa de inverno com o Bayer Leverkusen na liderança, a quinta vez que o clube termina o ano no topo da tabela. O Bayern, quarto colocado, está a apenas dois pontos. O balanço oficial da liga, publicado na véspera de Natal, reúne os números da temporada 2026/27 até a 14ª rodada.",
+        "O artilheiro é o tcheco Patrik Schick, com 14 gols. Harry Kane, do Bayern, atingiu a marca de 100 gols na Bundesliga na quarta rodada, em apenas 98 jogos. O recorde mais curioso é de Robin Fellhauer, que marcou cerca de oito segundos após o apito inicial de Augsburg x Bayern, na quinta rodada: o gol mais rápido da história da competição.",
+        "Na outra ponta, o Borussia Mönchengladbach soma uma vitória e seis pontos em 14 rodadas, as piores marcas do clube nessa altura do campeonato. A estreante Elversberg marcou seus primeiros gols na elite já na rodada de abertura."
+      ],
+      "fontes": [
+        {
+          "n": "Bundesliga.com",
+          "u": "https://www.bundesliga.com/de/bundesliga/news/bundesliga-zahlen-saison-winterpause-rekorde-jubilaen-serien-statistiken-40534"
+        }
+      ]
+    },
+    {
+      "id": "nfl-texans-17x13-eagles-stroud-harrison-chuva",
+      "cat": "nfl",
+      "comp": "NFL",
+      "data": "2026-12-24",
+      "titulo": "Texans viram no último minuto e vencem os Eagles por 17 a 13 debaixo de chuva na Filadélfia",
+      "linha": "C.J. Stroud lança dois touchdowns, o da vitória para Marvin Harrison Jr. a menos de um minuto do fim",
+      "placar": {
+        "a": "Texans",
+        "pa": "17",
+        "b": "Eagles",
+        "pb": "13",
+        "nota": "NFL · semana 16 · 24/12 · Filadélfia"
+      },
+      "corpo": [
+        "O Houston Texans venceu o Philadelphia Eagles por 17 a 13 na quinta-feira, 24 de dezembro, na Filadélfia, no jogo que abriu a semana 16 da NFL. A partida foi disputada sob chuva forte e teve poucos lances de ataque: C.J. Stroud completou 16 de 28 passes para 114 jardas, mas lançou dois touchdowns e não perdeu a bola.",
+        "O passe decisivo saiu a menos de um minuto do fim, para Marvin Harrison Jr., que terminou com seis recepções, 66 jardas e um touchdown. Sem Jalen Hurts, os Eagles tiveram Tanner McKee como quarterback, com 119 jardas aéreas, e Tank Bigsby correu para 69 jardas.",
+        "Os Texans chegam a 6 vitórias e 9 derrotas, enquanto os Eagles caem para 4-11 e terminam a semana entre as piores campanhas da NFC."
+      ],
+      "fontes": [
+        {
+          "n": "Bleacher Report",
+          "u": "https://bleacherreport.com/articles/25548739-2026-nfl-week-16-biggest-takeaways-every-team"
+        },
+        {
+          "n": "Pro Football Reference",
+          "u": "https://www.pro-football-reference.com/years/2026/week_16.htm"
         }
       ]
     },
@@ -1673,24 +1636,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "america-rn-futsal-crystiano-roberto-tecnico-2027-lnf",
-      "cat": "futsal",
-      "comp": "LNF",
-      "data": "2026-12-21",
-      "titulo": "América-RN aposta em técnico com carreira no Paraná para a Liga Nacional de Futsal 2027",
-      "linha": "Crystiano Roberto, ex-Pato e Coronel Futsal, assume o time potiguar; pivô Betinho, de 44 anos, renova",
-      "corpo": [
-        "O América-RN definiu o comando do futsal para 2027. A Liga Nacional de Futsal anunciou na segunda-feira (21) a chegada de Crystiano Roberto, que substitui Roberto Pereira. O treinador tem cerca de dez anos de carreira como técnico e auxiliar, a maior parte no Paraná: passou por Coronel Futsal, Pato, ACEL Chopinzinho e Apucarana, além do ADS Sapezal, de Mato Grosso. Com o Pato, foi vice-campeão da Taça Brasil adulta em 2023, e no currículo tem títulos da Superliga do Paraná, do Campeonato Paranaense e dos Jogos Abertos do Paraná.",
-        "O clube também renovou com três jogadores que somaram 70 gols em 2026: o pivô Betinho, de 44 anos, artilheiro da equipe com 31 gols, o ala Cimar (19) e o pivô Mateus Kauan (20). O América fechou a temporada com o título potiguar, conquistado em 29 de novembro com vitória por 4 a 1 sobre o Apodi, em Natal, depois de ter vencido a ida por 2 a 0; na campanha estadual foram 15 vitórias em 16 jogos."
-      ],
-      "fontes": [
-        {
-          "n": "Portal N10",
-          "u": "https://portaln10.com.br/esporte/futebol/america-futsal-crystiano-roberto-tecnico-2027-renovacao-betinho-361210/"
-        }
-      ]
-    },
-    {
       "id": "cascavel-futsal-anuncia-pivo-guilherme-sport-serie-ouro-2027",
       "cat": "futsal",
       "comp": "Paranaense Série Ouro",
@@ -1714,56 +1659,106 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "ceara-quatro-transfer-bans-resolver-ate-30-serie-b-2027",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-22",
-      "titulo": "Ceará corre para derrubar quatro transfer bans e registrar reforços antes da estreia",
-      "linha": "Gerente Fred Gomes diz que meta é resolver tudo até o dia 30; time estreia no Cearense em 5 de janeiro",
+      "id": "f1-2027-lista-inscritos-sem-numero-1-antonelli-12",
+      "cat": "automobilismo",
+      "comp": "Fórmula 1",
+      "data": "2026-12-23",
+      "titulo": "Lista de inscritos da F1 2027 não terá o número 1 pela primeira vez desde 2021",
+      "linha": "Campeão de 2026, Kimi Antonelli mantém o 12 na Mercedes; Norris volta ao 4 e Rafael Câmara troca o 51 pelo 50",
       "numero": {
-        "v": "4",
-        "l": "transfer bans abertos contra o Ceará"
+        "v": "12",
+        "l": "o número que o campeão Kimi Antonelli vai manter em 2027"
       },
       "corpo": [
-        "O Ceará tem quatro punições da Fifa que impedem o registro de novos jogadores, os chamados transfer bans, e trabalha para resolvê-las antes da virada do ano. O gerente de futebol Fred Gomes afirmou nesta terça-feira (22) que o objetivo é encerrar as pendências até o dia 30 de dezembro, para poder inscrever os reforços a partir de 4 de janeiro.",
-        "Uma das negociações envolve o Santos e a compra dos direitos do meia Vinicius Zanocelo, dívida de cerca de R$ 2,6 milhões que pode ser repassada ao Mirassol. Segundo o dirigente, a questão precisa ser fechada ainda neste ano para que os atletas possam ser registrados.",
-        "O Ceará já anunciou dez reforços para 2027, temporada em que disputa o Campeonato Cearense, a Copa do Nordeste, a Copa do Brasil e a Série B. A estreia será contra o Horizonte, em 5 de janeiro, às 21h, com o técnico Alex de Souza no comando."
+        "A lista oficial de inscritos da Fórmula 1 para 2027, divulgada pela FIA, confirmou que nenhum carro vai usar o número 1 na próxima temporada, algo que não acontece desde 2021. O motivo é a escolha do italiano Kimi Antonelli: campeão mundial de 2026 pela Mercedes, título garantido no GP do México, ele preferiu manter o 12 que usa desde a estreia. Pelas regras, o 1 é reservado ao campeão e não pode ser usado por outro piloto.",
+        "Lando Norris, que correu com o número 1 em 2026 depois de ser campeão em 2025, volta ao 4 na McLaren. Max Verstappen, que usou o 1 entre 2022 e 2025, segue com a numeração própria. Entre os brasileiros, Rafael Câmara, titular da Haas a partir de 2027, aparece com o 50 em vez do 51 anunciado inicialmente.",
+        "A temporada de 2026 terminou com Antonelli em primeiro, com 442 pontos, à frente de Verstappen (341), George Russell (294), Norris (284) e Lewis Hamilton (283). O campeonato de 2027 começa em março."
       ],
       "fontes": [
         {
-          "n": "O Povo",
-          "u": "https://www.opovo.com.br/esportes/futebol/times/ceara/2026/12/22/vamos-resolver-ate-dia-30-diz-fred-gomes-sobre-transfer-bans-do-ceara.html"
+          "n": "F1Mania",
+          "u": "https://f1mania.net/f1/f1-numero-1-ficara-fora-do-grid-pela-primeira-vez-desde-2021"
         },
         {
-          "n": "O Povo",
-          "u": "https://www.opovo.com.br/esportes/futebol/times/ceara/2026/12/21/ceara-chega-a-marca-de-dez-reforcos-contratados-para-2027-veja-nomes.html"
+          "n": "TVP Sport",
+          "u": "https://www.tvp.info/97149994/formula-1-fia-opublikowala-liste-zgloszen-f1-na-sezon-2027-alpine-zmienia-nazwe-na-gucci-racing-antonelli-pozostaje-przy-numerze-12-a-norris-wraca-do-czworki"
         }
       ]
     },
     {
-      "id": "futsal-vasco-acerta-eka-ruan-bruno-rafael-joao-neto-lnf-2027",
-      "cat": "futsal",
-      "comp": "LNF",
-      "data": "2026-12-21",
-      "titulo": "Campeão da LNF Silver, Vasco acerta com quatro reforços para estrear na elite do futsal em 2027",
-      "linha": "Trio vem do Jaraguá, incluindo o pivô Eka, de 44 anos; goleiro João Neto também chega a São Januário",
+      "id": "botafogo-anuncia-pezzolano-tecnico-serie-b-2027",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-23",
+      "titulo": "Botafogo anuncia o uruguaio Paulo Pezzolano como técnico para a Série B de 2027",
+      "linha": "Treinador campeão da Série B de 2022 com o Cruzeiro assina até dezembro de 2027 e substitui Tite após o rebaixamento",
       "numero": {
-        "v": "4",
-        "l": "reforços do Vasco para a Liga Gold 2027"
+        "v": "43",
+        "l": "pontos e 17º lugar: a campanha de 2026 que levou o Botafogo à Série B"
       },
       "corpo": [
-        "O Vasco começou a montar o elenco de futsal para a temporada 2027, a primeira depois do acesso à divisão principal da Liga Nacional. O clube carioca, campeão da LNF Silver, acertou com o pivô Eka, os alas Ruan e Bruno Rafael e o goleiro João Neto, apontado como o melhor da posição na Silver, segundo publicações do Minuto Futsal reproduzidas pelo NetVasco nesta segunda-feira (21).",
-        "Três dos reforços saem do Jaraguá, que confirmou a saída de oito jogadores. Eka, de 44 anos, foi formado no clube catarinense em 2000, voltou em 2021 e desde então terminou todas as temporadas como artilheiro da equipe; em 2026 marcou 21 gols em 37 jogos. Ruan, de 28 anos, fez 14 gols e deu 15 assistências na última temporada, e Bruno Rafael, de 39, somou 7 gols e 4 assistências.",
-        "Os detalhes de contrato não foram divulgados. O Vasco foi o primeiro campeão da LNF Silver ao decidir o título com o Chopinzinho, do Paraná; os dois finalistas já tinham garantido vaga na elite da Liga Nacional em 2027."
+        "O Botafogo já tem comando para tentar voltar à elite. Nesta quarta-feira (23), o clube carioca oficializou o uruguaio Paulo Pezzolano, de 43 anos, como treinador para a temporada de 2027. Segundo o Lance!, o contrato vai até dezembro de 2027 e será renovado automaticamente por mais uma temporada em caso de acesso. Pezzolano chega com o auxiliar Andrés Rodales, o preparador físico Gonzalo Alvarez e o analista de desempenho Manuel Ramas.",
+        "Rebaixado depois de terminar o Brasileirão de 2026 em 17º lugar, com 43 pontos, o Botafogo vai disputar a Série B pela quarta vez em sua história. Pezzolano substitui Tite, que deixou o cargo após a queda, com 11 jogos à frente do time. O uruguaio estava sem clube desde setembro, quando foi demitido do Internacional com 17 vitórias, 12 empates e 15 derrotas em 44 partidas.",
+        "O currículo do novo técnico tem experiência justamente em acessos: levou o Torque à primeira divisão uruguaia em 2017, conquistou a Série B de 2022 com o Cruzeiro, com 78 pontos e sete rodadas de antecedência, e subiu o Real Valladolid para LaLiga na temporada 2023/24. Ele também passou por Liverpool (Uruguai), Pachuca (México) e Watford (Inglaterra)."
       ],
       "fontes": [
         {
-          "n": "NetVasco / Minuto Futsal",
-          "u": "https://www.netvasco.com.br/n/398769/futsal-vasco-acerta-com-ruan-bruno-eka-e-joao-neto-para-a-temporada-2027"
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/botafogo/botafogo-anuncia-paulo-pezzolano-como-novo-tecnico-para-2027.html"
         },
         {
-          "n": "NetVasco / JDV",
-          "u": "https://www.netvasco.com.br/n/398147/futsal-eka-ruan-e-bruno-rafael-deixam-o-jaragua-e-acertam-com-o-vasco"
+          "n": "Placar",
+          "u": "https://placar.com.br/mercado-da-bola/botafogo-anuncia-paulo-pezzolano-como-treinador-para-2027/"
+        }
+      ]
+    },
+    {
+      "id": "bortoleto-pai-custo-f4-europa-stock-car-binotto",
+      "cat": "automobilismo",
+      "comp": "Fórmula 1",
+      "data": "2026-12-23",
+      "titulo": "Pai de Bortoleto revela que o primeiro ano na Europa custou R$ 4,3 milhões",
+      "linha": "Lincoln Oliveira, CEO da Vicar, diz que eventual participação do filho na Stock Car depende da Audi",
+      "numero": {
+        "v": "€ 750 mil",
+        "l": "custo do 1º ano de Bortoleto na F4 europeia"
+      },
+      "corpo": [
+        "Lincoln Oliveira, pai de Gabriel Bortoleto e CEO da Vicar, promotora da Stock Car, contou que o primeiro ano do filho na Fórmula 4 europeia custou cerca de 750 mil euros, algo em torno de R$ 4,3 milhões. Para comparar, ele citou que uma temporada na F4 Brasil sai hoje por aproximadamente 200 mil dólares (cerca de R$ 1 milhão). \"Foi um absurdo\", resumiu, sobre o valor gasto na Europa.",
+        "A entrevista veio depois de o piloto da Audi aproveitar as férias para acelerar em Interlagos na terça-feira (22): Bortoleto guiou um carro da Eurocup-3, um protótipo Ligier LMP3 e também um Stock Car. Sobre uma participação na categoria brasileira, Oliveira disse que nada está definido e que a decisão passa por Mattia Binotto, chefe do projeto da Audi na F1.",
+        "Em 2026, Bortoleto somou 15 pontos para a equipe, um a mais que o companheiro Nico Hülkenberg, com três oitavos lugares como melhores resultados (Grã-Bretanha, Bélgica e Cidade do México). A pré-temporada de 2027 está marcada para fevereiro, e o campeonato começa em março, no Bahrein."
+      ],
+      "fontes": [
+        {
+          "n": "TV Sim Brasil",
+          "u": "https://tvsimbrasil.com.br/sp/sao-paulo/automobilismo/noticia/2026/12/23/pai-bortoleto-revela-custo-formula-4-europa"
+        },
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/formula-1/gabriel-bortoleto-aproveita-ferias-no-autodromo-de-interlagos.html"
+        }
+      ]
+    },
+    {
+      "id": "supercopa-2027-flamengo-palmeiras-mane-garrincha-24-janeiro",
+      "cat": "futebol",
+      "comp": "Copa do Brasil",
+      "data": "2026-12-22",
+      "titulo": "Supercopa 2027: Flamengo e Palmeiras decidem em Brasília no dia 24 de janeiro",
+      "linha": "CBF confirma o Mané Garrincha como palco do duelo entre o campeão brasileiro e o campeão da Copa do Brasil, às 16h",
+      "corpo": [
+        "A CBF confirmou na terça-feira (22) a data, o horário e o local da Supercopa do Brasil de 2027. Flamengo, campeão do Brasileirão de 2026, e Palmeiras, campeão da Copa do Brasil, fazem jogo único no domingo, 24 de janeiro, às 16h (de Brasília), no Estádio Mané Garrincha, em Brasília.",
+        "O estádio é conhecido do Palmeiras: foi lá que o time venceu o Grêmio por 2 a 1 na final da Copa do Brasil, no início de dezembro. Os dois clubes já decidiram a Supercopa em Brasília em outras duas ocasiões: em 2021, o Flamengo ganhou nos pênaltis (6 a 5) depois de empate por 2 a 2, e em 2023 o Palmeiras levou a melhor por 4 a 3.",
+        "A decisão abre o calendário nacional dos dois clubes, que voltam a campo pelo Brasileirão de 2027 poucos dias depois, nos dias 27 e 28 de janeiro. A CBF ainda não divulgou informações sobre a venda de ingressos."
+      ],
+      "fontes": [
+        {
+          "n": "Correio Braziliense",
+          "u": "https://www.correiobraziliense.com.br/esportes/2026/12/7558499-supercopa-cbf-confirma-data-e-local-da-final-entre-flamengo-e-palmeiras.html"
+        },
+        {
+          "n": "CNN Brasil",
+          "u": "https://www.cnnbrasil.com.br/esportes/futebol/supercopa-rei-2027-flamengo-e-palmeiras-jogam-em-brasilia/"
         }
       ]
     },
@@ -1799,106 +1794,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "f1-2027-lista-inscritos-sem-numero-1-antonelli-12",
-      "cat": "automobilismo",
-      "comp": "Fórmula 1",
-      "data": "2026-12-23",
-      "titulo": "Lista de inscritos da F1 2027 não terá o número 1 pela primeira vez desde 2021",
-      "linha": "Campeão de 2026, Kimi Antonelli mantém o 12 na Mercedes; Norris volta ao 4 e Rafael Câmara troca o 51 pelo 50",
-      "numero": {
-        "v": "12",
-        "l": "o número que o campeão Kimi Antonelli vai manter em 2027"
-      },
-      "corpo": [
-        "A lista oficial de inscritos da Fórmula 1 para 2027, divulgada pela FIA, confirmou que nenhum carro vai usar o número 1 na próxima temporada, algo que não acontece desde 2021. O motivo é a escolha do italiano Kimi Antonelli: campeão mundial de 2026 pela Mercedes, título garantido no GP do México, ele preferiu manter o 12 que usa desde a estreia. Pelas regras, o 1 é reservado ao campeão e não pode ser usado por outro piloto.",
-        "Lando Norris, que correu com o número 1 em 2026 depois de ser campeão em 2025, volta ao 4 na McLaren. Max Verstappen, que usou o 1 entre 2022 e 2025, segue com a numeração própria. Entre os brasileiros, Rafael Câmara, titular da Haas a partir de 2027, aparece com o 50 em vez do 51 anunciado inicialmente.",
-        "A temporada de 2026 terminou com Antonelli em primeiro, com 442 pontos, à frente de Verstappen (341), George Russell (294), Norris (284) e Lewis Hamilton (283). O campeonato de 2027 começa em março."
-      ],
-      "fontes": [
-        {
-          "n": "F1Mania",
-          "u": "https://f1mania.net/f1/f1-numero-1-ficara-fora-do-grid-pela-primeira-vez-desde-2021"
-        },
-        {
-          "n": "TVP Sport",
-          "u": "https://www.tvp.info/97149994/formula-1-fia-opublikowala-liste-zgloszen-f1-na-sezon-2027-alpine-zmienia-nazwe-na-gucci-racing-antonelli-pozostaje-przy-numerze-12-a-norris-wraca-do-czworki"
-        }
-      ]
-    },
-    {
-      "id": "calendario-2027-copa-do-brasil-futsal-finais-setembro",
-      "cat": "futsal",
-      "comp": "Copa do Brasil de Futsal",
-      "data": "2026-12-18",
-      "titulo": "Calendário 2027: Copa do Brasil de futsal começa em março e tem finais em 12 e 19 de setembro",
-      "linha": "CBFS divulga o planejamento do ano com mais de 30 competições; torneio feminino decide o título em outubro",
-      "corpo": [
-        "A Confederação Brasileira de Futsal (CBFS) divulgou o calendário de 2027, com mais de 30 competições. Na Copa do Brasil masculina, a primeira fase está marcada de 7 a 21 de março, e as finais, em jogos de ida e volta, ficam para 12 e 19 de setembro. As datas são prazos-limite, e as partidas podem ser antecipadas.",
-        "A Copa do Brasil feminina terá a primeira fase de 9 a 23 de maio e a decisão em 24 e 31 de outubro. No masculino, o calendário também prevê a Copa dos Campeões de 16 a 20 de fevereiro, a Supercopa de 29 de março a 4 de abril e o Campeonato Brasileiro, com fase classificatória de 5 de abril a 20 de junho e finais em 3 e 10 de outubro.",
-        "Na edição de 2026, o título ficou com o Joinville, que derrotou o Minas nos dois jogos da final. As datas da CBFS convivem com as da Liga Nacional: a LNF 2027 começa em 19 de março e termina em 12 de dezembro."
-      ],
-      "fontes": [
-        {
-          "n": "LNF",
-          "u": "https://lnfoficial.com.br/noticias/cbfs-calendario-2027"
-        },
-        {
-          "n": "LNF",
-          "u": "https://lnfoficial.com.br/noticias/lnf-divulga-calendario-de-2027-com-antecedencia-inedita/"
-        }
-      ]
-    },
-    {
-      "id": "copa-do-brasil-futsal-joinville-minas-supercopa-2027",
-      "cat": "futsal",
-      "comp": "Copa do Brasil de Futsal",
-      "data": "2026-12-16",
-      "titulo": "Finalistas da Copa do Brasil de futsal, Joinville e Minas já estão garantidos na Supercopa 2027",
-      "linha": "Torneio passa de seis para oito clubes e será de 29 de março a 4 de abril; Campo Mourão briga pela última vaga",
-      "corpo": [
-        "Campeão e vice da Copa do Brasil de futsal de 2026, Joinville e Minas já têm lugar na Supercopa de 2027. A CBFS confirmou que o torneio será disputado de 29 de março a 4 de abril, em sede ainda a definir, e que passará de seis para oito participantes, divididos em dois grupos de quatro. Os dois melhores de cada chave avançam ao mata-mata, com semifinal e final em jogo único. O campeão representa o Brasil na Libertadores de futsal.",
-        "Além da dupla, estão classificados o Magnus, campeão da LNF e maior vencedor da Supercopa, com quatro títulos; o Atlético Piauiense, campeão da Taça Brasil; o Traipu, vice do Campeonato Brasileiro; a Chapecoense, terceira do Brasileiro; e o Atlântico, terceiro da LNF, que herdou a vaga porque o Joinville já estava garantido pela Copa do Brasil.",
-        "A oitava vaga sai da Copa dos Campeões Regionais, em fevereiro. Entre os candidatos está o Campo Mourão, do Paraná, campeão da Copa Sul."
-      ],
-      "fontes": [
-        {
-          "n": "LNF",
-          "u": "https://lnfoficial.com.br/noticias/supercopa-2027-sera-de-29-de-marco-a-4-de-abril-com-magnus-atlantico-joinville-e-minas-ja-classificados"
-        },
-        {
-          "n": "LNF",
-          "u": "https://lnfoficial.com.br/noticias/cbfs-calendario-2027"
-        }
-      ]
-    },
-    {
-      "id": "botafogo-anuncia-pezzolano-tecnico-serie-b-2027",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-23",
-      "titulo": "Botafogo anuncia o uruguaio Paulo Pezzolano como técnico para a Série B de 2027",
-      "linha": "Treinador campeão da Série B de 2022 com o Cruzeiro assina até dezembro de 2027 e substitui Tite após o rebaixamento",
-      "numero": {
-        "v": "43",
-        "l": "pontos e 17º lugar: a campanha de 2026 que levou o Botafogo à Série B"
-      },
-      "corpo": [
-        "O Botafogo já tem comando para tentar voltar à elite. Nesta quarta-feira (23), o clube carioca oficializou o uruguaio Paulo Pezzolano, de 43 anos, como treinador para a temporada de 2027. Segundo o Lance!, o contrato vai até dezembro de 2027 e será renovado automaticamente por mais uma temporada em caso de acesso. Pezzolano chega com o auxiliar Andrés Rodales, o preparador físico Gonzalo Alvarez e o analista de desempenho Manuel Ramas.",
-        "Rebaixado depois de terminar o Brasileirão de 2026 em 17º lugar, com 43 pontos, o Botafogo vai disputar a Série B pela quarta vez em sua história. Pezzolano substitui Tite, que deixou o cargo após a queda, com 11 jogos à frente do time. O uruguaio estava sem clube desde setembro, quando foi demitido do Internacional com 17 vitórias, 12 empates e 15 derrotas em 44 partidas.",
-        "O currículo do novo técnico tem experiência justamente em acessos: levou o Torque à primeira divisão uruguaia em 2017, conquistou a Série B de 2022 com o Cruzeiro, com 78 pontos e sete rodadas de antecedência, e subiu o Real Valladolid para LaLiga na temporada 2023/24. Ele também passou por Liverpool (Uruguai), Pachuca (México) e Watford (Inglaterra)."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/botafogo/botafogo-anuncia-paulo-pezzolano-como-novo-tecnico-para-2027.html"
-        },
-        {
-          "n": "Placar",
-          "u": "https://placar.com.br/mercado-da-bola/botafogo-anuncia-paulo-pezzolano-como-treinador-para-2027/"
-        }
-      ]
-    },
-    {
       "id": "f1-rafael-camara-capa-forbes-under-30-2026",
       "cat": "automobilismo",
       "comp": "Fórmula 1",
@@ -1922,56 +1817,6 @@ window.PORTAL = {
         {
           "n": "Região News / Correio do Estado",
           "u": "https://www.regiaonews.com.br/brasil/haas-confirma-rafa-nas-ultimas-corridas-de-2026-e-brasileiro-abre-mao-de-titulo-da-f2"
-        }
-      ]
-    },
-    {
-      "id": "bortoleto-pai-custo-f4-europa-stock-car-binotto",
-      "cat": "automobilismo",
-      "comp": "Fórmula 1",
-      "data": "2026-12-23",
-      "titulo": "Pai de Bortoleto revela que o primeiro ano na Europa custou R$ 4,3 milhões",
-      "linha": "Lincoln Oliveira, CEO da Vicar, diz que eventual participação do filho na Stock Car depende da Audi",
-      "numero": {
-        "v": "€ 750 mil",
-        "l": "custo do 1º ano de Bortoleto na F4 europeia"
-      },
-      "corpo": [
-        "Lincoln Oliveira, pai de Gabriel Bortoleto e CEO da Vicar, promotora da Stock Car, contou que o primeiro ano do filho na Fórmula 4 europeia custou cerca de 750 mil euros, algo em torno de R$ 4,3 milhões. Para comparar, ele citou que uma temporada na F4 Brasil sai hoje por aproximadamente 200 mil dólares (cerca de R$ 1 milhão). \"Foi um absurdo\", resumiu, sobre o valor gasto na Europa.",
-        "A entrevista veio depois de o piloto da Audi aproveitar as férias para acelerar em Interlagos na terça-feira (22): Bortoleto guiou um carro da Eurocup-3, um protótipo Ligier LMP3 e também um Stock Car. Sobre uma participação na categoria brasileira, Oliveira disse que nada está definido e que a decisão passa por Mattia Binotto, chefe do projeto da Audi na F1.",
-        "Em 2026, Bortoleto somou 15 pontos para a equipe, um a mais que o companheiro Nico Hülkenberg, com três oitavos lugares como melhores resultados (Grã-Bretanha, Bélgica e Cidade do México). A pré-temporada de 2027 está marcada para fevereiro, e o campeonato começa em março, no Bahrein."
-      ],
-      "fontes": [
-        {
-          "n": "TV Sim Brasil",
-          "u": "https://tvsimbrasil.com.br/sp/sao-paulo/automobilismo/noticia/2026/12/23/pai-bortoleto-revela-custo-formula-4-europa"
-        },
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/formula-1/gabriel-bortoleto-aproveita-ferias-no-autodromo-de-interlagos.html"
-        }
-      ]
-    },
-    {
-      "id": "lnf-pato-apresenta-fixo-ernani-2027-sao-jose-reforcos",
-      "cat": "futsal",
-      "comp": "LNF",
-      "data": "2026-12-18",
-      "titulo": "Pato apresenta o fixo Ernani, campeão de tudo em 2026, como primeiro reforço para a LNF de 2027",
-      "linha": "Jogador vem do Atlético Piauiense; rebaixado para a LNF Silver, São José já soma quatro contratações",
-      "corpo": [
-        "O Pato Futsal apresentou na sexta-feira (18), em Pato Branco, o fixo Ernani Ricardo, primeiro reforço do clube paranaense para a temporada de 2027 da Liga Nacional de Futsal. Ele vai vestir a camisa 4. Em 2026, Ernani defendeu o Atlético Piauiense e ganhou Taça Brasil, Campeonato Brasileiro, Piauiense, Metropolitano e Copa dos Campeões.",
-        "Formado em Três Rios (RJ) e nas categorias de base do Vasco, o fixo já atuou por Joaçaba, Cascavel, Joinville e Atlético Piauiense no Brasil, além de Meta Catania (Itália), Zaragoza (Espanha) e Kuwait SC. No currículo, tem títulos de Libertadores, Liga Nacional, Paranaense, Catarinense e Supercopa do Brasil. O Pato também já confirmou renovações para 2027, entre elas a do goleiro Tércio.",
-        "Outro clube que se mexe é o São José, rebaixado da LNF em 2026 e que jogará a LNF Silver em 2027 sob o comando de Everton Oliveira. O time paulista anunciou o goleiro Gabriel, os alas Juan e Leanderson e o pivô João Vitor."
-      ],
-      "fontes": [
-        {
-          "n": "Portal de Lauro / LNF (Pato)",
-          "u": "https://portaldelauro.com.br/pato-apresenta-o-fixo-ernani-primeiro-reforco-para-2027-lnf/"
-        },
-        {
-          "n": "Portal de Lauro / LNF (São José)",
-          "u": "https://portaldelauro.com.br/sao-jose-chega-a-quatro-reforcos-para-2027-com-os-alas-juan-e-leanderson-e-o-pivo-joao-vitor-lnf/"
         }
       ]
     },
@@ -2006,37 +1851,6 @@ window.PORTAL = {
         {
           "n": "Sky Sport Italia (albo d'oro)",
           "u": "https://sport.sky.it/calcio/serie-a/2026/12/22/supercoppa-italiana-albo-d-oro"
-        }
-      ]
-    },
-    {
-      "id": "athletico-odair-hellmann-propostas-exterior-luan-candido",
-      "cat": "futebol",
-      "comp": "Athletico",
-      "data": "2026-12-22",
-      "titulo": "Odair Hellmann recebe propostas do exterior, e Athletico tenta segurar o técnico da volta à Libertadores",
-      "linha": "Clubes da Rússia e dos Emirados Árabes procuram o treinador; enquanto isso, o Furacão encaminha o zagueiro Luan Cândido",
-      "numero": {
-        "v": "58",
-        "l": "pontos do Athletico na Série A de 2026, com o 6º lugar"
-      },
-      "corpo": [
-        "O técnico Odair Hellmann tem duas propostas para deixar o Athletico, segundo informações publicadas nesta terça-feira (22) pelo UmDois Esportes, a partir de apuração do jornalista Eduardo Gabardo, da Rádio Gaúcha. As ofertas seriam de clubes da Rússia e dos Emirados Árabes Unidos, que não tiveram os nomes revelados. O treinador renovou no fim de agosto até o fim de 2027 e, de acordo com a reportagem, avalia o futuro com a família — uma filha dele mora em Dubai. A diretoria, comandada pelo presidente Mario Celso Petraglia, trabalha para mantê-lo. O clube não se pronunciou oficialmente.",
-        "Odair assumiu o Athletico em maio de 2025, com o time em 13º na Série B, levou o clube de volta à elite e, em 2026, terminou o Brasileirão em sexto lugar, com 58 pontos, garantindo a volta à Libertadores. Na competição continental, o Furacão entra na segunda fase preliminar. Se Odair sair, a tendência é que a comissão técnica, que inclui o filho dele, Guilherme Hellmann Vaz, saia junto.",
-        "No mercado, o Athletico encaminhou o zagueiro Luan Cândido, que também atua na lateral esquerda. Revelado pelo Palmeiras e com passagens por RB Leipzig, Bragantino, Grêmio, Sport e Vitória, ele chegou a Curitiba na segunda-feira (21) para exames médicos e deve ser o primeiro reforço para 2027, mas ainda não foi anunciado pelo clube."
-      ],
-      "fontes": [
-        {
-          "n": "UmDois Esportes",
-          "u": "https://www.umdoisesportes.com.br/athletico/odair-hellmann-propostas-saida-athletico-pr/"
-        },
-        {
-          "n": "UmDois Esportes",
-          "u": "https://www.umdoisesportes.com.br/athletico/athletico-prepara-anuncio-primeira-contratacao-2027/"
-        },
-        {
-          "n": "Boca Notícias",
-          "u": "https://boca.com.br/esportes/futebol/athletico-pr-reforca-defesa-dantas-luan-candido-2027"
         }
       ]
     },
@@ -2089,20 +1903,118 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "sao-bernardo-anuncia-alef-manga-serie-b-2027",
+      "id": "crb-anuncia-volante-breno-lateral-riquelme-serie-b-2027",
       "cat": "futebol",
       "comp": "Série B",
       "data": "2026-12-21",
-      "titulo": "São Bernardo anuncia o atacante Alef Manga para o Paulistão e a Série B de 2027",
-      "linha": "Jogador deixa o Remo e reforça o time do ABC na estreia na segunda divisão nacional",
+      "destaque": false,
+      "titulo": "CRB anuncia o volante Breno e o lateral Riquelme para a Série B de 2027",
+      "linha": "Clube alagoano chega a quatro reforços; Riquelme, revelado pelo Vasco, assina até o fim de 2027",
       "corpo": [
-        "O São Bernardo FC anunciou nesta segunda-feira (21) a contratação do atacante Alef Manga, que estava no Remo. O jogador vai defender o clube do ABC paulista no Campeonato Paulista e na Série B do Brasileiro em 2027.",
-        "Duração do contrato e valores não foram divulgados. A contratação faz parte da montagem do elenco para a temporada em que o São Bernardo disputa a segunda divisão nacional, a mesma competição de Operário, Londrina e outros clubes do Sul."
+        "O CRB anunciou duas contratações para a temporada 2027: o volante Breno, de 26 anos, e o lateral-esquerdo Riquelme. Com eles, o clube alagoano chega a quatro reforços na janela, depois de Raí Lopes e Léo Maia.",
+        "Breno tem passagens por Botafogo, Goiás e Ceará e chega do Figueirense. Riquelme foi formado no Vasco, onde terminou contrato, e também defendeu Sport e Panserraikos, da Grécia; o vínculo com o CRB vai até o fim de 2027.",
+        "O CRB terminou a Série B de 2026 com 59 pontos, a dois do G6, e volta a disputar a segunda divisão em 2027."
       ],
       "fontes": [
         {
-          "n": "Band",
-          "u": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/resumo-de-segunda-veja-as-novidades-do-mercado-da-bola"
+          "n": "Itatiaia",
+          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-nordeste/crb/clube-da-serie-b-anuncia-contratacoes-de-campeao-por-vasco-e-ex-botafogo-para-2027/"
+        },
+        {
+          "n": "NetVasco",
+          "u": "https://www.netvasco.com.br/n/398982/vasco-reformula-elenco-encaminhando-a-saida-de-10-jogadores"
+        }
+      ]
+    },
+    {
+      "id": "dakar-2027-aston-martin-apresenta-dreadnought-lucas-moraes",
+      "cat": "automobilismo",
+      "comp": "Rally Dakar",
+      "data": "2026-12-21",
+      "destaque": false,
+      "titulo": "Aston Martin apresenta o Dreadnought, carro de Lucas Moraes no Dakar 2027",
+      "linha": "Brasileiro corre com o número 223 ao lado do navegador espanhol Pablo Moreno; Alonso e Loeb são os companheiros",
+      "corpo": [
+        "A Aston Martin apresentou em 21 de dezembro o AMR Dreadnought, carro com que estreia no Rally Dakar em janeiro de 2027. O modelo, da classe T1+ (tração nas quatro rodas) e construído pela Prodrive, terá três tripulações na categoria Ultimate: Lucas Moraes e o navegador espanhol Pablo Moreno no carro 223, Fernando Alonso e Marc Coma no 214 e Sébastien Loeb e Fabian Lurquin no 219, segundo a lista provisória de inscritos.",
+        "Em relação ao projeto original, a versão de competição tem a cabine e o para-brisa deslocados para a frente e o balanço dianteiro mais curto, para melhorar a visão do terreno perto das rodas. Moraes, campeão mundial de rally-raid em 2025, foi sétimo no Dakar 2026 com a Dacia e terceiro entre os carros na estreia, em 2023.",
+        "O Dakar 2027 começa com o prólogo em Portimão, Portugal, em 9 de janeiro, e termina em Marrakech, no Marrocos, no dia 23, depois de 7.824 km, dos quais 4.341 cronometrados. No Brasil, a prova pode ser acompanhada pelo Race Center e pelo aplicativo oficial do rali."
+      ],
+      "fontes": [
+        {
+          "n": "Portal IN",
+          "u": "https://www.portalin.com.br/in-road/aston-martin-apresenta-o-carro-de-lucas-moraes-para-a-estreia-da-marca-no-dakar-2027/"
+        },
+        {
+          "n": "Portal IN",
+          "u": "https://www.portalin.com.br/in-road/guia-dakar-2027-como-funciona-a-prova-e-onde-acompanhar/"
+        },
+        {
+          "n": "Brazil Journal",
+          "u": "https://braziljournal.com/o-brasileiro-da-aston-martin-no-rally-dakar"
+        }
+      ]
+    },
+    {
+      "id": "stock-light-2027-paranaense-firas-fahs-sg28-racing",
+      "cat": "automobilismo",
+      "comp": "Stock Light",
+      "data": "2026-12-21",
+      "titulo": "Mercado 2027: paranaense Firás Fahs volta à SG28 Racing para a Stock Light",
+      "linha": "Equipe fecha trio com Gabriel Robe e Matheus Morgatto; temporada abre em abril, em Interlagos, com o novo carro Audace SLG01",
+      "corpo": [
+        "A SG28 Racing confirmou o paranaense Firás Fahs como piloto para a temporada 2027 da Stock Light, a categoria de acesso da Stock Car. É um retorno: Fahs já havia defendido a equipe antes de passar por outras categorias e disputou quatro etapas em 2026.",
+        "O time terá ainda Gabriel Robe e Matheus Morgatto, campeão mundial de kart. A abertura do campeonato está prevista para o início de abril de 2027, no Autódromo José Carlos Pace, em Interlagos.",
+        "A Stock Light estreia em 2027 o Audace SLG01, carro de tração traseira com motor V8 de 450 cavalos e 500 Nm de torque, rotação máxima de 5.700 rpm e câmbio sequencial de seis marchas da Hewland."
+      ],
+      "fontes": [
+        {
+          "n": "ABC do ABC",
+          "u": "https://abcdoabc.com.br/stock-light-firas-fahs-equipe-sg28-racing-2027/"
+        }
+      ]
+    },
+    {
+      "id": "america-rn-futsal-crystiano-roberto-tecnico-2027-lnf",
+      "cat": "futsal",
+      "comp": "LNF",
+      "data": "2026-12-21",
+      "titulo": "América-RN aposta em técnico com carreira no Paraná para a Liga Nacional de Futsal 2027",
+      "linha": "Crystiano Roberto, ex-Pato e Coronel Futsal, assume o time potiguar; pivô Betinho, de 44 anos, renova",
+      "corpo": [
+        "O América-RN definiu o comando do futsal para 2027. A Liga Nacional de Futsal anunciou na segunda-feira (21) a chegada de Crystiano Roberto, que substitui Roberto Pereira. O treinador tem cerca de dez anos de carreira como técnico e auxiliar, a maior parte no Paraná: passou por Coronel Futsal, Pato, ACEL Chopinzinho e Apucarana, além do ADS Sapezal, de Mato Grosso. Com o Pato, foi vice-campeão da Taça Brasil adulta em 2023, e no currículo tem títulos da Superliga do Paraná, do Campeonato Paranaense e dos Jogos Abertos do Paraná.",
+        "O clube também renovou com três jogadores que somaram 70 gols em 2026: o pivô Betinho, de 44 anos, artilheiro da equipe com 31 gols, o ala Cimar (19) e o pivô Mateus Kauan (20). O América fechou a temporada com o título potiguar, conquistado em 29 de novembro com vitória por 4 a 1 sobre o Apodi, em Natal, depois de ter vencido a ida por 2 a 0; na campanha estadual foram 15 vitórias em 16 jogos."
+      ],
+      "fontes": [
+        {
+          "n": "Portal N10",
+          "u": "https://portaln10.com.br/esporte/futebol/america-futsal-crystiano-roberto-tecnico-2027-renovacao-betinho-361210/"
+        }
+      ]
+    },
+    {
+      "id": "futsal-vasco-acerta-eka-ruan-bruno-rafael-joao-neto-lnf-2027",
+      "cat": "futsal",
+      "comp": "LNF",
+      "data": "2026-12-21",
+      "titulo": "Campeão da LNF Silver, Vasco acerta com quatro reforços para estrear na elite do futsal em 2027",
+      "linha": "Trio vem do Jaraguá, incluindo o pivô Eka, de 44 anos; goleiro João Neto também chega a São Januário",
+      "numero": {
+        "v": "4",
+        "l": "reforços do Vasco para a Liga Gold 2027"
+      },
+      "corpo": [
+        "O Vasco começou a montar o elenco de futsal para a temporada 2027, a primeira depois do acesso à divisão principal da Liga Nacional. O clube carioca, campeão da LNF Silver, acertou com o pivô Eka, os alas Ruan e Bruno Rafael e o goleiro João Neto, apontado como o melhor da posição na Silver, segundo publicações do Minuto Futsal reproduzidas pelo NetVasco nesta segunda-feira (21).",
+        "Três dos reforços saem do Jaraguá, que confirmou a saída de oito jogadores. Eka, de 44 anos, foi formado no clube catarinense em 2000, voltou em 2021 e desde então terminou todas as temporadas como artilheiro da equipe; em 2026 marcou 21 gols em 37 jogos. Ruan, de 28 anos, fez 14 gols e deu 15 assistências na última temporada, e Bruno Rafael, de 39, somou 7 gols e 4 assistências.",
+        "Os detalhes de contrato não foram divulgados. O Vasco foi o primeiro campeão da LNF Silver ao decidir o título com o Chopinzinho, do Paraná; os dois finalistas já tinham garantido vaga na elite da Liga Nacional em 2027."
+      ],
+      "fontes": [
+        {
+          "n": "NetVasco / Minuto Futsal",
+          "u": "https://www.netvasco.com.br/n/398769/futsal-vasco-acerta-com-ruan-bruno-eka-e-joao-neto-para-a-temporada-2027"
+        },
+        {
+          "n": "NetVasco / JDV",
+          "u": "https://www.netvasco.com.br/n/398147/futsal-eka-ruan-e-bruno-rafael-deixam-o-jaragua-e-acertam-com-o-vasco"
         }
       ]
     },
@@ -2121,33 +2033,6 @@ window.PORTAL = {
         {
           "n": "Lance!",
           "u": "https://www.lance.com.br/formula-1/gabriel-bortoleto-aproveita-ferias-no-autodromo-de-interlagos.html"
-        }
-      ]
-    },
-    {
-      "id": "relembre-fabinho-arapoti-artilheiro-copa-das-nacoes-futsal",
-      "cat": "futsal",
-      "comp": "Seleção de Futsal",
-      "data": "2026-10-18",
-      "titulo": "Relembre: paranaense de Arapoti, Fabinho foi artilheiro do Brasil no tri da Copa das Nações",
-      "linha": "Pivô do Palma marcou duas vezes na final contra o Afeganistão, em São José dos Pinhais",
-      "numero": {
-        "v": "6 x 0",
-        "l": "Brasil na final contra o Afeganistão"
-      },
-      "corpo": [
-        "Retrospectiva: no dia 18 de outubro, a seleção brasileira de futsal goleou o Afeganistão por 6 a 0, no Ginásio Max Rosenmann, em São José dos Pinhais, e conquistou pela terceira vez a Copa das Nações. O pivô Fabinho, nascido em Arapoti, nos Campos Gerais, abriu o placar e fez também o segundo gol. Leandro Lino, Cléber, Serginho e Rufinho completaram a goleada.",
-        "Com três gols no torneio, Fabinho dividiu a artilharia com Leandro Lino e Cléber. O Brasil, comandado por Marquinhos Xavier, foi campeão invicto, com vitória por 3 a 0 sobre o Japão na semifinal.",
-        "Fabinho começou a se destacar no Joinville e, desde 2023, defende o Palma, da Espanha, onde soma três títulos seguidos da Champions League de futsal. Em 2025, foi eleito o melhor jogador do mundo pelo Jako Futsal Awards."
-      ],
-      "fontes": [
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/paranaense-e-campeao-e-artilheiro-pela-selecao-brasileira-de-futsal/"
-        },
-        {
-          "n": "ABC do ABC",
-          "u": "https://www.abcdoabc.com.br/brasil-goleia-afeganistao-copa-nacoes-futsal/"
         }
       ]
     },
@@ -2326,35 +2211,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "champions-slavia-goleia-bayern-5x3-munique",
-      "cat": "mundial",
-      "comp": "Champions League",
-      "data": "2026-12-08",
-      "titulo": "Slavia Praga vence o Bayern por 5 a 3 em Munique, na maior zebra da fase de liga da Champions",
-      "linha": "Kubiak marca duas vezes; Bayern sofre cinco gols em casa na Champions pela primeira vez e fica fora do top 8",
-      "placar": {
-        "a": "Bayern",
-        "pa": "3",
-        "b": "Slavia Praga",
-        "pb": "5",
-        "nota": "Champions League · 6ª rodada da fase de liga · Allianz Arena"
-      },
-      "corpo": [
-        "O Slavia Praga protagonizou a maior surpresa da sexta rodada da fase de liga da Champions League 2026/27 ao vencer o Bayern de Munique por 5 a 3, em 8 de dezembro, na Allianz Arena. Os alemães saíram na frente, mas os tchecos viraram e foram para o intervalo vencendo por 3 a 1, com gols de David Jurásek e Oskar Kubiak. Lennart Karl e Michael Olise ainda descontaram no segundo tempo, mas Kubiak, de novo, e Mubarak Suleiman fecharam a conta para o Slavia.",
-        "Foi a primeira vez que o Bayern sofreu cinco gols em casa na história da Champions. Com apenas 8 pontos em seis jogos, o time bávaro fechou 2026 fora do grupo dos oito primeiros, que vão direto às oitavas, e precisa reagir nas duas últimas rodadas, em janeiro, para evitar os playoffs."
-      ],
-      "fontes": [
-        {
-          "n": "Flashscore",
-          "u": "https://www.flashscoreusa.com/news/soccer-champions-league-champions-league-review-slavia-stun-bayern-in-munich-mbappe-runs-the-show-at-the-emirates/Isd1hIXH/"
-        },
-        {
-          "n": "MyKhel",
-          "u": "https://www.mykhel.com/football/ucl-matchday-roundup-slavia-stun-bayern-barcelona-edge-man-city-psg-man-united-held-to-draws-461215.html"
-        }
-      ]
-    },
-    {
       "id": "mundial-clubes-volei-2026-perugia-warta-final",
       "cat": "volei",
       "comp": "Mundial de Clubes de Vôlei",
@@ -2479,6 +2335,29 @@ window.PORTAL = {
       ]
     },
     {
+      "id": "f4-italiana-2027-toniolo-bartelle-trident",
+      "cat": "automobilismo",
+      "comp": "F4 Italiana",
+      "data": "2026-12-19",
+      "titulo": "F4 Italiana 2027: curitibano Augustus Toniolo renova com a Trident, que também terá o gaúcho Pedro Paulo Bartelle",
+      "linha": "Dupla brasileira faz a temporada completa na Itália, com Winter Series em janeiro e estreia do campeonato em maio, em Misano",
+      "corpo": [
+        "A Trident terá dois brasileiros na Fórmula 4 Italiana em 2027. O curitibano Augustus Toniolo renovou para a segunda temporada com a equipe e, além do campeonato italiano, vai disputar a Fórmula Winter Series e o E4 Championship. Em 2026, ele conseguiu o primeiro top 10 na F4 Italiana em Imola, onde também venceu na sua classe, e emendou nove chegadas seguidas entre os dez primeiros, com pódios de classe em Misano e Mugello. No E4, foi segundo em Monza e marcou uma pole na geral.",
+        "O outro reforço é Pedro Paulo Bartelle, gaúcho de 16 anos, que fará sua primeira temporada completa de F4. Em 2026 ele trocou o kart pelos monopostos, testou na Itália e correu as duas últimas etapas da F4 Brasil, em Interlagos, pela TMG, com um sétimo lugar como melhor resultado. A programação prevê pelo menos 45 corridas no ano.",
+        "O calendário começa com a Winter Series no Estoril, de 21 a 24 de janeiro. A F4 Italiana abre em Misano, de 7 a 9 de maio, e termina em 10 de outubro, em Barcelona, depois de sete etapas."
+      ],
+      "fontes": [
+        {
+          "n": "Gazeta Esportiva",
+          "u": "https://www.gazetaesportiva.com/automobilismo/destaque-brasileiro-na-europa-augustus-toniolo-renova-com-a-trident-e-disputa-f4-italiana-em-2027/"
+        },
+        {
+          "n": "Portal IN",
+          "u": "https://www.portalin.com.br/in-road/pedro-paulo-bartelle-formula-4-italiana-2027/"
+        }
+      ]
+    },
+    {
       "id": "laliga-sevilla-goleia-racing-4x0",
       "cat": "mundial",
       "comp": "LaLiga",
@@ -2539,36 +2418,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "bundesliga-bayern-2x0-werder-luis-diaz",
-      "cat": "mundial",
-      "comp": "Bundesliga",
-      "data": "2026-12-18",
-      "titulo": "Bayern vence o Werder Bremen por 2 a 0 com gols de Luis Díaz e Upamecano",
-      "linha": "Time de Munique abriu a 14ª rodada na sexta-feira e chegou a 29 pontos, em terceiro",
-      "placar": {
-        "a": "Bayern",
-        "pa": "2",
-        "b": "Werder",
-        "pb": "0",
-        "nota": "Bundesliga · 14ª rodada"
-      },
-      "corpo": [
-        "O Bayern de Munique venceu o Werder Bremen por 2 a 0, na sexta-feira, na abertura da 14ª rodada do Campeonato Alemão. O colombiano Luis Díaz marcou aos 13 minutos do primeiro tempo e o zagueiro Dayot Upamecano fechou o placar aos 21 do segundo.",
-        "A vitória levou o Bayern a 29 pontos, mas o time terminou a rodada de sábado em terceiro: o Bayer Leverkusen goleou o Eintracht Frankfurt por 4 a 1 e assumiu a ponta com 31, enquanto o Borussia Dortmund, que perdeu para o RB Leipzig por 2 a 0, ficou com 30.",
-        "O Werder Bremen segue com 19 pontos, no meio da tabela. A rodada termina no domingo com Freiburg x Stuttgart, Union Berlin x Hoffenheim e Schalke x Borussia Mönchengladbach."
-      ],
-      "fontes": [
-        {
-          "n": "Bundesliga",
-          "u": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-werder-bremen-match-report-highlights-matchday-14-olise-diaz-40476"
-        },
-        {
-          "n": "hessenschau",
-          "u": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"
-        }
-      ]
-    },
-    {
       "id": "endrick-real-madrid-fecha-porta-janeiro",
       "cat": "mundial",
       "comp": "LaLiga",
@@ -2592,63 +2441,6 @@ window.PORTAL = {
         {
           "n": "Flashscore",
           "u": "https://www.flashscore.com.br/noticias/futebol-laliga-mourinho-fecha-as-portas-para-esperancas-de-saida-de-endrick/AmJCN2QH/"
-        }
-      ]
-    },
-    {
-      "id": "f1-rafael-camara-ultrapassagem-do-ano-fia",
-      "cat": "automobilismo",
-      "comp": "Fórmula 1",
-      "data": "2026-12-18",
-      "titulo": "Rafael Câmara ganha o prêmio de Ultrapassagem do Ano da FIA pela manobra sobre Alonso e Albon em Abu Dhabi",
-      "linha": "Brasileiro de 21 anos levou a votação dos fãs com a passagem dupla na última volta; em 2027, ele será titular da Haas",
-      "numero": {
-        "v": "21",
-        "l": "anos de Rafael Câmara ao receber o primeiro prêmio individual na F1"
-      },
-      "corpo": [
-        "O brasileiro Rafael Câmara venceu o prêmio de Ultrapassagem do Ano da FIA, definido por votação do público. A manobra premiada aconteceu na última volta do GP de Abu Dhabi, em 6 de dezembro: no terceiro setor, depois de Fernando Alonso, da Aston Martin, sair do traçado na curva 9, Câmara passou de uma só vez pelo espanhol e por Alex Albon, da Williams.",
-        "A ultrapassagem garantiu ao piloto da Haas o 15º lugar, melhor resultado dele na temporada. Câmara disputou quatro GPs em 2026 — São Paulo, Las Vegas, Catar e Abu Dhabi — depois da saída de Esteban Ocon no meio do campeonato. Criado em 2022, o prêmio já foi de Sebastian Vettel, Charles Leclerc, Franco Colapinto e Max Verstappen.",
-        "Em 2027, Câmara será titular da Haas ao lado de Oliver Bearman, e o Brasil terá dois pilotos no grid, com Gabriel Bortoleto na Audi. A temporada começa com testes no Bahrein, de 24 a 27 de fevereiro, e o primeiro GP está marcado para 14 de março, no mesmo circuito."
-      ],
-      "fontes": [
-        {
-          "n": "O Liberal",
-          "u": "https://www.oliberal.com/esportes/rafael-camara-ganha-premio-de-ultrapassagem-do-ano-por-manobra-sobre-fernando-alonso-na-f-1-1.1205784"
-        },
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/formula-1/aos-21-anos-rafael-camara-vence-primeiro-premio-na-formula-1.html"
-        },
-        {
-          "n": "Band",
-          "u": "https://www.band.com.br/esportes/velocidade/formula-1/f1-2027-comeca-em-marco-veja-calendario-testes-e-grid-completo"
-        }
-      ]
-    },
-    {
-      "id": "relembre-silverhawks-tricampeas-superliga-feminina-2026",
-      "cat": "nfl",
-      "comp": "BFA",
-      "data": "2026-10-17",
-      "titulo": "Relembre: Curitiba Silverhawks viram na prorrogação e são tricampeãs da Superliga Feminina de futebol americano",
-      "linha": "Balanço 2026: time paranaense bateu o Brasília Pilots por 15 a 14 no Centro Politécnico da UFPR e conquistou o terceiro título nacional",
-      "placar": {
-        "a": "Silverhawks",
-        "pa": "15",
-        "b": "Brasília Pilots",
-        "pb": "14",
-        "nota": "Final da Superliga Feminina 2026 · prorrogação"
-      },
-      "corpo": [
-        "O futebol americano paranaense teve motivo para comemorar em 2026 com as Curitiba Silverhawks. Em 17 de outubro, no Centro Politécnico da UFPR, em Curitiba, o time venceu o Brasília Pilots por 15 a 14, na prorrogação, e ficou com o título da Superliga Feminina.",
-        "O tempo normal terminou empatado em 7 a 7, e as brasilienses chegaram a abrir 14 a 7 no tempo extra. As curitibanas responderam com um touchdown de Blue e garantiram a virada com a conversão de dois pontos da quarterback Luiza Mehl.",
-        "Foi o terceiro título das Silverhawks, campeãs também em 2019 e 2023, o que as coloca ao lado do Cariocas FA como segundas maiores vencedoras da competição, atrás da Portuguesa, com quatro conquistas. Para o Brasília Pilots, era a primeira final."
-      ],
-      "fontes": [
-        {
-          "n": "Correio da Manhã",
-          "u": "https://www.correiodamanha.com.br/esporte/esportes/2026/10/327905-curitiba-silverhawks-vira-sobre-brasilia-pilots-na-prorrogacao-e-e-tricampeao-brasileiro-da-superliga-feminina-de-fa.html"
         }
       ]
     },
@@ -2837,6 +2629,137 @@ window.PORTAL = {
         {
           "n": "Herqles",
           "u": "https://herqles.com/2026/12/19/sevilla-villarreal-espanyol-ganan-europa-laliga/"
+        }
+      ]
+    },
+    {
+      "id": "londrina-contrata-william-bigode-40-anos-2027",
+      "cat": "futebol",
+      "comp": "Londrina",
+      "data": "2026-12-18",
+      "destaque": false,
+      "titulo": "Londrina contrata William Bigode, de 40 anos, para a temporada 2027",
+      "linha": "Atacante multicampeão, que estava no América-MG, assina até o fim do ano e é o sexto reforço do Tubarão",
+      "corpo": [
+        "O Londrina anunciou a contratação do atacante William Bigode, de 40 anos, com contrato até o fim de 2027. Ele é o sexto reforço do Tubarão para a temporada, que terá Campeonato Paranaense, Copa do Brasil e Série C.",
+        "Em 2026, pelo América-MG, William fez 40 jogos, marcou seis gols e deu duas assistências. Na carreira, soma quatro títulos brasileiros, três Libertadores e uma Copa do Brasil, com passagens por Santos, Palmeiras, Corinthians, Cruzeiro e Athletico, entre outros.",
+        "O Londrina terminou a Série B de 2026 em 18º, com 35 pontos, e caiu para a terceira divisão. A estreia no Paranaense será em 6 de janeiro, fora de casa, contra o Foz do Iguaçu. Antes de William, o clube já tinha anunciado nomes como o volante Alison Silva e o meia Romarinho."
+      ],
+      "fontes": [
+        {
+          "n": "Space Money",
+          "u": "https://www.spacemoney.com.br/esportes/contratacao-william-bigode-londrina-2027/"
+        },
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/londrina-anuncia-terceira-contratacao-para-2027/"
+        }
+      ]
+    },
+    {
+      "id": "calendario-2027-copa-do-brasil-futsal-finais-setembro",
+      "cat": "futsal",
+      "comp": "Copa do Brasil de Futsal",
+      "data": "2026-12-18",
+      "titulo": "Calendário 2027: Copa do Brasil de futsal começa em março e tem finais em 12 e 19 de setembro",
+      "linha": "CBFS divulga o planejamento do ano com mais de 30 competições; torneio feminino decide o título em outubro",
+      "corpo": [
+        "A Confederação Brasileira de Futsal (CBFS) divulgou o calendário de 2027, com mais de 30 competições. Na Copa do Brasil masculina, a primeira fase está marcada de 7 a 21 de março, e as finais, em jogos de ida e volta, ficam para 12 e 19 de setembro. As datas são prazos-limite, e as partidas podem ser antecipadas.",
+        "A Copa do Brasil feminina terá a primeira fase de 9 a 23 de maio e a decisão em 24 e 31 de outubro. No masculino, o calendário também prevê a Copa dos Campeões de 16 a 20 de fevereiro, a Supercopa de 29 de março a 4 de abril e o Campeonato Brasileiro, com fase classificatória de 5 de abril a 20 de junho e finais em 3 e 10 de outubro.",
+        "Na edição de 2026, o título ficou com o Joinville, que derrotou o Minas nos dois jogos da final. As datas da CBFS convivem com as da Liga Nacional: a LNF 2027 começa em 19 de março e termina em 12 de dezembro."
+      ],
+      "fontes": [
+        {
+          "n": "LNF",
+          "u": "https://lnfoficial.com.br/noticias/cbfs-calendario-2027"
+        },
+        {
+          "n": "LNF",
+          "u": "https://lnfoficial.com.br/noticias/lnf-divulga-calendario-de-2027-com-antecedencia-inedita/"
+        }
+      ]
+    },
+    {
+      "id": "lnf-pato-apresenta-fixo-ernani-2027-sao-jose-reforcos",
+      "cat": "futsal",
+      "comp": "LNF",
+      "data": "2026-12-18",
+      "titulo": "Pato apresenta o fixo Ernani, campeão de tudo em 2026, como primeiro reforço para a LNF de 2027",
+      "linha": "Jogador vem do Atlético Piauiense; rebaixado para a LNF Silver, São José já soma quatro contratações",
+      "corpo": [
+        "O Pato Futsal apresentou na sexta-feira (18), em Pato Branco, o fixo Ernani Ricardo, primeiro reforço do clube paranaense para a temporada de 2027 da Liga Nacional de Futsal. Ele vai vestir a camisa 4. Em 2026, Ernani defendeu o Atlético Piauiense e ganhou Taça Brasil, Campeonato Brasileiro, Piauiense, Metropolitano e Copa dos Campeões.",
+        "Formado em Três Rios (RJ) e nas categorias de base do Vasco, o fixo já atuou por Joaçaba, Cascavel, Joinville e Atlético Piauiense no Brasil, além de Meta Catania (Itália), Zaragoza (Espanha) e Kuwait SC. No currículo, tem títulos de Libertadores, Liga Nacional, Paranaense, Catarinense e Supercopa do Brasil. O Pato também já confirmou renovações para 2027, entre elas a do goleiro Tércio.",
+        "Outro clube que se mexe é o São José, rebaixado da LNF em 2026 e que jogará a LNF Silver em 2027 sob o comando de Everton Oliveira. O time paulista anunciou o goleiro Gabriel, os alas Juan e Leanderson e o pivô João Vitor."
+      ],
+      "fontes": [
+        {
+          "n": "Portal de Lauro / LNF (Pato)",
+          "u": "https://portaldelauro.com.br/pato-apresenta-o-fixo-ernani-primeiro-reforco-para-2027-lnf/"
+        },
+        {
+          "n": "Portal de Lauro / LNF (São José)",
+          "u": "https://portaldelauro.com.br/sao-jose-chega-a-quatro-reforcos-para-2027-com-os-alas-juan-e-leanderson-e-o-pivo-joao-vitor-lnf/"
+        }
+      ]
+    },
+    {
+      "id": "bundesliga-bayern-2x0-werder-luis-diaz",
+      "cat": "mundial",
+      "comp": "Bundesliga",
+      "data": "2026-12-18",
+      "titulo": "Bayern vence o Werder Bremen por 2 a 0 com gols de Luis Díaz e Upamecano",
+      "linha": "Time de Munique abriu a 14ª rodada na sexta-feira e chegou a 29 pontos, em terceiro",
+      "placar": {
+        "a": "Bayern",
+        "pa": "2",
+        "b": "Werder",
+        "pb": "0",
+        "nota": "Bundesliga · 14ª rodada"
+      },
+      "corpo": [
+        "O Bayern de Munique venceu o Werder Bremen por 2 a 0, na sexta-feira, na abertura da 14ª rodada do Campeonato Alemão. O colombiano Luis Díaz marcou aos 13 minutos do primeiro tempo e o zagueiro Dayot Upamecano fechou o placar aos 21 do segundo.",
+        "A vitória levou o Bayern a 29 pontos, mas o time terminou a rodada de sábado em terceiro: o Bayer Leverkusen goleou o Eintracht Frankfurt por 4 a 1 e assumiu a ponta com 31, enquanto o Borussia Dortmund, que perdeu para o RB Leipzig por 2 a 0, ficou com 30.",
+        "O Werder Bremen segue com 19 pontos, no meio da tabela. A rodada termina no domingo com Freiburg x Stuttgart, Union Berlin x Hoffenheim e Schalke x Borussia Mönchengladbach."
+      ],
+      "fontes": [
+        {
+          "n": "Bundesliga",
+          "u": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-werder-bremen-match-report-highlights-matchday-14-olise-diaz-40476"
+        },
+        {
+          "n": "hessenschau",
+          "u": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"
+        }
+      ]
+    },
+    {
+      "id": "f1-rafael-camara-ultrapassagem-do-ano-fia",
+      "cat": "automobilismo",
+      "comp": "Fórmula 1",
+      "data": "2026-12-18",
+      "titulo": "Rafael Câmara ganha o prêmio de Ultrapassagem do Ano da FIA pela manobra sobre Alonso e Albon em Abu Dhabi",
+      "linha": "Brasileiro de 21 anos levou a votação dos fãs com a passagem dupla na última volta; em 2027, ele será titular da Haas",
+      "numero": {
+        "v": "21",
+        "l": "anos de Rafael Câmara ao receber o primeiro prêmio individual na F1"
+      },
+      "corpo": [
+        "O brasileiro Rafael Câmara venceu o prêmio de Ultrapassagem do Ano da FIA, definido por votação do público. A manobra premiada aconteceu na última volta do GP de Abu Dhabi, em 6 de dezembro: no terceiro setor, depois de Fernando Alonso, da Aston Martin, sair do traçado na curva 9, Câmara passou de uma só vez pelo espanhol e por Alex Albon, da Williams.",
+        "A ultrapassagem garantiu ao piloto da Haas o 15º lugar, melhor resultado dele na temporada. Câmara disputou quatro GPs em 2026 — São Paulo, Las Vegas, Catar e Abu Dhabi — depois da saída de Esteban Ocon no meio do campeonato. Criado em 2022, o prêmio já foi de Sebastian Vettel, Charles Leclerc, Franco Colapinto e Max Verstappen.",
+        "Em 2027, Câmara será titular da Haas ao lado de Oliver Bearman, e o Brasil terá dois pilotos no grid, com Gabriel Bortoleto na Audi. A temporada começa com testes no Bahrein, de 24 a 27 de fevereiro, e o primeiro GP está marcado para 14 de março, no mesmo circuito."
+      ],
+      "fontes": [
+        {
+          "n": "O Liberal",
+          "u": "https://www.oliberal.com/esportes/rafael-camara-ganha-premio-de-ultrapassagem-do-ano-por-manobra-sobre-fernando-alonso-na-f-1-1.1205784"
+        },
+        {
+          "n": "Lance!",
+          "u": "https://www.lance.com.br/formula-1/aos-21-anos-rafael-camara-vence-primeiro-premio-na-formula-1.html"
+        },
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/velocidade/formula-1/f1-2027-comeca-em-marco-veja-calendario-testes-e-grid-completo"
         }
       ]
     },
@@ -3518,6 +3441,83 @@ window.PORTAL = {
         {
           "n": "Web Vôlei",
           "u": "https://webvolei.com.br/mundial-iranianos-eliminam-o-ziraat-e-estao-na-semi/"
+        }
+      ]
+    },
+    {
+      "id": "balanco-2026-campeoes-futsal-brasileiro-joinville-copagril",
+      "cat": "futsal",
+      "comp": "Copa do Brasil de Futsal",
+      "data": "2026-12-16",
+      "titulo": "Balanço 2026: Joinville e Copagril, campeões da Copa do Brasil, entre os vencedores do futsal no ano",
+      "linha": "Retrospectiva: 13 clubes brasileiros dividiram 17 títulos nacionais e continentais; Magnus, ACBF e Stein Cascavel brilharam",
+      "numero": {
+        "v": "17",
+        "l": "títulos nacionais e continentais de clubes brasileiros em 2026"
+      },
+      "corpo": [
+        "A temporada 2026 do futsal brasileiro terminou com 13 clubes campeões em 17 competições organizadas pela Liga Nacional, pela CBFS e pela Conmebol, somando masculino e feminino. Na Copa do Brasil masculina, o Joinville conquistou o título inédito diante do Minas, e o ala Pedro Rei foi eleito o craque, com dez gols. No feminino, a paranaense Copagril ficou com a taça nos pênaltis contra o Taboão.",
+        "Entre os homens, o Magnus venceu a LNF e a Supercopa, o Vasco levou a LNF Silver, o ACBF ficou com a Copa LNF e com a sétima Libertadores, e o Atlético Piauiense ganhou o Campeonato Brasileiro e a Taça Brasil. O paranaense Campo Mourão foi campeão da Copa Sul.",
+        "No feminino, o Taboão Magnus conquistou a Liga Feminina, e o Stein Cascavel, do Paraná, venceu a Supercopa e a Libertadores. A data desta retrospectiva é a da gala de premiação da CBFS, realizada em 16 de dezembro, em Foz do Iguaçu."
+      ],
+      "fontes": [
+        {
+          "n": "LNF",
+          "u": "https://lnfoficial.com.br/noticias/campeoes-futsal-brasileiro-2026"
+        },
+        {
+          "n": "CBFS",
+          "u": "https://cbfs.com.br/site/noticia_det.asp?cod=6306"
+        }
+      ]
+    },
+    {
+      "id": "futsal-pedro-rei-joinville-craque-copa-do-brasil-gala-cbfs",
+      "cat": "futsal",
+      "comp": "Copa do Brasil de Futsal",
+      "data": "2026-12-16",
+      "titulo": "Pedro Rei, do Joinville, é eleito o craque da Copa do Brasil de futsal na gala da CBFS",
+      "linha": "Ala foi artilheiro da competição com dez gols; Copagril e Aline levam os prêmios do torneio feminino",
+      "numero": {
+        "v": "10",
+        "l": "gols de Pedro Rei na Copa do Brasil 2026"
+      },
+      "corpo": [
+        "O ala Pedro Rei, do Joinville, foi escolhido o melhor jogador da Copa do Brasil de futsal de 2026 na gala de premiação da Confederação Brasileira de Futsal (CBFS), realizada na quarta-feira (16), em Foz do Iguaçu (PR), dentro do evento Mundo do Futsal Experience. Ele também terminou o torneio como artilheiro, com dez gols. O Joinville, campeão inédito diante do Minas, foi eleito a melhor equipe da competição.",
+        "No feminino, a paranaense Copagril, campeã da Copa do Brasil, levou o prêmio de melhor equipe, e a ala Aline foi a craque do torneio. A noite também premiou o Atlético Piauiense, campeão brasileiro, como melhor time do Campeonato Brasileiro, com o goleiro Lambão como craque e Deividy Hadson como melhor técnico.",
+        "Segundo a CBFS, a temporada 2026 teve 36 competições nacionais, 1.209 jogos e 428 clubes envolvidos. Como campeão da Copa do Brasil, o Joinville já está garantido na Supercopa de 2027."
+      ],
+      "fontes": [
+        {
+          "n": "CBFS",
+          "u": "https://cbfs.com.br/site/noticia_det.asp?cod=6306"
+        },
+        {
+          "n": "CBFS",
+          "u": "https://cbfs.com.br/site/noticia_det.asp?cod=5973"
+        }
+      ]
+    },
+    {
+      "id": "copa-do-brasil-futsal-joinville-minas-supercopa-2027",
+      "cat": "futsal",
+      "comp": "Copa do Brasil de Futsal",
+      "data": "2026-12-16",
+      "titulo": "Finalistas da Copa do Brasil de futsal, Joinville e Minas já estão garantidos na Supercopa 2027",
+      "linha": "Torneio passa de seis para oito clubes e será de 29 de março a 4 de abril; Campo Mourão briga pela última vaga",
+      "corpo": [
+        "Campeão e vice da Copa do Brasil de futsal de 2026, Joinville e Minas já têm lugar na Supercopa de 2027. A CBFS confirmou que o torneio será disputado de 29 de março a 4 de abril, em sede ainda a definir, e que passará de seis para oito participantes, divididos em dois grupos de quatro. Os dois melhores de cada chave avançam ao mata-mata, com semifinal e final em jogo único. O campeão representa o Brasil na Libertadores de futsal.",
+        "Além da dupla, estão classificados o Magnus, campeão da LNF e maior vencedor da Supercopa, com quatro títulos; o Atlético Piauiense, campeão da Taça Brasil; o Traipu, vice do Campeonato Brasileiro; a Chapecoense, terceira do Brasileiro; e o Atlântico, terceiro da LNF, que herdou a vaga porque o Joinville já estava garantido pela Copa do Brasil.",
+        "A oitava vaga sai da Copa dos Campeões Regionais, em fevereiro. Entre os candidatos está o Campo Mourão, do Paraná, campeão da Copa Sul."
+      ],
+      "fontes": [
+        {
+          "n": "LNF",
+          "u": "https://lnfoficial.com.br/noticias/supercopa-2027-sera-de-29-de-marco-a-4-de-abril-com-magnus-atlantico-joinville-e-minas-ja-classificados"
+        },
+        {
+          "n": "LNF",
+          "u": "https://lnfoficial.com.br/noticias/cbfs-calendario-2027"
         }
       ]
     },
@@ -4658,6 +4658,29 @@ window.PORTAL = {
       ]
     },
     {
+      "id": "operario-pre-contrato-raynan-marlon-rodrigo-rodrigues-clinton",
+      "cat": "futebol",
+      "comp": "Operário-PR",
+      "data": "2026-12-09",
+      "titulo": "Operário fecha pré-contrato com quatro reforços para o Paranaense 2027, entre eles o meia Marlon",
+      "linha": "Volante Raynan Martins, o meia curitibano Marlon, o atacante Rodrigo Rodrigues e o nigeriano Clinton foram os primeiros nomes anunciados",
+      "corpo": [
+        "O Operário anunciou em 9 de dezembro os primeiros quatro reforços para a temporada 2027, todos por pré-contrato: o volante Raynan Martins, de 25 anos, que defendeu o Figueirense; o meia Marlon, de 36, nascido em Curitiba e campeão da Série B de 2026 pelo Novorizontino; o atacante Rodrigo Rodrigues, de 26, que volta ao clube depois de ser campeão paranaense pelo Fantasma e passar por Mirassol e Cuiabá; e o atacante nigeriano Clinton, de 24, com passagens por Brusque, Cianorte, Londrina e futebol português.",
+        "Depois disso, o clube de Ponta Grossa também acertou com o meia Gegê, ex-Goiás, que chega para a vaga de Boschilia, negociado com o futebol chinês. O elenco se reapresentou em 14 de dezembro para a pré-temporada.",
+        "Em 2026, o Operário terminou a Série B em décimo lugar, com 57 pontos, e chegou às oitavas de final da Copa do Brasil, quando foi eliminado pelo Fluminense. A estreia no Paranaense 2027 está marcada para 6 de janeiro, contra o Maringá, no Germano Krüger."
+      ],
+      "fontes": [
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
+        },
+        {
+          "n": "TNH1",
+          "u": "https://www.tnh1.com.br/noticia/nid/ex-crb-e-botafogo-assina-com-o-operario-pr-ate-o-fim-da-serie-b-de-2027/"
+        }
+      ]
+    },
+    {
       "id": "champions-artilharia-mbappe-raphinha-fase-de-liga",
       "cat": "mundial",
       "comp": "Champions League",
@@ -4747,6 +4770,35 @@ window.PORTAL = {
         {
           "n": "Gazeta Esportiva",
           "u": "https://www.gazetaesportiva.com/mais-esportes/futsal/com-gol-no-fim-brasil-vence-alemanha-em-amistoso-de-futsal/"
+        }
+      ]
+    },
+    {
+      "id": "champions-slavia-goleia-bayern-5x3-munique",
+      "cat": "mundial",
+      "comp": "Champions League",
+      "data": "2026-12-08",
+      "titulo": "Slavia Praga vence o Bayern por 5 a 3 em Munique, na maior zebra da fase de liga da Champions",
+      "linha": "Kubiak marca duas vezes; Bayern sofre cinco gols em casa na Champions pela primeira vez e fica fora do top 8",
+      "placar": {
+        "a": "Bayern",
+        "pa": "3",
+        "b": "Slavia Praga",
+        "pb": "5",
+        "nota": "Champions League · 6ª rodada da fase de liga · Allianz Arena"
+      },
+      "corpo": [
+        "O Slavia Praga protagonizou a maior surpresa da sexta rodada da fase de liga da Champions League 2026/27 ao vencer o Bayern de Munique por 5 a 3, em 8 de dezembro, na Allianz Arena. Os alemães saíram na frente, mas os tchecos viraram e foram para o intervalo vencendo por 3 a 1, com gols de David Jurásek e Oskar Kubiak. Lennart Karl e Michael Olise ainda descontaram no segundo tempo, mas Kubiak, de novo, e Mubarak Suleiman fecharam a conta para o Slavia.",
+        "Foi a primeira vez que o Bayern sofreu cinco gols em casa na história da Champions. Com apenas 8 pontos em seis jogos, o time bávaro fechou 2026 fora do grupo dos oito primeiros, que vão direto às oitavas, e precisa reagir nas duas últimas rodadas, em janeiro, para evitar os playoffs."
+      ],
+      "fontes": [
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscoreusa.com/news/soccer-champions-league-champions-league-review-slavia-stun-bayern-in-munich-mbappe-runs-the-show-at-the-emirates/Isd1hIXH/"
+        },
+        {
+          "n": "MyKhel",
+          "u": "https://www.mykhel.com/football/ucl-matchday-roundup-slavia-stun-bayern-barcelona-edge-man-city-psg-man-united-held-to-draws-461215.html"
         }
       ]
     },
@@ -4860,33 +4912,6 @@ window.PORTAL = {
         {
           "n": "Bem Paraná",
           "u": "https://www.bemparana.com.br/esportes/cbf-fecha-acordo-de-r-4-bilhoes-para-copa-do-brasil/"
-        }
-      ]
-    },
-    {
-      "id": "liga-portugal-pavlidis-artilharia-16-gols",
-      "cat": "mundial",
-      "comp": "Liga Portugal",
-      "data": "2026-12-06",
-      "titulo": "Pavlidis dispara na artilharia da Liga Portugal e iguala marca de Cardozo no Benfica",
-      "linha": "Grego tem 16 gols no campeonato, sete a mais que Luis Suárez, do Sporting; Pepê, do Porto, divide a liderança de assistências.",
-      "numero": {
-        "v": "16",
-        "l": "gols na Liga Portugal"
-      },
-      "corpo": [
-        "O grego Vangelis Pavlidis é o grande nome da Liga Portugal 2026/27 até aqui. O atacante do Benfica, treinado por Marco Silva, soma 16 gols no campeonato e tem larga vantagem sobre os perseguidores: Luis Suárez, do Sporting, tem nove; Prestianni, companheiro de Benfica, oito; Gabri Veiga e Borja Sainz, do Porto, sete cada.",
-        "No dia 5 de dezembro, Pavlidis marcou três vezes na vitória por 4 a 0 sobre o Nacional. Foi o oitavo hat-trick dele pelo Benfica, o que o colocou ao lado do paraguaio Óscar Cardozo nesse quesito. Pelo clube, ele chegou a 84 gols em 133 jogos.",
-        "Entre os brasileiros, o destaque é o meia Pepê, do Porto, que divide a liderança de assistências, com seis."
-      ],
-      "fontes": [
-        {
-          "n": "A Bola",
-          "u": "https://www.abola.pt/noticias/que-numeros-no-benfica-pavlidis-na-mesma-pagina-de-cardozo-jonas-e-darwin-2026120620420000999"
-        },
-        {
-          "n": "Futdados",
-          "u": "https://futdados.com/pt/liga-portugal-2026-27-classificacao-marcadores/"
         }
       ]
     },
@@ -5879,90 +5904,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "equipe-fittipaldi-stock-car-2027-piquet",
-      "cat": "automobilismo",
-      "comp": "Stock Car",
-      "data": "2026-10-30",
-      "titulo": "Mercado 2027: equipe Fittipaldi ocupa vaga da Scuderia Bandeiras e terá Nelsinho Piquet na Stock Car",
-      "linha": "Time comandado por Christian Fittipaldi com os engenheiros Eduardo Akel e Adilson Morari quer disputar o campeonato completo em 2027.",
-      "corpo": [
-        "A Stock Car terá uma equipe com o sobrenome Fittipaldi a partir da temporada 2027. O time, liderado por Christian Fittipaldi em parceria com os engenheiros Eduardo Akel e Adilson Morari, ocupa o espaço deixado pela Scuderia Bandeiras, que saiu da categoria em 2026 após punições por irregularidades técnicas mantidas pelo STJD. A nova equipe vai atuar na Stock Pro Series e na Stock Light.",
-        "No fim de outubro, a equipe confirmou Nelson Piquet Jr. como piloto. A estreia, inicialmente prevista para 2027, foi antecipada para a Corrida do Milhão, no Velopark, em novembro, graças à extensão de acordos com patrocinadores. Christian e Nelsinho já haviam trabalhado juntos na Bandeiras e somaram quatro vitórias entre 2025 e 2026.",
-        "A equipe tem origem no projeto de Wilsinho Fittipaldi dos anos 1970. Christian, ex-piloto de F1 e IndyCar, foi chefe de equipe da Bandeiras. A meta declarada é disputar o campeonato completo de 2027."
-      ],
-      "fontes": [
-        {
-          "n": "Máquina do Esporte",
-          "u": "https://maquinadoesporte.com.br/stock-car/fittipaldi-assumira-lugar-deixado-por-scuderia-bandeiras-na-stock-car-em-2027/"
-        },
-        {
-          "n": "ABC do ABC",
-          "u": "https://abcdoabc.com.br/fittipaldi-piquet-reeditam-stock-pro-series/"
-        }
-      ]
-    },
-    {
-      "id": "dakar-2027-portugal-marrocos-largada-algarve",
-      "cat": "automobilismo",
-      "comp": "Rally Dakar",
-      "data": "2026-10-30",
-      "titulo": "Dakar 2027 sai da Arábia Saudita e larga no Algarve, em Portugal, em 9 de janeiro",
-      "linha": "Por questões de segurança, a 49ª edição terá prólogo em Portugal, 11 etapas no Marrocos e chegada em Marrakech em 23 de janeiro.",
-      "corpo": [
-        "O Rally Dakar 2027 não será disputado na Arábia Saudita. A organizadora ASO transferiu a 49ª edição para Portugal e Marrocos por motivos de segurança, ligados ao conflito no Oriente Médio, e alterou as datas: a prova, que ocorreria de 1º a 15 de janeiro, passou para 9 a 23 de janeiro, sujeita à aprovação do Conselho Mundial da FIA. A Arábia Saudita volta a receber o rali em 2028, na 50ª edição.",
-        "O Estádio Algarve, entre Loulé e Faro, será a base da largada. As vistorias técnicas e administrativas ocorrem de 6 a 8 de janeiro, o prólogo em 9 de janeiro e a primeira etapa em 10 de janeiro, com travessia noturna do Mediterrâneo até Nador, no Marrocos. O país africano recebe as outras 11 etapas e o dia de descanso, em Agadir, antes da chegada em Marrakech.",
-        "O percurso total tem 7.824 km, dos quais 4.341 km cronometrados. A organização informou 350 inscritos. É a primeira passagem do Dakar por Portugal em 20 anos e a primeira vez que a prova volta à África desde 2008."
-      ],
-      "fontes": [
-        {
-          "n": "Al Jazeera / Reuters",
-          "u": "https://www.aljazeera.com/amp/sports/2026/10/30/dakar-rally-2027-to-be-held-in-portugal-morocco-as-saudi-hosting-revoked"
-        },
-        {
-          "n": "RTP",
-          "u": "https://www.rtp.pt/noticias/ralis/rali-dakar-2027-vai-decorrer-em-portugal-e-marrocos_d1775545"
-        },
-        {
-          "n": "Breaking Travel News",
-          "u": "https://www.breakingtravelnews.com/news/article/algarve-takes-centre-stage-as-dakar-2027-begins-in-portugal/"
-        }
-      ]
-    },
-    {
-      "id": "balanco-2026-serie-c-maringa-campeao",
-      "cat": "futebol",
-      "comp": "Série C",
-      "data": "2026-10-24",
-      "titulo": "Balanço 2026: Maringá conquista a Série C e lidera quarteto do acesso",
-      "linha": "Galo venceu a Ferroviária em Araraquara e levou o primeiro título nacional de sua história; Santa Cruz e Inter de Limeira também subiram.",
-      "placar": {
-        "a": "Ferroviária",
-        "pa": "1",
-        "b": "Maringá",
-        "pb": "2",
-        "nota": "Final, jogo de volta (ida: 1 x 1)"
-      },
-      "corpo": [
-        "O Maringá encerrou a Série C de 2026 como campeão. Depois do empate por 1 a 1 no jogo de ida, em casa, o time paranaense venceu a Ferroviária por 2 a 1 em 24 de outubro, na Arena Fonte Luminosa, em Araraquara, com gols de Lucas Bonifácio, logo aos três minutos, e Ronald Camarão; Denilson descontou no fim. A comemoração terminou em confusão entre os jogadores após o apito final.",
-        "Foi o primeiro título nacional do clube, fundado há 16 anos, sob o comando do técnico Ivan Campanari. A conquista também garantiu ao Maringá vaga direta na terceira fase da Copa do Brasil de 2027.",
-        "Além dos finalistas, Santa Cruz e Inter de Limeira conquistaram o acesso à Série B de 2027. A Ferroviária garantiu a vaga ao vencer a Inter por 2 a 0 em partida concluída em dois dias, já que o duelo simultâneo entre Brusque e Paysandu teve problemas e o jogo foi interrompido. Brusque e Paysandu terminaram em terceiro e quarto no grupo e seguem na Série C em 2027."
-      ],
-      "fontes": [
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/maringa-e-campeao-da-serie-c-2026-apos-vitoria-e-confusao-em-araraquara/"
-        },
-        {
-          "n": "Mais Goiás",
-          "u": "https://www.maisgoias.com.br/esportes/futebol/serie-c-define-os-quatro-acessos-a-serie-b-e-dois-clubes-ficam-pelo-caminho/"
-        },
-        {
-          "n": "Gazeta Esportiva",
-          "u": "https://www.gazetaesportiva.com/?p=3870317"
-        }
-      ]
-    },
-    {
       "id": "balanco-2026-f1-academy-palmowski-campea",
       "cat": "automobilismo",
       "comp": "F1 Academy",
@@ -6020,6 +5961,33 @@ window.PORTAL = {
       ]
     },
     {
+      "id": "relembre-fabinho-arapoti-artilheiro-copa-das-nacoes-futsal",
+      "cat": "futsal",
+      "comp": "Seleção de Futsal",
+      "data": "2026-10-18",
+      "titulo": "Relembre: paranaense de Arapoti, Fabinho foi artilheiro do Brasil no tri da Copa das Nações",
+      "linha": "Pivô do Palma marcou duas vezes na final contra o Afeganistão, em São José dos Pinhais",
+      "numero": {
+        "v": "6 x 0",
+        "l": "Brasil na final contra o Afeganistão"
+      },
+      "corpo": [
+        "Retrospectiva: no dia 18 de outubro, a seleção brasileira de futsal goleou o Afeganistão por 6 a 0, no Ginásio Max Rosenmann, em São José dos Pinhais, e conquistou pela terceira vez a Copa das Nações. O pivô Fabinho, nascido em Arapoti, nos Campos Gerais, abriu o placar e fez também o segundo gol. Leandro Lino, Cléber, Serginho e Rufinho completaram a goleada.",
+        "Com três gols no torneio, Fabinho dividiu a artilharia com Leandro Lino e Cléber. O Brasil, comandado por Marquinhos Xavier, foi campeão invicto, com vitória por 3 a 0 sobre o Japão na semifinal.",
+        "Fabinho começou a se destacar no Joinville e, desde 2023, defende o Palma, da Espanha, onde soma três títulos seguidos da Champions League de futsal. Em 2025, foi eleito o melhor jogador do mundo pelo Jako Futsal Awards."
+      ],
+      "fontes": [
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/paranaense-e-campeao-e-artilheiro-pela-selecao-brasileira-de-futsal/"
+        },
+        {
+          "n": "ABC do ABC",
+          "u": "https://www.abcdoabc.com.br/brasil-goleia-afeganistao-copa-nacoes-futsal/"
+        }
+      ]
+    },
+    {
       "id": "relembre-copa-das-nacoes-futsal-sao-jose-dos-pinhais",
       "cat": "futsal",
       "comp": "Seleção de Futsal",
@@ -6049,6 +6017,32 @@ window.PORTAL = {
         {
           "n": "CBF",
           "u": "https://www.cbf.com.br/selecao-brasileira/noticias/futsal/a/selecao-de-futsal-fecha-2026-com-vitoria-sobre-a-alemanha-em-munique"
+        }
+      ]
+    },
+    {
+      "id": "relembre-silverhawks-tricampeas-superliga-feminina-2026",
+      "cat": "nfl",
+      "comp": "BFA",
+      "data": "2026-10-17",
+      "titulo": "Relembre: Curitiba Silverhawks viram na prorrogação e são tricampeãs da Superliga Feminina de futebol americano",
+      "linha": "Balanço 2026: time paranaense bateu o Brasília Pilots por 15 a 14 no Centro Politécnico da UFPR e conquistou o terceiro título nacional",
+      "placar": {
+        "a": "Silverhawks",
+        "pa": "15",
+        "b": "Brasília Pilots",
+        "pb": "14",
+        "nota": "Final da Superliga Feminina 2026 · prorrogação"
+      },
+      "corpo": [
+        "O futebol americano paranaense teve motivo para comemorar em 2026 com as Curitiba Silverhawks. Em 17 de outubro, no Centro Politécnico da UFPR, em Curitiba, o time venceu o Brasília Pilots por 15 a 14, na prorrogação, e ficou com o título da Superliga Feminina.",
+        "O tempo normal terminou empatado em 7 a 7, e as brasilienses chegaram a abrir 14 a 7 no tempo extra. As curitibanas responderam com um touchdown de Blue e garantiram a virada com a conversão de dois pontos da quarterback Luiza Mehl.",
+        "Foi o terceiro título das Silverhawks, campeãs também em 2019 e 2023, o que as coloca ao lado do Cariocas FA como segundas maiores vencedoras da competição, atrás da Portuguesa, com quatro conquistas. Para o Brasília Pilots, era a primeira final."
+      ],
+      "fontes": [
+        {
+          "n": "Correio da Manhã",
+          "u": "https://www.correiodamanha.com.br/esporte/esportes/2026/10/327905-curitiba-silverhawks-vira-sobre-brasilia-pilots-na-prorrogacao-e-e-tricampeao-brasileiro-da-superliga-feminina-de-fa.html"
         }
       ]
     },
@@ -9261,7 +9255,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "inter-confirma-saida-rochet-fim-de-contrato-serie-b",
     "tiago-nunes-tigres-clausura-2027",
     "nba-wembanyama-spurs-sga-thunder-curry-warriors-domingo",
     "gremio-acerta-joao-klauss-la-galaxy-2027",
@@ -9320,6 +9313,7 @@ window.PORTAL = {
     "juventude-anuncia-vitor-bueno-ex-santos-sao-paulo-2027",
     "corinthians-encaminha-venda-andre-napoli-exames",
     "cruzeiro-oficializa-fim-emprestimo-vina-volta-flamengo",
-    "melk-rescisao-ceara-bid-perto-do-gremio"
+    "melk-rescisao-ceara-bid-perto-do-gremio",
+    "liga-portugal-porto-3x1-nacional-lider-invicto-46-pontos"
   ]
 };
