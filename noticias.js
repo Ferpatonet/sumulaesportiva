@@ -9463,7 +9463,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "nfl-patriots-23x20-chiefs-devito-hunter-henry",
     "bortoleto-ferias-interlagos-lmp3-eurocup3",
     "richarlison-acordo-trabzonspor-tottenham",
     "novorizontino-oficializa-eduardo-ex-mirassol-serie-a-2027",
@@ -9522,6 +9521,7 @@ window.PORTAL = {
     "operario-vence-coritiba-3x1-jogo-treino-pre-temporada-2027",
     "corinthians-vende-duda-sampaio-kansas-city-recorde-futebol-feminino",
     "novorizontino-acerta-vinicius-artilheiro-nautico-serie-a-2027",
-    "premier-aston-villa-2x5-liverpool-virada-mings-expulso"
+    "premier-aston-villa-2x5-liverpool-virada-mings-expulso",
+    "dakar-2027-crivilin-honda-fliter-ktm-brasileiros-motos"
   ]
 };
