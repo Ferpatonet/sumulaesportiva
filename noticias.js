@@ -1,11 +1,12 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-30T21:07:00-03:00",
+  "atualizado": "2026-12-31T06:20:00-03:00",
   "ticker": [
-    "Coritiba recusa oferta do Santos por Jacy e pede cerca de R$ 18 milhões",
-    "Série A tem só 19 reforços oficializados, menor marca desde 2022",
-    "Vasco se reapresenta; Mosquera e Carlos Vinícius chegam em 2 de janeiro",
-    "Novorizontino tira o artilheiro Vinícius do Náutico",
+    "Arsenal vence o Fulham e fecha 2026 seis pontos à frente na Premier League",
+    "Liverpool vira sobre o Aston Villa e goleia por 5 a 2",
+    "Chelsea faz 4 a 0 no Ipswich com gol de João Pedro",
+    "Botafogo paga R$ 8 milhões por Túlio Eduardo, da Chapecoense",
+    "Remo oficializa a volta de Marcinho até 2028",
     "Operário vence o Coritiba por 3 a 1 em jogo-treino em Ponta Grossa",
     "Paranaense 2027 começa no sábado, dia 3",
     "Dakar 2027 larga em Portimão no dia 9; Lucas Moraes vai com o número 223"
@@ -90,6 +91,118 @@ window.PORTAL = {
   ],
   "noticias": [
     {
+      "id": "premier-aston-villa-2x5-liverpool-virada-mings-expulso",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-30",
+      "titulo": "Liverpool sai de 2 a 0 atrás, aproveita expulsão de Mings e goleia o Aston Villa por 5 a 2",
+      "linha": "Wirtz, Chiesa, Koumas, Mac Allister e Nyoni marcam em Birmingham; Reds sobem para o quarto lugar",
+      "placar": {
+        "a": "Aston Villa",
+        "pa": "2",
+        "b": "Liverpool",
+        "pb": "5",
+        "nota": "Premier League · 18ª rodada · 30/12 · Villa Park"
+      },
+      "corpo": [
+        "O Aston Villa começou a noite desta quarta-feira (30) em vantagem: Pau Torres abriu o placar aos 21 minutos e John McGinn ampliou de pênalti aos 26. O jogo mudou aos 40, quando o zagueiro Tyrone Mings foi expulso após revisão do VAR por uma entrada com as travas na direção de Alexis Mac Allister. Ainda nos acréscimos do primeiro tempo, Trey Nyoni diminuiu para o Liverpool.",
+        "Com um a mais, os visitantes viraram na etapa final. Mac Allister empatou aos 17 minutos, Federico Chiesa virou aos 26, Lewis Koumas fez o quarto aos 42 e Florian Wirtz fechou a conta aos 44. Foram quatro gols do Liverpool no segundo tempo em Villa Park.",
+        "Com a vitória, o Liverpool chega a 33 pontos em 18 jogos e assume o quarto lugar, enquanto o Aston Villa, com 28, cai para oitavo. Na ponta, o Arsenal venceu o Fulham e terminou o ano seis pontos à frente do Manchester City."
+      ],
+      "fontes": [
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller"
+        },
+        {
+          "n": "3News",
+          "u": "https://3news.com/sports/football/premier-league-results-30-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "premier-fulham-1x2-arsenal-seis-pontos-chelsea-4x0-ipswich-joao-pedro",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2026-12-30",
+      "titulo": "Arsenal vira sobre o Fulham e fecha 2026 com seis pontos de vantagem; Chelsea faz 4 a 0 no Ipswich com gol de João Pedro",
+      "linha": "Hincapié e Tzolis decidem em Craven Cottage; Manchester United vence o Sunderland e Newcastle cede empate ao Forest",
+      "placar": {
+        "a": "Fulham",
+        "pa": "1",
+        "b": "Arsenal",
+        "pb": "2",
+        "nota": "Premier League · 18ª rodada · 30/12 · Craven Cottage"
+      },
+      "corpo": [
+        "O Arsenal saiu atrás em Londres, com gol de Calvin Bassey aos 12 minutos, mas virou ainda no primeiro tempo com Piero Hincapié e Christos Tzolis e venceu o Fulham por 2 a 1 nesta quarta-feira (30). O time de Mikel Arteta chega a 41 pontos em 18 rodadas e encerra o ano seis pontos à frente do Manchester City, que tem 35 depois de empatar com o Everton na véspera.",
+        "Em Ipswich, o Chelsea goleou por 4 a 0. Moisés Caicedo marcou duas vezes, Morgan Rogers fez o terceiro e o brasileiro João Pedro fechou o placar, chegando a quatro gols em dois jogos desde que voltou de lesão. O Ipswich segue na zona de rebaixamento, empatado com Fulham e Crystal Palace em 13 pontos.",
+        "Nos outros jogos do dia, o Manchester United bateu o Sunderland por 2 a 0, com gol de Marcus Rashford logo aos 2 minutos, o Newcastle abriu 2 a 0 com Harvey Barnes, mas cedeu o empate ao Nottingham Forest com gols de Liam Delap e Morgan Gibbs-White, o Brentford venceu o Coventry por 3 a 1 fora de casa e o Bournemouth fez 2 a 0 no Crystal Palace, com David Brooks e Justin Kluivert no fim."
+      ],
+      "fontes": [
+        {
+          "n": "3News",
+          "u": "https://3news.com/sports/football/premier-league-results-30-december-2026"
+        },
+        {
+          "n": "Al Jazeera",
+          "u": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller"
+        },
+        {
+          "n": "Football Web Pages",
+          "u": "https://www.footballwebpages.co.uk/premier-league/20261230"
+        }
+      ],
+      "destaque": true
+    },
+    {
+      "id": "botafogo-anuncia-tulio-eduardo-chapecoense-serie-b-2027",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-30",
+      "titulo": "Botafogo paga R$ 8 milhões e anuncia o atacante Túlio Eduardo, da Chapecoense",
+      "linha": "Jogador de 22 anos assina por quatro temporadas; clube oficializa também Jair e o uruguaio Mateo Peralta",
+      "corpo": [
+        "O Botafogo oficializou nesta quarta-feira (30) a contratação do atacante Túlio Eduardo, de 22 anos, que estava na Chapecoense. Segundo a imprensa, o clube carioca pagou R$ 8 milhões ao time catarinense, e o jogador assinou contrato de quatro temporadas.",
+        "No mesmo dia, o Botafogo anunciou oficialmente outros dois reforços já acertados: o volante Jair, de 32 anos, que deixou o Vasco ao fim do contrato e assinou até dezembro de 2028, e o meia-atacante uruguaio Mateo Peralta, de 20 anos, ex-Danubio, com vínculo até 2030.",
+        "Rebaixado no Brasileirão de 2026, o Botafogo disputará a Série B em 2027 sob o comando do técnico uruguaio Pezzolano e vem montando um elenco robusto para tentar voltar à elite logo na primeira tentativa."
+      ],
+      "fontes": [
+        {
+          "n": "TV Sim Brasil",
+          "u": "https://tvsimbrasil.com.br/brasil/esportes/noticia/2026/12/30/botafogo-anuncia-tres-reforcos-gremio-fecha-melk-ceara"
+        },
+        {
+          "n": "BNews",
+          "u": "https://www.bnews.com.br/noticias/esporte/campeao-da-serie-b-anuncia-reforcos-com-vencedor-do-brasileirao-e-jogador-da-selecao.html"
+        }
+      ],
+      "destaque": true
+    },
+    {
+      "id": "remo-oficializa-marcinho-ex-chapecoense-ate-2028-serie-b",
+      "cat": "futebol",
+      "comp": "Série B",
+      "data": "2026-12-30",
+      "titulo": "Remo oficializa a volta do atacante Marcinho, ex-Chapecoense, com contrato até 2028",
+      "linha": "Aos 31 anos, jogador retorna ao Leão Azul cerca de dez anos depois; foram 10 gols em 52 jogos em 2026",
+      "numero": {
+        "v": "166",
+        "l": "jogos pela Chapecoense"
+      },
+      "corpo": [
+        "O Remo oficializou nesta quarta-feira (30) a contratação do atacante Marcinho, de 31 anos, com vínculo até dezembro de 2028. O acerto já havia sido antecipado pelo presidente Glauber Gonçalves no dia 20, e agora foi confirmado. O jogador volta ao clube paraense cerca de dez anos depois da primeira passagem.",
+        "Marcinho chega da Chapecoense, onde disputou 166 partidas, com 26 gols e 18 assistências. Só em 2026 foram 10 gols em 52 jogos pelo clube catarinense.",
+        "Rebaixado no Brasileirão de 2026, em que terminou na 19ª posição, o Remo jogará a Série B em 2027 com o técnico Eduardo Baptista."
+      ],
+      "fontes": [
+        {
+          "n": "Remo 100%",
+          "u": "https://www.remo100porcento.com/futebol-profissional/2026/remo-oficializa-contratacao-de-marcinho-com-vinculo-ate-dezembro-de-2028"
+        }
+      ]
+    },
+    {
       "id": "vasco-reapresenta-sem-mosquera-carlos-vinicius-2027",
       "cat": "futebol",
       "comp": "Série A",
@@ -171,7 +284,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Operário-PR",
       "data": "2026-12-29",
-      "destaque": true,
       "titulo": "Operário vence o Coritiba por 3 a 1 em jogo-treino em Ponta Grossa",
       "linha": "Cuenú, Raynan e Maxwell marcam no CT da UEPG; Fantasma estreia no Paranaense em 6 de janeiro, contra o Maringá",
       "placar": {
@@ -199,7 +311,8 @@ window.PORTAL = {
           "n": "Diário dos Campos",
           "u": "https://dcmais.com.br/esportes/operario-anuncia-quatro-reforcos-para-a-disputa-do-paranaense-2027/"
         }
-      ]
+      ],
+      "destaque": true
     },
     {
       "id": "corinthians-vende-duda-sampaio-kansas-city-recorde-futebol-feminino",
@@ -271,7 +384,6 @@ window.PORTAL = {
       "cat": "mundial",
       "comp": "Liga Portugal",
       "data": "2026-12-29",
-      "destaque": true,
       "titulo": "Benfica vira o dérbi, vence o Sporting por 3 a 1 e fica a três pontos do Porto",
       "linha": "Zalazar abre o placar cedo, mas Pavlidis, Prestianni e Lukebakio decidem na Luz na despedida de 2026",
       "placar": {
@@ -424,7 +536,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Série A",
       "data": "2026-12-29",
-      "destaque": true,
       "titulo": "Corinthians encaminha a venda de André ao Napoli, e volante viaja para exames na Itália",
       "linha": "Negociação gira em torno de 15 milhões de euros fixos; acordo ainda não foi oficializado pelos clubes",
       "numero": {
@@ -1622,63 +1733,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "nfl-texans-17x13-eagles-stroud-harrison-chuva",
-      "cat": "nfl",
-      "comp": "NFL",
-      "data": "2026-12-24",
-      "titulo": "Texans viram no último minuto e vencem os Eagles por 17 a 13 debaixo de chuva na Filadélfia",
-      "linha": "C.J. Stroud lança dois touchdowns, o da vitória para Marvin Harrison Jr. a menos de um minuto do fim",
-      "placar": {
-        "a": "Texans",
-        "pa": "17",
-        "b": "Eagles",
-        "pb": "13",
-        "nota": "NFL · semana 16 · 24/12 · Filadélfia"
-      },
-      "corpo": [
-        "O Houston Texans venceu o Philadelphia Eagles por 17 a 13 na quinta-feira, 24 de dezembro, na Filadélfia, no jogo que abriu a semana 16 da NFL. A partida foi disputada sob chuva forte e teve poucos lances de ataque: C.J. Stroud completou 16 de 28 passes para 114 jardas, mas lançou dois touchdowns e não perdeu a bola.",
-        "O passe decisivo saiu a menos de um minuto do fim, para Marvin Harrison Jr., que terminou com seis recepções, 66 jardas e um touchdown. Sem Jalen Hurts, os Eagles tiveram Tanner McKee como quarterback, com 119 jardas aéreas, e Tank Bigsby correu para 69 jardas.",
-        "Os Texans chegam a 6 vitórias e 9 derrotas, enquanto os Eagles caem para 4-11 e terminam a semana entre as piores campanhas da NFC."
-      ],
-      "fontes": [
-        {
-          "n": "Bleacher Report",
-          "u": "https://bleacherreport.com/articles/25548739-2026-nfl-week-16-biggest-takeaways-every-team"
-        },
-        {
-          "n": "Pro Football Reference",
-          "u": "https://www.pro-football-reference.com/years/2026/week_16.htm"
-        }
-      ]
-    },
-    {
-      "id": "richarlison-acordo-trabzonspor-tottenham",
-      "cat": "mundial",
-      "comp": "Premier League",
-      "data": "2026-12-24",
-      "titulo": "Trabzonspor oficializa Richarlison, que deixa o Tottenham após quatro temporadas e meia",
-      "linha": "Atacante da Seleção vai para a Turquia a partir de 1º de janeiro e terá Salah e Fabinho como companheiros",
-      "corpo": [
-        "O Trabzonspor anunciou na quinta-feira (24) a contratação do atacante Richarlison, que estava sem espaço no Tottenham. A transferência passa a valer em 1º de janeiro, quando abre a janela de inverno. O clube turco não divulgou a duração do contrato; segundo o Estadão, o negócio gira em torno de 10 milhões de euros, enquanto outros veículos falam em 8 milhões fixos mais bônus.",
-        "Richarlison chegou ao Tottenham em julho de 2022, vindo do Everton, e deixa o clube inglês com 134 jogos e 32 gols. Nesta temporada, ficou fora dos planos do técnico Roberto De Zerbi. O Vasco chegou a procurar o atacante, mas a conversa não avançou.",
-        "Na Turquia, ele reencontra dois ex-jogadores do Liverpool: o egípcio Mohamed Salah e o brasileiro Fabinho. O Trabzonspor é o terceiro colocado do Campeonato Turco, com 34 pontos, cinco a menos que o líder Galatasaray."
-      ],
-      "fontes": [
-        {
-          "n": "A Gazeta (Estadão Conteúdo)",
-          "u": "https://www.agazeta.com.br/trabzonspor-anuncia-a-contratacao-do-atacante-capixaba-richarlison-1226"
-        },
-        {
-          "n": "O Fluminense",
-          "u": "https://ofluminense.com.br/atletico-mg-felipe-rabelo-saude-performance-dezembro-2026/"
-        },
-        {
-          "n": "Gazeta Esportiva",
-          "u": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-segunda-feira-21-de-dezembro/"
-        }
-      ]
-    },
-    {
       "id": "guarani-anuncia-junior-todinho-terceira-passagem-serie-c-2027",
       "cat": "futebol",
       "comp": "Série C",
@@ -1775,33 +1829,6 @@ window.PORTAL = {
         {
           "n": "TVP Sport",
           "u": "https://www.tvp.info/97149994/formula-1-fia-opublikowala-liste-zgloszen-f1-na-sezon-2027-alpine-zmienia-nazwe-na-gucci-racing-antonelli-pozostaje-przy-numerze-12-a-norris-wraca-do-czworki"
-        }
-      ]
-    },
-    {
-      "id": "botafogo-anuncia-pezzolano-tecnico-serie-b-2027",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-23",
-      "titulo": "Botafogo anuncia o uruguaio Paulo Pezzolano como técnico para a Série B de 2027",
-      "linha": "Treinador campeão da Série B de 2022 com o Cruzeiro assina até dezembro de 2027 e substitui Tite após o rebaixamento",
-      "numero": {
-        "v": "43",
-        "l": "pontos e 17º lugar: a campanha de 2026 que levou o Botafogo à Série B"
-      },
-      "corpo": [
-        "O Botafogo já tem comando para tentar voltar à elite. Nesta quarta-feira (23), o clube carioca oficializou o uruguaio Paulo Pezzolano, de 43 anos, como treinador para a temporada de 2027. Segundo o Lance!, o contrato vai até dezembro de 2027 e será renovado automaticamente por mais uma temporada em caso de acesso. Pezzolano chega com o auxiliar Andrés Rodales, o preparador físico Gonzalo Alvarez e o analista de desempenho Manuel Ramas.",
-        "Rebaixado depois de terminar o Brasileirão de 2026 em 17º lugar, com 43 pontos, o Botafogo vai disputar a Série B pela quarta vez em sua história. Pezzolano substitui Tite, que deixou o cargo após a queda, com 11 jogos à frente do time. O uruguaio estava sem clube desde setembro, quando foi demitido do Internacional com 17 vitórias, 12 empates e 15 derrotas em 44 partidas.",
-        "O currículo do novo técnico tem experiência justamente em acessos: levou o Torque à primeira divisão uruguaia em 2017, conquistou a Série B de 2022 com o Cruzeiro, com 78 pontos e sete rodadas de antecedência, e subiu o Real Valladolid para LaLiga na temporada 2023/24. Ele também passou por Liverpool (Uruguai), Pachuca (México) e Watford (Inglaterra)."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/botafogo/botafogo-anuncia-paulo-pezzolano-como-novo-tecnico-para-2027.html"
-        },
-        {
-          "n": "Placar",
-          "u": "https://placar.com.br/mercado-da-bola/botafogo-anuncia-paulo-pezzolano-como-treinador-para-2027/"
         }
       ]
     },
@@ -1944,32 +1971,6 @@ window.PORTAL = {
         {
           "n": "Sky Sport Italia (albo d'oro)",
           "u": "https://sport.sky.it/calcio/serie-a/2026/12/22/supercoppa-italiana-albo-d-oro"
-        }
-      ]
-    },
-    {
-      "id": "sport-oficializa-fabio-matias-tecnico-serie-b-2027",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-22",
-      "titulo": "Sport oficializa Fábio Matias como técnico para a Série B de 2027",
-      "linha": "Treinador de 49 anos, que comandou o CRB no segundo semestre, assina até o fim da próxima temporada",
-      "corpo": [
-        "O Sport anunciou nesta terça-feira (22) Fábio Matias como novo técnico para 2027. O treinador, de 49 anos, assinou contrato até o fim da próxima temporada e chega do CRB, clube que assumiu em julho de 2026 no lugar de Eduardo Barroca e dirigiu na reta final da Série B.",
-        "O Leão não conseguiu o acesso em 2026 e segue na Série B no ano que vem, divisão que também terá Náutico e Santa Cruz — será a primeira vez em 22 anos que os três grandes do Recife jogam a mesma divisão nacional. Fábio Matias já trabalhou no futebol paranaense, à frente do Coritiba."
-      ],
-      "fontes": [
-        {
-          "n": "Futebol Interior",
-          "u": "https://www.futebolinterior.com.br/sport-oficializado-fabio-mathias-2027/"
-        },
-        {
-          "n": "Folha de Pernambuco",
-          "u": "https://www.folhape.com.br/esportes/trio-de-ferro-voltara-a-disputar-mesma-divisao-apos-22-anos/523064/"
-        },
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/coritiba/coritiba-anuncia-fabio-matias-como-novo-tecnico-e-confirma-estreia-neste-domingo/"
         }
       ]
     },
@@ -6945,11 +6946,11 @@ window.PORTAL = {
       "id": "premier-league-2026-27",
       "cat": "mundial",
       "nome": "Premier League 2026/27",
-      "atualizado": "2026-12-29",
-      "nota": "Após os jogos de 29/12 (18ª rodada em andamento)",
+      "atualizado": "2026-12-30",
+      "nota": "Após a 18ª rodada (30/12)",
       "fonte": {
-        "n": "ESPN",
-        "u": "https://www.espn.com/soccer/report/_/gameId/401879186"
+        "n": "3News",
+        "u": "https://3news.com/sports/football/premier-league-results-30-december-2026"
       },
       "grupos": [
         {
@@ -6966,9 +6967,9 @@ window.PORTAL = {
             [
               "1",
               "Arsenal",
-              "38",
-              "17",
-              "+14"
+              "41",
+              "18",
+              "+15"
             ],
             [
               "2",
@@ -6986,122 +6987,122 @@ window.PORTAL = {
             ],
             [
               "4",
+              "Liverpool",
+              "33",
+              "18",
+              "+10"
+            ],
+            [
+              "5",
               "Leeds United",
               "30",
               "18",
               "+13"
             ],
             [
-              "5",
-              "Liverpool",
-              "30",
-              "17",
-              "+7"
-            ],
-            [
               "6",
-              "Aston Villa",
-              "28",
-              "17",
-              "+8"
+              "Brentford",
+              "29",
+              "18",
+              "+14"
             ],
             [
               "7",
-              "Brentford",
-              "26",
-              "17",
-              "+12"
+              "Chelsea",
+              "29",
+              "18",
+              "+7"
             ],
             [
               "8",
-              "Chelsea",
-              "26",
-              "17",
-              "+3"
+              "Aston Villa",
+              "28",
+              "18",
+              "+5"
             ],
             [
               "9",
               "Newcastle",
-              "25",
-              "17",
+              "26",
+              "18",
               "+3"
             ],
             [
               "10",
+              "Bournemouth",
+              "26",
+              "18",
+              "+1"
+            ],
+            [
+              "11",
               "Hull City",
               "25",
               "18",
               "+1"
             ],
             [
-              "11",
+              "12",
               "Tottenham",
               "24",
               "18",
               "+1"
             ],
             [
-              "12",
-              "Bournemouth",
-              "23",
-              "17",
-              "-1"
+              "13",
+              "Nottingham Forest",
+              "19",
+              "18",
+              "-6"
             ],
             [
-              "13",
+              "14",
               "Everton",
               "19",
               "18",
               "-7"
             ],
             [
-              "14",
-              "Nottingham Forest",
-              "18",
+              "15",
+              "Manchester United",
               "17",
-              "-6"
+              "18",
+              "-10"
             ],
             [
-              "15",
+              "16",
               "Sunderland",
               "17",
-              "17",
-              "-9"
+              "18",
+              "-11"
             ],
             [
-              "16",
+              "17",
               "Coventry City",
               "16",
-              "17",
-              "-19"
-            ],
-            [
-              "17",
-              "Manchester United",
-              "14",
-              "17",
-              "-12"
+              "18",
+              "-21"
             ],
             [
               "18",
               "Fulham",
               "13",
-              "17",
-              "-12"
+              "18",
+              "-13"
             ],
             [
               "19",
               "Crystal Palace",
               "13",
-              "17",
-              "-16"
+              "18",
+              "-18"
             ],
             [
               "20",
               "Ipswich Town",
               "13",
-              "17",
-              "-17"
+              "18",
+              "-21"
             ]
           ]
         }
@@ -9253,7 +9254,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "neymar-renova-santos-ate-2027-libertadores",
     "nfl-patriots-23x20-chiefs-devito-hunter-henry",
     "bortoleto-ferias-interlagos-lmp3-eurocup3",
     "richarlison-acordo-trabzonspor-tottenham",
@@ -9312,6 +9312,7 @@ window.PORTAL = {
     "liga-portugal-benfica-3x1-sporting-derbi-pavlidis-prestianni",
     "operario-vence-coritiba-3x1-jogo-treino-pre-temporada-2027",
     "corinthians-vende-duda-sampaio-kansas-city-recorde-futebol-feminino",
-    "novorizontino-acerta-vinicius-artilheiro-nautico-serie-a-2027"
+    "novorizontino-acerta-vinicius-artilheiro-nautico-serie-a-2027",
+    "premier-aston-villa-2x5-liverpool-virada-mings-expulso"
   ]
 };
