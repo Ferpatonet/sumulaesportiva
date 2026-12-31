@@ -9468,8 +9468,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "bortoleto-ferias-interlagos-lmp3-eurocup3",
-    "richarlison-acordo-trabzonspor-tottenham",
     "novorizontino-oficializa-eduardo-ex-mirassol-serie-a-2027",
     "sport-oficializa-fabio-matias-tecnico-serie-b-2027",
     "athletico-odair-hellmann-propostas-exterior-luan-candido",
@@ -9527,6 +9525,8 @@ window.PORTAL = {
     "corinthians-vende-duda-sampaio-kansas-city-recorde-futebol-feminino",
     "novorizontino-acerta-vinicius-artilheiro-nautico-serie-a-2027",
     "premier-aston-villa-2x5-liverpool-virada-mings-expulso",
-    "dakar-2027-crivilin-honda-fliter-ktm-brasileiros-motos"
+    "dakar-2027-crivilin-honda-fliter-ktm-brasileiros-motos",
+    "operario-contrata-goleiro-cassio-meneses-ex-america-mg-2027",
+    "vasco-oficializa-emprestimo-spinelli-mirassol-2027"
   ]
 };
