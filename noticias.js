@@ -1,12 +1,12 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-30T18:20:00-03:00",
+  "atualizado": "2026-12-30T21:07:00-03:00",
   "ticker": [
-    "Operário vence o Coritiba por 3 a 1 em jogo-treino em Ponta Grossa",
-    "Corinthians vende Duda Sampaio em transação recorde do futebol feminino",
-    "Paquetá lidera a lista das contratações mais caras de 2026",
+    "Coritiba recusa oferta do Santos por Jacy e pede cerca de R$ 18 milhões",
+    "Série A tem só 19 reforços oficializados, menor marca desde 2022",
+    "Vasco se reapresenta; Mosquera e Carlos Vinícius chegam em 2 de janeiro",
     "Novorizontino tira o artilheiro Vinícius do Náutico",
-    "Benfica vence o Sporting por 3 a 1 e fica a três pontos do Porto",
+    "Operário vence o Coritiba por 3 a 1 em jogo-treino em Ponta Grossa",
     "Paranaense 2027 começa no sábado, dia 3",
     "Dakar 2027 larga em Portimão no dia 9; Lucas Moraes vai com o número 223"
   ],
@@ -89,6 +89,83 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "vasco-reapresenta-sem-mosquera-carlos-vinicius-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-28",
+      "titulo": "Vasco se reapresenta para 2027 ainda sem Mosquera e Carlos Vinícius",
+      "linha": "Elenco voltou ao CT Moacyr Barbosa para exames; os dois reforços se juntam ao grupo em 2 de janeiro",
+      "corpo": [
+        "O elenco do Vasco voltou ao trabalho na segunda-feira, 28 de dezembro, no CT Moacyr Barbosa, no Rio de Janeiro, com a bateria de exames médicos e físicos que abre a preparação para a temporada de 2027. Dois dos principais reforços, porém, ainda não estavam no grupo.",
+        "O atacante colombiano Henry Mosquera, de 25 anos, comprado do Red Bull Bragantino por cerca de R$ 28 milhões, pagos em parcelas, com contrato de quatro temporadas, é esperado para 2 de janeiro, quando fará os exames e assinará o vínculo. O centroavante Carlos Vinícius, que chega do Grêmio, tem contrato com o clube gaúcho até o dia 31 e também se apresenta no dia 2; a previsão é que o Vasco o anuncie um dia antes.",
+        "Na outra ponta do mercado, o clube cedeu Adson por empréstimo ao São Paulo e Spinelli ao Mirassol, vendeu Nuno Moreira ao Santos Laguna, do México, e ainda negocia a situação de Lucas Rodrigues com o Goiás."
+      ],
+      "fontes": [
+        {
+          "n": "Itatiaia",
+          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-carioca/vasco/sem-mosquera-e-carlos-vinicius-vasco-se-reapresenta-no-ct-moacyr-barbosa/"
+        },
+        {
+          "n": "CNN Brasil",
+          "u": "https://www.cnnbrasil.com.br/esportes/futebol/vasco-da-gama/vasco-finaliza-tramites-e-assina-com-mosquera-por-quatro-temporadas/"
+        },
+        {
+          "n": "NetVasco",
+          "u": "https://www.netvasco.com.br/n/398477/vasco-acertou-a-compra-de-mosquera-por-45-milhoes-de-euros-parcelados-e-jogador-assinara-por-4-anos"
+        }
+      ]
+    },
+    {
+      "id": "janela-serie-a-menor-volume-contratacoes-historia-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-28",
+      "titulo": "Janela da Série A tem o menor número de contratações oficializadas desde 2022",
+      "linha": "Até o fim de dezembro, os 20 clubes haviam registrado só 19 reforços; Novorizontino e Vila Nova somam 14 deles",
+      "numero": {
+        "v": "19",
+        "l": "reforços oficializados pelos 20 clubes da Série A até 28/12"
+      },
+      "corpo": [
+        "A janela de transferências para 2027 começou devagar na elite do futebol brasileiro. Até 28 de dezembro, os 20 clubes da Série A haviam oficializado apenas 19 contratações, o menor volume para o período desde que a CBF passou a organizar as janelas nesse formato, em 2022. A marca mais baixa até então era de 21 reforços, registrada na temporada passada; o recorde é de 81, em 2023.",
+        "Dois clubes concentram a maior parte das chegadas: Novorizontino e Vila Nova, com sete reforços cada. O Novorizontino trouxe três jogadores do Mirassol — Carlos Eduardo, Neto Moura e Eduardo —, enquanto o Vila Nova contratou nomes como o zagueiro César Martins e o atacante Fabinho.",
+        "O número deve crescer nas próximas semanas: cerca de 33 negociações já estavam acertadas, mas ainda sem anúncio oficial, entre elas a ida de Henry Mosquera ao Vasco e a de Lucas Barbosa ao Palmeiras, que paga 7 milhões de euros e cede o meia Belé ao Bragantino."
+      ],
+      "fontes": [
+        {
+          "n": "NetVasco",
+          "u": "https://www.netvasco.com.br/n/399003/janela-da-serie-a-tem-o-menor-volume-de-contratacoes-da-historia-ate-2912-veja-a-lista-de-reforcos"
+        },
+        {
+          "n": "Tribuna de Jundiaí",
+          "u": "https://tribunadejundiai.com.br/mais/esportes/lucas-barbosa-faz-exames-medicos-para-assinar-com-o-palmeiras/"
+        }
+      ]
+    },
+    {
+      "id": "coritiba-recusa-proposta-santos-jacy-morisco-napoli-2027",
+      "cat": "futebol",
+      "comp": "Coritiba",
+      "data": "2026-12-28",
+      "titulo": "Coritiba recusa oferta do Santos por Jacy e faz contraproposta",
+      "linha": "Coxa pede cerca de R$ 18 milhões pelo zagueiro; goleiro Pedro Morisco desperta interesse do Napoli",
+      "corpo": [
+        "O Coritiba recusou uma proposta de cerca de R$ 15 milhões do Santos pelo zagueiro Jacy e respondeu com uma contraproposta de aproximadamente R$ 18 milhões. Outro nome valorizado do elenco é o goleiro Pedro Morisco, que tem interesse do Napoli, da Itália.",
+        "Até 28 de dezembro, o clube havia oficializado apenas uma contratação para 2027: o zagueiro Vinícius Eduardo, de 21 anos, emprestado pela Chapecoense até o fim da temporada. Em compensação, renovou com o meia Josué, autor de 13 assistências no Brasileirão de 2026, com o lateral Bruno Melo e com o volante Alejandro Ararat. A lista de saídas inclui Keiller, Rodrigo Moledo, Maicon, Fabrício Bustos, Richard, Keno, Joaquín Lavega e Renato Marques.",
+        "Sob o comando de Guila Bossle, o Coritiba estreia no Campeonato Paranaense em 4 de janeiro, às 20h, contra o Cianorte, na Vila Capanema."
+      ],
+      "fontes": [
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/futebol/times/coritiba/mercado-da-bola-2027-quem-chega-e-quem-sai-do-coritiba"
+        },
+        {
+          "n": "UmDois Esportes",
+          "u": "https://www.umdoisesportes.com.br/campeonatos/paranaense/campeonato-paranaense-tem-horarios-e-datas-da-1a-rodada-confirmadas-veja-a-tabela/"
+        }
+      ]
+    },
     {
       "id": "operario-vence-coritiba-3x1-jogo-treino-pre-temporada-2027",
       "cat": "futebol",
@@ -2624,29 +2701,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "londrina-contrata-william-bigode-40-anos-2027",
-      "cat": "futebol",
-      "comp": "Londrina",
-      "data": "2026-12-18",
-      "titulo": "Londrina contrata William Bigode, de 40 anos, para a temporada 2027",
-      "linha": "Atacante multicampeão, que estava no América-MG, assina até o fim do ano e é o sexto reforço do Tubarão",
-      "corpo": [
-        "O Londrina anunciou a contratação do atacante William Bigode, de 40 anos, com contrato até o fim de 2027. Ele é o sexto reforço do Tubarão para a temporada, que terá Campeonato Paranaense, Copa do Brasil e Série C.",
-        "Em 2026, pelo América-MG, William fez 40 jogos, marcou seis gols e deu duas assistências. Na carreira, soma quatro títulos brasileiros, três Libertadores e uma Copa do Brasil, com passagens por Santos, Palmeiras, Corinthians, Cruzeiro e Athletico, entre outros.",
-        "O Londrina terminou a Série B de 2026 em 18º, com 35 pontos, e caiu para a terceira divisão. A estreia no Paranaense será em 6 de janeiro, fora de casa, contra o Foz do Iguaçu. Antes de William, o clube já tinha anunciado nomes como o volante Alison Silva e o meia Romarinho."
-      ],
-      "fontes": [
-        {
-          "n": "Space Money",
-          "u": "https://www.spacemoney.com.br/esportes/contratacao-william-bigode-londrina-2027/"
-        },
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/londrina-anuncia-terceira-contratacao-para-2027/"
-        }
-      ]
-    },
-    {
       "id": "calendario-2027-copa-do-brasil-futsal-finais-setembro",
       "cat": "futsal",
       "comp": "Copa do Brasil de Futsal",
@@ -4648,29 +4702,6 @@ window.PORTAL = {
       ]
     },
     {
-      "id": "operario-pre-contrato-raynan-marlon-rodrigo-rodrigues-clinton",
-      "cat": "futebol",
-      "comp": "Operário-PR",
-      "data": "2026-12-09",
-      "titulo": "Operário fecha pré-contrato com quatro reforços para o Paranaense 2027, entre eles o meia Marlon",
-      "linha": "Volante Raynan Martins, o meia curitibano Marlon, o atacante Rodrigo Rodrigues e o nigeriano Clinton foram os primeiros nomes anunciados",
-      "corpo": [
-        "O Operário anunciou em 9 de dezembro os primeiros quatro reforços para a temporada 2027, todos por pré-contrato: o volante Raynan Martins, de 25 anos, que defendeu o Figueirense; o meia Marlon, de 36, nascido em Curitiba e campeão da Série B de 2026 pelo Novorizontino; o atacante Rodrigo Rodrigues, de 26, que volta ao clube depois de ser campeão paranaense pelo Fantasma e passar por Mirassol e Cuiabá; e o atacante nigeriano Clinton, de 24, com passagens por Brusque, Cianorte, Londrina e futebol português.",
-        "Depois disso, o clube de Ponta Grossa também acertou com o meia Gegê, ex-Goiás, que chega para a vaga de Boschilia, negociado com o futebol chinês. O elenco se reapresentou em 14 de dezembro para a pré-temporada.",
-        "Em 2026, o Operário terminou a Série B em décimo lugar, com 57 pontos, e chegou às oitavas de final da Copa do Brasil, quando foi eliminado pelo Fluminense. A estreia no Paranaense 2027 está marcada para 6 de janeiro, contra o Maringá, no Germano Krüger."
-      ],
-      "fontes": [
-        {
-          "n": "Bem Paraná",
-          "u": "https://www.bemparana.com.br/esportes/operario-anuncia-pacotao-de-reforcos-para-2027/"
-        },
-        {
-          "n": "TNH1",
-          "u": "https://www.tnh1.com.br/noticia/nid/ex-crb-e-botafogo-assina-com-o-operario-pr-ate-o-fim-da-serie-b-de-2027/"
-        }
-      ]
-    },
-    {
       "id": "champions-artilharia-mbappe-raphinha-fase-de-liga",
       "cat": "mundial",
       "comp": "Champions League",
@@ -4812,29 +4843,6 @@ window.PORTAL = {
         {
           "n": "Diario Motor",
           "u": "https://www.diariomotor.com/competicion/noticia/bourdais-fittipaldi-alineacion-jdc-miller-motorsports/"
-        }
-      ]
-    },
-    {
-      "id": "liga-portugal-metade-dos-clubes-troca-tecnico",
-      "cat": "mundial",
-      "comp": "Liga Portugal",
-      "data": "2026-12-08",
-      "titulo": "Liga Portugal 2026/27: metade dos clubes já trocou de técnico",
-      "linha": "Sporting foi buscar Paulo Fonseca no Lyon; Braga, Famalicão, Rio Ave e Arouca também mudaram o comando.",
-      "corpo": [
-        "A dança das cadeiras está intensa na Liga Portugal 2026/27. Até a 13ª rodada, metade das 18 equipes da primeira divisão já tinha trocado de treinador. A mudança de maior peso foi no Sporting, que demitiu Rui Borges por volta da 10ª rodada e contratou Paulo Fonseca, que estava no Lyon.",
-        "O Braga trocou Carlos Vicens por Franclim Carvalho na oitava rodada; o Famalicão substituiu Carlos Carvalhal por Ricardo Silva; o Rio Ave passou a ser comandado por Seabra, e o Arouca, por Vítor Severino. Nacional e Estoril mudaram mais de uma vez e hoje têm João Henriques e João Gião, respectivamente. Na 13ª rodada, o Marítimo demitiu Van der Gaag e o Vitória de Guimarães se separou de Tiago Margarido.",
-        "Na tabela, o Porto lidera com 40 pontos, três à frente do Benfica; o Sporting é o terceiro, com 30."
-      ],
-      "fontes": [
-        {
-          "n": "Diário de Notícias",
-          "u": "https://www.dn.pt/11x11/metade-das-equipas-da-i-liga-j-mudaram-a-treinador-em-202627"
-        },
-        {
-          "n": "Flashscore Portugal",
-          "u": "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-metade-das-equipas-ja-mudaram-de-treinador-em-2026-27/OYqyOh0m/"
         }
       ]
     },
