@@ -1,13 +1,13 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-31T12:07:00-03:00",
+  "atualizado": "2026-12-31T18:25:00-03:00",
   "ticker": [
+    "Operário contrata o goleiro Cássio Meneses, ex-América-MG",
+    "Vasco empresta o atacante Spinelli ao Mirassol até o fim de 2027",
     "Corinthians oficializa a venda de André ao Napoli",
-    "Grêmio anuncia o meia Melk, ex-Ceará, por quatro temporadas",
-    "Nove jogadores encerram contrato com o Corinthians",
+    "Grêmio anuncia o meia Melk, ex-Ceará",
+    "Suns batem os 76ers com 33 pontos de Miles Bridges",
     "Janela de transferências abre em 4 de janeiro",
-    "Arsenal fecha 2026 seis pontos à frente na Premier League",
-    "Operário vence o Coritiba por 3 a 1 em jogo-treino em Ponta Grossa",
     "Paranaense 2027 começa no sábado, dia 3",
     "Dakar 2027 larga dia 9 com Crivilin e Fliter nas motos"
   ],
@@ -90,6 +90,95 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "operario-contrata-goleiro-cassio-meneses-ex-america-mg-2027",
+      "cat": "futebol",
+      "comp": "Operário-PR",
+      "data": "2026-12-29",
+      "destaque": true,
+      "titulo": "Operário contrata o goleiro Cássio Meneses, ex-América-MG, para a temporada 2027",
+      "linha": "Aos 24 anos, o paulista de Osasco chega para reforçar o gol do Fantasma depois da lesão de Elias",
+      "numero": {
+        "v": "Nov/2027",
+        "l": "validade do contrato de Cássio Meneses com o Operário"
+      },
+      "corpo": [
+        "O Operário Ferroviário tem um novo goleiro para 2027. Cássio Meneses, de 24 anos, assinou com o clube de Ponta Grossa depois de deixar o América-MG e já treina com o elenco profissional. Ele foi apresentado no sábado (26), e o vínculo vale até o fim de novembro de 2027.",
+        "Natural de Osasco, na Grande São Paulo, e com 1,87 m, Cássio chega para suprir a carência na posição criada pela lesão do goleiro Elias. A contratação se soma às chegadas já acertadas para a pré-temporada, que começou em 14 de dezembro sob o comando de Alberto Valentim.",
+        "O Fantasma, bicampeão paranaense, estreia no estadual de 2027 na quarta-feira, 6 de janeiro, às 20h30, contra o Maringá, na Arena Espaço Smart, em Ponta Grossa, com a meta declarada de buscar o tricampeonato."
+      ],
+      "fontes": [
+        {
+          "n": "D'Ponta News",
+          "u": "https://dpontanews.com.br/esporte/cassio-meneses-assina-com-o-operario-para-a-proxima-temporada/"
+        },
+        {
+          "n": "aRede",
+          "u": "https://arede.info/esporte/700710/operario-ferroviario-intensifica-pre-temporada-e-jogadores-projetam-2027"
+        }
+      ]
+    },
+    {
+      "id": "vasco-oficializa-emprestimo-spinelli-mirassol-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-31",
+      "titulo": "Vasco oficializa o empréstimo do atacante Spinelli ao Mirassol até dezembro de 2027",
+      "linha": "Argentino de 29 anos já treina com Mozart e é mais um reforço do clube paulista para a Série A",
+      "numero": {
+        "v": "7",
+        "l": "gols de Spinelli pelo Vasco em 2026, em 37 jogos"
+      },
+      "corpo": [
+        "O Vasco confirmou nesta quinta-feira (31) o empréstimo do atacante argentino Claudio Spinelli, de 29 anos, ao Mirassol. O acordo vale até dezembro de 2027, e o contrato do jogador com o clube carioca segue até o fim de 2028.",
+        "Spinelli chegou a São Januário no início de 2026, vindo do Independiente del Valle, do Equador, em negócio de cerca de US$ 2,4 milhões. Pelo Vasco, disputou 37 partidas, 18 delas como titular, com sete gols e uma assistência. Segundo a imprensa carioca, ele recebeu propostas do Uruguai e da Argentina, mas optou pelo Mirassol após conversar com a família.",
+        "O atacante se apresentou no interior paulista em 28 de dezembro, foi aprovado nos exames e já treina sob o comando de Mozart. Os veículos divergem sobre a divisão do salário: há relatos de que o Mirassol assume todo o valor e outros de que paga apenas uma parte."
+      ],
+      "fontes": [
+        {
+          "n": "CartaCapital (via Head Topics)",
+          "u": "https://br.headtopics.com/news/vasco-oficializa-emprestimo-de-claudio-spinelli-ao-mirassol-91177075"
+        },
+        {
+          "n": "Itatiaia",
+          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-carioca/vasco/spinelli-aceita-oferta-e-sera-emprestado-pelo-vasco-ao-mirassol-por-um-ano/"
+        },
+        {
+          "n": "NetVasco",
+          "u": "https://netvasco.com.br/nv/398889/spinelli-sera-emprestado-ao-mirassol-de-graca-sem-passe-fixado-e-sem-opcao-de-compra"
+        }
+      ]
+    },
+    {
+      "id": "nba-suns-107x95-76ers-bridges-33-pontos",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-30",
+      "titulo": "Miles Bridges acerta seis bolas de três, faz 33 pontos, e os Suns viram sobre os 76ers",
+      "linha": "Phoenix vence por 107 a 95 com um último quarto de 17 a 5; Maxey anota 32 pelo Philadelphia",
+      "placar": {
+        "a": "Suns",
+        "pa": 107,
+        "b": "76ers",
+        "pb": 95,
+        "nota": "NBA · temporada regular · Phoenix"
+      },
+      "corpo": [
+        "O Phoenix Suns derrotou o Philadelphia 76ers por 107 a 95 na noite de quarta-feira (30), em Phoenix. O time visitante foi para o intervalo em vantagem, por 58 a 55, mas os Suns dominaram o fim do jogo e venceram o último quarto por 17 a 5.",
+        "Miles Bridges foi o cestinha da partida, com 33 pontos e seis acertos em oito tentativas de três. Os Suns converteram 17 de 31 arremessos de longa distância, enquanto o Philadelphia ficou em 9 de 32. Pelos 76ers, Tyrese Maxey marcou 32 pontos e Jaylen Brown somou 25.",
+        "O Philadelphia vinha de uma vitória por 128 a 85 sobre o Sacramento Kings e chegou a Phoenix com a terceira melhor campanha do Leste, com 22 vitórias e 11 derrotas."
+      ],
+      "fontes": [
+        {
+          "n": "CBS Sports",
+          "u": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261230_PHI@PHO/"
+        },
+        {
+          "n": "NBA.com",
+          "u": "https://www.nba.com/game/phi-vs-phx-0022600474"
+        }
+      ]
+    },
     {
       "id": "corinthians-encaminha-venda-andre-napoli-exames",
       "cat": "futebol",
@@ -295,7 +384,7 @@ window.PORTAL = {
           "u": "https://www.footballwebpages.co.uk/premier-league/20261230"
         }
       ],
-      "destaque": true
+      "destaque": false
     },
     {
       "id": "botafogo-anuncia-tulio-eduardo-chapecoense-serie-b-2027",
@@ -341,62 +430,6 @@ window.PORTAL = {
         {
           "n": "Remo 100%",
           "u": "https://www.remo100porcento.com/futebol-profissional/2026/remo-oficializa-contratacao-de-marcinho-com-vinculo-ate-dezembro-de-2028"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "vasco-reapresenta-sem-mosquera-carlos-vinicius-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-28",
-      "titulo": "Vasco se reapresenta para 2027 ainda sem Mosquera e Carlos Vinícius",
-      "linha": "Elenco voltou ao CT Moacyr Barbosa para exames; os dois reforços se juntam ao grupo em 2 de janeiro",
-      "corpo": [
-        "O elenco do Vasco voltou ao trabalho na segunda-feira, 28 de dezembro, no CT Moacyr Barbosa, no Rio de Janeiro, com a bateria de exames médicos e físicos que abre a preparação para a temporada de 2027. Dois dos principais reforços, porém, ainda não estavam no grupo.",
-        "O atacante colombiano Henry Mosquera, de 25 anos, comprado do Red Bull Bragantino por cerca de R$ 28 milhões, pagos em parcelas, com contrato de quatro temporadas, é esperado para 2 de janeiro, quando fará os exames e assinará o vínculo. O centroavante Carlos Vinícius, que chega do Grêmio, tem contrato com o clube gaúcho até o dia 31 e também se apresenta no dia 2; a previsão é que o Vasco o anuncie um dia antes.",
-        "Na outra ponta do mercado, o clube cedeu Adson por empréstimo ao São Paulo e Spinelli ao Mirassol, vendeu Nuno Moreira ao Santos Laguna, do México, e ainda negocia a situação de Lucas Rodrigues com o Goiás."
-      ],
-      "fontes": [
-        {
-          "n": "Itatiaia",
-          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-carioca/vasco/sem-mosquera-e-carlos-vinicius-vasco-se-reapresenta-no-ct-moacyr-barbosa/"
-        },
-        {
-          "n": "CNN Brasil",
-          "u": "https://www.cnnbrasil.com.br/esportes/futebol/vasco-da-gama/vasco-finaliza-tramites-e-assina-com-mosquera-por-quatro-temporadas/"
-        },
-        {
-          "n": "NetVasco",
-          "u": "https://www.netvasco.com.br/n/398477/vasco-acertou-a-compra-de-mosquera-por-45-milhoes-de-euros-parcelados-e-jogador-assinara-por-4-anos"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "janela-serie-a-menor-volume-contratacoes-historia-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-28",
-      "titulo": "Janela da Série A tem o menor número de contratações oficializadas desde 2022",
-      "linha": "Até o fim de dezembro, os 20 clubes haviam registrado só 19 reforços; Novorizontino e Vila Nova somam 14 deles",
-      "numero": {
-        "v": "19",
-        "l": "reforços oficializados pelos 20 clubes da Série A até 28/12"
-      },
-      "corpo": [
-        "A janela de transferências para 2027 começou devagar na elite do futebol brasileiro. Até 28 de dezembro, os 20 clubes da Série A haviam oficializado apenas 19 contratações, o menor volume para o período desde que a CBF passou a organizar as janelas nesse formato, em 2022. A marca mais baixa até então era de 21 reforços, registrada na temporada passada; o recorde é de 81, em 2023.",
-        "Dois clubes concentram a maior parte das chegadas: Novorizontino e Vila Nova, com sete reforços cada. O Novorizontino trouxe três jogadores do Mirassol — Carlos Eduardo, Neto Moura e Eduardo —, enquanto o Vila Nova contratou nomes como o zagueiro César Martins e o atacante Fabinho.",
-        "O número deve crescer nas próximas semanas: cerca de 33 negociações já estavam acertadas, mas ainda sem anúncio oficial, entre elas a ida de Henry Mosquera ao Vasco e a de Lucas Barbosa ao Palmeiras, que paga 7 milhões de euros e cede o meia Belé ao Bragantino."
-      ],
-      "fontes": [
-        {
-          "n": "NetVasco",
-          "u": "https://www.netvasco.com.br/n/399003/janela-da-serie-a-tem-o-menor-volume-de-contratacoes-da-historia-ate-2912-veja-a-lista-de-reforcos"
-        },
-        {
-          "n": "Tribuna de Jundiaí",
-          "u": "https://tribunadejundiai.com.br/mais/esportes/lucas-barbosa-faz-exames-medicos-para-assinar-com-o-palmeiras/"
         }
       ],
       "destaque": false
@@ -1002,34 +1035,6 @@ window.PORTAL = {
         {
           "n": "Lance! — Mercado da Bola 28/12",
           "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-segunda-feira-28-12.html"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "bahia-encaminha-wagner-leonardo-gremio-custo-zero",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-28",
-      "titulo": "Bahia oficializa o zagueiro Wagner Leonardo, ex-capitão do Vitória, até o fim de 2028",
-      "linha": "Defensor de 27 anos rescindiu com o Grêmio e chega a pedido de Rogério Ceni; anúncio veio com provocação ao rival",
-      "corpo": [
-        "O Bahia anunciou nesta segunda-feira (28) a contratação do zagueiro Wagner Leonardo, de 27 anos, com contrato até o fim de 2028. O defensor deixou o Grêmio por meio de rescisão contratual, o que permitiu ao Tricolor baiano trazê-lo sem pagar pelos direitos econômicos. A negociação vinha sendo encaminhada desde a semana anterior ao Natal, a pedido do técnico Rogério Ceni.",
-        "Canhoto, Wagner Leonardo teve pouco espaço na reta final da temporada pelo Grêmio: entrou em campo apenas duas vezes nos últimos cinco meses. Pelo clube gaúcho, somou 63 jogos e dois gols em duas temporadas. Antes, passou por Santos, onde foi formado, Náutico, Fortaleza, Cruzeiro e Portimonense, de Portugal.",
-        "A chegada mexe com a rivalidade em Salvador. O zagueiro foi capitão do Vitória no título da Série B de 2023 e no Baiano de 2024, e o anúncio do Bahia fez uma provocação ao rival. Em fevereiro de 2025, o Grêmio pagou cerca de US$ 4,5 milhões ao Vitória, que manteve 20% dos direitos do jogador e ainda cobra parte do valor na CBF. O Bahia terminou o Brasileirão 2026 em quinto lugar."
-      ],
-      "fontes": [
-        {
-          "n": "Mix Vale",
-          "u": "https://www.mixvale.com.br/2026/12/28/com-provocacao-ao-vitoria-bahia-anuncia-wagner-leonardo-veja/"
-        },
-        {
-          "n": "BNews",
-          "u": "https://www.bnews.com.br/noticias/esporte/negocio-fechado-bahia-acerta-a-contratacao-de-wagner-leonardo-por-tres-temporada.html"
-        },
-        {
-          "n": "A Tarde",
-          "u": "https://atarde.com.br/esportes/ecbahia/bahia-esta-proximo-de-fechar-contratacao-de-wagner-leonardo-1413430"
         }
       ],
       "destaque": false
