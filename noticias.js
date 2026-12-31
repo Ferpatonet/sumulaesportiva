@@ -9253,7 +9253,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "premier-aston-villa-vence-chelsea-2x0-alysson",
     "neymar-renova-santos-ate-2027-libertadores",
     "nfl-patriots-23x20-chiefs-devito-hunter-henry",
     "bortoleto-ferias-interlagos-lmp3-eurocup3",
@@ -9312,6 +9311,7 @@ window.PORTAL = {
     "liga-portugal-porto-3x1-nacional-lider-invicto-46-pontos",
     "liga-portugal-benfica-3x1-sporting-derbi-pavlidis-prestianni",
     "operario-vence-coritiba-3x1-jogo-treino-pre-temporada-2027",
-    "corinthians-vende-duda-sampaio-kansas-city-recorde-futebol-feminino"
+    "corinthians-vende-duda-sampaio-kansas-city-recorde-futebol-feminino",
+    "novorizontino-acerta-vinicius-artilheiro-nautico-serie-a-2027"
   ]
 };
