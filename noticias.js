@@ -9485,7 +9485,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "sport-oficializa-fabio-matias-tecnico-serie-b-2027",
     "athletico-odair-hellmann-propostas-exterior-luan-candido",
     "vila-nova-compra-breno-bora-empresta-volantes-nautico",
     "lazio-vence-inter-2x1-supercoppa-italiana-isaksen",
@@ -9544,6 +9543,7 @@ window.PORTAL = {
     "dakar-2027-crivilin-honda-fliter-ktm-brasileiros-motos",
     "operario-contrata-goleiro-cassio-meneses-ex-america-mg-2027",
     "vasco-oficializa-emprestimo-spinelli-mirassol-2027",
-    "bahia-renova-leo-vieira-ate-fim-2027-ex-parana-athletico"
+    "bahia-renova-leo-vieira-ate-fim-2027-ex-parana-athletico",
+    "nba-spurs-115x93-hornets-wembanyama-recorde-19-jogos-25-pontos"
   ]
 };
