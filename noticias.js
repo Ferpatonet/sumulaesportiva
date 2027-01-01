@@ -1,12 +1,12 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-31T18:25:00-03:00",
+  "atualizado": "2026-12-31T21:15:00-03:00",
   "ticker": [
-    "Operário contrata o goleiro Cássio Meneses, ex-América-MG",
-    "Vasco empresta o atacante Spinelli ao Mirassol até o fim de 2027",
+    "Bahia renova com o goleiro Léo Vieira até o fim de 2027",
+    "Real Madrid anuncia o inglês JJ Gabriel, de 16 anos",
     "Corinthians oficializa a venda de André ao Napoli",
+    "Operário contrata o goleiro Cássio Meneses, ex-América-MG",
     "Grêmio anuncia o meia Melk, ex-Ceará",
-    "Suns batem os 76ers com 33 pontos de Miles Bridges",
     "Janela de transferências abre em 4 de janeiro",
     "Paranaense 2027 começa no sábado, dia 3",
     "Dakar 2027 larga dia 9 com Crivilin e Fliter nas motos"
@@ -90,6 +90,56 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "bahia-renova-leo-vieira-ate-fim-2027-ex-parana-athletico",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-31",
+      "titulo": "Bahia renova com o goleiro Léo Vieira, ex-Paraná Clube e Athletico, até o fim de 2027",
+      "linha": "Em recuperação de uma ruptura no tendão patelar sofrida contra o Coritiba, o goleiro ganha mais um ano de contrato",
+      "corpo": [
+        "O Bahia prorrogou nesta quarta-feira (31) o contrato do goleiro Léo Vieira até o fim de 2027. O vínculo assinado em março, quando o clube baiano pagou a multa rescisória à Chapecoense para contratá-lo, terminava justamente no encerramento desta temporada.",
+        "Léo Vieira ainda se recupera da ruptura completa do tendão patelar do joelho direito, lesão sofrida em maio, quando deixou o campo no primeiro tempo da derrota por 3 a 2 para o Coritiba, no Couto Pereira, pelo Brasileirão. Em junho, a imprensa baiana já apontava a renovação como o caminho mais provável, pela legislação que protege atletas lesionados a serviço do clube.",
+        "O goleiro tem longa história no futebol paranaense: foi peça importante do Paraná Clube no acesso à Série A em 2017 e depois defendeu o Athletico, onde foi titular em 2019, antes de passar pelo Rio Ave, de Portugal, e pela Chapecoense."
+      ],
+      "fontes": [
+        {
+          "n": "Jornal Opinião",
+          "u": "https://jornalopiniao.net/bahia-anuncia-renovacao-de-contrato-com-o-goleiro-leo-vieira"
+        },
+        {
+          "n": "Bem Paraná",
+          "u": "https://www.bemparana.com.br/esportes/parana-clube/bahia-contrata-goleiro-ex-parana-clube-e-athletico/"
+        },
+        {
+          "n": "Bahia Notícias",
+          "u": "https://www.bahianoticias.com.br/esportes/bahia/33763-lesao-grave-de-leo-vieira-pode-levar-bahia-a-renovar-contrato-entenda-cenario-juridico"
+        }
+      ]
+    },
+    {
+      "id": "laliga-real-madrid-anuncia-jj-gabriel-ex-manchester-united",
+      "cat": "mundial",
+      "comp": "LaLiga",
+      "data": "2026-12-31",
+      "titulo": "Real Madrid anuncia a joia inglesa JJ Gabriel, de 16 anos, que deixou o Manchester United",
+      "linha": "Atacante assina até 2029 e deve começar no Castilla; Barcelona, Bayern e PSG também queriam o garoto",
+      "corpo": [
+        "O Real Madrid oficializou nesta quarta-feira (31) a contratação do atacante inglês JJ Gabriel, de 16 anos, revelado pelo Manchester United. Segundo o jornal espanhol AS, o contrato vale por três temporadas, até 2029, e o jogador deve começar no Real Madrid Castilla, a equipe B, com a possibilidade de treinar com o elenco principal.",
+        "Gabriel estava no United desde os 10 anos e foi eleito o melhor jogador da Premier League Sub-18 na última temporada. Em novembro, ele publicou um vídeo de despedida do clube inglês, depois de divergências sobre oportunidades no time de cima. Barcelona, Bayern de Munique e PSG também disputaram o atacante.",
+        "Os valores não foram divulgados. Na época da saída, a imprensa inglesa relatou que o United estudava medidas para buscar uma compensação maior do que a prevista pela formação do jogador."
+      ],
+      "fontes": [
+        {
+          "n": "365Scores",
+          "u": "https://www.365scores.com/pt-br/news/magazine/real-madrid-anuncia-jj-gabriel/"
+        },
+        {
+          "n": "Sports Illustrated",
+          "u": "https://www.si.com/soccer/jj-gabriel-confirms-man-utd-exit-emotional-message-real-madrid-transfer"
+        }
+      ]
+    },
     {
       "id": "operario-contrata-goleiro-cassio-meneses-ex-america-mg-2027",
       "cat": "futebol",
@@ -922,34 +972,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "gremio-anuncia-joao-klauss-ex-la-galaxy-duas-temporadas",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-28",
-      "titulo": "Grêmio anuncia o centroavante João Klauss, ex-LA Galaxy, para substituir Carlos Vinícius",
-      "linha": "Formado no clube, atacante de 29 anos volta a Porto Alegre com contrato de duas temporadas depois de dez anos rodando pela Europa e pelos Estados Unidos",
-      "corpo": [
-        "O Grêmio anunciou nesta segunda-feira (28) a contratação do centroavante João Klauss, de 29 anos, que estava livre no mercado depois de deixar o Los Angeles Galaxy, dos Estados Unidos. O acordo vale por duas temporadas. O jogador chega para ocupar a vaga de Carlos Vinícius, negociado com o Vasco.",
-        "Revelado nas categorias de base do próprio Grêmio, Klauss construiu a carreira longe do Brasil: passou por Hoffenheim, da Alemanha, HJK, da Finlândia, LASK, da Áustria, Standard Liège e Sint-Truiden, da Bélgica, e St. Louis City e LA Galaxy, na MLS. Pelo Galaxy, fez 11 gols e deu duas assistências em 23 partidas na última temporada.",
-        "No elenco tricolor, ele vai disputar posição com o dinamarquês Martin Braithwaite e com Matheus Nascimento. Klauss é o segundo reforço do Grêmio para 2027, depois do zagueiro Bruno Rodrigues."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-segunda-feira-28-12.html"
-        },
-        {
-          "n": "Itatiaia",
-          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-sul/gremio/substituto-de-carlos-vinicius-gremio-fecha-com-reforco-e-reabre-disputa-no-ataque/"
-        },
-        {
-          "n": "Revista Oeste",
-          "u": "https://revistaoeste.com/esporte/atacante-mls-contratado-gremio-lugar-carlos-vinicius/"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "nba-celtics-134x120-cavaliers-12-vitorias-seguidas-wolves-nuggets",
       "cat": "basquete",
       "comp": "NBA",
@@ -979,34 +1001,6 @@ window.PORTAL = {
         {
           "n": "ESPN",
           "u": "https://www.espn.com/nba/recap?gameId=401910210"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "santos-encaminha-novo-emprestimo-gabigol-cruzeiro-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-28",
-      "titulo": "Cruzeiro muda de posição, e Santos encaminha novo empréstimo de Gabigol para 2027",
-      "linha": "Clube mineiro aceita ceder o atacante por mais uma temporada se o Peixe bancar todo o salário; detalhes ainda estão em aberto",
-      "corpo": [
-        "O Cruzeiro recuou da ideia de vender Gabigol em definitivo e passou a aceitar um novo empréstimo do atacante ao Santos, segundo informações publicadas nesta segunda-feira (28). As conversas avançaram e a tendência é que o jogador continue na Vila Belmiro até o fim de 2027, mas ainda há pontos a acertar antes de qualquer anúncio oficial.",
-        "A principal mudança está no salário. Em 2026, Santos e Cruzeiro dividiram os custos do atacante, estimados em cerca de R$ 3 milhões por mês somando vencimentos e luvas. Pelo novo desenho, o clube paulista assumiria a despesa inteira. O Santos não tem condições de pagar por uma compra definitiva, e o vínculo atual de empréstimo termina em 31 de dezembro. O contrato de Gabigol com o Cruzeiro vai até dezembro de 2028.",
-        "Dias antes, o Cruzeiro ainda descartava ceder o jogador outra vez e preferia uma venda. Sem acordo até a virada do ano, o atacante teria de se reapresentar em Belo Horizonte na primeira semana de janeiro. Em 2026, pelo Santos, Gabigol disputou 53 partidas e marcou 26 gols."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/futebol-nacional/cruzeiro-muda-postura-e-encaminha-novo-emprestimo-de-gabigol-ao-santos.html"
-        },
-        {
-          "n": "Tribuna de Jundiaí",
-          "u": "https://tribunadejundiai.com.br/mais/esportes/santos-aposta-em-necessidade-do-cruzeiro-para-manter-gabigol/"
-        },
-        {
-          "n": "Folha do Leste",
-          "u": "https://folhadoleste.com.br/gabigol-santos-cruzeiro-negociacao-2027/"
         }
       ],
       "destaque": false
@@ -9468,7 +9462,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "novorizontino-oficializa-eduardo-ex-mirassol-serie-a-2027",
     "sport-oficializa-fabio-matias-tecnico-serie-b-2027",
     "athletico-odair-hellmann-propostas-exterior-luan-candido",
     "vila-nova-compra-breno-bora-empresta-volantes-nautico",
@@ -9527,6 +9520,7 @@ window.PORTAL = {
     "premier-aston-villa-2x5-liverpool-virada-mings-expulso",
     "dakar-2027-crivilin-honda-fliter-ktm-brasileiros-motos",
     "operario-contrata-goleiro-cassio-meneses-ex-america-mg-2027",
-    "vasco-oficializa-emprestimo-spinelli-mirassol-2027"
+    "vasco-oficializa-emprestimo-spinelli-mirassol-2027",
+    "bahia-renova-leo-vieira-ate-fim-2027-ex-parana-athletico"
   ]
 };
