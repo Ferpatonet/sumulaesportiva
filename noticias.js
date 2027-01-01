@@ -1,12 +1,12 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2027-01-01T06:30:00-03:00",
+  "atualizado": "2027-01-01T12:20:00-03:00",
   "ticker": [
+    "Juventude anuncia Júnior Santos, emprestado pelo Atlético-MG",
+    "Warriors acertam troca por Anthony Davis; Draymond Green vai aos Wizards",
+    "Suns batem os Knicks por 121 a 102 no Réveillon",
     "Wembanyama bate recorde de Gervin e Spurs vencem os Hornets",
-    "Bahia renova com o goleiro Léo Vieira até o fim de 2027",
-    "Corinthians oficializa a venda de André ao Napoli",
     "Operário contrata o goleiro Cássio Meneses, ex-América-MG",
-    "Grêmio anuncia o meia Melk, ex-Ceará",
     "Janela de transferências abre em 4 de janeiro",
     "Paranaense 2027 começa no sábado, dia 3",
     "Dakar 2027 larga dia 9 com Crivilin e Fliter nas motos"
@@ -103,6 +103,91 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "juventude-anuncia-junior-santos-emprestimo-atletico-mg-2027",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2027-01-01",
+      "destaque": true,
+      "titulo": "Juventude anuncia Júnior Santos, artilheiro da Libertadores de 2024, emprestado pelo Atlético-MG",
+      "linha": "Atacante de 32 anos chega a Caxias do Sul por empréstimo até o fim de 2027 e é o quarto reforço do clube para a volta à Série A",
+      "corpo": [
+        "O Juventude abriu 2027 com um anúncio de peso: o atacante Júnior Santos, de 32 anos, foi confirmado pelo clube gaúcho no primeiro dia do ano como reforço para a temporada. O jogador chega emprestado pelo Atlético-MG até o fim de 2027 e é a quarta contratação do Juventude, que volta a disputar a Série A do Brasileirão.",
+        "Segundo a imprensa mineira, o Atlético seguirá pagando cerca de 60% do salário do atacante durante o empréstimo. O clube preferia uma venda definitiva, mas aceitou ceder o jogador para aliviar a folha. Júnior Santos tem contrato com o Galo até dezembro de 2028 e foi contratado no início de 2025, numa negociação de cerca de US$ 8 milhões apontada como a maior compra da história do clube.",
+        "Baiano de Conceição do Jacuípe, o atacante viveu o auge no Botafogo, onde foi o artilheiro da Libertadores de 2024, com dez gols, na campanha do título continental. Em 2026, voltou ao clube carioca por empréstimo, mas marcou dois gols em 30 jogos, e o Botafogo não exerceu a opção de compra. No mesmo acerto, o zagueiro Ícaro Campos, que pertencia ao Juventude, fica em definitivo no Atlético-MG."
+      ],
+      "fontes": [
+        {
+          "n": "Esporte News Mundo / Tribuna do Sertão",
+          "u": "https://www.tribunadosertao.com.br/esportes/2027/01/01/1057561-juventude-anuncia-junior-santos-como-reforco-para-2027"
+        },
+        {
+          "n": "Rádio Itatiaia",
+          "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-mineiro/atletico/atletico-bastidores-e-valores-do-emprestimo-de-junior-santos-ao-juventude/"
+        },
+        {
+          "n": "Revista Oeste",
+          "u": "https://revistaoeste.com/esporte/jogador-mais-caro-historia-atletico-mg-emprestado-saiba-clube/"
+        }
+      ]
+    },
+    {
+      "id": "nba-warriors-acertam-anthony-davis-draymond-green-wizards",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-29",
+      "titulo": "Warriors acertam a troca por Anthony Davis e mandam Draymond Green aos Wizards",
+      "linha": "Golden State envia Green, Porzingis, Moody e uma escolha de primeira rodada de 2032 para Washington e encerra uma era de 15 temporadas",
+      "numero": {
+        "v": "15",
+        "l": "temporadas de Draymond Green pelos Warriors, com quatro títulos da NBA"
+      },
+      "corpo": [
+        "O Golden State Warriors fechou uma das trocas mais impactantes da temporada 2026/27 da NBA: segundo a ESPN, que divulgou o acordo com base em fontes da liga nesta terça-feira (29), o time de San Francisco recebe o ala-pivô Anthony Davis, do Washington Wizards. Em troca, manda para a capital americana Draymond Green, Kristaps Porzingis, Moses Moody e uma escolha de primeira rodada do draft de 2032, sem proteção.",
+        "Davis, de 33 anos e dez vezes All-Star, tem médias de 24,2 pontos e 11,3 rebotes em 27 jogos nesta temporada. O contrato dele ainda prevê cerca de US$ 121,2 milhões por dois anos, com opção do jogador de US$ 62,7 milhões para 2027/28. Os salários de Green, Porzingis e Moody somados foram usados para equilibrar a folha.",
+        "A negociação encerra a passagem de Draymond Green pelos Warriors, onde ele estava desde o draft de 2012. Em 15 temporadas, foi peça central dos quatro títulos da NBA conquistados pelo clube, eleito Defensor do Ano em 2017 e convocado para quatro All-Star Games. Os Warriors tinham campanha de 16 vitórias e 17 derrotas quando o acordo veio à tona."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/nba/story/_/id/50911368"
+        },
+        {
+          "n": "The San Francisco Standard",
+          "u": "https://sfstandard.com/2026/12/29/warriors-trade-draymond-green-anthony-davis/"
+        }
+      ]
+    },
+    {
+      "id": "nba-suns-121x102-knicks-reveillon-bouyea-perfeito",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-31",
+      "titulo": "Suns atropelam os Knicks por 121 a 102 na noite de Réveillon com banco decisivo",
+      "linha": "Phoenix chega a 18-16 e venceu oito dos últimos dez jogos; Towns faz 24 pontos e 20 rebotes na derrota de Nova York",
+      "placar": {
+        "a": "Suns",
+        "pa": "121",
+        "b": "Knicks",
+        "pb": "102",
+        "nota": "NBA · temporada regular · 31/12 · Phoenix"
+      },
+      "corpo": [
+        "O Phoenix Suns fechou 2026 com uma vitória convincente sobre o New York Knicks, atual campeão da NBA: 121 a 102 na noite de 31 de dezembro, em Phoenix. O time da casa construiu a vantagem ainda no primeiro tempo, quando foi para o intervalo vencendo por 71 a 52, com Devin Booker comandando o ataque.",
+        "O banco de reservas fez a diferença: os suplentes de Phoenix somaram 55 pontos, contra 18 dos reservas de Nova York. Jamaree Bouyea foi perfeito, com 16 pontos e seis acertos em seis arremessos, três deles de três pontos. Jordan Goodwin e Oso Ighodaro marcaram 14 pontos cada.",
+        "Pelos Knicks, Karl-Anthony Towns teve duplo-duplo de 24 pontos e 20 rebotes, e Jalen Brunson também fez 24, mas acertou só 8 de 23 arremessos. Com o resultado, os Suns chegam a 18 vitórias e 16 derrotas e mantêm a boa fase, com oito triunfos nos últimos dez jogos."
+      ],
+      "fontes": [
+        {
+          "n": "Yahoo Sports / Bright Side of the Sun",
+          "u": "https://sports.yahoo.com/nba/articles/game-recap-suns-don-t-054836582.html"
+        },
+        {
+          "n": "CBS Sports",
+          "u": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261231_NY@PHO/"
+        }
+      ]
+    },
     {
       "id": "nba-spurs-115x93-hornets-wembanyama-recorde-19-jogos-25-pontos",
       "cat": "basquete",
@@ -588,7 +673,7 @@ window.PORTAL = {
           "u": "https://dcmais.com.br/esportes/operario-anuncia-quatro-reforcos-para-a-disputa-do-paranaense-2027/"
         }
       ],
-      "destaque": true
+      "destaque": false
     },
     {
       "id": "corinthians-vende-duda-sampaio-kansas-city-recorde-futebol-feminino",
@@ -1101,68 +1186,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "nba-lakers-110x98-grizzlies-reaves-40-pontos-doente",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-27",
-      "titulo": "Mesmo doente e sem Doncic, Reaves faz 40 pontos e Lakers batem os Grizzlies",
-      "linha": "Armador marca 17 só no terceiro quarto, dá nove assistências e garante a vitória por 110 a 98 em Los Angeles",
-      "placar": {
-        "a": "Lakers",
-        "pa": "110",
-        "b": "Grizzlies",
-        "pb": "98",
-        "nota": "NBA · temporada regular · 27/12 · Los Angeles"
-      },
-      "corpo": [
-        "Austin Reaves carregou o Los Angeles Lakers na vitória por 110 a 98 sobre o Memphis Grizzlies neste domingo (27), em Los Angeles. Jogando mesmo adoentado e sem a companhia de Luka Doncic, que desfalcou a equipe, o armador anotou 40 pontos e distribuiu nove assistências.",
-        "O terceiro quarto foi decisivo: Reaves marcou 17 pontos no período e ajudou o time da casa a abrir a vantagem que administrou até o fim. Os Lakers chegavam ao jogo com campanha de 23 vitórias e 8 derrotas, entre as melhores do Oeste.",
-        "Do outro lado, o Memphis vinha de três vitórias seguidas e tinha uma das melhores campanhas fora de casa da liga antes de ser parado em Los Angeles."
-      ],
-      "fontes": [
-        {
-          "n": "Respect My Region (AP)",
-          "u": "https://respectmyregion.com/nba-december-27-2026-recap"
-        },
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nba/recap?gameId=401910206"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "nba-76ers-119x117-clippers-maxey-39-pontos",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-27",
-      "titulo": "Maxey anota 39 pontos, recorde dele na temporada, e 76ers vencem os Clippers por 119 a 117",
-      "linha": "Armador acerta sete bolas de três em jogo decidido no detalhe; rodada de domingo teve 12 partidas",
-      "placar": {
-        "a": "76ers",
-        "pa": "119",
-        "b": "Clippers",
-        "pb": "117",
-        "nota": "NBA · temporada regular · 27/12"
-      },
-      "corpo": [
-        "Tyrese Maxey teve sua melhor noite na temporada e comandou o Philadelphia 76ers na vitória apertada por 119 a 117 sobre o Los Angeles Clippers neste domingo (27). O armador marcou 39 pontos, maior pontuação dele no campeonato, e converteu sete arremessos de três, também a melhor marca da temporada.",
-        "Na mesma rodada de 12 jogos, Jamal Murray fez 38 pontos na vitória do Denver Nuggets sobre o Indiana Pacers por 125 a 102, com 24 pontos e 12 assistências de Nikola Jokic. Donovan Mitchell anotou 34 e o Cleveland Cavaliers bateu o Washington Wizards por 123 a 104, chegando à quarta vitória seguida, melhor sequência do time na temporada.",
-        "O Golden State Warriors venceu o Minnesota Timberwolves por 105 a 104 com lances livres decisivos de Yaxel Lendeborg a 26 segundos do fim, mas viu Stephen Curry hiperestender o joelho direito no fim da partida; ele fará ressonância magnética. O Charlotte Hornets virou uma desvantagem de 22 pontos e bateu o Miami Heat por 129 a 123, com 33 de Brandon Miller."
-      ],
-      "fontes": [
-        {
-          "n": "Respect My Region (AP)",
-          "u": "https://respectmyregion.com/nba-december-27-2026-recap"
-        },
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nba/recap/_/gameId/401910202"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "nba-spurs-132x96-hawks-22-bolas-de-tres-sem-wembanyama",
       "cat": "basquete",
       "comp": "NBA",
@@ -1490,36 +1513,6 @@ window.PORTAL = {
         {
           "n": "NetVasco",
           "u": "https://www.netvasco.com.br/n/398982/vasco-reformula-elenco-encaminhando-a-saida-de-10-jogadores"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "nba-mavericks-117x109-suns-flagg-41-pontos-15-assistencias",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-26",
-      "titulo": "Cooper Flagg faz 41 pontos e 15 assistências, e os Mavericks viram sobre os Suns",
-      "linha": "Dallas sai de 14 pontos atrás no terceiro quarto e vence Phoenix por 117 a 109",
-      "placar": {
-        "a": "Phoenix Suns",
-        "pa": "109",
-        "b": "Dallas Mavericks",
-        "pb": "117",
-        "nota": "NBA · temporada regular · 26/12 · Dallas"
-      },
-      "corpo": [
-        "Cooper Flagg comandou a virada do Dallas Mavericks sobre o Phoenix Suns por 117 a 109, neste sábado (26), em Dallas, pela temporada regular da NBA. O jovem astro dos Mavericks terminou com 41 pontos, acertando 13 de 23 arremessos, e ainda distribuiu 15 assistências.",
-        "O Phoenix chegou a abrir 14 pontos de vantagem no terceiro período, mas o Dallas reagiu e venceu o último quarto por 33 a 20. Devin Booker foi o cestinha dos Suns, com 31 pontos, e Miles Bridges somou 16. Pelo lado texano, Caleb Martin contribuiu com 13 pontos."
-      ],
-      "fontes": [
-        {
-          "n": "Fox Sports",
-          "u": "https://www.foxsports.com/nba/phoenix-suns-vs-dallas-mavericks-dec-26-2026-game-boxscore-106964"
-        },
-        {
-          "n": "NBA",
-          "u": "https://www.nba.com/game/phx-vs-dal-0022600444"
         }
       ],
       "destaque": false
@@ -9485,8 +9478,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "athletico-odair-hellmann-propostas-exterior-luan-candido",
-    "vila-nova-compra-breno-bora-empresta-volantes-nautico",
     "lazio-vence-inter-2x1-supercoppa-italiana-isaksen",
     "nba-aprova-las-vegas-time-expansao",
     "botafogo-anuncia-pezzolano-tecnico-serie-b-2027",
@@ -9544,6 +9535,8 @@ window.PORTAL = {
     "operario-contrata-goleiro-cassio-meneses-ex-america-mg-2027",
     "vasco-oficializa-emprestimo-spinelli-mirassol-2027",
     "bahia-renova-leo-vieira-ate-fim-2027-ex-parana-athletico",
-    "nba-spurs-115x93-hornets-wembanyama-recorde-19-jogos-25-pontos"
+    "nba-spurs-115x93-hornets-wembanyama-recorde-19-jogos-25-pontos",
+    "juventude-anuncia-junior-santos-emprestimo-atletico-mg-2027",
+    "nba-warriors-acertam-anthony-davis-draymond-green-wizards"
   ]
 };
