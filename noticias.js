@@ -1,9 +1,9 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2026-12-31T21:15:00-03:00",
+  "atualizado": "2027-01-01T06:30:00-03:00",
   "ticker": [
+    "Wembanyama bate recorde de Gervin e Spurs vencem os Hornets",
     "Bahia renova com o goleiro Léo Vieira até o fim de 2027",
-    "Real Madrid anuncia o inglês JJ Gabriel, de 16 anos",
     "Corinthians oficializa a venda de André ao Napoli",
     "Operário contrata o goleiro Cássio Meneses, ex-América-MG",
     "Grêmio anuncia o meia Melk, ex-Ceará",
@@ -23,6 +23,19 @@ window.PORTAL = {
         "u": "https://www.bemparana.com.br/esportes/em-jogo-de-festa-parana-clube-empata-com-o-hercilio-luz/"
       },
       "rel": "parana-clube-empata-hercilio-luz-aniversario-37-anos"
+    },
+    {
+      "d": "03/01 · 13h30",
+      "t": "Manchester City x Tottenham pela Premier League",
+      "nota": [
+        "O Manchester City recebe o Tottenham no Etihad Stadium, em Manchester, no domingo, 3 de janeiro, pela Premier League. A bola rola às 16h30 no horário do Reino Unido, 13h30 em Brasília.",
+        "É um dos jogos da primeira rodada de 2027 no Campeonato Inglês, que segue em ritmo intenso no começo de janeiro, com nova rodada já na terça e na quarta-feira seguintes."
+      ],
+      "rel": "premier-leeds-5x0-hull-everton-0x0-city-spurs-1x1-brighton",
+      "fonte": {
+        "n": "Sky Sports",
+        "u": "https://www.skysports.com/news/13613937/premier-league-fixtures-on-sky-sports-man-city-vs-arsenal-and-man-utd-vs-liverpool-live-in-january"
+      }
     },
     {
       "d": "03/01 · 18h25",
@@ -90,6 +103,40 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "nba-spurs-115x93-hornets-wembanyama-recorde-19-jogos-25-pontos",
+      "cat": "basquete",
+      "comp": "NBA",
+      "data": "2026-12-31",
+      "titulo": "Wembanyama faz 31 pontos, bate recorde de George Gervin e Spurs encerram sequência dos Hornets",
+      "linha": "San Antonio vence por 115 a 93 em Charlotte e chega a sete vitórias seguidas; francês soma 19 jogos consecutivos com 25 pontos ou mais",
+      "placar": {
+        "a": "Spurs",
+        "pa": "115",
+        "b": "Hornets",
+        "pb": "93",
+        "nota": "NBA · temporada regular · Charlotte"
+      },
+      "corpo": [
+        "O San Antonio Spurs fechou 2026 com vitória por 115 a 93 sobre o Charlotte Hornets, na tarde de quinta-feira (31), no Spectrum Center. O resultado interrompeu a melhor sequência dos Hornets na temporada, de cinco vitórias, e levou os Spurs ao sétimo triunfo consecutivo, o nono seguido fora de casa. O jogo estava equilibrado até o terceiro quarto, quando Charlotte vencia por dois pontos e sofreu uma corrida de 14 a 2.",
+        "Victor Wembanyama terminou com 31 pontos, 13 rebotes e 4 tocos em 28 minutos, 11 deles ainda no primeiro quarto. Foi a 19ª partida seguida do francês com pelo menos 25 pontos, marca que supera as 18 de George Gervin e passa a ser o recorde da franquia. Stephon Castle também brilhou, com 28 pontos e 14 assistências, igualando o melhor número de passes da carreira.",
+        "Pelos Hornets, o cestinha foi Grayson Allen, com 18 pontos, seguido por Naz Reid, com 15. No mesmo dia, o Orlando Magic atropelou o Indiana Pacers por 135 a 110, em Indianápolis, mesmo sem Paolo Banchero e Franz Wagner: Desmond Bane anotou 22 pontos e o time bateu o recorde da temporada com 40 assistências."
+      ],
+      "fontes": [
+        {
+          "n": "Charlotte Hornets / NBA.com",
+          "u": "https://www.nba.com/hornets/news/hornets-drop-new-years-eve-showdown-with-spurs-to-close-out-2026"
+        },
+        {
+          "n": "Fox Sports",
+          "u": "https://www.foxsports.com/nba/san-antonio-spurs-vs-charlotte-hornets-dec-31-2026-game-boxscore-106998"
+        },
+        {
+          "n": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/nba/articles/magic-bid-farewell-2026-crushing-225910124.html"
+        }
+      ]
+    },
     {
       "id": "bahia-renova-leo-vieira-ate-fim-2027-ex-parana-athletico",
       "cat": "futebol",
@@ -1029,30 +1076,6 @@ window.PORTAL = {
         {
           "n": "Lance! — Mercado da Bola 28/12",
           "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-segunda-feira-28-12.html"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "juventude-anuncia-edenilson-ex-botafogo-serie-a-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-28",
-      "titulo": "De volta à Série A, Juventude anuncia o meio-campista Edenílson, ex-Botafogo",
-      "linha": "Aos 37 anos, jogador assina até o fim de 2027 e é o segundo reforço confirmado pelo clube de Caxias do Sul",
-      "corpo": [
-        "O Juventude anunciou nesta segunda-feira (28) a contratação do meio-campista Edenílson, de 37 anos, com contrato até o fim de 2027. Ele é o segundo reforço oficializado pelo clube de Caxias do Sul para a próxima temporada, em que o time volta à Série A depois de terminar a Série B de 2026 como vice-campeão, com 71 pontos.",
-        "Edenílson chega após uma temporada no Botafogo, onde fez 34 jogos, marcou seis gols e deu três assistências desde fevereiro. O clube carioca acabou rebaixado no Brasileirão, e o vínculo do jogador terminava em 31 de dezembro. Somando a passagem pelo Grêmio no início do ano, ele disputou 41 partidas e fez nove gols em 2026.",
-        "Revelado pelo Caxias, rival local do Juventude, o meio-campista tem longa trajetória no futebol gaúcho, com passagens marcantes por Internacional e Grêmio, além de Corinthians, Atlético-MG e clubes da Itália, como Udinese e Genoa. As conversas com o Juventude já vinham sendo noticiadas desde meados de dezembro."
-      ],
-      "fontes": [
-        {
-          "n": "TMC",
-          "u": "https://tmc.com.br/esporte/juventude-anuncia-edenilson-brasileirao/"
-        },
-        {
-          "n": "SpaceMoney",
-          "u": "https://www.spacemoney.com.br/esportes/edenilson-juventude-acerto-botafogo/"
         }
       ],
       "destaque": false
