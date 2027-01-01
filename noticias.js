@@ -1,15 +1,15 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2027-01-01T12:20:00-03:00",
+  "atualizado": "2027-01-01T18:20:00-03:00",
   "ticker": [
+    "Morre aos 24 anos o atacante Arthur Sales, do Mamelodi Sundowns",
+    "Paranaense 2027 terá FPF TV no YouTube e jogo aos sábados na RIC",
     "Juventude anuncia Júnior Santos, emprestado pelo Atlético-MG",
-    "Warriors acertam troca por Anthony Davis; Draymond Green vai aos Wizards",
-    "Suns batem os Knicks por 121 a 102 no Réveillon",
-    "Wembanyama bate recorde de Gervin e Spurs vencem os Hornets",
+    "Serie A italiana volta no sábado; Lazio lidera, Inter é vice",
     "Operário contrata o goleiro Cássio Meneses, ex-América-MG",
     "Janela de transferências abre em 4 de janeiro",
-    "Paranaense 2027 começa no sábado, dia 3",
-    "Dakar 2027 larga dia 9 com Crivilin e Fliter nas motos"
+    "Paranaense 2027 começa no domingo, dia 3",
+    "Dakar 2027 larga dia 9 com 474 veículos de 49 países"
   ],
   "agenda": [
     {
@@ -103,6 +103,107 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "arthur-sales-morre-24-anos-mamelodi-sundowns-lesao-treino",
+      "cat": "futebol",
+      "comp": "Copa Intercontinental",
+      "data": "2027-01-01",
+      "destaque": true,
+      "titulo": "Atacante brasileiro Arthur Sales, do Mamelodi Sundowns, morre aos 24 anos",
+      "linha": "Revelado pelo Vasco e com passagem pelo Bahia, ele estava internado desde 19 de dezembro após um choque de cabeça em treino na África do Sul",
+      "corpo": [
+        "O futebol brasileiro começou 2027 com uma notícia triste. O Mamelodi Sundowns, da África do Sul, anunciou nesta sexta-feira, 1º de janeiro, a morte do atacante Arthur Sales, de 24 anos. O jogador estava internado desde 19 de dezembro, quando sofreu uma lesão na cabeça após um choque com um companheiro durante um treino do clube, e passou por várias cirurgias em um hospital da Cidade do Cabo.",
+        "Em nota, o clube disse estar profundamente entristecido com a perda, prestou condolências à família, a jogadores, comissão técnica e torcedores, e pediu privacidade aos parentes do atleta. Na véspera, o presidente Tlhopie Motsepe havia informado que o brasileiro seguia na UTI. Quando o caso aconteceu, a partida contra o Stellenbosch, marcada para o dia seguinte, foi adiada com o público já no estádio.",
+        "Cria das categorias de base do Vasco, Arthur Sales também defendeu o Bahia e teve passagens pelo Lommel, da Bélgica, e pelo Paços de Ferreira, de Portugal, antes de chegar ao Sundowns em 2024. O clube sul-africano vinha da final da Copa Intercontinental, perdida por 2 a 0 para o PSG no Catar, em 16 de dezembro, e já havia perdido outro jogador, Jayden Adams, em julho de 2026."
+      ],
+      "fontes": [
+        {
+          "n": "ESPN",
+          "u": "https://www.espn.com/soccer/story/_/id/50938459/mamelodi-sundowns-arthur-sales"
+        },
+        {
+          "n": "Goal África do Sul",
+          "u": "https://www.goal.com/en-za/news/mamelodi-sundowns-arthur-sales-passes-away-after-training-ground-head-injury/blt936ccec3bf027a46"
+        },
+        {
+          "n": "Folha de Pernambuco",
+          "u": "https://www.folhape.com.br/esportes/brasileiro-arthur-sales-fica-em-estado-critico-apos-pancada-em-treino/530859/"
+        }
+      ]
+    },
+    {
+      "id": "paranaense-2027-fpf-tv-youtube-ric-transmissao",
+      "cat": "futebol",
+      "comp": "Paranaense",
+      "data": "2026-12-21",
+      "titulo": "Paranaense 2027 terá jogos no YouTube da FPF e uma partida por semana na RIC",
+      "linha": "Federação resolveu o impasse criado pela saída do Canal Goat e criou a FPF TV para transmitir o Estadual que começa no domingo",
+      "corpo": [
+        "O torcedor paranaense já sabe onde assistir ao Estadual de 2027. A Federação Paranaense de Futebol vai transmitir o campeonato pelo seu próprio canal no YouTube, a FPF TV, e manteve a parceria com a RIC, afiliada da Record no Paraná, que exibirá uma partida aos sábados na TV aberta, como nas duas últimas edições. Os demais jogos ficam na internet.",
+        "A definição encerrou um impasse que começou no início de dezembro, quando o Canal Goat suspendeu seus contratos de transmissão de estaduais. O motivo apontado foi a saída das casas de apostas do mercado de patrocínio; além do Paranaense, o canal suspendeu o Pernambucano e não renovou com o Campeonato Cearense.",
+        "O Paranaense 2027 reúne 12 clubes divididos em dois grupos de seis, que jogam contra os times da outra chave em turno único. Os quatro melhores de cada grupo vão às quartas de final, com mata-mata em ida e volta até a decisão. A primeira rodada começa no domingo, 3 de janeiro, com São Joseense x Cascavel e Paraná Clube x Paranavaí, e termina na quarta, 6, com a estreia do bicampeão Operário contra o Maringá, no Germano Krüger."
+      ],
+      "fontes": [
+        {
+          "n": "Um Dois Esportes",
+          "u": "https://www.umdoisesportes.com.br/campeonatos/paranaense/impasse-federacao-define-transmissao-campeonato-paranaense-internet/"
+        },
+        {
+          "n": "Band",
+          "u": "https://www.band.com.br/esportes/futebol/paranaense-2027-veja-os-jogos-da-primeira-rodada-e-o-regulamento"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-italiana-rodada-17-abre-2027-lazio-lider-inter-sassuolo",
+      "cat": "mundial",
+      "comp": "Serie A italiana",
+      "data": "2027-01-01",
+      "titulo": "Serie A italiana volta no sábado com a líder Lazio em campo e Inter à caça",
+      "linha": "17ª rodada abre o calendário de 2027 nos dias 2 e 3 de janeiro; Inter, vice-líder com 37 pontos, visita a Lazio já na quarta, dia 6",
+      "corpo": [
+        "O Campeonato Italiano retoma a temporada 2026/27 neste fim de semana com a 17ª rodada, a primeira de 2027. No sábado, 2 de janeiro, estão marcados Cagliari x Genoa, Torino x Venezia, Fiorentina x Lazio, Roma x Frosinone e Monza x Milan, este às 20h45 locais (16h45 de Brasília). No domingo, a Inter recebe o Sassuolo ao meio-dia e meia, e a rodada termina com Parma x Napoli e Bologna x Juventus.",
+        "A Lazio chega ao novo ano na liderança, embalada também pelo título da Supercopa da Itália, conquistado sobre a própria Inter em dezembro. Os nerazzurri são os vice-líderes, com 37 pontos, e terão sequência pesada: depois do Sassuolo, visitam a Lazio no Olímpico na quarta-feira, 6, e recebem a Juventus em San Siro no domingo, 10.",
+        "Um levantamento da Sky Sport Itália sobre as estreias de ano nas últimas cinco temporadas mostra a Inter com 100% de aproveitamento na primeira partida de cada ano, cinco vitórias em cinco jogos. Bologna, Udinese e Parma são os únicos que não venceram nenhuma estreia de ano desde 2022."
+      ],
+      "fontes": [
+        {
+          "n": "Sky Sport Itália",
+          "u": "https://sport.sky.it/calcio/serie-a/2026/12/30/serie-a-prima-partita-anno-classifica-squadre"
+        },
+        {
+          "n": "Inter (site oficial)",
+          "u": "https://www.inter.it/en/news/inter-schedule-tickets-january-2027-serie-a-champions-league"
+        }
+      ]
+    },
+    {
+      "id": "dakar-2027-numeros-inscritos-campeoes-2026-al-attiyah-benavides",
+      "cat": "automobilismo",
+      "comp": "Rally Dakar",
+      "data": "2026-12-28",
+      "titulo": "Dakar 2027 em números: 474 veículos de 49 países na volta à África",
+      "linha": "Prova vai de 9 a 23 de janeiro entre Portugal e Marrocos; Al-Attiyah e Luciano Benavides defendem os títulos conquistados em 2026",
+      "corpo": [
+        "A 49ª edição do Rally Dakar, que larga em 9 de janeiro em Portimão, Portugal, e termina em 23 de janeiro em Marrakech, no Marrocos, terá 120 motos, 64 carros, 42 caminhões e 81 UTVs na disputa principal, além de 33 Challenger, 36 SSV, 7 Stock, 81 carros da Dakar Classic e 10 veículos da Mission 1000. Pilotos de 49 nacionalidades estão inscritos, e o percurso total soma 7.684 km, com 12 etapas e um prólogo.",
+        "Os campeões de 2026 voltam para defender o posto. Nos carros, o catari Nasser Al-Attiyah, com o navegador Fabian Lurquin, foi o vencedor da última edição, disputada na Arábia Saudita; nas motos, o título da RallyGP ficou com o argentino Luciano Benavides, e a Rally2 com o esloveno Toni Mulec. Nos caminhões, venceram Vaidotas Žala e Paulo Fiuza.",
+        "O Brasil terá atenção especial na categoria Ultimate, com Lucas Moraes e o navegador Pablo Moreno no Aston Martin AMR Dreadnought número 223, na estreia da marca britânica no rali ao lado de Fernando Alonso e Sébastien Loeb. Nas motos, Bruno Crivilin (Honda, nº 69) e Richard Fliter (KTM, nº 52) correm na Rally2."
+      ],
+      "fontes": [
+        {
+          "n": "La Nación",
+          "u": "https://www.lanacion.com.ar/deportes/dakar-2027-cuando-empieza-fechas-recorrido-y-donde-ver-en-vivo-nid28122026/"
+        },
+        {
+          "n": "Motoo",
+          "u": "https://www.motoo.com.br/dakar-2027-comeca-em-portugal-com-dois-brasileiros-nas-motos-veja-os-detalhes/"
+        },
+        {
+          "n": "Portal In",
+          "u": "https://www.portalin.com.br/in-road/guia-dakar-2027-como-funciona-a-prova-e-onde-acompanhar/"
+        }
+      ]
+    },
     {
       "id": "juventude-anuncia-junior-santos-emprestimo-atletico-mg-2027",
       "cat": "futebol",
@@ -277,7 +378,6 @@ window.PORTAL = {
       "cat": "futebol",
       "comp": "Operário-PR",
       "data": "2026-12-29",
-      "destaque": true,
       "titulo": "Operário contrata o goleiro Cássio Meneses, ex-América-MG, para a temporada 2027",
       "linha": "Aos 24 anos, o paulista de Osasco chega para reforçar o gol do Fantasma depois da lesão de Elias",
       "numero": {
@@ -874,25 +974,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "cruzeiro-oficializa-fim-emprestimo-vina-volta-flamengo",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-29",
-      "titulo": "Cruzeiro oficializa o fim do empréstimo de Matías Viña, que volta ao Flamengo",
-      "linha": "Sem acordo salarial com o clube mineiro, o lateral-esquerdo uruguaio retorna ao Rio com contrato até dezembro de 2028",
-      "corpo": [
-        "O Cruzeiro confirmou nesta terça-feira (29) o encerramento do empréstimo do lateral-esquerdo uruguaio Matías Viña, que retorna ao Flamengo. O clube mineiro não chegou a um acordo salarial para estender a permanência do jogador.",
-        "Viña tem contrato com o Flamengo até dezembro de 2028 e se reapresenta ao clube carioca para a pré-temporada de 2027. O destino do lateral para a próxima temporada ainda não foi definido."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/futebol-nacional/mercado-da-bola-saiba-as-principais-movimentacoes-desta-terca-feira-29-12.html"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "tiquinho-soares-deixa-botafogo-fim-contrato-serie-b-2027",
       "cat": "futebol",
       "comp": "Série B",
@@ -1181,37 +1262,6 @@ window.PORTAL = {
         {
           "n": "Space Money",
           "u": "https://www.spacemoney.com.br/esportes/avai-contrata-zagueiro-juan-ocampo-2027/"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "nba-spurs-132x96-hawks-22-bolas-de-tres-sem-wembanyama",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-27",
-      "titulo": "Sem Wembanyama, Spurs acertam 22 bolas de três e atropelam os Hawks por 132 a 96",
-      "linha": "San Antonio chega à quinta vitória seguida e soma 28-6; Dylan Harper faz 26 e Stephon Castle, 24",
-      "placar": {
-        "a": "Spurs",
-        "pa": "132",
-        "b": "Hawks",
-        "pb": "96",
-        "nota": "NBA · temporada regular · 27/12 · San Antonio"
-      },
-      "corpo": [
-        "O San Antonio Spurs não sentiu a ausência de Victor Wembanyama, fora com uma entorse no tornozelo, e aplicou 132 a 96 no Atlanta Hawks neste domingo (27), em San Antonio. Foi a maior diferença da rodada: 36 pontos.",
-        "O time texano acertou 22 arremessos de três e teve Dylan Harper como cestinha, com 26 pontos, seguido por Stephon Castle, com 24. Os Spurs venceram os quatro quartos e abriram vantagem já no segundo período, quando fizeram 37 a 22.",
-        "Com o resultado, San Antonio chegou à quinta vitória consecutiva e a uma campanha de 28 vitórias e 6 derrotas, com 13-4 em casa. O Atlanta caiu para 18-13 e sofreu a segunda derrota seguida."
-      ],
-      "fontes": [
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nba/recap/_/gameId/401910202"
-        },
-        {
-          "n": "Respect My Region (AP)",
-          "u": "https://respectmyregion.com/nba-december-27-2026-recap"
         }
       ],
       "destaque": false
@@ -1595,34 +1645,6 @@ window.PORTAL = {
         {
           "n": "Bem Paraná",
           "u": "https://www.bemparana.com.br/esportes/coritiba/coritiba-cede-zagueiro-gigante-a-portuguesa-por-emprestimo/"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "botafogo-assina-mateo-peralta-danubio-quatro-temporadas",
-      "cat": "futebol",
-      "comp": "Série B",
-      "data": "2026-12-25",
-      "titulo": "Botafogo assina com o meia uruguaio Mateo Peralta, de 20 anos, por quatro temporadas",
-      "linha": "Clube compra 70% dos direitos do jogador do Danubio, que fez oito gols em 2026",
-      "numero": {
-        "v": "70%",
-        "l": "dos direitos econômicos comprados pelo Botafogo"
-      },
-      "corpo": [
-        "O Botafogo assinou contrato de quatro temporadas com o meia uruguaio Mateo Peralta, de 20 anos, que estava no Danubio. O jogador viajou ao Rio no dia de Natal para concluir a transferência, depois de ter firmado um pré-contrato em outubro, e recebeu liberação antecipada do clube uruguaio, com quem tinha vínculo até março de 2027.",
-        "Segundo a imprensa uruguaia, o Botafogo adquiriu 70% dos direitos econômicos do atleta, e o Danubio mantém o restante. Peralta é um meia criativo, que também pode atuar mais recuado. Formado no Nacional, ele foi para o Danubio no início de 2024 e marcou oito gols na temporada 2026.",
-        "O uruguaio é mais um reforço do Botafogo para 2027, ano em que o clube vai disputar a Série B sob o comando do técnico Paulo Pezzolano, também uruguaio."
-      ],
-      "fontes": [
-        {
-          "n": "Lance!",
-          "u": "https://www.lance.com.br/botafogo/botafogo-assina-contrato-com-joia-uruguaia-do-danubio.html"
-        },
-        {
-          "n": "Super Rádio Tupi",
-          "u": "https://www.tupi.fm/esportes/mateo-peralta-no-botafogo-reforco-2027/"
         }
       ],
       "destaque": false
@@ -3077,34 +3099,6 @@ window.PORTAL = {
         {
           "n": "Ouest-France",
           "u": "https://www.ouest-france.fr/sport/football/coupe-de-france/coupe-de-france-le-programme-complet-et-lensemble-des-resultats-des-32es-de-finale-de-la-competition-en-direct-60ddd352-fb02-11f1-ac39-07ca3283b1bc"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "copa-do-rei-sorteio-oitavas-europa-real-madrid-sporting-barcelona",
-      "cat": "mundial",
-      "comp": "LaLiga",
-      "data": "2026-12-18",
-      "titulo": "Copa do Rei: Real Madrid visita o Europa e Barcelona vai a Gijón nas oitavas de final",
-      "linha": "Sorteio define confrontos em jogo único entre 5 e 7 de janeiro; Athletic chega após fazer 6 a 0 no Granada",
-      "corpo": [
-        "A Federação Espanhola sorteou nesta sexta-feira (18), na Cidade do Futebol de Las Rozas, os confrontos das oitavas de final da Copa do Rei. O Real Madrid vai enfrentar o CE Europa, clube catalão que eliminou o Málaga, e o Barcelona visita o Sporting de Gijón. O Atlético de Madrid pega o Rayo Majadahonda, algoz do Osasuna. Os outros duelos são Antequera x Real Sociedad, Tenerife x Sevilla, Castellón x Betis, Valencia x Alavés e Athletic x Deportivo La Coruña.",
-        "As oitavas serão disputadas em jogo único entre 5 e 7 de janeiro de 2027, no estádio do clube de divisão inferior quando houver diferença de categoria. Em caso de empate, há prorrogação e, se preciso, pênaltis. Na rodada anterior, os 16 jogos tiveram 53 gols, e só três mandantes venceram.",
-        "O último classificado foi o Athletic, que na quinta-feira (17) goleou o Granada por 6 a 0, em Los Cármenes. Robert Navarro marcou duas vezes, e Gerenabarrena, Nico Williams, Areso e Sannadi completaram o placar. Na mesma noite, o Sporting virou um 2 a 0 contra o Cádiz e venceu por 4 a 2 na prorrogação."
-      ],
-      "fontes": [
-        {
-          "n": "Deportes TVC",
-          "u": "https://www.deportestvc.com/futbol-internacional/copa-del-rey-octavos-final-cruces-real-madrid-barcelona-2026-12-18"
-        },
-        {
-          "n": "RFEF",
-          "u": "https://rfef.es/es/noticias/la-copa-del-rey-mapfre-sorteara-sus-octavos-de-final-el-18-de-diciembre"
-        },
-        {
-          "n": "VAVEL",
-          "u": "https://www.vavel.com/es/futbol/2026/12/17/1284181-granada-vs-athletic-club-en-vivo-y-en-directo-goles-y-minuto-a-minuto-en-copa-del-rey.html"
         }
       ],
       "destaque": false
@@ -9478,8 +9472,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "lazio-vence-inter-2x1-supercoppa-italiana-isaksen",
-    "nba-aprova-las-vegas-time-expansao",
     "botafogo-anuncia-pezzolano-tecnico-serie-b-2027",
     "f1-rafael-camara-capa-forbes-under-30-2026",
     "operario-acerta-gege-ex-goias-serie-b-2027",
@@ -9537,6 +9529,8 @@ window.PORTAL = {
     "bahia-renova-leo-vieira-ate-fim-2027-ex-parana-athletico",
     "nba-spurs-115x93-hornets-wembanyama-recorde-19-jogos-25-pontos",
     "juventude-anuncia-junior-santos-emprestimo-atletico-mg-2027",
-    "nba-warriors-acertam-anthony-davis-draymond-green-wizards"
+    "nba-warriors-acertam-anthony-davis-draymond-green-wizards",
+    "arthur-sales-morre-24-anos-mamelodi-sundowns-lesao-treino",
+    "serie-a-italiana-rodada-17-abre-2027-lazio-lider-inter-sassuolo"
   ]
 };
