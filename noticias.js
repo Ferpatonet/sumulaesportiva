@@ -9480,7 +9480,6 @@ window.PORTAL = {
     }
   ],
   "postados": [
-    "botafogo-anuncia-pezzolano-tecnico-serie-b-2027",
     "f1-rafael-camara-capa-forbes-under-30-2026",
     "operario-acerta-gege-ex-goias-serie-b-2027",
     "f1-2027-lista-inscritos-sem-numero-1-antonelli-12",
@@ -9539,6 +9538,7 @@ window.PORTAL = {
     "juventude-anuncia-junior-santos-emprestimo-atletico-mg-2027",
     "nba-warriors-acertam-anthony-davis-draymond-green-wizards",
     "arthur-sales-morre-24-anos-mamelodi-sundowns-lesao-treino",
-    "serie-a-italiana-rodada-17-abre-2027-lazio-lider-inter-sassuolo"
+    "serie-a-italiana-rodada-17-abre-2027-lazio-lider-inter-sassuolo",
+    "premier-leeds-3x1-everton-ano-novo-quarto-lugar"
   ]
 };
