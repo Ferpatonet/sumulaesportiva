@@ -1,14 +1,14 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2027-01-01T21:20:00-03:00",
+  "atualizado": "2027-01-02T06:30:00-03:00",
   "ticker": [
-    "Leeds vence o Everton por 3 a 1 e entra no G4 da Premier League",
-    "Morre aos 24 anos o atacante Arthur Sales, do Mamelodi Sundowns",
-    "Juventude anuncia Júnior Santos, emprestado pelo Atlético-MG",
-    "Serie A italiana volta no sábado; Lazio lidera, Inter é vice",
-    "Operário contrata o goleiro Cássio Meneses, ex-América-MG",
-    "Janela de transferências abre em 4 de janeiro",
-    "Paranaense 2027 começa no domingo, dia 3",
+    "Paranaense 2027 começa neste domingo, dia 3",
+    "Serie A italiana volta neste sábado; Lazio lidera, Inter é vice",
+    "Janela da Série A tem o menor número de reforços desde 2022",
+    "Athletico avalia Éverton Ribeiro, livre após deixar o Bahia",
+    "Operário estreia em casa contra o Maringá no dia 6",
+    "Janela de transferências abre na segunda-feira, dia 4",
+    "Leeds vence o Everton e entra no G4 da Premier League",
     "Dakar 2027 larga dia 9 com 474 veículos de 49 países"
   ],
   "agenda": [
@@ -103,6 +103,60 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "serie-a-janela-2027-menor-volume-historia-19-reforcos",
+      "cat": "futebol",
+      "comp": "Série A",
+      "data": "2026-12-28",
+      "titulo": "Janela da Série A 2027 tem o menor número de reforços anunciados desde 2022",
+      "linha": "Até 28 de dezembro, os 20 clubes tinham oficializado só 19 contratações; Novorizontino e Vila Nova respondem por 14 delas",
+      "numero": {
+        "v": "19",
+        "l": "reforços oficiais na Série A até 28/12"
+      },
+      "corpo": [
+        "A montagem dos elencos para o Brasileirão de 2027 anda em ritmo lento. Levantamento divulgado em 28 de dezembro apontou que os 20 clubes da Série A tinham anunciado oficialmente apenas 19 reforços até aquela data — o menor volume desde que a CBF passou a adotar as janelas de transferência no formato atual, em 2022. Na temporada passada, o número no mesmo período era 21; o recorde é de 81 contratações, em 2023.",
+        "A concentração também chama atenção: só sete clubes tinham pelo menos um nome novo confirmado, e dois recém-promovidos puxam a lista. Novorizontino e Vila Nova somavam sete reforços cada, 14 dos 19 anunciados. Entre os paranaenses, o Athletico tinha oficializado o zagueiro e lateral Luan Cândido, e o Coritiba, o zagueiro Vinícius Eduardo.",
+        "O número não inclui cerca de três dezenas de negociações já acertadas, mas ainda sem anúncio oficial, como a ida de Lucas Barbosa do Bragantino para o Palmeiras e a de Wagner Leonardo para o Bahia. A janela nacional de registros abre em 4 de janeiro e vai até 2 de março."
+      ],
+      "fontes": [
+        {
+          "n": "NetVasco (com dados do ge)",
+          "u": "https://www.netvasco.com.br/n/399003/janela-da-serie-a-tem-o-menor-volume-de-contratacoes-da-historia-ate-2912-veja-a-lista-de-reforcos"
+        },
+        {
+          "n": "O Hoje",
+          "u": "https://ohoje.com/2026/12/31/ultimo-dia-de-2026-tem-clubes-da-serie-a-movimentando-o-mercado-da-bola/"
+        }
+      ]
+    },
+    {
+      "id": "athletico-avalia-everton-ribeiro-livre-apos-bahia-2027",
+      "cat": "futebol",
+      "comp": "Athletico",
+      "data": "2026-12-27",
+      "titulo": "Livre após deixar o Bahia, Éverton Ribeiro é avaliado pelo Athletico para 2027",
+      "linha": "Meia de 37 anos foi oferecido ao Furacão; conversas estão em fase inicial, segundo a imprensa baiana",
+      "corpo": [
+        "O Athletico analisa a possibilidade de contratar o meia Éverton Ribeiro, de 37 anos, que encerrou o contrato com o Bahia no fim de 2026 e está livre no mercado. Segundo o jornalista Tiago Marchezini, do Canal 3 Pontos, o jogador foi oferecido ao clube paranaense, que avalia o negócio; as conversas estão em estágio inicial e não há proposta oficial divulgada.",
+        "Éverton Ribeiro chegou ao Bahia no começo de 2024, depois de quase sete anos no Flamengo, e foi capitão do time baiano nas três temporadas em Salvador. Na carreira, soma dois títulos brasileiros pelo Cruzeiro e dois pelo Flamengo. O meia tem ligação com Curitiba: defendeu o Coritiba, rival do Athletico, em 2011 e 2012.",
+        "O Furacão, que disputa a Série A e a Libertadores em 2027, já oficializou Luan Cândido como primeiro reforço e ainda busca goleiro, volante e ponta. A reapresentação do elenco está marcada para 4 de janeiro, no CT do Caju, sob o comando de Odair Hellmann."
+      ],
+      "fontes": [
+        {
+          "n": "Revista Oeste",
+          "u": "https://revistaoeste.com/esporte/athletico-pr-anuncia-ex-palmeiras-gremio-primeiro-reforco-libertadores/"
+        },
+        {
+          "n": "BNews",
+          "u": "https://www.bnews.com.br/noticias/esporte/livre-no-mercado-everton-ribeiro-e-oferecido-a-rival-do-bahia-e-pode-jogar-serie-a-pelo-rubro-negro.html"
+        },
+        {
+          "n": "O Hoje",
+          "u": "https://ohoje.com/2026/12/31/ultimo-dia-de-2026-tem-clubes-da-serie-a-movimentando-o-mercado-da-bola/"
+        }
+      ]
+    },
     {
       "id": "premier-leeds-3x1-everton-ano-novo-quarto-lugar",
       "cat": "mundial",
@@ -835,26 +889,6 @@ window.PORTAL = {
       "destaque": false
     },
     {
-      "id": "novorizontino-acerta-vinicius-artilheiro-nautico-serie-a-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-30",
-      "titulo": "Novorizontino tira o artilheiro Vinícius do Náutico para a estreia na Série A",
-      "linha": "Atacante de 33 anos, ex-Goiás e revelado pelo Palmeiras, fez 12 gols pelo Timbu em 2026",
-      "corpo": [
-        "Campeão da Série B de 2026, o Novorizontino acertou nesta quarta-feira, 30 de dezembro, a contratação do atacante Vinícius, de 33 anos, que deixa o Náutico para disputar a Série A de 2027. Ele foi o artilheiro do time pernambucano na temporada, com 12 gols em 38 jogos: três no Pernambucano e nove na Série B.",
-        "Revelado pelo Palmeiras, onde ganhou a Copa do Brasil de 2012 e a Série B de 2013, Vinícius jogou na Grécia, pelo Larissa, e teve passagem longa pelo Goiás entre 2022 e 2025, com 101 jogos, 13 gols e 18 assistências. Também defendeu o América-MG em 2024. A duração do contrato não foi divulgada.",
-        "No Novorizontino, o atacante vai trabalhar com o técnico Enderson Moreira na preparação para a Série A de 2027."
-      ],
-      "fontes": [
-        {
-          "n": "Mais Goiás",
-          "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/ex-goias-e-palmeiras-artilheiro-deixa-o-nautico-e-reforca-o-novorizontino-para-a-serie-a/"
-        }
-      ],
-      "destaque": false
-    },
-    {
       "id": "balanco-2026-paqueta-lidera-contratacoes-mais-caras-do-brasil",
       "cat": "futebol",
       "comp": "Série A",
@@ -1054,29 +1088,6 @@ window.PORTAL = {
         {
           "n": "Gazeta Esportiva",
           "u": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-terca-feira-29-de-dezembro/"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "juventude-anuncia-vitor-bueno-ex-santos-sao-paulo-2027",
-      "cat": "futebol",
-      "comp": "Série A",
-      "data": "2026-12-29",
-      "titulo": "Juventude anuncia o meia Vitor Bueno, ex-Santos e São Paulo, para a Série A de 2027",
-      "linha": "Aos 32 anos, o jogador assina até o fim de 2027 e reforça o meio-campo do time de Caxias do Sul",
-      "corpo": [
-        "O Juventude oficializou nesta terça-feira (29) a contratação do meia Vitor Bueno, de 32 anos, para a temporada 2027. O vínculo vai até o fim do próximo ano. Com passagens por Santos e São Paulo, o meia chega para dar experiência ao meio-campo do clube gaúcho na disputa da Série A de 2027.",
-        "A chegada de Vitor Bueno faz parte de uma sequência de movimentações do Juventude nos últimos dias. Na segunda-feira (28), o clube já havia confirmado o zagueiro Gabriel Pinheiro, de 29 anos, em definitivo, depois de um período de empréstimo junto ao Volta Redonda, com contrato até dezembro de 2028. Antes disso, o veterano Edenilson, ex-Botafogo, também foi anunciado para 2027."
-      ],
-      "fontes": [
-        {
-          "n": "Gazeta Esportiva",
-          "u": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-terca-feira-29-de-dezembro/"
-        },
-        {
-          "n": "Digoreste Notícias",
-          "u": "https://www.digorestenoticias.com.br/siga-as-novidades-do-mercado-da-bola/29/12/2026/"
         }
       ],
       "destaque": false
