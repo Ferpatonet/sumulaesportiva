@@ -1,9 +1,9 @@
 // Base de notícias do portal. Cada atualização reescreve este arquivo.
 window.PORTAL = {
-  "atualizado": "2027-01-01T18:20:00-03:00",
+  "atualizado": "2027-01-01T21:20:00-03:00",
   "ticker": [
+    "Leeds vence o Everton por 3 a 1 e entra no G4 da Premier League",
     "Morre aos 24 anos o atacante Arthur Sales, do Mamelodi Sundowns",
-    "Paranaense 2027 terá FPF TV no YouTube e jogo aos sábados na RIC",
     "Juventude anuncia Júnior Santos, emprestado pelo Atlético-MG",
     "Serie A italiana volta no sábado; Lazio lidera, Inter é vice",
     "Operário contrata o goleiro Cássio Meneses, ex-América-MG",
@@ -103,6 +103,41 @@ window.PORTAL = {
     }
   ],
   "noticias": [
+    {
+      "id": "premier-leeds-3x1-everton-ano-novo-quarto-lugar",
+      "cat": "mundial",
+      "comp": "Premier League",
+      "data": "2027-01-01",
+      "titulo": "Leeds faz 3 a 0 no primeiro tempo, vence o Everton e abre 2027 no G4 da Premier League",
+      "linha": "Time de Elland Road chega a 33 pontos e passa o Liverpool no saldo; Everton segue com 19",
+      "placar": {
+        "a": "Leeds United",
+        "pa": "3",
+        "b": "Everton",
+        "pb": "1",
+        "nota": "Premier League · 19ª rodada · 01/01 · Elland Road"
+      },
+      "corpo": [
+        "O Leeds United foi o único time da Premier League a entrar em campo no primeiro dia de 2027 e aproveitou a vitrine. Diante de mais de 37 mil torcedores em Elland Road, a equipe resolveu a partida ainda no primeiro tempo, quando foi para o intervalo vencendo o Everton por 3 a 0. Na etapa final, os visitantes só conseguiram descontar aos 35 minutos.",
+        "Com o resultado, o Leeds soma 33 pontos em 19 jogos e ocupa provisoriamente o quarto lugar, empatado em pontos com o Liverpool, mas com saldo melhor (+15 contra +10). O Everton, que tem a mesma quantidade de jogos, estacionou nos 19 pontos e é o 14º colocado.",
+        "A 19ª rodada continua no sábado (2), com jogos como Arsenal x Ipswich, Liverpool x Coventry e Brighton x Manchester United, e no domingo (3), quando o Manchester City recebe o Tottenham. O Arsenal lidera com 41 pontos, seis à frente do City."
+      ],
+      "fontes": [
+        {
+          "n": "theScore",
+          "u": "https://www.thescore.com/epl/event/98448"
+        },
+        {
+          "n": "Flashscore",
+          "u": "https://www.flashscore.com/match/EVuRHc6j/"
+        },
+        {
+          "n": "Football Web Pages",
+          "u": "https://www.footballwebpages.co.uk/premier-league/20270101"
+        }
+      ],
+      "destaque": false
+    },
     {
       "id": "arthur-sales-morre-24-anos-mamelodi-sundowns-lesao-treino",
       "cat": "futebol",
@@ -1349,33 +1384,6 @@ window.PORTAL = {
         {
           "n": "Yahoo Sports / PFT",
           "u": "https://sports.yahoo.com/nfl/articles/sunday-night-football-jaguars-hold-044438750.html"
-        }
-      ],
-      "destaque": false
-    },
-    {
-      "id": "nba-thunder-119x102-rockets-mccain-29-sem-sga",
-      "cat": "basquete",
-      "comp": "NBA",
-      "data": "2026-12-27",
-      "titulo": "Sem Shai Gilgeous-Alexander, Thunder bate os Rockets em Houston por 119 a 102",
-      "linha": "Jared McCain anota 29 pontos, Nikola Topic faz recorde na carreira, e Oklahoma City chega à terceira vitória seguida",
-      "placar": {
-        "a": "Thunder",
-        "pa": "119",
-        "b": "Rockets",
-        "pb": "102",
-        "nota": "NBA · temporada regular · 27/12 · Toyota Center"
-      },
-      "corpo": [
-        "O Oklahoma City Thunder venceu o Houston Rockets por 119 a 102 neste domingo (27), no Toyota Center, mesmo sem Shai Gilgeous-Alexander e Chet Holmgren. Jared McCain liderou o time com 29 pontos, acertando 10 de 16 arremessos e cinco bolas de três. Saindo do banco, Nikola Topic marcou 20 pontos em 19 minutos, sua melhor marca na NBA, e Bennett Stirtz contribuiu com 19 pontos e oito assistências.",
-        "Pelos Rockets, o pivô Alperen Sengun fez 36 pontos e pegou 18 rebotes, e Kevin Durant somou 18 pontos. Houston, que tinha 14 vitórias em 16 jogos em casa até então, acertou só 41% dos arremessos e converteu apenas 5 de 26 tentativas de três.",
-        "O Thunder chegou a 18 vitórias e 14 derrotas, com três triunfos seguidos. Os Rockets, com 22-9, seguem entre os primeiros da Conferência Oeste."
-      ],
-      "fontes": [
-        {
-          "n": "ESPN",
-          "u": "https://www.espn.com/nba/recap?gameId=401910195"
         }
       ],
       "destaque": false
@@ -7164,11 +7172,11 @@ window.PORTAL = {
       "id": "premier-league-2026-27",
       "cat": "mundial",
       "nome": "Premier League 2026/27",
-      "atualizado": "2026-12-30",
-      "nota": "Após a 18ª rodada (30/12)",
+      "atualizado": "2027-01-01",
+      "nota": "Após Leeds 3x1 Everton (01/01); demais times com 18 jogos",
       "fonte": {
-        "n": "3News",
-        "u": "https://3news.com/sports/football/premier-league-results-30-december-2026"
+        "n": "Football Web Pages",
+        "u": "https://www.footballwebpages.co.uk/premier-league/20270101"
       },
       "grupos": [
         {
@@ -7205,17 +7213,17 @@ window.PORTAL = {
             ],
             [
               "4",
+              "Leeds United",
+              "33",
+              "19",
+              "+15"
+            ],
+            [
+              "5",
               "Liverpool",
               "33",
               "18",
               "+10"
-            ],
-            [
-              "5",
-              "Leeds United",
-              "30",
-              "18",
-              "+13"
             ],
             [
               "6",
@@ -7277,8 +7285,8 @@ window.PORTAL = {
               "14",
               "Everton",
               "19",
-              "18",
-              "-7"
+              "19",
+              "-9"
             ],
             [
               "15",
